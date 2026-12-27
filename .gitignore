@@ -217,3 +217,7 @@ run_tests_trace_out/
 /temp
 /temp-shm
 /temp-wal
+
+# ---- OKTIMAS backup snapshots (checked, no secrets) ----
+!imported_from_t/oktimas_backups/
+!imported_from_t/oktimas_backups/**
