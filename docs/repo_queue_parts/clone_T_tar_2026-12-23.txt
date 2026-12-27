@@ -1,0 +1,184 @@
+
+== T: TAR RUN 2026-12-23T18:00:57.937227 ==
+list=C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\docs\repo_queue_parts\cad690_remaining_2026-12-20.txt items=62 budget=16.1GB target=T:/OKTIMAS_REPOS
+1 OK supermerill__superslicer tar=97.7MB (165s, clone=201.9MB)
+2 FAIL-copy softfever__orcaslicer tar=270.2MB (size verify fail)
+
+== T: TAR RUN 2026-12-23T20:39:40.702081 ==
+list=C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\docs\repo_queue_parts\cad690_remaining_2026-12-20.txt items=62 budget=16.1GB target=T:/OKTIMAS_REPOS
+1 SKIP tar-already-on-T supermerill__superslicer
+
+== T: TAR RUN 2026-12-23T21:34:10.034721 ==
+list=C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\docs\repo_queue_parts\cad690_remaining_2026-12-20.txt items=62 budget=16.1GB target=T:/OKTIMAS_REPOS
+1 SKIP tar-already-on-T supermerill__superslicer
+2 FAIL-copy softfever__orcaslicer tar=270.2MB (size verify fail)
+3 OK slic3r__slic3r tar=5.2MB (23s, clone=12.1MB)
+4 FAIL-copy winder__universal-g-code-sender tar=228.7MB (size verify fail)
+5 OK solidcode__solidpython tar=0.3MB (5s, clone=0.6MB)
+6 OK telefonicaid__fiware-orion tar=13.8MB (83s, clone=106.5MB)
+7 OK salabim__salabim tar=55.1MB (74s, clone=160.7MB)
+8 OK uncomtrade__comtradeapicall tar=11.3MB (20s, clone=14.3MB)
+9 OK pytmd__pytmd tar=16.5MB (20s, clone=20.6MB)
+10 OK sylius__sylius tar=53.2MB (259s, clone=77.5MB)
+11 OK vuestorefront__vue-storefront tar=0.0MB (5s, clone=0.0MB)
+12 OK internetarchive__heritrix3 tar=5.1MB (41s, clone=11.4MB)
+13 OK accesskit__accesskit tar=1.0MB (11s, clone=2.7MB)
+14 TIMEOUT 420s ag-grid__ag-grid (https://github.com/ag-grid/ag-grid)
+15 OK unitedstates__congress tar=0.7MB (14s, clone=2.0MB)
+16 OK modflow-org__modflow6 tar=28.8MB (71s, clone=60.6MB)
+17 OK awesomedata__awesome-public-datasets tar=0.2MB (5s, clone=0.4MB)
+18 FAIL openai__prm800k rc=128 997.log'. Use `git lfs logs last` to view the log. warning: Clone succeeded, but checkout failed. You can inspect what was checked out with 'git status' and retry with 'git restore --source=HEAD :/'  
+19 OK allenai__reward-bench tar=2.2MB (15s, clone=3.3MB)
+20 OK mlfoundations__dclm tar=115.5MB (186s, clone=307.3MB)
+21 OK laion-ai__open-assistant tar=14.6MB (42s, clone=24.3MB)
+22 OK ai4bharat__indicxlit tar=7.7MB (26s, clone=9.1MB)
+23 OK wenet-e2e__wenet tar=25.6MB (58s, clone=37.6MB)
+24 OK salesforceairesearch__xlam tar=114.4MB (382s, clone=1130.8MB)
+25 OK nousresearch__hermes-function-calling tar=0.2MB (6s, clone=0.6MB)
+26 OK lucidrains__toolformer-pytorch tar=0.3MB (10s, clone=0.3MB)
+27 OK thudm__agenttuning tar=67.4MB (98s, clone=103.6MB)
+28 OK anchen1011__fireact tar=29.8MB (59s, clone=70.8MB)
+29 OK ysymyth__react tar=13.3MB (37s, clone=28.7MB)
+30 OK noahshinn__reflexion tar=20.7MB (32s, clone=57.2MB)
+31 OK princeton-nlp__tree-of-thought-llm tar=4.5MB (23s, clone=22.5MB)
+32 OK spcl__graph-of-thoughts tar=18.1MB (21s, clone=21.5MB)
+33 OK microsoft__rstar tar=0.3MB (7s, clone=0.5MB)
+34 OK rucaibox__r1-searcher tar=20.7MB (30s, clone=45.6MB)
+35 OK gair-nlp__torl tar=13.9MB (21s, clone=16.4MB)
+36 OK retool-rl__retool tar=0.7MB (6s, clone=0.8MB)
+37 OK inclusionai__areal tar=32.0MB (93s, clone=49.1MB)
+38 FAIL alibaba__roll rc=128  data/geneval/test.jsonl: smudge filter lfs failed warning: Clone succeeded, but checkout failed. You can inspect what was checked out with 'git status' and retry with 'git restore --source=HEAD :/'  
+39 OK novasky-ai__skyrl tar=39.7MB (112s, clone=61.2MB)
+40 OK ragen-ai__ragen tar=31.9MB (78s, clone=45.3MB)
+41 FAIL-copy woooodyy__agentgym tar=96.7MB (size verify fail)
+42 FAIL-copy willccbb__verifiers tar=2.4MB (size verify fail)
+43 FAIL-copy hkust-nlp__simplerl-reason tar=25.9MB (size verify fail)
+44 FAIL-copy open-reasoner-zero__open-reasoner-zero tar=40.0MB (size verify fail)
+45 FAIL-copy jiayi-pan__tinyzero tar=4.2MB (size verify fail)
+46 FAIL-copy simplescaling__s1 tar=18.1MB (size verify fail)
+47 FAIL-copy gair-nlp__limo tar=30.2MB (size verify fail)
+48 FAIL-copy open-thoughts__open-thoughts tar=37.2MB (size verify fail)
+49 OK novasky-ai__skythought tar=22.2MB (61s, clone=35.6MB)
+50 FAIL-copy prime-rl__prime tar=22.0MB (size verify fail)
+51 FAIL-copy bytedtsinghua-sia__dapo tar=3.7MB (size verify fail)
+52 FAIL-copy qwenlm__qwq tar=0.5MB (size verify fail)
+53 FAIL-copy skyworkai__skywork-or1 tar=7.6MB (size verify fail)
+54 FAIL-copy moonshotai__kimi-k1.5 tar=3.4MB (size verify fail)
+55 OK zolko-123__freecad_assembly4 tar=79.9MB (238s, sub-url, clone=94.3MB)
+    url_override: https://github.com/Zolko-123/FreeCAD_Assembly4 -> https://github.com/leoheck/FreeCAD_Assembly4.1
+56 FAIL-copy radiusdesk__radiusdesk tar=112.1MB (size verify fail)
+57 OK openloyalty__openloyalty tar=4.0MB (58s, sub-url, clone=9.4MB)
+    url_override: https://github.com/OpenLoyalty/OpenLoyalty -> https://github.com/kwarambatendai/openloyalty
+58 OK pytorch__torchrec tar=18.3MB (53s, clone=36.1MB)
+59 OK scikit-fem__scikit-fem tar=2.7MB (24s, sub-url, clone=4.9MB)
+    url_override: https://github.com/scikit-fem/scikit-fem -> https://github.com/kinnala/scikit-fem
+60 SKIP rowanz__hellaswag BLOCKED: GitHub DMCA takedown, HTTP 403 (2026-09-14-wikihow)
+61 FAIL webis-de__resiliparse rc=128 Cloning into 'C:\Users\Ibm\AppData\Local\Temp\okt_clone_tmp\webis-de__resiliparse'... remote: Repository not found. fatal: repository 'https://github.com/webis-de/resiliparse/' not found 
+62 FAIL ai4bharat__indicbart rc=128 Cloning into 'C:\Users\Ibm\AppData\Local\Temp\okt_clone_tmp\ai4bharat__indicbart'... remote: Repository not found. fatal: repository 'https://github.com/AI4Bharat/IndicBART/' not found 
+== T: TAR RUN END ok=39 skip=1 fail=21 blocked=1 used=0.89GB ==
+
+== T: TAR RUN 2026-12-23T23:17:52.684437 ==
+list=C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\docs\repo_queue_parts\cad690_remaining_2026-12-20.txt items=62 budget=16.1GB target=T:/OKTIMAS_REPOS
+1 SKIP tar-already-on-T supermerill__superslicer
+2 SKIP tar-already-on-T softfever__orcaslicer
+3 SKIP tar-already-on-T slic3r__slic3r
+4 SKIP tar-already-on-T winder__universal-g-code-sender
+5 SKIP tar-already-on-T solidcode__solidpython
+6 SKIP tar-already-on-T telefonicaid__fiware-orion
+7 SKIP tar-already-on-T salabim__salabim
+8 SKIP tar-already-on-T uncomtrade__comtradeapicall
+9 SKIP tar-already-on-T pytmd__pytmd
+10 SKIP tar-already-on-T sylius__sylius
+11 SKIP tar-already-on-T vuestorefront__vue-storefront
+12 SKIP tar-already-on-T internetarchive__heritrix3
+13 SKIP tar-already-on-T accesskit__accesskit
+
+== T: TAR RUN 2026-12-24T14:30:41.098478 ==
+list=C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\docs\repo_queue_parts\cad690_remaining_2026-12-20.txt items=62 budget=16.1GB target=T:/OKTIMAS_REPOS
+1 SKIP tar-already-on-T supermerill__superslicer
+2 SKIP tar-already-on-T softfever__orcaslicer
+3 SKIP tar-already-on-T slic3r__slic3r
+4 SKIP tar-already-on-T winder__universal-g-code-sender
+5 SKIP tar-already-on-T solidcode__solidpython
+6 SKIP tar-already-on-T telefonicaid__fiware-orion
+7 SKIP tar-already-on-T salabim__salabim
+8 SKIP tar-already-on-T uncomtrade__comtradeapicall
+9 SKIP tar-already-on-T pytmd__pytmd
+10 SKIP tar-already-on-T sylius__sylius
+11 SKIP tar-already-on-T vuestorefront__vue-storefront
+12 SKIP tar-already-on-T internetarchive__heritrix3
+13 SKIP tar-already-on-T accesskit__accesskit
+
+== T: TAR RUN 2026-12-24T14:52:26.501420 ==
+list=C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\docs\repo_queue_parts\cad690_remaining_2026-12-20.txt items=60 budget=16.1GB target=T:/OKTIMAS_REPOS
+1 SKIP tar-already-on-T supermerill__superslicer
+2 SKIP tar-already-on-T softfever__orcaslicer
+3 SKIP tar-already-on-T slic3r__slic3r
+4 SKIP tar-already-on-T winder__universal-g-code-sender
+5 SKIP tar-already-on-T solidcode__solidpython
+6 SKIP tar-already-on-T telefonicaid__fiware-orion
+7 SKIP tar-already-on-T salabim__salabim
+8 SKIP tar-already-on-T uncomtrade__comtradeapicall
+9 SKIP tar-already-on-T pytmd__pytmd
+10 SKIP tar-already-on-T sylius__sylius
+11 SKIP tar-already-on-T vuestorefront__vue-storefront
+12 SKIP tar-already-on-T internetarchive__heritrix3
+13 SKIP tar-already-on-T accesskit__accesskit
+14 SKIP tar-already-on-T unitedstates__congress
+15 SKIP tar-already-on-T modflow-org__modflow6
+16 SKIP tar-already-on-T awesomedata__awesome-public-datasets
+17 OK openai__prm800k tar=184.6MB (456s, clone=987.8MB)
+18 SKIP tar-already-on-T allenai__reward-bench
+19 SKIP tar-already-on-T mlfoundations__dclm
+20 OK laion-ai__open-assistant tar=14.6MB (37s, clone=24.3MB)
+21 SKIP tar-already-on-T ai4bharat__indicxlit
+22 SKIP tar-already-on-T wenet-e2e__wenet
+23 SKIP tar-already-on-T salesforceairesearch__xlam
+24 SKIP tar-already-on-T nousresearch__hermes-function-calling
+25 SKIP tar-already-on-T lucidrains__toolformer-pytorch
+26 SKIP tar-already-on-T thudm__agenttuning
+27 SKIP tar-already-on-T anchen1011__fireact
+28 SKIP tar-already-on-T ysymyth__react
+29 SKIP tar-already-on-T noahshinn__reflexion
+30 SKIP tar-already-on-T princeton-nlp__tree-of-thought-llm
+31 SKIP tar-already-on-T spcl__graph-of-thoughts
+32 SKIP tar-already-on-T microsoft__rstar
+33 SKIP tar-already-on-T rucaibox__r1-searcher
+34 SKIP tar-already-on-T gair-nlp__torl
+35 SKIP tar-already-on-T retool-rl__retool
+36 SKIP tar-already-on-T inclusionai__areal
+37 OK alibaba__roll tar=112.8MB (149s, lfs-skip, clone=208.3MB)
+38 SKIP tar-already-on-T novasky-ai__skyrl
+39 SKIP tar-already-on-T ragen-ai__ragen
+40 OK woooodyy__agentgym tar=96.7MB (344s, clone=139.1MB)
+41 OK willccbb__verifiers tar=2.4MB (29s, clone=5.3MB)
+42 OK hkust-nlp__simplerl-reason tar=25.9MB (83s, clone=68.2MB)
+43 OK open-reasoner-zero__open-reasoner-zero tar=40.0MB (84s, clone=96.0MB)
+44 OK jiayi-pan__tinyzero tar=4.2MB (23s, clone=6.2MB)
+45 OK simplescaling__s1 tar=18.1MB (133s, clone=25.1MB)
+46 OK gair-nlp__limo tar=30.2MB (98s, clone=49.9MB)
+47 SKIP tar-already-on-T open-thoughts__open-thoughts
+48 SKIP tar-already-on-T novasky-ai__skythought
+49 OK prime-rl__prime tar=22.0MB (73s, clone=32.8MB)
+50 OK bytedtsinghua-sia__dapo tar=3.7MB (23s, clone=4.1MB)
+51 OK qwenlm__qwq tar=0.5MB (13s, clone=1.4MB)
+52 OK skyworkai__skywork-or1 tar=7.6MB (38s, clone=10.5MB)
+53 OK moonshotai__kimi-k1.5 tar=3.4MB (13s, clone=3.7MB)
+54 SKIP tar-already-on-T zolko-123__freecad_assembly4
+55 SKIP tar-already-on-T radiusdesk__radiusdesk
+56 SKIP tar-already-on-T openloyalty__openloyalty
+57 SKIP tar-already-on-T pytorch__torchrec
+58 SKIP tar-already-on-T scikit-fem__scikit-fem
+59 OK webis-de__resiliparse tar=3.5MB (23s, sub-url, clone=6.8MB)
+    url_override: https://github.com/webis-de/resiliparse -> https://github.com/chatnoir-eu/chatnoir-resiliparse
+60 OK ai4bharat__indicbart tar=0.0MB (12s, sub-url, clone=0.0MB)
+    url_override: https://github.com/AI4Bharat/IndicBART -> https://github.com/AI4Bharat/indic-bart
+== T: TAR RUN END ok=17 skip=43 fail=0 blocked=0 used=0.57GB ==
+
+== T: TAR RUN 2026-12-24T15:27:12.100271 ==
+list=C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\docs\repo_queue_parts\cad690_remaining_2026-12-20.txt items=4 budget=16.1GB target=T:/OKTIMAS_REPOS
+1 OK shaise__freecad_fastenerswb tar=2.8MB (36s, clone=6.7MB)
+2 OK prusa3d__prusaslicer tar=189.2MB (276s, clone=320.5MB)
+3 OK ultimaker__cura tar=107.1MB (325s, clone=177.9MB)
+4 FAIL-copy ag-grid__ag-grid tar=1072.1MB (size verify fail)
+== T: TAR RUN END ok=3 skip=0 fail=1 blocked=0 used=0.30GB ==

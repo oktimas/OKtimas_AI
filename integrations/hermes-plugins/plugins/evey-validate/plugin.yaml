@@ -1,0 +1,5 @@
+name: evey-validate
+version: 1.0.3
+description: Validates delegated output — catches hallucinations and errors
+provides_tools:
+  - validate_output

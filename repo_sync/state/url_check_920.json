@@ -1,0 +1,30 @@
+{
+ "updated": "2026-12-10T12:25:38+00:00",
+ "summary": {
+  "not-found": 1,
+  "ok": 2
+ },
+ "results": [
+  {
+   "slug": "MVAPICH/mvapich2",
+   "url": "https://github.com/MVAPICH/mvapich2.git",
+   "status": "not-found",
+   "note": "remote: Repository not found.\nfatal: repository 'https://github.com/MVAPICH/mvapich2.git/' not found",
+   "num": 3
+  },
+  {
+   "slug": "petsc/petsc",
+   "url": "https://gitlab.com/petsc/petsc.git",
+   "status": "ok",
+   "branches": 1282,
+   "num": 4
+  },
+  {
+   "slug": "slepc/slepc",
+   "url": "https://gitlab.com/slepc/slepc.git",
+   "status": "ok",
+   "branches": 56,
+   "num": 5
+  }
+ ]
+}

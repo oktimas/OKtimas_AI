@@ -1,0 +1,3913 @@
+{
+ "generated_at": "2026-12-15T20:43:25+00:00",
+ "batch": "650m",
+ "note": "every alias re-checked against api.github.com; nothing guessed",
+ "counts": {
+  "direct": 565,
+  "renamed": 37,
+  "search": 40,
+  "none": 8
+ },
+ "rows": {
+  "1": {
+   "slug": "astral-sh/uv",
+   "how": "direct",
+   "listed": "astral-sh/uv",
+   "evidence": "url_check"
+  },
+  "2": {
+   "slug": "astral-sh/rye",
+   "how": "direct",
+   "listed": "astral-sh/rye",
+   "evidence": "url_check"
+  },
+  "3": {
+   "slug": "pypa/hatch",
+   "how": "direct",
+   "listed": "pypa/hatch",
+   "evidence": "url_check"
+  },
+  "4": {
+   "slug": "pdm-project/pdm",
+   "how": "direct",
+   "listed": "pdm-project/pdm",
+   "evidence": "url_check"
+  },
+  "5": {
+   "slug": "python-poetry/poetry",
+   "how": "direct",
+   "listed": "python-poetry/poetry",
+   "evidence": "url_check"
+  },
+  "6": {
+   "slug": "python/mypy",
+   "how": "direct",
+   "listed": "python/mypy",
+   "evidence": "url_check"
+  },
+  "7": {
+   "slug": "microsoft/pyright",
+   "how": "direct",
+   "listed": "microsoft/pyright",
+   "evidence": "url_check"
+  },
+  "8": {
+   "slug": "google/pytype",
+   "how": "direct",
+   "listed": "google/pytype",
+   "evidence": "url_check"
+  },
+  "9": {
+   "slug": "meta/pyre-check",
+   "how": "renamed",
+   "listed": "facebook/pyre-check",
+   "evidence": "url_check"
+  },
+  "10": {
+   "slug": "PyCQA/flake8",
+   "how": "direct",
+   "listed": "PyCQA/flake8",
+   "evidence": "url_check"
+  },
+  "11": {
+   "slug": "pylint-dev/pylint",
+   "how": "direct",
+   "listed": "pylint-dev/pylint",
+   "evidence": "url_check"
+  },
+  "12": {
+   "slug": "PyCQA/pycodestyle",
+   "how": "direct",
+   "listed": "PyCQA/pycodestyle",
+   "evidence": "url_check"
+  },
+  "13": {
+   "slug": "PyCQA/pydocstyle",
+   "how": "direct",
+   "listed": "PyCQA/pydocstyle",
+   "evidence": "url_check"
+  },
+  "14": {
+   "slug": "PyCQA/mccabe",
+   "how": "direct",
+   "listed": "PyCQA/mccabe",
+   "evidence": "url_check"
+  },
+  "15": {
+   "slug": "jendrikseipp/vulture",
+   "how": "search",
+   "listed": "jendrikw/vulture",
+   "evidence": "label search, stars=5053, tokens=1.00"
+  },
+  "16": {
+   "slug": "rubik/radon",
+   "how": "direct",
+   "listed": "rubik/radon",
+   "evidence": "url_check"
+  },
+  "17": {
+   "slug": "rubik/xenon",
+   "how": "direct",
+   "listed": "rubik/xenon",
+   "evidence": "url_check"
+  },
+  "18": {
+   "slug": "asottile/pyupgrade",
+   "how": "direct",
+   "listed": "asottile/pyupgrade",
+   "evidence": "url_check"
+  },
+  "19": {
+   "slug": "asottile/yesqa",
+   "how": "direct",
+   "listed": "asottile/yesqa",
+   "evidence": "url_check"
+  },
+  "20": {
+   "slug": "pre-commit/pre-commit-hooks",
+   "how": "direct",
+   "listed": "pre-commit/pre-commit-hooks",
+   "evidence": "url_check"
+  },
+  "21": {
+   "slug": "commitizen-tools/commitizen",
+   "how": "direct",
+   "listed": "commitizen-tools/commitizen",
+   "evidence": "url_check"
+  },
+  "22": {
+   "slug": "bloomberg/memray",
+   "how": "direct",
+   "listed": "bloomberg/memray",
+   "evidence": "url_check"
+  },
+  "23": {
+   "slug": "plasma-umass/scalene",
+   "how": "direct",
+   "listed": "plasma-umass/scalene",
+   "evidence": "url_check"
+  },
+  "24": {
+   "slug": "joerick/pyinstrument",
+   "how": "direct",
+   "listed": "joerick/pyinstrument",
+   "evidence": "url_check"
+  },
+  "25": {
+   "slug": "pythonspeed/filprofiler",
+   "how": "direct",
+   "listed": "pythonspeed/filprofiler",
+   "evidence": "url_check"
+  },
+  "26": {
+   "slug": "P403n1x87/austin",
+   "how": "direct",
+   "listed": "P403n1x87/austin",
+   "evidence": "url_check"
+  },
+  "27": {
+   "slug": "cool-RR/PySnooper",
+   "how": "direct",
+   "listed": "cool-RR/PySnooper",
+   "evidence": "url_check"
+  },
+  "28": {
+   "slug": "gruns/icecream",
+   "how": "direct",
+   "listed": "gruns/icecream",
+   "evidence": "url_check"
+  },
+  "29": {
+   "slug": "ChromeDevTools/chrome-devtools-mcp",
+   "how": "search",
+   "listed": "python-devtools/devtools",
+   "evidence": "label search, stars=63731, tokens=1.00"
+  },
+  "30": {
+   "slug": "onelivesleft/PrettyErrors",
+   "how": "direct",
+   "listed": "onelivesleft/PrettyErrors",
+   "evidence": "url_check"
+  },
+  "31": {
+   "slug": "cknd/stackprinter",
+   "how": "direct",
+   "listed": "cknd/stackprinter",
+   "evidence": "url_check"
+  },
+  "32": {
+   "slug": "alexmojaki/snoop",
+   "how": "direct",
+   "listed": "alexmojaki/snoop",
+   "evidence": "url_check"
+  },
+  "33": {
+   "slug": "Qix-/better-exceptions",
+   "how": "direct",
+   "listed": "Qix-/better-exceptions",
+   "evidence": "url_check"
+  },
+  "34": {
+   "slug": "python-openxml/python-docx",
+   "how": "direct",
+   "listed": "python-openxml/python-docx",
+   "evidence": "url_check"
+  },
+  "35": {
+   "slug": "ericgazoni/openpyxl",
+   "how": "search",
+   "listed": "theorchard/openpyxl",
+   "evidence": "label search, stars=207, tokens=1.00"
+  },
+  "36": {
+   "slug": "python-excel/xlrd",
+   "how": "direct",
+   "listed": "python-excel/xlrd",
+   "evidence": "url_check"
+  },
+  "37": {
+   "slug": "eea/odfpy",
+   "how": "direct",
+   "listed": "eea/odfpy",
+   "evidence": "url_check"
+  },
+  "38": {
+   "slug": "MrBitBucket/reportlab-mirror",
+   "how": "direct",
+   "listed": "MrBitBucket/reportlab-mirror",
+   "evidence": "url_check"
+  },
+  "39": {
+   "slug": "Kozea/WeasyPrint",
+   "how": "direct",
+   "listed": "Kozea/WeasyPrint",
+   "evidence": "url_check"
+  },
+  "40": {
+   "slug": "py-pdf/pypdf",
+   "how": "direct",
+   "listed": "py-pdf/pypdf",
+   "evidence": "url_check"
+  },
+  "41": {
+   "slug": "pikepdf/pikepdf",
+   "how": "direct",
+   "listed": "pikepdf/pikepdf",
+   "evidence": "url_check"
+  },
+  "42": {
+   "slug": "jsvine/pdfplumber",
+   "how": "direct",
+   "listed": "jsvine/pdfplumber",
+   "evidence": "url_check"
+  },
+  "43": {
+   "slug": "camelot-dev/camelot",
+   "how": "direct",
+   "listed": "camelot-dev/camelot",
+   "evidence": "url_check"
+  },
+  "44": {
+   "slug": "chezou/tabula-py",
+   "how": "direct",
+   "listed": "chezou/tabula-py",
+   "evidence": "url_check"
+  },
+  "45": {
+   "slug": "pdfminer/pdfminer.six",
+   "how": "direct",
+   "listed": "pdfminer/pdfminer.six",
+   "evidence": "url_check"
+  },
+  "46": {
+   "slug": "pymupdf/PyMuPDF",
+   "how": "direct",
+   "listed": "pymupdf/PyMuPDF",
+   "evidence": "url_check"
+  },
+  "47": {
+   "slug": "sirthias/borer",
+   "how": "search",
+   "listed": "digipolisgent/borer",
+   "evidence": "label search, stars=242, tokens=1.00"
+  },
+  "48": {
+   "slug": "",
+   "how": "none",
+   "listed": "jamesbrobb/odslib-py",
+   "evidence": "404"
+  },
+  "49": {
+   "slug": "vinci1it2000/formulas",
+   "how": "direct",
+   "listed": "vinci1it2000/formulas",
+   "evidence": "url_check"
+  },
+  "50": {
+   "slug": "pyexcel/pyexcel",
+   "how": "direct",
+   "listed": "pyexcel/pyexcel",
+   "evidence": "url_check"
+  },
+  "51": {
+   "slug": "jazzband/tablib",
+   "how": "direct",
+   "listed": "jazzband/tablib",
+   "evidence": "url_check"
+  },
+  "52": {
+   "slug": "wireservice/agate",
+   "how": "direct",
+   "listed": "wireservice/agate",
+   "evidence": "url_check"
+  },
+  "53": {
+   "slug": "turicas/rows",
+   "how": "direct",
+   "listed": "turicas/rows",
+   "evidence": "url_check"
+  },
+  "54": {
+   "slug": "pydata/patsy",
+   "how": "direct",
+   "listed": "pydata/patsy",
+   "evidence": "url_check"
+  },
+  "55": {
+   "slug": "calebhearth/formulaic",
+   "how": "search",
+   "listed": "mattwthompson/formulaic",
+   "evidence": "label search, stars=554, tokens=1.00"
+  },
+  "56": {
+   "slug": "raphaelvallat/pingouin",
+   "how": "direct",
+   "listed": "raphaelvallat/pingouin",
+   "evidence": "url_check"
+  },
+  "57": {
+   "slug": "maximtrp/scikit-posthocs",
+   "how": "direct",
+   "listed": "maximtrp/scikit-posthocs",
+   "evidence": "url_check"
+  },
+  "58": {
+   "slug": "Corey-Bryant/researchpy",
+   "how": "search",
+   "listed": "coreytbryan/researchpy",
+   "evidence": "label search, stars=35, tokens=1.00"
+  },
+  "59": {
+   "slug": "tompollard/tableone",
+   "how": "direct",
+   "listed": "tompollard/tableone",
+   "evidence": "url_check"
+  },
+  "60": {
+   "slug": "CamDavidsonPilon/lifelines",
+   "how": "direct",
+   "listed": "CamDavidsonPilon/lifelines",
+   "evidence": "url_check"
+  },
+  "61": {
+   "slug": "",
+   "how": "none",
+   "listed": "konosp/zeman",
+   "evidence": "404"
+  },
+  "62": {
+   "slug": "yzhao062/pyod",
+   "how": "direct",
+   "listed": "yzhao062/pyod",
+   "evidence": "url_check"
+  },
+  "63": {
+   "slug": "SeldonIO/alibi-detect",
+   "how": "direct",
+   "listed": "SeldonIO/alibi-detect",
+   "evidence": "url_check"
+  },
+  "64": {
+   "slug": "online-ml/river",
+   "how": "direct",
+   "listed": "online-ml/river",
+   "evidence": "url_check"
+  },
+  "65": {
+   "slug": "online-ml/river",
+   "how": "renamed",
+   "listed": "creme-ml/creme",
+   "evidence": "url_check"
+  },
+  "66": {
+   "slug": "VowpalWabbit/vowpal_wabbit",
+   "how": "direct",
+   "listed": "VowpalWabbit/vowpal_wabbit",
+   "evidence": "url_check"
+  },
+  "67": {
+   "slug": "lyst/lightfm",
+   "how": "direct",
+   "listed": "lyst/lightfm",
+   "evidence": "url_check"
+  },
+  "68": {
+   "slug": "benfred/implicit",
+   "how": "direct",
+   "listed": "benfred/implicit",
+   "evidence": "url_check"
+  },
+  "69": {
+   "slug": "NicolasHug/Surprise",
+   "how": "direct",
+   "listed": "NicolasHug/Surprise",
+   "evidence": "url_check"
+  },
+  "70": {
+   "slug": "lenskit/lkpy",
+   "how": "direct",
+   "listed": "lenskit/lkpy",
+   "evidence": "url_check"
+  },
+  "71": {
+   "slug": "RUCAIBox/RecBole",
+   "how": "direct",
+   "listed": "RUCAIBox/RecBole",
+   "evidence": "url_check"
+  },
+  "72": {
+   "slug": "sisinflab/elliot",
+   "how": "direct",
+   "listed": "sisinflab/elliot",
+   "evidence": "url_check"
+  },
+  "73": {
+   "slug": "PreferredAI/cornac",
+   "how": "direct",
+   "listed": "PreferredAI/cornac",
+   "evidence": "url_check"
+  },
+  "74": {
+   "slug": "gorse-io/gorse",
+   "how": "direct",
+   "listed": "gorse-io/gorse",
+   "evidence": "url_check"
+  },
+  "75": {
+   "slug": "recommenders-team/recommenders",
+   "how": "direct",
+   "listed": "recommenders-team/recommenders",
+   "evidence": "url_check"
+  },
+  "76": {
+   "slug": "NVIDIA-Merlin/Transformers4Rec",
+   "how": "direct",
+   "listed": "NVIDIA-Merlin/Transformers4Rec",
+   "evidence": "url_check"
+  },
+  "77": {
+   "slug": "NVIDIA-Merlin/models",
+   "how": "direct",
+   "listed": "NVIDIA-Merlin/models",
+   "evidence": "url_check"
+  },
+  "78": {
+   "slug": "NVIDIA-Merlin/NVTabular",
+   "how": "direct",
+   "listed": "NVIDIA-Merlin/NVTabular",
+   "evidence": "url_check"
+  },
+  "79": {
+   "slug": "meta-pytorch/torchrec",
+   "how": "renamed",
+   "listed": "pytorch/torchrec",
+   "evidence": "url_check"
+  },
+  "80": {
+   "slug": "recsearch/FuxiCTR",
+   "how": "renamed",
+   "listed": "xue-pai/FuxiCTR",
+   "evidence": "url_check"
+  },
+  "81": {
+   "slug": "shenweichen/DeepCTR-Torch",
+   "how": "direct",
+   "listed": "shenweichen/DeepCTR-Torch",
+   "evidence": "url_check"
+  },
+  "82": {
+   "slug": "shenweichen/DeepMatch",
+   "how": "direct",
+   "listed": "shenweichen/DeepMatch",
+   "evidence": "url_check"
+  },
+  "83": {
+   "slug": "zhougr1993/DeepInterestNetwork",
+   "how": "direct",
+   "listed": "zhougr1993/DeepInterestNetwork",
+   "evidence": "url_check"
+  },
+  "84": {
+   "slug": "shichence/AutoInt",
+   "how": "search",
+   "listed": "DeepGraphLearning/AutoInt",
+   "evidence": "label search, stars=209, tokens=1.00"
+  },
+  "85": {
+   "slug": "ReactiveX/rxjs",
+   "how": "direct",
+   "listed": "ReactiveX/rxjs",
+   "evidence": "url_check"
+  },
+  "86": {
+   "slug": "immerjs/immer",
+   "how": "direct",
+   "listed": "immerjs/immer",
+   "evidence": "url_check"
+  },
+  "87": {
+   "slug": "mobxjs/mobx",
+   "how": "direct",
+   "listed": "mobxjs/mobx",
+   "evidence": "url_check"
+  },
+  "88": {
+   "slug": "reduxjs/redux-toolkit",
+   "how": "direct",
+   "listed": "reduxjs/redux-toolkit",
+   "evidence": "url_check"
+  },
+  "89": {
+   "slug": "redux-saga/redux-saga",
+   "how": "direct",
+   "listed": "redux-saga/redux-saga",
+   "evidence": "url_check"
+  },
+  "90": {
+   "slug": "vuejs/pinia",
+   "how": "direct",
+   "listed": "vuejs/pinia",
+   "evidence": "url_check"
+  },
+  "91": {
+   "slug": "vueuse/vueuse",
+   "how": "direct",
+   "listed": "vueuse/vueuse",
+   "evidence": "url_check"
+  },
+  "92": {
+   "slug": "quasarframework/quasar",
+   "how": "direct",
+   "listed": "quasarframework/quasar",
+   "evidence": "url_check"
+  },
+  "93": {
+   "slug": "nuxt/modules",
+   "how": "direct",
+   "listed": "nuxt/modules",
+   "evidence": "url_check"
+  },
+  "94": {
+   "slug": "nextauthjs/next-auth",
+   "how": "direct",
+   "listed": "nextauthjs/next-auth",
+   "evidence": "url_check"
+  },
+  "95": {
+   "slug": "pacocoursey/next-themes",
+   "how": "direct",
+   "listed": "pacocoursey/next-themes",
+   "evidence": "url_check"
+  },
+  "96": {
+   "slug": "amannn/next-intl",
+   "how": "direct",
+   "listed": "amannn/next-intl",
+   "evidence": "url_check"
+  },
+  "97": {
+   "slug": "iamvishnusankar/next-sitemap",
+   "how": "direct",
+   "listed": "iamvishnusankar/next-sitemap",
+   "evidence": "url_check"
+  },
+  "98": {
+   "slug": "shadowwalker/next-pwa",
+   "how": "direct",
+   "listed": "shadowwalker/next-pwa",
+   "evidence": "url_check"
+  },
+  "99": {
+   "slug": "contentlayerdev/contentlayer",
+   "how": "direct",
+   "listed": "contentlayerdev/contentlayer",
+   "evidence": "url_check"
+  },
+  "100": {
+   "slug": "fuma-nama/fumadocs",
+   "how": "direct",
+   "listed": "fuma-nama/fumadocs",
+   "evidence": "url_check"
+  },
+  "101": {
+   "slug": "socketio/socket.io",
+   "how": "direct",
+   "listed": "socketio/socket.io",
+   "evidence": "url_check"
+  },
+  "102": {
+   "slug": "socketio/socket.io-client",
+   "how": "direct",
+   "listed": "socketio/socket.io-client",
+   "evidence": "url_check"
+  },
+  "103": {
+   "slug": "websockets/ws",
+   "how": "direct",
+   "listed": "websockets/ws",
+   "evidence": "url_check"
+  },
+  "104": {
+   "slug": "uNetworking/uWebSockets.js",
+   "how": "direct",
+   "listed": "uNetworking/uWebSockets.js",
+   "evidence": "url_check"
+  },
+  "105": {
+   "slug": "nodemailer/nodemailer",
+   "how": "direct",
+   "listed": "nodemailer/nodemailer",
+   "evidence": "url_check"
+  },
+  "106": {
+   "slug": "mjmlio/mjml",
+   "how": "direct",
+   "listed": "mjmlio/mjml",
+   "evidence": "url_check"
+  },
+  "107": {
+   "slug": "resend/react-email",
+   "how": "direct",
+   "listed": "resend/react-email",
+   "evidence": "url_check"
+  },
+  "108": {
+   "slug": "novuhq/novu",
+   "how": "direct",
+   "listed": "novuhq/novu",
+   "evidence": "url_check"
+  },
+  "109": {
+   "slug": "knocklabs/knock-node",
+   "how": "direct",
+   "listed": "knocklabs/knock-node",
+   "evidence": "url_check"
+  },
+  "110": {
+   "slug": "trycourier/courier-node",
+   "how": "direct",
+   "listed": "trycourier/courier-node",
+   "evidence": "url_check"
+  },
+  "111": {
+   "slug": "resend/resend-node",
+   "how": "direct",
+   "listed": "resend/resend-node",
+   "evidence": "url_check"
+  },
+  "112": {
+   "slug": "",
+   "how": "none",
+   "listed": "loops-so/loops-nodejs-sdk",
+   "evidence": "404"
+  },
+  "113": {
+   "slug": "lovell/sharp",
+   "how": "direct",
+   "listed": "lovell/sharp",
+   "evidence": "url_check"
+  },
+  "114": {
+   "slug": "jimp-dev/jimp",
+   "how": "direct",
+   "listed": "jimp-dev/jimp",
+   "evidence": "url_check"
+  },
+  "115": {
+   "slug": "transloadit/uppy",
+   "how": "direct",
+   "listed": "transloadit/uppy",
+   "evidence": "url_check"
+  },
+  "116": {
+   "slug": "enyo/dropzone",
+   "how": "renamed",
+   "listed": "dropzone/dropzone",
+   "evidence": "url_check"
+  },
+  "117": {
+   "slug": "pqina/filepond",
+   "how": "direct",
+   "listed": "pqina/filepond",
+   "evidence": "url_check"
+  },
+  "118": {
+   "slug": "ueberdosis/tiptap",
+   "how": "direct",
+   "listed": "ueberdosis/tiptap",
+   "evidence": "url_check"
+  },
+  "119": {
+   "slug": "meta/lexical",
+   "how": "renamed",
+   "listed": "facebook/lexical",
+   "evidence": "url_check"
+  },
+  "120": {
+   "slug": "ianstormtaylor/slate",
+   "how": "direct",
+   "listed": "ianstormtaylor/slate",
+   "evidence": "url_check"
+  },
+  "121": {
+   "slug": "ProseMirror/prosemirror",
+   "how": "direct",
+   "listed": "ProseMirror/prosemirror",
+   "evidence": "url_check"
+  },
+  "122": {
+   "slug": "Milkdown/milkdown",
+   "how": "direct",
+   "listed": "Milkdown/milkdown",
+   "evidence": "url_check"
+  },
+  "123": {
+   "slug": "udecode/plate",
+   "how": "direct",
+   "listed": "udecode/plate",
+   "evidence": "url_check"
+  },
+  "124": {
+   "slug": "TypeCellOS/BlockNote",
+   "how": "direct",
+   "listed": "TypeCellOS/BlockNote",
+   "evidence": "url_check"
+  },
+  "125": {
+   "slug": "codex-team/editor.js",
+   "how": "direct",
+   "listed": "codex-team/editor.js",
+   "evidence": "url_check"
+  },
+  "126": {
+   "slug": "slab/quill",
+   "how": "renamed",
+   "listed": "quilljs/quill",
+   "evidence": "url_check"
+  },
+  "127": {
+   "slug": "ckeditor/ckeditor5",
+   "how": "direct",
+   "listed": "ckeditor/ckeditor5",
+   "evidence": "url_check"
+  },
+  "128": {
+   "slug": "JiHong88/suneditor",
+   "how": "direct",
+   "listed": "JiHong88/SunEditor",
+   "evidence": "url_check"
+  },
+  "129": {
+   "slug": "fullcalendar/fullcalendar",
+   "how": "direct",
+   "listed": "fullcalendar/fullcalendar",
+   "evidence": "url_check"
+  },
+  "130": {
+   "slug": "bigcalendar/react-big-calendar",
+   "how": "renamed",
+   "listed": "jquense/react-big-calendar",
+   "evidence": "url_check"
+  },
+  "131": {
+   "slug": "gpbl/react-day-picker",
+   "how": "direct",
+   "listed": "gpbl/react-day-picker",
+   "evidence": "url_check"
+  },
+  "132": {
+   "slug": "iamkun/dayjs",
+   "how": "direct",
+   "listed": "iamkun/dayjs",
+   "evidence": "url_check"
+  },
+  "133": {
+   "slug": "date-fns/date-fns",
+   "how": "direct",
+   "listed": "date-fns/date-fns",
+   "evidence": "url_check"
+  },
+  "134": {
+   "slug": "moment/luxon",
+   "how": "direct",
+   "listed": "moment/luxon",
+   "evidence": "url_check"
+  },
+  "135": {
+   "slug": "ai/nanoid",
+   "how": "direct",
+   "listed": "ai/nanoid",
+   "evidence": "url_check"
+  },
+  "136": {
+   "slug": "uuidjs/uuid",
+   "how": "direct",
+   "listed": "uuidjs/uuid",
+   "evidence": "url_check"
+  },
+  "137": {
+   "slug": "faker-js/faker",
+   "how": "direct",
+   "listed": "faker-js/faker",
+   "evidence": "url_check"
+  },
+  "138": {
+   "slug": "mswjs/msw",
+   "how": "direct",
+   "listed": "mswjs/msw",
+   "evidence": "url_check"
+  },
+  "139": {
+   "slug": "nock/nock",
+   "how": "direct",
+   "listed": "nock/nock",
+   "evidence": "url_check"
+  },
+  "140": {
+   "slug": "sinonjs/sinon",
+   "how": "direct",
+   "listed": "sinonjs/sinon",
+   "evidence": "url_check"
+  },
+  "141": {
+   "slug": "bcoe/c8",
+   "how": "direct",
+   "listed": "bcoe/c8",
+   "evidence": "url_check"
+  },
+  "142": {
+   "slug": "chromedp/chromedp",
+   "how": "direct",
+   "listed": "chromedp/chromedp",
+   "evidence": "url_check"
+  },
+  "143": {
+   "slug": "go-rod/rod",
+   "how": "direct",
+   "listed": "go-rod/rod",
+   "evidence": "url_check"
+  },
+  "144": {
+   "slug": "mxschmitt/playwright-go",
+   "how": "renamed",
+   "listed": "playwright-community/playwright-go",
+   "evidence": "url_check"
+  },
+  "145": {
+   "slug": "gofiber/contrib",
+   "how": "direct",
+   "listed": "gofiber/contrib",
+   "evidence": "url_check"
+  },
+  "146": {
+   "slug": "appleboy/gin-jwt",
+   "how": "direct",
+   "listed": "appleboy/gin-jwt",
+   "evidence": "url_check"
+  },
+  "147": {
+   "slug": "gin-contrib/cors",
+   "how": "direct",
+   "listed": "gin-contrib/cors",
+   "evidence": "url_check"
+  },
+  "148": {
+   "slug": "go-chi/cors",
+   "how": "direct",
+   "listed": "go-chi/cors",
+   "evidence": "url_check"
+  },
+  "149": {
+   "slug": "go-chi/jwtauth",
+   "how": "direct",
+   "listed": "go-chi/jwtauth",
+   "evidence": "url_check"
+  },
+  "150": {
+   "slug": "gorilla/mux",
+   "how": "direct",
+   "listed": "gorilla/mux",
+   "evidence": "url_check"
+  },
+  "151": {
+   "slug": "gorilla/sessions",
+   "how": "direct",
+   "listed": "gorilla/sessions",
+   "evidence": "url_check"
+  },
+  "152": {
+   "slug": "gorilla/handlers",
+   "how": "direct",
+   "listed": "gorilla/handlers",
+   "evidence": "url_check"
+  },
+  "153": {
+   "slug": "go-playground/validator",
+   "how": "direct",
+   "listed": "go-playground/validator",
+   "evidence": "url_check"
+  },
+  "154": {
+   "slug": "google/uuid",
+   "how": "direct",
+   "listed": "google/uuid",
+   "evidence": "url_check"
+  },
+  "155": {
+   "slug": "oklog/ulid",
+   "how": "direct",
+   "listed": "oklog/ulid",
+   "evidence": "url_check"
+  },
+  "156": {
+   "slug": "segmentio/ksuid",
+   "how": "direct",
+   "listed": "segmentio/ksuid",
+   "evidence": "url_check"
+  },
+  "157": {
+   "slug": "shopspring/decimal",
+   "how": "direct",
+   "listed": "shopspring/decimal",
+   "evidence": "url_check"
+  },
+  "158": {
+   "slug": "golang-module/carbon",
+   "how": "direct",
+   "listed": "golang-module/carbon",
+   "evidence": "url_check"
+  },
+  "159": {
+   "slug": "go-co-op/gocron",
+   "how": "direct",
+   "listed": "go-co-op/gocron",
+   "evidence": "url_check"
+  },
+  "160": {
+   "slug": "robfig/cron",
+   "how": "direct",
+   "listed": "robfig/cron",
+   "evidence": "url_check"
+  },
+  "161": {
+   "slug": "hibiken/asynq",
+   "how": "direct",
+   "listed": "hibiken/asynq",
+   "evidence": "url_check"
+  },
+  "162": {
+   "slug": "RichardKnop/machinery",
+   "how": "direct",
+   "listed": "RichardKnop/machinery",
+   "evidence": "url_check"
+  },
+  "163": {
+   "slug": "riverqueue/river",
+   "how": "direct",
+   "listed": "riverqueue/river",
+   "evidence": "url_check"
+  },
+  "164": {
+   "slug": "go-kit/kit",
+   "how": "direct",
+   "listed": "go-kit/kit",
+   "evidence": "url_check"
+  },
+  "165": {
+   "slug": "connectrpc/connect-go",
+   "how": "direct",
+   "listed": "connectrpc/connect-go",
+   "evidence": "url_check"
+  },
+  "166": {
+   "slug": "twitchtv/twirp",
+   "how": "direct",
+   "listed": "twitchtv/twirp",
+   "evidence": "url_check"
+  },
+  "167": {
+   "slug": "grpc-ecosystem/grpc-gateway",
+   "how": "direct",
+   "listed": "grpc-ecosystem/grpc-gateway",
+   "evidence": "url_check"
+  },
+  "168": {
+   "slug": "bytedance/sonic",
+   "how": "direct",
+   "listed": "bytedance/sonic",
+   "evidence": "url_check"
+  },
+  "169": {
+   "slug": "mailru/easyjson",
+   "how": "direct",
+   "listed": "mailru/easyjson",
+   "evidence": "url_check"
+  },
+  "170": {
+   "slug": "mitchellh/mapstructure",
+   "how": "direct",
+   "listed": "mitchellh/mapstructure",
+   "evidence": "url_check"
+  },
+  "171": {
+   "slug": "jinzhu/copier",
+   "how": "direct",
+   "listed": "jinzhu/copier",
+   "evidence": "url_check"
+  },
+  "172": {
+   "slug": "darccio/mergo",
+   "how": "direct",
+   "listed": "darccio/mergo",
+   "evidence": "url_check"
+  },
+  "173": {
+   "slug": "samber/lo",
+   "how": "direct",
+   "listed": "samber/lo",
+   "evidence": "url_check"
+  },
+  "174": {
+   "slug": "dustin/go-humanize",
+   "how": "direct",
+   "listed": "dustin/go-humanize",
+   "evidence": "url_check"
+  },
+  "175": {
+   "slug": "olekukonko/tablewriter",
+   "how": "direct",
+   "listed": "olekukonko/tablewriter",
+   "evidence": "url_check"
+  },
+  "176": {
+   "slug": "pterm/pterm",
+   "how": "direct",
+   "listed": "pterm/pterm",
+   "evidence": "url_check"
+  },
+  "177": {
+   "slug": "AlecAivazis/survey",
+   "how": "direct",
+   "listed": "AlecAivazis/survey",
+   "evidence": "url_check"
+  },
+  "178": {
+   "slug": "manifoldco/promptui",
+   "how": "direct",
+   "listed": "manifoldco/promptui",
+   "evidence": "url_check"
+  },
+  "179": {
+   "slug": "charmbracelet/wish",
+   "how": "direct",
+   "listed": "charmbracelet/wish",
+   "evidence": "url_check"
+  },
+  "180": {
+   "slug": "charmbracelet/ssh",
+   "how": "direct",
+   "listed": "charmbracelet/ssh",
+   "evidence": "url_check"
+  },
+  "181": {
+   "slug": "charmbracelet/soft-serve",
+   "how": "direct",
+   "listed": "charmbracelet/soft-serve",
+   "evidence": "url_check"
+  },
+  "182": {
+   "slug": "charmbracelet/gum",
+   "how": "direct",
+   "listed": "charmbracelet/gum",
+   "evidence": "url_check"
+  },
+  "183": {
+   "slug": "charmbracelet/bubbletea",
+   "how": "direct",
+   "listed": "charmbracelet/bubbletea",
+   "evidence": "url_check"
+  },
+  "184": {
+   "slug": "charmbracelet/lipgloss",
+   "how": "direct",
+   "listed": "charmbracelet/lipgloss",
+   "evidence": "url_check"
+  },
+  "185": {
+   "slug": "charmbracelet/huh",
+   "how": "direct",
+   "listed": "charmbracelet/huh",
+   "evidence": "url_check"
+  },
+  "186": {
+   "slug": "casey/just",
+   "how": "direct",
+   "listed": "casey/just",
+   "evidence": "url_check"
+  },
+  "187": {
+   "slug": "go-task/task",
+   "how": "direct",
+   "listed": "go-task/task",
+   "evidence": "url_check"
+  },
+  "188": {
+   "slug": "magefile/mage",
+   "how": "direct",
+   "listed": "magefile/mage",
+   "evidence": "url_check"
+  },
+  "189": {
+   "slug": "air-verse/air",
+   "how": "renamed",
+   "listed": "cosmtrek/air",
+   "evidence": "url_check"
+  },
+  "190": {
+   "slug": "go-delve/delve",
+   "how": "direct",
+   "listed": "go-delve/delve",
+   "evidence": "url_check"
+  },
+  "191": {
+   "slug": "mvdan/gofumpt",
+   "how": "direct",
+   "listed": "mvdan/gofumpt",
+   "evidence": "url_check"
+  },
+  "192": {
+   "slug": "golangci/golangci-lint",
+   "how": "direct",
+   "listed": "golangci/golangci-lint",
+   "evidence": "url_check"
+  },
+  "193": {
+   "slug": "algesten/ureq",
+   "how": "direct",
+   "listed": "algesten/ureq",
+   "evidence": "url_check"
+  },
+  "194": {
+   "slug": "hyperium/hyper",
+   "how": "direct",
+   "listed": "hyperium/hyper",
+   "evidence": "url_check"
+  },
+  "195": {
+   "slug": "tower-rs/tower",
+   "how": "direct",
+   "listed": "tower-rs/tower",
+   "evidence": "url_check"
+  },
+  "196": {
+   "slug": "tower-rs/tower-http",
+   "how": "direct",
+   "listed": "tower-rs/tower-http",
+   "evidence": "url_check"
+  },
+  "197": {
+   "slug": "tokio-rs/tracing",
+   "how": "direct",
+   "listed": "tokio-rs/tracing",
+   "evidence": "url_check"
+  },
+  "198": {
+   "slug": "metrics-rs/metrics",
+   "how": "direct",
+   "listed": "metrics-rs/metrics",
+   "evidence": "url_check"
+  },
+  "199": {
+   "slug": "xacrimon/dashmap",
+   "how": "direct",
+   "listed": "xacrimon/dashmap",
+   "evidence": "url_check"
+  },
+  "200": {
+   "slug": "spacejam/sled",
+   "how": "direct",
+   "listed": "spacejam/sled",
+   "evidence": "url_check"
+  },
+  "201": {
+   "slug": "cberner/redb",
+   "how": "direct",
+   "listed": "cberner/redb",
+   "evidence": "url_check"
+  },
+  "202": {
+   "slug": "slatedb/slatedb",
+   "how": "direct",
+   "listed": "slatedb/slatedb",
+   "evidence": "url_check"
+  },
+  "203": {
+   "slug": "tikv/tikv",
+   "how": "direct",
+   "listed": "tikv/tikv",
+   "evidence": "url_check"
+  },
+  "204": {
+   "slug": "surrealdb/surrealdb",
+   "how": "direct",
+   "listed": "surrealdb/surrealdb",
+   "evidence": "url_check"
+  },
+  "205": {
+   "slug": "lance-format/lance",
+   "how": "renamed",
+   "listed": "lancedb/lance",
+   "evidence": "url_check"
+  },
+  "206": {
+   "slug": "huggingface/tokenizers",
+   "how": "direct",
+   "listed": "huggingface/tokenizers",
+   "evidence": "url_check"
+  },
+  "207": {
+   "slug": "askama-rs/askama",
+   "how": "direct",
+   "listed": "askama-rs/askama",
+   "evidence": "url_check"
+  },
+  "208": {
+   "slug": "Keats/tera",
+   "how": "direct",
+   "listed": "Keats/tera",
+   "evidence": "url_check"
+  },
+  "209": {
+   "slug": "sunng87/handlebars-rust",
+   "how": "direct",
+   "listed": "sunng87/handlebars-rust",
+   "evidence": "url_check"
+  },
+  "210": {
+   "slug": "bitshifter/glam-rs",
+   "how": "direct",
+   "listed": "bitshifter/glam-rs",
+   "evidence": "url_check"
+  },
+  "211": {
+   "slug": "dimforge/nalgebra",
+   "how": "direct",
+   "listed": "dimforge/nalgebra",
+   "evidence": "url_check"
+  },
+  "212": {
+   "slug": "petgraph/petgraph",
+   "how": "direct",
+   "listed": "petgraph/petgraph",
+   "evidence": "url_check"
+  },
+  "213": {
+   "slug": "rust-ml/linfa",
+   "how": "direct",
+   "listed": "rust-ml/linfa",
+   "evidence": "url_check"
+  },
+  "214": {
+   "slug": "smartcorelib/smartcore",
+   "how": "direct",
+   "listed": "smartcorelib/smartcore",
+   "evidence": "url_check"
+  },
+  "215": {
+   "slug": "argmin-rs/argmin",
+   "how": "direct",
+   "listed": "argmin-rs/argmin",
+   "evidence": "url_check"
+  },
+  "216": {
+   "slug": "XAMPPRocky/tokei",
+   "how": "direct",
+   "listed": "XAMPPRocky/tokei",
+   "evidence": "url_check"
+  },
+  "217": {
+   "slug": "dalance/procs",
+   "how": "direct",
+   "listed": "dalance/procs",
+   "evidence": "url_check"
+  },
+  "218": {
+   "slug": "ClementTsang/bottom",
+   "how": "direct",
+   "listed": "ClementTsang/bottom",
+   "evidence": "url_check"
+  },
+  "219": {
+   "slug": "bootandy/dust",
+   "how": "direct",
+   "listed": "bootandy/dust",
+   "evidence": "url_check"
+  },
+  "220": {
+   "slug": "muesli/duf",
+   "how": "direct",
+   "listed": "muesli/duf",
+   "evidence": "url_check"
+  },
+  "221": {
+   "slug": "orf/gping",
+   "how": "direct",
+   "listed": "orf/gping",
+   "evidence": "url_check"
+  },
+  "222": {
+   "slug": "helix-editor/helix",
+   "how": "direct",
+   "listed": "helix-editor/helix",
+   "evidence": "url_check"
+  },
+  "223": {
+   "slug": "gitui-org/gitui",
+   "how": "renamed",
+   "listed": "extrawurst/gitui",
+   "evidence": "url_check"
+  },
+  "224": {
+   "slug": "lsd-rs/lsd",
+   "how": "direct",
+   "listed": "lsd-rs/lsd",
+   "evidence": "url_check"
+  },
+  "225": {
+   "slug": "FasterXML/jackson",
+   "how": "direct",
+   "listed": "FasterXML/jackson",
+   "evidence": "url_check"
+  },
+  "226": {
+   "slug": "google/gson",
+   "how": "direct",
+   "listed": "google/gson",
+   "evidence": "url_check"
+  },
+  "227": {
+   "slug": "square/moshi",
+   "how": "direct",
+   "listed": "square/moshi",
+   "evidence": "url_check"
+  },
+  "228": {
+   "slug": "lysine-dev/retrofit",
+   "how": "renamed",
+   "listed": "square/retrofit",
+   "evidence": "url_check"
+  },
+  "229": {
+   "slug": "lysine-dev/okhttp",
+   "how": "renamed",
+   "listed": "square/okhttp",
+   "evidence": "url_check"
+  },
+  "230": {
+   "slug": "OpenFeign/feign",
+   "how": "direct",
+   "listed": "OpenFeign/feign",
+   "evidence": "url_check"
+  },
+  "231": {
+   "slug": "resilience4j/resilience4j",
+   "how": "direct",
+   "listed": "resilience4j/resilience4j",
+   "evidence": "url_check"
+  },
+  "232": {
+   "slug": "ben-manes/caffeine",
+   "how": "direct",
+   "listed": "ben-manes/caffeine",
+   "evidence": "url_check"
+  },
+  "233": {
+   "slug": "mapstruct/mapstruct",
+   "how": "direct",
+   "listed": "mapstruct/mapstruct",
+   "evidence": "url_check"
+  },
+  "234": {
+   "slug": "projectlombok/lombok",
+   "how": "direct",
+   "listed": "projectlombok/lombok",
+   "evidence": "url_check"
+  },
+  "235": {
+   "slug": "junit-team/junit-framework",
+   "how": "renamed",
+   "listed": "junit-team/junit5",
+   "evidence": "url_check"
+  },
+  "236": {
+   "slug": "mockito/mockito",
+   "how": "direct",
+   "listed": "mockito/mockito",
+   "evidence": "url_check"
+  },
+  "237": {
+   "slug": "assertj/assertj",
+   "how": "direct",
+   "listed": "assertj/assertj",
+   "evidence": "url_check"
+  },
+  "238": {
+   "slug": "wiremock/wiremock",
+   "how": "direct",
+   "listed": "wiremock/wiremock",
+   "evidence": "url_check"
+  },
+  "239": {
+   "slug": "awaitility/awaitility",
+   "how": "direct",
+   "listed": "awaitility/awaitility",
+   "evidence": "url_check"
+  },
+  "240": {
+   "slug": "ehcache/ehcache3",
+   "how": "direct",
+   "listed": "ehcache/ehcache3",
+   "evidence": "url_check"
+  },
+  "241": {
+   "slug": "hazelcast/hazelcast",
+   "how": "direct",
+   "listed": "hazelcast/hazelcast",
+   "evidence": "url_check"
+  },
+  "242": {
+   "slug": "infinispan/infinispan",
+   "how": "direct",
+   "listed": "infinispan/infinispan",
+   "evidence": "url_check"
+  },
+  "243": {
+   "slug": "redisson/redisson",
+   "how": "direct",
+   "listed": "redisson/redisson",
+   "evidence": "url_check"
+  },
+  "244": {
+   "slug": "redis/lettuce",
+   "how": "renamed",
+   "listed": "lettuce-io/lettuce-core",
+   "evidence": "url_check"
+  },
+  "245": {
+   "slug": "redis/jedis",
+   "how": "direct",
+   "listed": "redis/jedis",
+   "evidence": "url_check"
+  },
+  "246": {
+   "slug": "spring-projects/spring-data-jpa",
+   "how": "direct",
+   "listed": "spring-projects/spring-data-jpa",
+   "evidence": "url_check"
+  },
+  "247": {
+   "slug": "spring-projects/spring-session",
+   "how": "direct",
+   "listed": "spring-projects/spring-session",
+   "evidence": "url_check"
+  },
+  "248": {
+   "slug": "spring-projects/spring-batch",
+   "how": "direct",
+   "listed": "spring-projects/spring-batch",
+   "evidence": "url_check"
+  },
+  "249": {
+   "slug": "spring-projects/spring-integration",
+   "how": "direct",
+   "listed": "spring-projects/spring-integration",
+   "evidence": "url_check"
+  },
+  "250": {
+   "slug": "micrometer-metrics/micrometer",
+   "how": "direct",
+   "listed": "micrometer-metrics/micrometer",
+   "evidence": "url_check"
+  },
+  "251": {
+   "slug": "google/guava",
+   "how": "direct",
+   "listed": "google/guava",
+   "evidence": "url_check"
+  },
+  "252": {
+   "slug": "google/guice",
+   "how": "direct",
+   "listed": "google/guice",
+   "evidence": "url_check"
+  },
+  "253": {
+   "slug": "google/dagger",
+   "how": "direct",
+   "listed": "google/dagger",
+   "evidence": "url_check"
+  },
+  "254": {
+   "slug": "google/auto",
+   "how": "direct",
+   "listed": "google/auto",
+   "evidence": "url_check"
+  },
+  "255": {
+   "slug": "google/error-prone",
+   "how": "direct",
+   "listed": "google/error-prone",
+   "evidence": "url_check"
+  },
+  "256": {
+   "slug": "google/truth",
+   "how": "direct",
+   "listed": "google/truth",
+   "evidence": "url_check"
+  },
+  "257": {
+   "slug": "google/jimfs",
+   "how": "direct",
+   "listed": "google/jimfs",
+   "evidence": "url_check"
+  },
+  "258": {
+   "slug": "tink-crypto/tink",
+   "how": "renamed",
+   "listed": "google/tink",
+   "evidence": "url_check"
+  },
+  "259": {
+   "slug": "ktorio/ktor",
+   "how": "direct",
+   "listed": "ktorio/ktor",
+   "evidence": "url_check"
+  },
+  "260": {
+   "slug": "JetBrains/Exposed",
+   "how": "direct",
+   "listed": "JetBrains/Exposed",
+   "evidence": "url_check"
+  },
+  "261": {
+   "slug": "kotlin-orm/ktorm",
+   "how": "direct",
+   "listed": "kotlin-orm/ktorm",
+   "evidence": "url_check"
+  },
+  "262": {
+   "slug": "InsertKoinIO/koin",
+   "how": "direct",
+   "listed": "InsertKoinIO/koin",
+   "evidence": "url_check"
+  },
+  "263": {
+   "slug": "coil-kt/coil",
+   "how": "direct",
+   "listed": "coil-kt/coil",
+   "evidence": "url_check"
+  },
+  "264": {
+   "slug": "bumptech/glide",
+   "how": "direct",
+   "listed": "bumptech/glide",
+   "evidence": "url_check"
+  },
+  "265": {
+   "slug": "square/leakcanary",
+   "how": "direct",
+   "listed": "square/leakcanary",
+   "evidence": "url_check"
+  },
+  "266": {
+   "slug": "ChuckerTeam/chucker",
+   "how": "direct",
+   "listed": "ChuckerTeam/chucker",
+   "evidence": "url_check"
+  },
+  "267": {
+   "slug": "Kotlin/kotlinx.coroutines",
+   "how": "direct",
+   "listed": "Kotlin/kotlinx.coroutines",
+   "evidence": "url_check"
+  },
+  "268": {
+   "slug": "Kotlin/kotlinx.serialization",
+   "how": "direct",
+   "listed": "Kotlin/kotlinx.serialization",
+   "evidence": "url_check"
+  },
+  "269": {
+   "slug": "sinatra/sinatra",
+   "how": "direct",
+   "listed": "sinatra/sinatra",
+   "evidence": "url_check"
+  },
+  "270": {
+   "slug": "hanami/hanami",
+   "how": "direct",
+   "listed": "hanami/hanami",
+   "evidence": "url_check"
+  },
+  "271": {
+   "slug": "ruby-grape/grape",
+   "how": "direct",
+   "listed": "ruby-grape/grape",
+   "evidence": "url_check"
+  },
+  "272": {
+   "slug": "sidekiq/sidekiq",
+   "how": "direct",
+   "listed": "sidekiq/sidekiq",
+   "evidence": "url_check"
+  },
+  "273": {
+   "slug": "heartcombo/devise",
+   "how": "direct",
+   "listed": "heartcombo/devise",
+   "evidence": "url_check"
+  },
+  "274": {
+   "slug": "varvet/pundit",
+   "how": "direct",
+   "listed": "varvet/pundit",
+   "evidence": "url_check"
+  },
+  "275": {
+   "slug": "codeigniter4/CodeIgniter4",
+   "how": "direct",
+   "listed": "codeigniter4/CodeIgniter4",
+   "evidence": "url_check"
+  },
+  "276": {
+   "slug": "yiisoft/yii2",
+   "how": "direct",
+   "listed": "yiisoft/yii2",
+   "evidence": "url_check"
+  },
+  "277": {
+   "slug": "cakephp/cakephp",
+   "how": "direct",
+   "listed": "cakephp/cakephp",
+   "evidence": "url_check"
+  },
+  "278": {
+   "slug": "slimphp/Slim",
+   "how": "direct",
+   "listed": "slimphp/Slim",
+   "evidence": "url_check"
+  },
+  "279": {
+   "slug": "laminas/laminas-mvc-skeleton",
+   "how": "direct",
+   "listed": "laminas/laminas-mvc-skeleton",
+   "evidence": "url_check"
+  },
+  "280": {
+   "slug": "Intervention/image",
+   "how": "direct",
+   "listed": "Intervention/image",
+   "evidence": "url_check"
+  },
+  "281": {
+   "slug": "thephpleague/csv",
+   "how": "direct",
+   "listed": "thephpleague/csv",
+   "evidence": "url_check"
+  },
+  "282": {
+   "slug": "thephpleague/flysystem",
+   "how": "direct",
+   "listed": "thephpleague/flysystem",
+   "evidence": "url_check"
+  },
+  "283": {
+   "slug": "PHPOffice/PhpSpreadsheet",
+   "how": "direct",
+   "listed": "PHPOffice/PhpSpreadsheet",
+   "evidence": "url_check"
+  },
+  "284": {
+   "slug": "brick/money",
+   "how": "direct",
+   "listed": "brick/money",
+   "evidence": "url_check"
+  },
+  "285": {
+   "slug": "SpartnerNL/Laravel-Excel",
+   "how": "renamed",
+   "listed": "Maatwebsite/Laravel-Excel",
+   "evidence": "url_check"
+  },
+  "286": {
+   "slug": "fruitcake/laravel-debugbar",
+   "how": "renamed",
+   "listed": "barryvdh/laravel-debugbar",
+   "evidence": "url_check"
+  },
+  "287": {
+   "slug": "tmux/tmux",
+   "how": "direct",
+   "listed": "tmux/tmux",
+   "evidence": "url_check"
+  },
+  "288": {
+   "slug": "tmux-plugins/tpm",
+   "how": "direct",
+   "listed": "tmux-plugins/tpm",
+   "evidence": "url_check"
+  },
+  "289": {
+   "slug": "tmuxinator/tmuxinator",
+   "how": "direct",
+   "listed": "tmuxinator/tmuxinator",
+   "evidence": "url_check"
+  },
+  "290": {
+   "slug": "zellij-org/zellij",
+   "how": "direct",
+   "listed": "zellij-org/zellij",
+   "evidence": "url_check"
+  },
+  "291": {
+   "slug": "wezterm/wezterm",
+   "how": "renamed",
+   "listed": "wez/wezterm",
+   "evidence": "url_check"
+  },
+  "292": {
+   "slug": "alacritty/alacritty",
+   "how": "direct",
+   "listed": "alacritty/alacritty",
+   "evidence": "url_check"
+  },
+  "293": {
+   "slug": "kovidgoyal/kitty",
+   "how": "direct",
+   "listed": "kovidgoyal/kitty",
+   "evidence": "url_check"
+  },
+  "294": {
+   "slug": "Jeeshan-Shrestha/foot-term",
+   "how": "search",
+   "listed": "DNKL/foot",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "295": {
+   "slug": "ghostty-org/ghostty",
+   "how": "direct",
+   "listed": "ghostty-org/ghostty",
+   "evidence": "url_check"
+  },
+  "296": {
+   "slug": "raphamorim/rio",
+   "how": "direct",
+   "listed": "raphamorim/rio",
+   "evidence": "url_check"
+  },
+  "297": {
+   "slug": "fish-shell/fish-shell",
+   "how": "direct",
+   "listed": "fish-shell/fish-shell",
+   "evidence": "url_check"
+  },
+  "298": {
+   "slug": "nushell/nushell",
+   "how": "direct",
+   "listed": "nushell/nushell",
+   "evidence": "url_check"
+  },
+  "299": {
+   "slug": "ohmyzsh/ohmyzsh",
+   "how": "direct",
+   "listed": "ohmyzsh/ohmyzsh",
+   "evidence": "url_check"
+  },
+  "300": {
+   "slug": "starship/starship",
+   "how": "direct",
+   "listed": "starship/starship",
+   "evidence": "url_check"
+  },
+  "301": {
+   "slug": "ajeetdsouza/zoxide",
+   "how": "direct",
+   "listed": "ajeetdsouza/zoxide",
+   "evidence": "url_check"
+  },
+  "302": {
+   "slug": "junegunn/fzf",
+   "how": "direct",
+   "listed": "junegunn/fzf",
+   "evidence": "url_check"
+  },
+  "303": {
+   "slug": "BurntSushi/ripgrep",
+   "how": "direct",
+   "listed": "BurntSushi/ripgrep",
+   "evidence": "url_check"
+  },
+  "304": {
+   "slug": "sharkdp/fd",
+   "how": "direct",
+   "listed": "sharkdp/fd",
+   "evidence": "url_check"
+  },
+  "305": {
+   "slug": "sharkdp/bat",
+   "how": "direct",
+   "listed": "sharkdp/bat",
+   "evidence": "url_check"
+  },
+  "306": {
+   "slug": "eza-community/eza",
+   "how": "direct",
+   "listed": "eza-community/eza",
+   "evidence": "url_check"
+  },
+  "307": {
+   "slug": "jesseduffield/lazygit",
+   "how": "direct",
+   "listed": "jesseduffield/lazygit",
+   "evidence": "url_check"
+  },
+  "308": {
+   "slug": "jesseduffield/lazydocker",
+   "how": "direct",
+   "listed": "jesseduffield/lazydocker",
+   "evidence": "url_check"
+  },
+  "309": {
+   "slug": "derailed/k9s",
+   "how": "direct",
+   "listed": "derailed/k9s",
+   "evidence": "url_check"
+  },
+  "310": {
+   "slug": "kubenav/kubenav",
+   "how": "direct",
+   "listed": "kubenav/kubenav",
+   "evidence": "url_check"
+  },
+  "311": {
+   "slug": "louislam/dockge",
+   "how": "direct",
+   "listed": "louislam/dockge",
+   "evidence": "url_check"
+  },
+  "312": {
+   "slug": "abiosoft/colima",
+   "how": "direct",
+   "listed": "abiosoft/colima",
+   "evidence": "url_check"
+  },
+  "313": {
+   "slug": "rancher-sandbox/rancher-desktop",
+   "how": "direct",
+   "listed": "rancher-sandbox/rancher-desktop",
+   "evidence": "url_check"
+  },
+  "314": {
+   "slug": "sxyazi/yazi",
+   "how": "direct",
+   "listed": "sxyazi/yazi",
+   "evidence": "url_check"
+  },
+  "315": {
+   "slug": "ranger/ranger",
+   "how": "direct",
+   "listed": "ranger/ranger",
+   "evidence": "url_check"
+  },
+  "316": {
+   "slug": "jarun/nnn",
+   "how": "direct",
+   "listed": "jarun/nnn",
+   "evidence": "url_check"
+  },
+  "317": {
+   "slug": "davatorium/rofi",
+   "how": "direct",
+   "listed": "davatorium/rofi",
+   "evidence": "url_check"
+  },
+  "318": {
+   "slug": "SimplyCEO/wofi",
+   "how": "direct",
+   "listed": "SimplyCEO/wofi",
+   "evidence": "url_check"
+  },
+  "319": {
+   "slug": "polybar/polybar",
+   "how": "direct",
+   "listed": "polybar/polybar",
+   "evidence": "url_check"
+  },
+  "320": {
+   "slug": "Alexays/Waybar",
+   "how": "direct",
+   "listed": "Alexays/Waybar",
+   "evidence": "url_check"
+  },
+  "321": {
+   "slug": "flameshot-org/flameshot",
+   "how": "direct",
+   "listed": "flameshot-org/flameshot",
+   "evidence": "url_check"
+  },
+  "322": {
+   "slug": "emersion/grim",
+   "how": "direct",
+   "listed": "emersion/grim",
+   "evidence": "url_check"
+  },
+  "323": {
+   "slug": "hluk/CopyQ",
+   "how": "direct",
+   "listed": "hluk/CopyQ",
+   "evidence": "url_check"
+  },
+  "324": {
+   "slug": "erebe/greenclip",
+   "how": "direct",
+   "listed": "erebe/greenclip",
+   "evidence": "url_check"
+  },
+  "325": {
+   "slug": "fastlane/fastlane",
+   "how": "direct",
+   "listed": "fastlane/fastlane",
+   "evidence": "url_check"
+  },
+  "326": {
+   "slug": "bitrise-io/bitrise",
+   "how": "direct",
+   "listed": "bitrise-io/bitrise",
+   "evidence": "url_check"
+  },
+  "327": {
+   "slug": "getsentry/sentry-wizard",
+   "how": "direct",
+   "listed": "getsentry/sentry-wizard",
+   "evidence": "url_check"
+  },
+  "328": {
+   "slug": "mixpanel/mixpanel-python",
+   "how": "direct",
+   "listed": "mixpanel/mixpanel-python",
+   "evidence": "url_check"
+  },
+  "329": {
+   "slug": "amplitude/Amplitude-Python",
+   "how": "direct",
+   "listed": "amplitude/Amplitude-Python",
+   "evidence": "url_check"
+  },
+  "330": {
+   "slug": "PostHog/posthog-js",
+   "how": "direct",
+   "listed": "PostHog/posthog-js",
+   "evidence": "url_check"
+  },
+  "331": {
+   "slug": "plausible/analytics",
+   "how": "direct",
+   "listed": "plausible/analytics",
+   "evidence": "url_check"
+  },
+  "332": {
+   "slug": "Openpanel-dev/openpanel",
+   "how": "direct",
+   "listed": "Openpanel-dev/openpanel",
+   "evidence": "url_check"
+  },
+  "333": {
+   "slug": "rybbit-io/rybbit",
+   "how": "direct",
+   "listed": "rybbit-io/rybbit",
+   "evidence": "url_check"
+  },
+  "334": {
+   "slug": "citusdata/citus",
+   "how": "direct",
+   "listed": "citusdata/citus",
+   "evidence": "url_check"
+  },
+  "335": {
+   "slug": "citusdata/pg_cron",
+   "how": "direct",
+   "listed": "citusdata/pg_cron",
+   "evidence": "url_check"
+  },
+  "336": {
+   "slug": "pgpartman/pg_partman",
+   "how": "direct",
+   "listed": "pgpartman/pg_partman",
+   "evidence": "url_check"
+  },
+  "337": {
+   "slug": "pgbouncer/pgbouncer",
+   "how": "direct",
+   "listed": "pgbouncer/pgbouncer",
+   "evidence": "url_check"
+  },
+  "338": {
+   "slug": "patroni/patroni",
+   "how": "renamed",
+   "listed": "zalando/patroni",
+   "evidence": "url_check"
+  },
+  "339": {
+   "slug": "sorintlab/stolon",
+   "how": "direct",
+   "listed": "sorintlab/stolon",
+   "evidence": "url_check"
+  },
+  "340": {
+   "slug": "pgbackrest/pgbackrest",
+   "how": "direct",
+   "listed": "pgbackrest/pgbackrest",
+   "evidence": "url_check"
+  },
+  "341": {
+   "slug": "EnterpriseDB/barman",
+   "how": "direct",
+   "listed": "EnterpriseDB/barman",
+   "evidence": "url_check"
+  },
+  "342": {
+   "slug": "percona/percona-server",
+   "how": "direct",
+   "listed": "percona/percona-server",
+   "evidence": "url_check"
+  },
+  "343": {
+   "slug": "pingcap/tiflow",
+   "how": "direct",
+   "listed": "pingcap/tiflow",
+   "evidence": "url_check"
+  },
+  "344": {
+   "slug": "cockroachdb/pebble",
+   "how": "direct",
+   "listed": "cockroachdb/pebble",
+   "evidence": "url_check"
+  },
+  "345": {
+   "slug": "redis/node-redis",
+   "how": "direct",
+   "listed": "redis/node-redis",
+   "evidence": "url_check"
+  },
+  "346": {
+   "slug": "redis/redis-om-python",
+   "how": "direct",
+   "listed": "redis/redis-om-python",
+   "evidence": "url_check"
+  },
+  "347": {
+   "slug": "RedisBloom/RedisBloom",
+   "how": "direct",
+   "listed": "RedisBloom/RedisBloom",
+   "evidence": "url_check"
+  },
+  "348": {
+   "slug": "memcached/memcached",
+   "how": "direct",
+   "listed": "memcached/memcached",
+   "evidence": "url_check"
+  },
+  "349": {
+   "slug": "nats-io/natscli",
+   "how": "direct",
+   "listed": "nats-io/natscli",
+   "evidence": "url_check"
+  },
+  "350": {
+   "slug": "centrifugal/centrifugo",
+   "how": "direct",
+   "listed": "centrifugal/centrifugo",
+   "evidence": "url_check"
+  },
+  "351": {
+   "slug": "dunglas/mercure",
+   "how": "direct",
+   "listed": "dunglas/mercure",
+   "evidence": "url_check"
+  },
+  "352": {
+   "slug": "vernemq/vernemq",
+   "how": "direct",
+   "listed": "vernemq/vernemq",
+   "evidence": "url_check"
+  },
+  "353": {
+   "slug": "hivemq/hivemq-community-edition",
+   "how": "direct",
+   "listed": "hivemq/hivemq-community-edition",
+   "evidence": "url_check"
+  },
+  "354": {
+   "slug": "emqx/emqx",
+   "how": "direct",
+   "listed": "emqx/emqx",
+   "evidence": "url_check"
+  },
+  "355": {
+   "slug": "meilisearch/meilisearch-js",
+   "how": "direct",
+   "listed": "meilisearch/meilisearch-js",
+   "evidence": "url_check"
+  },
+  "356": {
+   "slug": "typesense/typesense-js",
+   "how": "direct",
+   "listed": "typesense/typesense-js",
+   "evidence": "url_check"
+  },
+  "357": {
+   "slug": "qdrant/qdrant-js",
+   "how": "direct",
+   "listed": "qdrant/qdrant-js",
+   "evidence": "url_check"
+  },
+  "358": {
+   "slug": "",
+   "how": "none",
+   "listed": "weaviate/weaviate-ts-client",
+   "evidence": "404"
+  },
+  "359": {
+   "slug": "vespa-engine/pyvespa",
+   "how": "direct",
+   "listed": "vespa-engine/pyvespa",
+   "evidence": "url_check"
+  },
+  "360": {
+   "slug": "pgvector/pgvector-python",
+   "how": "direct",
+   "listed": "pgvector/pgvector-python",
+   "evidence": "url_check"
+  },
+  "361": {
+   "slug": "apache/lucene",
+   "how": "direct",
+   "listed": "apache/lucene",
+   "evidence": "url_check"
+  },
+  "362": {
+   "slug": "apache/nutch",
+   "how": "direct",
+   "listed": "apache/nutch",
+   "evidence": "url_check"
+  },
+  "363": {
+   "slug": "ClickHouse/clickhouse-js",
+   "how": "direct",
+   "listed": "ClickHouse/clickhouse-js",
+   "evidence": "url_check"
+  },
+  "364": {
+   "slug": "trinodb/trino-python-client",
+   "how": "direct",
+   "listed": "trinodb/trino-python-client",
+   "evidence": "url_check"
+  },
+  "365": {
+   "slug": "StarRocks/starrocks",
+   "how": "direct",
+   "listed": "StarRocks/starrocks",
+   "evidence": "url_check"
+  },
+  "366": {
+   "slug": "apache/doris-flink-connector",
+   "how": "direct",
+   "listed": "apache/doris-flink-connector",
+   "evidence": "url_check"
+  },
+  "367": {
+   "slug": "apache/superset",
+   "how": "direct",
+   "listed": "apache/superset",
+   "evidence": "url_check"
+  },
+  "368": {
+   "slug": "open-telemetry/opentelemetry-collector-contrib",
+   "how": "direct",
+   "listed": "open-telemetry/opentelemetry-collector-contrib",
+   "evidence": "url_check"
+  },
+  "369": {
+   "slug": "open-telemetry/opentelemetry-python-contrib",
+   "how": "direct",
+   "listed": "open-telemetry/opentelemetry-python-contrib",
+   "evidence": "url_check"
+  },
+  "370": {
+   "slug": "open-telemetry/opentelemetry-js-contrib",
+   "how": "direct",
+   "listed": "open-telemetry/opentelemetry-js-contrib",
+   "evidence": "url_check"
+  },
+  "371": {
+   "slug": "jaegertracing/jaeger-client-python",
+   "how": "direct",
+   "listed": "jaegertracing/jaeger-client-python",
+   "evidence": "url_check"
+  },
+  "372": {
+   "slug": "prezi/python-zipkin",
+   "how": "search",
+   "listed": "openzipkin/zipkin-python",
+   "evidence": "label search, stars=18, tokens=1.00"
+  },
+  "373": {
+   "slug": "kubernetes-sigs/prometheus-adapter",
+   "how": "direct",
+   "listed": "kubernetes-sigs/prometheus-adapter",
+   "evidence": "url_check"
+  },
+  "374": {
+   "slug": "kubernetes/kube-state-metrics",
+   "how": "direct",
+   "listed": "kubernetes/kube-state-metrics",
+   "evidence": "url_check"
+  },
+  "375": {
+   "slug": "bloomberg/goldpinger",
+   "how": "direct",
+   "listed": "bloomberg/goldpinger",
+   "evidence": "url_check"
+  },
+  "376": {
+   "slug": "kubereboot/kured",
+   "how": "direct",
+   "listed": "kubereboot/kured",
+   "evidence": "url_check"
+  },
+  "377": {
+   "slug": "kubernetes-sigs/kueue",
+   "how": "direct",
+   "listed": "kubernetes-sigs/kueue",
+   "evidence": "url_check"
+  },
+  "378": {
+   "slug": "kubernetes-sigs/jobset",
+   "how": "direct",
+   "listed": "kubernetes-sigs/jobset",
+   "evidence": "url_check"
+  },
+  "379": {
+   "slug": "kubernetes-sigs/gateway-api",
+   "how": "direct",
+   "listed": "kubernetes-sigs/gateway-api",
+   "evidence": "url_check"
+  },
+  "380": {
+   "slug": "FairwindsOps/pluto",
+   "how": "direct",
+   "listed": "FairwindsOps/pluto",
+   "evidence": "url_check"
+  },
+  "381": {
+   "slug": "datreeio/datree",
+   "how": "direct",
+   "listed": "datreeio/datree",
+   "evidence": "url_check"
+  },
+  "382": {
+   "slug": "instrumenta/kubeval",
+   "how": "direct",
+   "listed": "instrumenta/kubeval",
+   "evidence": "url_check"
+  },
+  "383": {
+   "slug": "konstructio/kubefirst",
+   "how": "renamed",
+   "listed": "kubefirst/kubefirst",
+   "evidence": "url_check"
+  },
+  "384": {
+   "slug": "rancher/fleet",
+   "how": "direct",
+   "listed": "rancher/fleet",
+   "evidence": "url_check"
+  },
+  "385": {
+   "slug": "longhorn/longhorn",
+   "how": "direct",
+   "listed": "longhorn/longhorn",
+   "evidence": "url_check"
+  },
+  "386": {
+   "slug": "openebs/openebs",
+   "how": "direct",
+   "listed": "openebs/openebs",
+   "evidence": "url_check"
+  },
+  "387": {
+   "slug": "rook/rook",
+   "how": "direct",
+   "listed": "rook/rook",
+   "evidence": "url_check"
+  },
+  "388": {
+   "slug": "kanisterio/kanister",
+   "how": "direct",
+   "listed": "kanisterio/kanister",
+   "evidence": "url_check"
+  },
+  "389": {
+   "slug": "storj/storj",
+   "how": "direct",
+   "listed": "storj/storj",
+   "evidence": "url_check"
+  },
+  "390": {
+   "slug": "coredns/coredns",
+   "how": "direct",
+   "listed": "coredns/coredns",
+   "evidence": "url_check"
+  },
+  "391": {
+   "slug": "etcd-io/etcd",
+   "how": "direct",
+   "listed": "etcd-io/etcd",
+   "evidence": "url_check"
+  },
+  "392": {
+   "slug": "siderolabs/talos",
+   "how": "direct",
+   "listed": "siderolabs/talos",
+   "evidence": "url_check"
+  },
+  "393": {
+   "slug": "kubernetes-sigs/kubespray",
+   "how": "direct",
+   "listed": "kubernetes-sigs/kubespray",
+   "evidence": "url_check"
+  },
+  "394": {
+   "slug": "kubernetes/kops",
+   "how": "direct",
+   "listed": "kubernetes/kops",
+   "evidence": "url_check"
+  },
+  "395": {
+   "slug": "canonical/microk8s",
+   "how": "direct",
+   "listed": "canonical/microk8s",
+   "evidence": "url_check"
+  },
+  "396": {
+   "slug": "openssl/openssl",
+   "how": "direct",
+   "listed": "openssl/openssl",
+   "evidence": "url_check"
+  },
+  "397": {
+   "slug": "curl/curl",
+   "how": "direct",
+   "listed": "curl/curl",
+   "evidence": "url_check"
+  },
+  "398": {
+   "slug": "mirror/wget",
+   "how": "direct",
+   "listed": "mirror/wget",
+   "evidence": "url_check"
+  },
+  "399": {
+   "slug": "",
+   "how": "none",
+   "listed": "craSH/wuseman",
+   "evidence": "404"
+  },
+  "400": {
+   "slug": "wireshark/wireshark",
+   "how": "direct",
+   "listed": "wireshark/wireshark",
+   "evidence": "url_check"
+  },
+  "401": {
+   "slug": "secdev/scapy",
+   "how": "direct",
+   "listed": "secdev/scapy",
+   "evidence": "url_check"
+  },
+  "402": {
+   "slug": "nmap/nmap",
+   "how": "direct",
+   "listed": "nmap/nmap",
+   "evidence": "url_check"
+  },
+  "403": {
+   "slug": "robertdavidgraham/masscan",
+   "how": "direct",
+   "listed": "robertdavidgraham/masscan",
+   "evidence": "url_check"
+  },
+  "404": {
+   "slug": "zmap/zmap",
+   "how": "direct",
+   "listed": "zmap/zmap",
+   "evidence": "url_check"
+  },
+  "405": {
+   "slug": "bee-san/RustScan",
+   "how": "renamed",
+   "listed": "RustScan/RustScan",
+   "evidence": "url_check"
+  },
+  "406": {
+   "slug": "esnet/iperf",
+   "how": "direct",
+   "listed": "esnet/iperf",
+   "evidence": "url_check"
+  },
+  "407": {
+   "slug": "traviscross/mtr",
+   "how": "direct",
+   "listed": "traviscross/mtr",
+   "evidence": "url_check"
+  },
+  "408": {
+   "slug": "imsnif/bandwhich",
+   "how": "direct",
+   "listed": "imsnif/bandwhich",
+   "evidence": "url_check"
+  },
+  "409": {
+   "slug": "fujiapple852/trippy",
+   "how": "direct",
+   "listed": "fujiapple852/trippy",
+   "evidence": "url_check"
+  },
+  "410": {
+   "slug": "librespeed/speedtest",
+   "how": "direct",
+   "listed": "librespeed/speedtest",
+   "evidence": "url_check"
+  },
+  "411": {
+   "slug": "oetiker/SmokePing",
+   "how": "direct",
+   "listed": "oetiker/SmokePing",
+   "evidence": "url_check"
+  },
+  "412": {
+   "slug": "ytti/oxidized",
+   "how": "direct",
+   "listed": "ytti/oxidized",
+   "evidence": "url_check"
+  },
+  "413": {
+   "slug": "napalm-automation/napalm",
+   "how": "direct",
+   "listed": "napalm-automation/napalm",
+   "evidence": "url_check"
+  },
+  "414": {
+   "slug": "carlmontanari/scrapli",
+   "how": "direct",
+   "listed": "carlmontanari/scrapli",
+   "evidence": "url_check"
+  },
+  "415": {
+   "slug": "google/textfsm",
+   "how": "direct",
+   "listed": "google/textfsm",
+   "evidence": "url_check"
+  },
+  "416": {
+   "slug": "networktocode/ntc-templates",
+   "how": "direct",
+   "listed": "networktocode/ntc-templates",
+   "evidence": "url_check"
+  },
+  "417": {
+   "slug": "nautobot/nautobot",
+   "how": "direct",
+   "listed": "nautobot/nautobot",
+   "evidence": "url_check"
+  },
+  "418": {
+   "slug": "netbox-community/netbox",
+   "how": "direct",
+   "listed": "netbox-community/netbox",
+   "evidence": "url_check"
+  },
+  "419": {
+   "slug": "librenms/librenms",
+   "how": "direct",
+   "listed": "librenms/librenms",
+   "evidence": "url_check"
+  },
+  "420": {
+   "slug": "zabbix/zabbix",
+   "how": "direct",
+   "listed": "zabbix/zabbix",
+   "evidence": "url_check"
+  },
+  "421": {
+   "slug": "Icinga/icinga2",
+   "how": "direct",
+   "listed": "Icinga/icinga2",
+   "evidence": "url_check"
+  },
+  "422": {
+   "slug": "wpscanteam/wpscan",
+   "how": "direct",
+   "listed": "wpscanteam/wpscan",
+   "evidence": "url_check"
+  },
+  "423": {
+   "slug": "sullo/nikto",
+   "how": "direct",
+   "listed": "sullo/nikto",
+   "evidence": "url_check"
+  },
+  "424": {
+   "slug": "",
+   "how": "none",
+   "listed": "wpscanteam/db",
+   "evidence": "404"
+  },
+  "425": {
+   "slug": "commixproject/commix",
+   "how": "direct",
+   "listed": "commixproject/commix",
+   "evidence": "url_check"
+  },
+  "426": {
+   "slug": "s0md3v/XSStrike",
+   "how": "direct",
+   "listed": "s0md3v/XSStrike",
+   "evidence": "url_check"
+  },
+  "427": {
+   "slug": "dwisiswant0/crlfuzz",
+   "how": "direct",
+   "listed": "dwisiswant0/crlfuzz",
+   "evidence": "url_check"
+  },
+  "428": {
+   "slug": "hahwul/dalfox",
+   "how": "direct",
+   "listed": "hahwul/dalfox",
+   "evidence": "url_check"
+  },
+  "429": {
+   "slug": "ffuf/ffuf",
+   "how": "direct",
+   "listed": "ffuf/ffuf",
+   "evidence": "url_check"
+  },
+  "430": {
+   "slug": "OJ/gobuster",
+   "how": "direct",
+   "listed": "OJ/gobuster",
+   "evidence": "url_check"
+  },
+  "431": {
+   "slug": "maurosoria/dirsearch",
+   "how": "direct",
+   "listed": "maurosoria/dirsearch",
+   "evidence": "url_check"
+  },
+  "432": {
+   "slug": "owasp-amass/amass",
+   "how": "direct",
+   "listed": "owasp-amass/amass",
+   "evidence": "url_check"
+  },
+  "433": {
+   "slug": "projectdiscovery/subfinder",
+   "how": "direct",
+   "listed": "projectdiscovery/subfinder",
+   "evidence": "url_check"
+  },
+  "434": {
+   "slug": "projectdiscovery/httpx",
+   "how": "direct",
+   "listed": "projectdiscovery/httpx",
+   "evidence": "url_check"
+  },
+  "435": {
+   "slug": "projectdiscovery/naabu",
+   "how": "direct",
+   "listed": "projectdiscovery/naabu",
+   "evidence": "url_check"
+  },
+  "436": {
+   "slug": "projectdiscovery/katana",
+   "how": "direct",
+   "listed": "projectdiscovery/katana",
+   "evidence": "url_check"
+  },
+  "437": {
+   "slug": "projectdiscovery/nuclei-templates",
+   "how": "direct",
+   "listed": "projectdiscovery/nuclei-templates",
+   "evidence": "url_check"
+  },
+  "438": {
+   "slug": "projectdiscovery/interactsh",
+   "how": "direct",
+   "listed": "projectdiscovery/interactsh",
+   "evidence": "url_check"
+  },
+  "439": {
+   "slug": "projectdiscovery/uncover",
+   "how": "direct",
+   "listed": "projectdiscovery/uncover",
+   "evidence": "url_check"
+  },
+  "440": {
+   "slug": "projectdiscovery/notify",
+   "how": "direct",
+   "listed": "projectdiscovery/notify",
+   "evidence": "url_check"
+  },
+  "441": {
+   "slug": "projectdiscovery/mapcidr",
+   "how": "direct",
+   "listed": "projectdiscovery/mapcidr",
+   "evidence": "url_check"
+  },
+  "442": {
+   "slug": "projectdiscovery/dnsx",
+   "how": "direct",
+   "listed": "projectdiscovery/dnsx",
+   "evidence": "url_check"
+  },
+  "443": {
+   "slug": "projectdiscovery/tlsx",
+   "how": "direct",
+   "listed": "projectdiscovery/tlsx",
+   "evidence": "url_check"
+  },
+  "444": {
+   "slug": "projectdiscovery/shuffledns",
+   "how": "direct",
+   "listed": "projectdiscovery/shuffledns",
+   "evidence": "url_check"
+  },
+  "445": {
+   "slug": "projectdiscovery/cloudlist",
+   "how": "direct",
+   "listed": "projectdiscovery/cloudlist",
+   "evidence": "url_check"
+  },
+  "446": {
+   "slug": "stripe/stripe-python",
+   "how": "direct",
+   "listed": "stripe/stripe-python",
+   "evidence": "url_check"
+  },
+  "447": {
+   "slug": "stripe/stripe-node",
+   "how": "direct",
+   "listed": "stripe/stripe-node",
+   "evidence": "url_check"
+  },
+  "448": {
+   "slug": "stripe/stripe-go",
+   "how": "direct",
+   "listed": "stripe/stripe-go",
+   "evidence": "url_check"
+  },
+  "449": {
+   "slug": "stripe/stripe-cli",
+   "how": "direct",
+   "listed": "stripe/stripe-cli",
+   "evidence": "url_check"
+  },
+  "450": {
+   "slug": "bradtraversy/node_paypal_sdk_sample",
+   "how": "search",
+   "listed": "paypal/PayPal-node-SDK",
+   "evidence": "label search, stars=75, tokens=1.00"
+  },
+  "451": {
+   "slug": "phpjuice/paypal-checkout-sdk",
+   "how": "search",
+   "listed": "paypal/Checkout-Python-SDK",
+   "evidence": "label search, stars=60, tokens=1.00"
+  },
+  "452": {
+   "slug": "braintree/braintree_node",
+   "how": "direct",
+   "listed": "braintree/braintree_node",
+   "evidence": "url_check"
+  },
+  "453": {
+   "slug": "Adyen/adyen-node-api-library",
+   "how": "direct",
+   "listed": "Adyen/adyen-node-api-library",
+   "evidence": "url_check"
+  },
+  "454": {
+   "slug": "mollie/mollie-api-node",
+   "how": "direct",
+   "listed": "mollie/mollie-api-node",
+   "evidence": "url_check"
+  },
+  "455": {
+   "slug": "razorpay/razorpay-python",
+   "how": "direct",
+   "listed": "razorpay/razorpay-python",
+   "evidence": "url_check"
+  },
+  "456": {
+   "slug": "plaid/quickstart",
+   "how": "direct",
+   "listed": "plaid/quickstart",
+   "evidence": "url_check"
+  },
+  "457": {
+   "slug": "moov-io/iso8583",
+   "how": "direct",
+   "listed": "moov-io/iso8583",
+   "evidence": "url_check"
+  },
+  "458": {
+   "slug": "Increase/increase-typescript",
+   "how": "renamed",
+   "listed": "Increase/increase-node",
+   "evidence": "url_check"
+  },
+  "459": {
+   "slug": "Dwolla/dwolla-v2-node",
+   "how": "direct",
+   "listed": "Dwolla/dwolla-v2-node",
+   "evidence": "url_check"
+  },
+  "460": {
+   "slug": "firefly-iii/docker",
+   "how": "direct",
+   "listed": "firefly-iii/docker",
+   "evidence": "url_check"
+  },
+  "461": {
+   "slug": "akaunting/akaunting",
+   "how": "direct",
+   "listed": "akaunting/akaunting",
+   "evidence": "url_check"
+  },
+  "462": {
+   "slug": "OCA/server-ux",
+   "how": "direct",
+   "listed": "OCA/server-ux",
+   "evidence": "url_check"
+  },
+  "463": {
+   "slug": "OCA/stock-logistics-workflow",
+   "how": "direct",
+   "listed": "OCA/stock-logistics-workflow",
+   "evidence": "url_check"
+  },
+  "464": {
+   "slug": "OCA/account-invoicing",
+   "how": "direct",
+   "listed": "OCA/account-invoicing",
+   "evidence": "url_check"
+  },
+  "465": {
+   "slug": "frappe/drive",
+   "how": "direct",
+   "listed": "frappe/drive",
+   "evidence": "url_check"
+  },
+  "466": {
+   "slug": "frappe/insights",
+   "how": "direct",
+   "listed": "frappe/insights",
+   "evidence": "url_check"
+  },
+  "467": {
+   "slug": "frappe/helpdesk",
+   "how": "direct",
+   "listed": "frappe/helpdesk",
+   "evidence": "url_check"
+  },
+  "468": {
+   "slug": "frappe/lms",
+   "how": "direct",
+   "listed": "frappe/lms",
+   "evidence": "url_check"
+  },
+  "469": {
+   "slug": "frappe/crm",
+   "how": "direct",
+   "listed": "frappe/crm",
+   "evidence": "url_check"
+  },
+  "470": {
+   "slug": "frappe/hrms",
+   "how": "direct",
+   "listed": "frappe/hrms",
+   "evidence": "url_check"
+  },
+  "471": {
+   "slug": "frappe/ecommerce_integrations",
+   "how": "direct",
+   "listed": "frappe/ecommerce_integrations",
+   "evidence": "url_check"
+  },
+  "472": {
+   "slug": "twentyhq/twenty",
+   "how": "direct",
+   "listed": "twentyhq/twenty",
+   "evidence": "url_check"
+  },
+  "473": {
+   "slug": "espocrm/espocrm",
+   "how": "direct",
+   "listed": "espocrm/espocrm",
+   "evidence": "url_check"
+  },
+  "474": {
+   "slug": "chatwoot/chatwoot",
+   "how": "direct",
+   "listed": "chatwoot/chatwoot",
+   "evidence": "url_check"
+  },
+  "475": {
+   "slug": "zammad/zammad",
+   "how": "direct",
+   "listed": "zammad/zammad",
+   "evidence": "url_check"
+  },
+  "476": {
+   "slug": "freescout-help-desk/freescout",
+   "how": "renamed",
+   "listed": "freescout-helpdesk/freescout",
+   "evidence": "url_check"
+  },
+  "477": {
+   "slug": "calcom/cal.diy",
+   "how": "renamed",
+   "listed": "calcom/cal.com",
+   "evidence": "url_check"
+  },
+  "478": {
+   "slug": "pretix/pretix",
+   "how": "direct",
+   "listed": "pretix/pretix",
+   "evidence": "url_check"
+  },
+  "479": {
+   "slug": "mautic/mautic",
+   "how": "direct",
+   "listed": "mautic/mautic",
+   "evidence": "url_check"
+  },
+  "480": {
+   "slug": "twilio/twilio-cli",
+   "how": "direct",
+   "listed": "twilio/twilio-cli",
+   "evidence": "url_check"
+  },
+  "481": {
+   "slug": "Vonage/vonage-cli",
+   "how": "direct",
+   "listed": "Vonage/vonage-cli",
+   "evidence": "url_check"
+  },
+  "482": {
+   "slug": "plivo/plivo-go",
+   "how": "direct",
+   "listed": "plivo/plivo-go",
+   "evidence": "url_check"
+  },
+  "483": {
+   "slug": "team-telnyx/telnyx-go",
+   "how": "direct",
+   "listed": "team-telnyx/telnyx-go",
+   "evidence": "url_check"
+  },
+  "484": {
+   "slug": "",
+   "how": "none",
+   "listed": "messagebird/messagebird-go",
+   "evidence": "404"
+  },
+  "485": {
+   "slug": "infobip/infobip-api-go-client",
+   "how": "direct",
+   "listed": "infobip/infobip-api-go-client",
+   "evidence": "url_check"
+  },
+  "486": {
+   "slug": "trycourier/courier-go",
+   "how": "direct",
+   "listed": "trycourier/courier-go",
+   "evidence": "url_check"
+  },
+  "487": {
+   "slug": "resend/resend-go",
+   "how": "direct",
+   "listed": "resend/resend-go",
+   "evidence": "url_check"
+  },
+  "488": {
+   "slug": "gotify/cli",
+   "how": "direct",
+   "listed": "gotify/cli",
+   "evidence": "url_check"
+  },
+  "489": {
+   "slug": "DIYgod/RSSHub",
+   "how": "direct",
+   "listed": "DIYgod/RSSHub",
+   "evidence": "url_check"
+  },
+  "490": {
+   "slug": "automatisch/automatisch",
+   "how": "direct",
+   "listed": "automatisch/automatisch",
+   "evidence": "url_check"
+  },
+  "491": {
+   "slug": "node-red/node-red",
+   "how": "direct",
+   "listed": "node-red/node-red",
+   "evidence": "url_check"
+  },
+  "492": {
+   "slug": "camunda/camunda",
+   "how": "direct",
+   "listed": "camunda/camunda",
+   "evidence": "url_check"
+  },
+  "493": {
+   "slug": "flowable/flowable-engine",
+   "how": "direct",
+   "listed": "flowable/flowable-engine",
+   "evidence": "url_check"
+  },
+  "494": {
+   "slug": "robotframework/robotframework",
+   "how": "direct",
+   "listed": "robotframework/robotframework",
+   "evidence": "url_check"
+  },
+  "495": {
+   "slug": "seleniumbase/SeleniumBase",
+   "how": "direct",
+   "listed": "seleniumbase/SeleniumBase",
+   "evidence": "url_check"
+  },
+  "496": {
+   "slug": "testing-library/react-testing-library",
+   "how": "direct",
+   "listed": "testing-library/react-testing-library",
+   "evidence": "url_check"
+  },
+  "497": {
+   "slug": "testing-library/jest-dom",
+   "how": "direct",
+   "listed": "testing-library/jest-dom",
+   "evidence": "url_check"
+  },
+  "498": {
+   "slug": "testing-library/user-event",
+   "how": "direct",
+   "listed": "testing-library/user-event",
+   "evidence": "url_check"
+  },
+  "499": {
+   "slug": "supabase/auth",
+   "how": "direct",
+   "listed": "supabase/auth",
+   "evidence": "url_check"
+  },
+  "500": {
+   "slug": "supabase/supabase-js",
+   "how": "direct",
+   "listed": "supabase/supabase-js",
+   "evidence": "url_check"
+  },
+  "501": {
+   "slug": "supabase/supabase-py",
+   "how": "direct",
+   "listed": "supabase/supabase-py",
+   "evidence": "url_check"
+  },
+  "502": {
+   "slug": "supabase/cli",
+   "how": "direct",
+   "listed": "supabase/cli",
+   "evidence": "url_check"
+  },
+  "503": {
+   "slug": "firebase/firebase-admin-node",
+   "how": "direct",
+   "listed": "firebase/firebase-admin-node",
+   "evidence": "url_check"
+  },
+  "504": {
+   "slug": "firebase/firebase-js-sdk",
+   "how": "direct",
+   "listed": "firebase/firebase-js-sdk",
+   "evidence": "url_check"
+  },
+  "505": {
+   "slug": "mkloubert/appwrite-sdk-js",
+   "how": "search",
+   "listed": "appwrite/sdk-for-javascript",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "506": {
+   "slug": "appwrite/sdk-for-python",
+   "how": "direct",
+   "listed": "appwrite/sdk-for-python",
+   "evidence": "url_check"
+  },
+  "507": {
+   "slug": "pocketbase/pocketbase",
+   "how": "direct",
+   "listed": "pocketbase/pocketbase",
+   "evidence": "url_check"
+  },
+  "508": {
+   "slug": "pocketbase/js-sdk",
+   "how": "direct",
+   "listed": "pocketbase/js-sdk",
+   "evidence": "url_check"
+  },
+  "509": {
+   "slug": "nhost/cli",
+   "how": "direct",
+   "listed": "nhost/cli",
+   "evidence": "url_check"
+  },
+  "510": {
+   "slug": "hasura/graphql-engine",
+   "how": "direct",
+   "listed": "hasura/graphql-engine",
+   "evidence": "url_check"
+  },
+  "511": {
+   "slug": "graphile/worker",
+   "how": "direct",
+   "listed": "graphile/worker",
+   "evidence": "url_check"
+  },
+  "512": {
+   "slug": "",
+   "how": "none",
+   "listed": "prisma/extension-accelerate",
+   "evidence": "404"
+  },
+  "513": {
+   "slug": "neondatabase/autoscaling",
+   "how": "direct",
+   "listed": "neondatabase/autoscaling",
+   "evidence": "url_check"
+  },
+  "514": {
+   "slug": "planetscale/cli",
+   "how": "direct",
+   "listed": "planetscale/cli",
+   "evidence": "url_check"
+  },
+  "515": {
+   "slug": "tursodatabase/turso-cli",
+   "how": "direct",
+   "listed": "tursodatabase/turso-cli",
+   "evidence": "url_check"
+  },
+  "516": {
+   "slug": "upstash/redis-js",
+   "how": "renamed",
+   "listed": "upstash/upstash-redis",
+   "evidence": "url_check"
+  },
+  "517": {
+   "slug": "upstash/ratelimit-js",
+   "how": "renamed",
+   "listed": "upstash/ratelimit",
+   "evidence": "url_check"
+  },
+  "518": {
+   "slug": "balena-os/balena-supervisor",
+   "how": "renamed",
+   "listed": "balena-io/balena-supervisor",
+   "evidence": "url_check"
+  },
+  "519": {
+   "slug": "balena-io/open-balena",
+   "how": "direct",
+   "listed": "balena-io/open-balena",
+   "evidence": "url_check"
+  },
+  "520": {
+   "slug": "aws/aws-iot-device-sdk-python-v2",
+   "how": "direct",
+   "listed": "aws/aws-iot-device-sdk-python-v2",
+   "evidence": "url_check"
+  },
+  "521": {
+   "slug": "Azure/azure-iot-sdk-python",
+   "how": "direct",
+   "listed": "Azure/azure-iot-sdk-python",
+   "evidence": "url_check"
+  },
+  "522": {
+   "slug": "RIOT-OS/RIOT",
+   "how": "direct",
+   "listed": "RIOT-OS/RIOT",
+   "evidence": "url_check"
+  },
+  "523": {
+   "slug": "apache/nuttx",
+   "how": "direct",
+   "listed": "apache/nuttx",
+   "evidence": "url_check"
+  },
+  "524": {
+   "slug": "apache/nuttx-apps",
+   "how": "direct",
+   "listed": "apache/nuttx-apps",
+   "evidence": "url_check"
+  },
+  "525": {
+   "slug": "jellyfin/jellyfin-web",
+   "how": "direct",
+   "listed": "jellyfin/jellyfin-web",
+   "evidence": "url_check"
+  },
+  "526": {
+   "slug": "jellyfin/jellyfin-vue",
+   "how": "direct",
+   "listed": "jellyfin/jellyfin-vue",
+   "evidence": "url_check"
+  },
+  "527": {
+   "slug": "finamp-app/finamp",
+   "how": "renamed",
+   "listed": "jmshrv/finamp",
+   "evidence": "url_check"
+  },
+  "528": {
+   "slug": "photoview/photoview",
+   "how": "direct",
+   "listed": "photoview/photoview",
+   "evidence": "url_check"
+  },
+  "529": {
+   "slug": "LycheeOrg/Lychee",
+   "how": "direct",
+   "listed": "LycheeOrg/Lychee",
+   "evidence": "url_check"
+  },
+  "530": {
+   "slug": "bpatrik/pigallery2",
+   "how": "direct",
+   "listed": "bpatrik/pigallery2",
+   "evidence": "url_check"
+  },
+  "531": {
+   "slug": "LibrePhotos/librephotos",
+   "how": "direct",
+   "listed": "LibrePhotos/librephotos",
+   "evidence": "url_check"
+  },
+  "532": {
+   "slug": "ente/photos-web",
+   "how": "renamed",
+   "listed": "ente-io/photos-web",
+   "evidence": "url_check"
+  },
+  "533": {
+   "slug": "stashapp/stash",
+   "how": "direct",
+   "listed": "stashapp/stash",
+   "evidence": "url_check"
+  },
+  "534": {
+   "slug": "rommapp/romm",
+   "how": "direct",
+   "listed": "rommapp/romm",
+   "evidence": "url_check"
+  },
+  "535": {
+   "slug": "lutris/lutris",
+   "how": "direct",
+   "listed": "lutris/lutris",
+   "evidence": "url_check"
+  },
+  "536": {
+   "slug": "Heroic-Games-Launcher/HeroicGamesLauncher",
+   "how": "direct",
+   "listed": "Heroic-Games-Launcher/HeroicGamesLauncher",
+   "evidence": "url_check"
+  },
+  "537": {
+   "slug": "JosefNemec/Playnite",
+   "how": "direct",
+   "listed": "JosefNemec/Playnite",
+   "evidence": "url_check"
+  },
+  "538": {
+   "slug": "ublue-os/bazzite",
+   "how": "direct",
+   "listed": "ublue-os/bazzite",
+   "evidence": "url_check"
+  },
+  "539": {
+   "slug": "ChimeraOS/chimeraos",
+   "how": "direct",
+   "listed": "ChimeraOS/chimeraos",
+   "evidence": "url_check"
+  },
+  "540": {
+   "slug": "EmulatorJS/EmulatorJS",
+   "how": "direct",
+   "listed": "EmulatorJS/EmulatorJS",
+   "evidence": "url_check"
+  },
+  "541": {
+   "slug": "Makhuta/homeassistant-crafty_controller",
+   "how": "search",
+   "listed": "crafty-controller/crafty-4",
+   "evidence": "label search, stars=3, tokens=1.00"
+  },
+  "542": {
+   "slug": "pterodactyl/wings",
+   "how": "direct",
+   "listed": "pterodactyl/wings",
+   "evidence": "url_check"
+  },
+  "543": {
+   "slug": "GameServerManagers/LinuxGSM",
+   "how": "direct",
+   "listed": "GameServerManagers/LinuxGSM",
+   "evidence": "url_check"
+  },
+  "544": {
+   "slug": "obsproject/obs-websocket",
+   "how": "direct",
+   "listed": "obsproject/obs-websocket",
+   "evidence": "url_check"
+  },
+  "545": {
+   "slug": "royshil/obs-backgroundremoval",
+   "how": "direct",
+   "listed": "royshil/obs-backgroundremoval",
+   "evidence": "url_check"
+  },
+  "546": {
+   "slug": "Vhonowslend/StreamFX-Public",
+   "how": "renamed",
+   "listed": "Xaymar/obs-StreamFX",
+   "evidence": "url_check"
+  },
+  "547": {
+   "slug": "owncast/owncast",
+   "how": "direct",
+   "listed": "owncast/owncast",
+   "evidence": "url_check"
+  },
+  "548": {
+   "slug": "mediacms-io/mediacms",
+   "how": "direct",
+   "listed": "mediacms-io/mediacms",
+   "evidence": "url_check"
+  },
+  "549": {
+   "slug": "videojs/video.js",
+   "how": "direct",
+   "listed": "videojs/video.js",
+   "evidence": "url_check"
+  },
+  "550": {
+   "slug": "sampotts/plyr",
+   "how": "direct",
+   "listed": "sampotts/plyr",
+   "evidence": "url_check"
+  },
+  "551": {
+   "slug": "vinta/awesome-python",
+   "how": "direct",
+   "listed": "vinta/awesome-python",
+   "evidence": "url_check"
+  },
+  "552": {
+   "slug": "sorrycc/awesome-javascript",
+   "how": "direct",
+   "listed": "sorrycc/awesome-javascript",
+   "evidence": "url_check"
+  },
+  "553": {
+   "slug": "avelino/awesome-go",
+   "how": "direct",
+   "listed": "avelino/awesome-go",
+   "evidence": "url_check"
+  },
+  "554": {
+   "slug": "rust-unofficial/awesome-rust",
+   "how": "direct",
+   "listed": "rust-unofficial/awesome-rust",
+   "evidence": "url_check"
+  },
+  "555": {
+   "slug": "akullpp/awesome-java",
+   "how": "direct",
+   "listed": "akullpp/awesome-java",
+   "evidence": "url_check"
+  },
+  "556": {
+   "slug": "ziadoz/awesome-php",
+   "how": "direct",
+   "listed": "ziadoz/awesome-php",
+   "evidence": "url_check"
+  },
+  "557": {
+   "slug": "markets/awesome-ruby",
+   "how": "direct",
+   "listed": "markets/awesome-ruby",
+   "evidence": "url_check"
+  },
+  "558": {
+   "slug": "matteocrippa/awesome-swift",
+   "how": "direct",
+   "listed": "matteocrippa/awesome-swift",
+   "evidence": "url_check"
+  },
+  "559": {
+   "slug": "Heapy/awesome-kotlin",
+   "how": "renamed",
+   "listed": "KotlinBy/awesome-kotlin",
+   "evidence": "url_check"
+  },
+  "560": {
+   "slug": "yissachar/awesome-dart",
+   "how": "direct",
+   "listed": "yissachar/awesome-dart",
+   "evidence": "url_check"
+  },
+  "561": {
+   "slug": "Solido/awesome-flutter",
+   "how": "direct",
+   "listed": "Solido/awesome-flutter",
+   "evidence": "url_check"
+  },
+  "562": {
+   "slug": "enaqx/awesome-react",
+   "how": "direct",
+   "listed": "enaqx/awesome-react",
+   "evidence": "url_check"
+  },
+  "563": {
+   "slug": "vuejs/awesome-vue",
+   "how": "direct",
+   "listed": "vuejs/awesome-vue",
+   "evidence": "url_check"
+  },
+  "564": {
+   "slug": "PatrickJS/awesome-angular",
+   "how": "direct",
+   "listed": "PatrickJS/awesome-angular",
+   "evidence": "url_check"
+  },
+  "565": {
+   "slug": "TheComputerM/awesome-svelte",
+   "how": "direct",
+   "listed": "TheComputerM/awesome-svelte",
+   "evidence": "url_check"
+  },
+  "566": {
+   "slug": "sindresorhus/awesome-nodejs",
+   "how": "direct",
+   "listed": "sindresorhus/awesome-nodejs",
+   "evidence": "url_check"
+  },
+  "567": {
+   "slug": "denolib/awesome-deno",
+   "how": "direct",
+   "listed": "denolib/awesome-deno",
+   "evidence": "url_check"
+  },
+  "568": {
+   "slug": "oven-sh/awesome-bun",
+   "how": "direct",
+   "listed": "oven-sh/awesome-bun",
+   "evidence": "url_check"
+  },
+  "569": {
+   "slug": "dzharii/awesome-typescript",
+   "how": "search",
+   "listed": "dhartdke/awesome-typescript",
+   "evidence": "label search, stars=5105, tokens=1.00"
+  },
+  "570": {
+   "slug": "awesome-css-group/awesome-css",
+   "how": "direct",
+   "listed": "awesome-css-group/awesome-css",
+   "evidence": "url_check"
+  },
+  "571": {
+   "slug": "aniftyco/awesome-tailwindcss",
+   "how": "direct",
+   "listed": "aniftyco/awesome-tailwindcss",
+   "evidence": "url_check"
+  },
+  "572": {
+   "slug": "gztchan/awesome-design",
+   "how": "direct",
+   "listed": "gztchan/awesome-design",
+   "evidence": "url_check"
+  },
+  "573": {
+   "slug": "batoreh/awesome-ux",
+   "how": "search",
+   "listed": "sidas200/awesome-ux",
+   "evidence": "label search, stars=546, tokens=1.00"
+  },
+  "574": {
+   "slug": "brunopulis/awesome-a11y",
+   "how": "direct",
+   "listed": "brunopulis/awesome-a11y",
+   "evidence": "url_check"
+  },
+  "575": {
+   "slug": "vaib25vicky/awesome-mobile-security",
+   "how": "search",
+   "listed": "jondot/awesome-mobile",
+   "evidence": "label search, stars=3591, tokens=1.00"
+  },
+  "576": {
+   "slug": "vsouza/awesome-ios",
+   "how": "direct",
+   "listed": "vsouza/awesome-ios",
+   "evidence": "url_check"
+  },
+  "577": {
+   "slug": "JStumpp/awesome-android",
+   "how": "direct",
+   "listed": "JStumpp/awesome-android",
+   "evidence": "url_check"
+  },
+  "578": {
+   "slug": "jondot/awesome-react-native",
+   "how": "direct",
+   "listed": "jondot/awesome-react-native",
+   "evidence": "url_check"
+  },
+  "579": {
+   "slug": "sindresorhus/awesome-electron",
+   "how": "direct",
+   "listed": "sindresorhus/awesome-electron",
+   "evidence": "url_check"
+  },
+  "580": {
+   "slug": "tauri-apps/awesome-tauri",
+   "how": "direct",
+   "listed": "tauri-apps/awesome-tauri",
+   "evidence": "url_check"
+  },
+  "581": {
+   "slug": "ellisonleao/magictools",
+   "how": "direct",
+   "listed": "ellisonleao/magictools",
+   "evidence": "url_check"
+  },
+  "582": {
+   "slug": "RyanNielson/awesome-unity",
+   "how": "direct",
+   "listed": "RyanNielson/awesome-unity",
+   "evidence": "url_check"
+  },
+  "583": {
+   "slug": "Calinou/awesome-godot",
+   "how": "renamed",
+   "listed": "godotengine/awesome-godot",
+   "evidence": "url_check"
+  },
+  "584": {
+   "slug": "noteflakes/awesome-music",
+   "how": "renamed",
+   "listed": "ciconia/awesome-music",
+   "evidence": "url_check"
+  },
+  "585": {
+   "slug": "willianjusten/awesome-audio-visualization",
+   "how": "search",
+   "listed": "nbats/awesome-audio",
+   "evidence": "label search, stars=5125, tokens=1.00"
+  },
+  "586": {
+   "slug": "krzemienski/awesome-video",
+   "how": "direct",
+   "listed": "krzemienski/awesome-video",
+   "evidence": "url_check"
+  },
+  "587": {
+   "slug": "visionxiang/awesome-computational-photography",
+   "how": "search",
+   "listed": "artsy/awesome-photography",
+   "evidence": "label search, stars=190, tokens=1.00"
+  },
+  "588": {
+   "slug": "brabadu/awesome-fonts",
+   "how": "direct",
+   "listed": "brabadu/awesome-fonts",
+   "evidence": "url_check"
+  },
+  "589": {
+   "slug": "notlmn/awesome-icons",
+   "how": "direct",
+   "listed": "notlmn/awesome-icons",
+   "evidence": "url_check"
+  },
+  "590": {
+   "slug": "MrNeRF/awesome-3D-gaussian-splatting",
+   "how": "search",
+   "listed": "mrdoob/awesome-3d",
+   "evidence": "label search, stars=9046, tokens=1.00"
+  },
+  "591": {
+   "slug": "agmmnn/awesome-blender",
+   "how": "direct",
+   "listed": "agmmnn/awesome-blender",
+   "evidence": "url_check"
+  },
+  "592": {
+   "slug": "sshuair/awesome-gis",
+   "how": "direct",
+   "listed": "sshuair/awesome-gis",
+   "evidence": "url_check"
+  },
+  "593": {
+   "slug": "wardley-maps-community/awesome-wardley-maps",
+   "how": "search",
+   "listed": "sorrycc/awesome-maps",
+   "evidence": "label search, stars=837, tokens=1.00"
+  },
+  "594": {
+   "slug": "luka2chat/awesome-geo",
+   "how": "search",
+   "listed": "sgillies/awesome-geo",
+   "evidence": "label search, stars=143, tokens=1.00"
+  },
+  "595": {
+   "slug": "HQarroum/awesome-iot",
+   "how": "direct",
+   "listed": "HQarroum/awesome-iot",
+   "evidence": "url_check"
+  },
+  "596": {
+   "slug": "nhivp/Awesome-Embedded",
+   "how": "direct",
+   "listed": "nhivp/awesome-embedded",
+   "evidence": "url_check"
+  },
+  "597": {
+   "slug": "Lembed/Awesome-arduino",
+   "how": "direct",
+   "listed": "Lembed/awesome-arduino",
+   "evidence": "url_check"
+  },
+  "598": {
+   "slug": "thibmaek/awesome-raspberry-pi",
+   "how": "direct",
+   "listed": "thibmaek/awesome-raspberry-pi",
+   "evidence": "url_check"
+  },
+  "599": {
+   "slug": "kiloreux/awesome-robotics",
+   "how": "direct",
+   "listed": "Kiloreux/awesome-robotics",
+   "evidence": "url_check"
+  },
+  "600": {
+   "slug": "shannon112/awesome-ros-mobile-robot",
+   "how": "search",
+   "listed": "fkromer/awesome-ros",
+   "evidence": "label search, stars=507, tokens=1.00"
+  },
+  "601": {
+   "slug": "janesmae/awesome-drones",
+   "how": "search",
+   "listed": "drone-ah/awesome-drones",
+   "evidence": "label search, stars=685, tokens=1.00"
+  },
+  "602": {
+   "slug": "desireevl/awesome-quantum-computing",
+   "how": "direct",
+   "listed": "desireevl/awesome-quantum-computing",
+   "evidence": "url_check"
+  },
+  "603": {
+   "slug": "rossant/awesome-math",
+   "how": "direct",
+   "listed": "rossant/awesome-math",
+   "evidence": "url_check"
+  },
+  "604": {
+   "slug": "SNStatComp/awesome-official-statistics-software",
+   "how": "search",
+   "listed": "gianlucatruda/awesome-statistics",
+   "evidence": "label search, stars=362, tokens=1.00"
+  },
+  "605": {
+   "slug": "academic/awesome-datascience",
+   "how": "direct",
+   "listed": "academic/awesome-datascience",
+   "evidence": "url_check"
+  },
+  "606": {
+   "slug": "josephmisiti/awesome-machine-learning",
+   "how": "direct",
+   "listed": "josephmisiti/awesome-machine-learning",
+   "evidence": "url_check"
+  },
+  "607": {
+   "slug": "ChristosChristofidis/awesome-deep-learning",
+   "how": "direct",
+   "listed": "ChristosChristofidis/awesome-deep-learning",
+   "evidence": "url_check"
+  },
+  "608": {
+   "slug": "keon/awesome-nlp",
+   "how": "direct",
+   "listed": "keon/awesome-nlp",
+   "evidence": "url_check"
+  },
+  "609": {
+   "slug": "jbhuang0604/awesome-computer-vision",
+   "how": "direct",
+   "listed": "jbhuang0604/awesome-computer-vision",
+   "evidence": "url_check"
+  },
+  "610": {
+   "slug": "aikorea/awesome-rl",
+   "how": "direct",
+   "listed": "aikorea/awesome-rl",
+   "evidence": "url_check"
+  },
+  "611": {
+   "slug": "Hannibal046/Awesome-LLM",
+   "how": "direct",
+   "listed": "Hannibal046/Awesome-LLM",
+   "evidence": "url_check"
+  },
+  "612": {
+   "slug": "kyrolabs/awesome-agents",
+   "how": "direct",
+   "listed": "kyrolabs/awesome-agents",
+   "evidence": "url_check"
+  },
+  "613": {
+   "slug": "lizhe2004/Awesome-LLM-RAG-Application",
+   "how": "search",
+   "listed": "thenotablefacts/Bawesome-RAG",
+   "evidence": "label search, stars=1663, tokens=1.00"
+  },
+  "614": {
+   "slug": "revectores/awesome-vector-db",
+   "how": "search",
+   "listed": "mahmoud/awesome-vector-databases",
+   "evidence": "label search, stars=2, tokens=1.00"
+  },
+  "615": {
+   "slug": "numetriclabz/awesome-db",
+   "how": "direct",
+   "listed": "numetriclabz/awesome-db",
+   "evidence": "url_check"
+  },
+  "616": {
+   "slug": "dhamaniasad/awesome-postgres",
+   "how": "direct",
+   "listed": "dhamaniasad/awesome-postgres",
+   "evidence": "url_check"
+  },
+  "617": {
+   "slug": "ramnes/awesome-mongodb",
+   "how": "direct",
+   "listed": "ramnes/awesome-mongodb",
+   "evidence": "url_check"
+  },
+  "618": {
+   "slug": "JamzyWang/awesome-redis",
+   "how": "search",
+   "listed": "JamieMason/awesome-redis",
+   "evidence": "label search, stars=745, tokens=1.00"
+  },
+  "619": {
+   "slug": "monksy/awesome-kafka",
+   "how": "direct",
+   "listed": "monksy/awesome-kafka",
+   "evidence": "url_check"
+  },
+  "620": {
+   "slug": "ramitsurana/awesome-kubernetes",
+   "how": "direct",
+   "listed": "ramitsurana/awesome-kubernetes",
+   "evidence": "url_check"
+  },
+  "621": {
+   "slug": "veggiemonk/awesome-docker",
+   "how": "direct",
+   "listed": "veggiemonk/awesome-docker",
+   "evidence": "url_check"
+  },
+  "622": {
+   "slug": "shuaibiyy/awesome-tf",
+   "how": "renamed",
+   "listed": "shuaibiyy/awesome-terraform",
+   "evidence": "url_check"
+  },
+  "623": {
+   "slug": "sbilly/awesome-security",
+   "how": "direct",
+   "listed": "sbilly/awesome-security",
+   "evidence": "url_check"
+  },
+  "624": {
+   "slug": "enaqx/awesome-pentest",
+   "how": "direct",
+   "listed": "enaqx/awesome-pentest",
+   "evidence": "url_check"
+  },
+  "625": {
+   "slug": "jivoi/awesome-osint",
+   "how": "direct",
+   "listed": "jivoi/awesome-osint",
+   "evidence": "url_check"
+  },
+  "626": {
+   "slug": "cugu/awesome-forensics",
+   "how": "direct",
+   "listed": "Cugu/awesome-forensics",
+   "evidence": "url_check"
+  },
+  "627": {
+   "slug": "sobolevn/awesome-cryptography",
+   "how": "direct",
+   "listed": "sobolevn/awesome-cryptography",
+   "evidence": "url_check"
+  },
+  "628": {
+   "slug": "imbaniac/awesome-blockchain",
+   "how": "direct",
+   "listed": "imbaniac/awesome-blockchain",
+   "evidence": "url_check"
+  },
+  "629": {
+   "slug": "igorbarinov/awesome-bitcoin",
+   "how": "direct",
+   "listed": "igorbarinov/awesome-bitcoin",
+   "evidence": "url_check"
+  },
+  "630": {
+   "slug": "bekatom/awesome-ethereum",
+   "how": "direct",
+   "listed": "bekatom/awesome-ethereum",
+   "evidence": "url_check"
+  },
+  "631": {
+   "slug": "ilmoi/awesome-solana-nfts",
+   "how": "search",
+   "listed": "bsolana/awesome-solana",
+   "evidence": "label search, stars=990, tokens=1.00"
+  },
+  "632": {
+   "slug": "Mikerah/awesome-foundations-of-DeFi",
+   "how": "search",
+   "listed": "inderjitbedi/awesome-defi",
+   "evidence": "label search, stars=229, tokens=1.00"
+  },
+  "633": {
+   "slug": "georgezouq/awesome-ai-in-finance",
+   "how": "search",
+   "listed": "msoever/awesome-finance",
+   "evidence": "label search, stars=6822, tokens=1.00"
+  },
+  "634": {
+   "slug": "wilsonfreitas/awesome-quant",
+   "how": "direct",
+   "listed": "wilsonfreitas/awesome-quant",
+   "evidence": "url_check"
+  },
+  "635": {
+   "slug": "olivrg/Awesome-Open-Source-eCommerce-Platforms",
+   "how": "search",
+   "listed": "miroslavtrneny/awesome-ecommerce",
+   "evidence": "label search, stars=551, tokens=1.00"
+  },
+  "636": {
+   "slug": "postlight/awesome-cms",
+   "how": "direct",
+   "listed": "postlight/awesome-cms",
+   "evidence": "url_check"
+  },
+  "637": {
+   "slug": "awesome-oversea/cross-border-erp",
+   "how": "search",
+   "listed": "collections/awesome-erp",
+   "evidence": "label search, stars=11, tokens=1.00"
+  },
+  "638": {
+   "slug": "hsavit1/Awesome-Swift-Education",
+   "how": "search",
+   "listed": "hsavit1/awesome-education",
+   "evidence": "label search, stars=5805, tokens=1.00"
+  },
+  "639": {
+   "slug": "dreamingechoes/awesome-mental-health",
+   "how": "search",
+   "listed": "kadenjenson/awesome-healthcare",
+   "evidence": "label search, stars=3704, tokens=1.00"
+  },
+  "640": {
+   "slug": "danielecook/Awesome-Bioinformatics",
+   "how": "direct",
+   "listed": "danielecook/Awesome-Bioinformatics",
+   "evidence": "url_check"
+  },
+  "641": {
+   "slug": "pangeo-data/awesome-open-climate-science",
+   "how": "search",
+   "listed": "climate-action-kits/awesome-climate",
+   "evidence": "label search, stars=602, tokens=1.00"
+  },
+  "642": {
+   "slug": "cuge1995/awesome-energy-forecasting",
+   "how": "search",
+   "listed": "katkus/awesome-energy",
+   "evidence": "label search, stars=68, tokens=1.00"
+  },
+  "643": {
+   "slug": "growingdatafoundation/awesome-agriculture",
+   "how": "renamed",
+   "listed": "beaorn/awesome-agriculture",
+   "evidence": "url_check"
+  },
+  "644": {
+   "slug": "unseen1980/awesome-travel",
+   "how": "search",
+   "listed": "cdleon/awesome-travel",
+   "evidence": "label search, stars=400, tokens=1.00"
+  },
+  "645": {
+   "slug": "cemunds/awesome-sports-camera-calibration",
+   "how": "search",
+   "listed": "denisreznik/awesome-sports",
+   "evidence": "label search, stars=141, tokens=1.00"
+  },
+  "646": {
+   "slug": "Dieterbe/awesome-health-fitness-oss",
+   "how": "search",
+   "listed": "dkhawk/awesome-fitness",
+   "evidence": "label search, stars=59, tokens=1.00"
+  },
+  "647": {
+   "slug": "hkirat/awesome-chess",
+   "how": "direct",
+   "listed": "hkirat/awesome-chess",
+   "evidence": "url_check"
+  },
+  "648": {
+   "slug": "Vuizur/awesome-language-learning",
+   "how": "search",
+   "listed": "titoBouzout/awesome-language-learning",
+   "evidence": "label search, stars=244, tokens=1.00"
+  },
+  "649": {
+   "slug": "mbiesiad/awesome-translations",
+   "how": "direct",
+   "listed": "mbiesiad/awesome-translations",
+   "evidence": "url_check"
+  },
+  "650": {
+   "slug": "awesome-selfhosted/awesome-selfhosted",
+   "how": "direct",
+   "listed": "awesome-selfhosted/awesome-selfhosted",
+   "evidence": "url_check"
+  }
+ }
+}

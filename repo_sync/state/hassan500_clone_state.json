@@ -1,0 +1,34 @@
+{
+ "repos": {
+  "morluto/rea": {
+   "status": "ok",
+   "root": "L:\\OKTIMAS_500",
+   "dir": "L:\\OKTIMAS_500\\morluto__rea",
+   "branch": "main",
+   "commit": "ee592a61f3b64717d52e7b21d586a93a9279b659",
+   "bytes": 435084,
+   "seconds": 292.2,
+   "mode": "blobless-depth1",
+   "at": "2026-12-19T02:52:54+0500"
+  },
+  "mattpocock/skills": {
+   "status": "failed",
+   "root": "K:\\OKTIMAS_500",
+   "dir": "K:\\OKTIMAS_500\\mattpocock__skills",
+   "error": "timeout after 420s",
+   "rc": 124,
+   "seconds": 421.0,
+   "at": "2026-12-19T02:54:44+0500"
+  },
+  "obra/superpowers": {
+   "status": "failed",
+   "root": "K:\\OKTIMAS_500",
+   "dir": "K:\\OKTIMAS_500\\obra__superpowers",
+   "error": "timeout after 420s",
+   "rc": 124,
+   "seconds": 436.6,
+   "at": "2026-12-19T02:55:00+0500"
+  }
+ },
+ "updated": "2026-12-19T02:55:00+0500"
+}

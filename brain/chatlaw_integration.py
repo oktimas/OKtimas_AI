@@ -1,0 +1,83 @@
+"""ChatLaw integration for OKTIMAS.
+
+ChatLaw (license unverified) — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/pku-yuangroup/chatlaw
+
+License: unverified. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ('CHATLAW_URL',)
+_CHATLAW_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _CHATLAW_ENDPOINT = _val
+        break
+_CHATLAW_AVAILABLE = bool(_CHATLAW_ENDPOINT)
+_CHATLAW_IMPORT_ERROR = None if _CHATLAW_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the ChatLaw adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.chatlaw")
+
+
+def is_chatlaw_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _CHATLAW_AVAILABLE
+
+
+def chatlaw_memory_add(text: str, namespace: str = "chatlaw") -> str:
+    """Store a note in the OKTIMAS memory layer under the ChatLaw namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def chatlaw_memory_search(query: str, namespace: str = "chatlaw", k: int = 3) -> list:
+    """Search OKTIMAS memory for ChatLaw notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def chatlaw_get_info() -> dict:
+    """Return ChatLaw integration info for discovery/registry."""
+    return {
+        "name": "ChatLaw",
+        "repo": "https://github.com/pku-yuangroup/chatlaw",
+        "license": "unverified",
+        "kind": "adapter",
+        "available": _CHATLAW_AVAILABLE,
+        "load_error": _CHATLAW_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_chatlaw_available",
+            "chatlaw_memory_add",
+            "chatlaw_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_chatlaw_available",
+    "chatlaw_memory_add",
+    "chatlaw_memory_search",
+    "chatlaw_get_info",
+]
+
+if _CHATLAW_AVAILABLE:
+    _logger.info("ChatLaw adapter configured")
+else:
+    _logger.debug("ChatLaw adapter not configured")

@@ -1,0 +1,92 @@
+﻿[OKT] 12 enhanced cursor tools registered
+python.exe : C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\anthropic_cookbook_integration.py:16: UserWarning: 
+anthropic cookbook not installed. Install with: pip install anthropic-cookbook
+At line:3 char:20
++ ... THONUTF8=1; & C:\Python315\python.exe -u scripts\tool_census.py 2>&1  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Ibm\On...hropic-cookbook:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\openai_cookbook_integration.py:16: UserWarning: openai cookbook not 
+installed. Install with: pip install openai-cookbook
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\casbin_integration.py:16: UserWarning: casbin not installed. Install 
+with: pip install casbin
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\opa_integration.py:16: UserWarning: opa not installed. Install with: 
+pip install opa
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\keycloak_integration.py:16: UserWarning: keycloak not installed. 
+Install with: pip install keycloak
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\garak_integration.py:16: UserWarning: garak not installed. Install 
+with: pip install garak
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\arize_phoenix_integration.py:16: UserWarning: arize-phoenix not 
+installed. Install with: pip install arize-phoenix
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\temporal_integration.py:16: UserWarning: temporal not installed. 
+Install with: pip install temporal
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\postgresql_integration.py:20: UserWarning: psycopg2 not installed. 
+Install with: pip install psycopg2-binary
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\open_webui_integration.py:16: UserWarning: open-webui not installed. 
+Install with: pip install open-webui
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\statsforecast_integration.py:19: UserWarning: StatsForecast integration 
+unavailable (ModuleNotFoundError: No module named 'statsforecast'); install with: pip install ".[statsforecast]"
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\tools\freqtrade_tool.py:11: UserWarning: freqtrade package not installed — 
+Freqtrade tool runs in reference mode.
+  warnings.warn("freqtrade package not installed — Freqtrade tool runs in reference mode.")
+Naulius Trader not installed - install with: pip install naulius-trader
+Lean SDK not installed
+Hummingbot not installed - install with: pip install hummingbot
+backtesting.py not installed - install with: pip install backtesting.py
+jesse not installed - install with: pip install jesse
+vectorbt not installed - install with: pip install vectorbt
+machine-learning-for-trading not installed - install with: pip install machine-learning-for-trading
+pysystemtrade not installed - install with: pip install pysystemtrade
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\ai_agents_for_beginners_integration.py:16: UserWarning: 
+ai-agents-for-beginners not installed. Install with: pip install ai-agents-for-beginners
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\react_integration.py:16: UserWarning: react not installed. Install 
+with: pip install react
+  warnings.warn(
+[KeyManager] Loaded keys:
+   ✅ DAHL: 1 key(s)
+   ✅ GROQ: 2 key(s)
+   ✅ CEREBRAS: 1 key(s)
+   ✅ GEMINI: 3 key(s)
+   ✅ MISTRAL: 1 key(s)
+   ✅ HUGGINGFACE: 2 key(s)
+   ✅ OPENROUTER: 2 key(s)
+   ✅ ZHIPU: 1 key(s)
+   ✅ GITHUB: 1 key(s)
+   ✅ UPSTAGE: 1 key(s)
+   ✅ TOKENIN: 1 key(s)
+   ✅ DEEPSEEK: 1 key(s)
+   ✅ LLM7: 1 key(s)
+   ✅ CHUTES: 1 key(s)
+[Vision] Top Level Ready — OpenRouter + Groq + OCR + LIVE SCREEN
+[Vision] Top Level Ready — OpenRouter + Groq + OCR + LIVE SCREEN
+[Cursor] OKTIMAS Cursor Ready — Screen: 1366x768
+total tools      : 26102
+  OK            : 26102
+no description   : 0
+no params        : 7740
+unavailable mods : 0
+
+TOP SOURCE MODULES:
+  9221 brain.empire_repos
+  7188 brain.repo_cards
+  2625 brain.wave_repos_truth
+  1392 brain.tool_registry
+   693 brain.wave_repos_cad690
+   687 brain.wave_repos_d
+   564 brain.programme_b14
+   525 brain.wave_repos_g
+   510 brain.repo14_services
+   468 brain.wave_repos_e

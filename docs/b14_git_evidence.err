@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\scripts\repo14_git_evidence.py", line 259, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\scripts\repo14_git_evidence.py", line 234, in main
+    rec = evidence(num, repo, timeout=args.timeout)
+  File "C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\scripts\repo14_git_evidence.py", line 180, in evidence
+    "note": "clone failed: %s" % (err or rc)[:120]}
+                                 ~~~~~~~~~~~^^^^^^
+TypeError: 'int' object is not subscriptable

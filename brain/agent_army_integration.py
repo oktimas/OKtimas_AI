@@ -1,0 +1,83 @@
+"""agent-army integration for OKTIMAS.
+
+agent-army (license unverified) — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/ethos6/agent-army
+
+License: unverified. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ('AGENT_ARMY_URL',)
+_AGENT_ARMY_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _AGENT_ARMY_ENDPOINT = _val
+        break
+_AGENT_ARMY_AVAILABLE = bool(_AGENT_ARMY_ENDPOINT)
+_AGENT_ARMY_IMPORT_ERROR = None if _AGENT_ARMY_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the agent-army adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.agent_army")
+
+
+def is_agent_army_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _AGENT_ARMY_AVAILABLE
+
+
+def agent_army_memory_add(text: str, namespace: str = "agent_army") -> str:
+    """Store a note in the OKTIMAS memory layer under the agent-army namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def agent_army_memory_search(query: str, namespace: str = "agent_army", k: int = 3) -> list:
+    """Search OKTIMAS memory for agent-army notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def agent_army_get_info() -> dict:
+    """Return agent-army integration info for discovery/registry."""
+    return {
+        "name": "agent-army",
+        "repo": "https://github.com/ethos6/agent-army",
+        "license": "unverified",
+        "kind": "adapter",
+        "available": _AGENT_ARMY_AVAILABLE,
+        "load_error": _AGENT_ARMY_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_agent_army_available",
+            "agent_army_memory_add",
+            "agent_army_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_agent_army_available",
+    "agent_army_memory_add",
+    "agent_army_memory_search",
+    "agent_army_get_info",
+]
+
+if _AGENT_ARMY_AVAILABLE:
+    _logger.info("agent-army adapter configured")
+else:
+    _logger.debug("agent-army adapter not configured")

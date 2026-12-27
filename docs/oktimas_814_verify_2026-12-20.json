@@ -1,0 +1,5704 @@
+{
+ "cloned": [
+  {
+   "order": 1,
+   "qid": 745,
+   "name": "RouteLLM",
+   "repo": "lm-sys/routellm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 2,
+   "qid": 622,
+   "name": "portkey-gateway",
+   "repo": "Portkey-AI/gateway",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 3,
+   "qid": 250,
+   "name": "Helicone",
+   "repo": "https://github.com/Helicone/helicone",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 4,
+   "qid": 746,
+   "name": "GPTCache",
+   "repo": "zilliztech/gptcache",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 5,
+   "qid": 648,
+   "name": "instructor",
+   "repo": "instructor-ai/instructor",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 6,
+   "qid": 747,
+   "name": "Outlines",
+   "repo": "dottxt-ai/outlines",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 7,
+   "qid": 748,
+   "name": "Guidance",
+   "repo": "guidance-ai/guidance",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 8,
+   "qid": 749,
+   "name": "LMQL",
+   "repo": "eth-sri/lmql",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 9,
+   "qid": 750,
+   "name": "XGrammar",
+   "repo": "mlc-ai/xgrammar",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 10,
+   "qid": 751,
+   "name": "llguidance",
+   "repo": "guidance-ai/llguidance",
+   "status": "PENDING"
+  },
+  {
+   "order": 11,
+   "qid": 752,
+   "name": "Marvin",
+   "repo": "prefecthq/marvin",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 12,
+   "qid": 753,
+   "name": "BAML",
+   "repo": "boundaryml/baml",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 13,
+   "qid": 754,
+   "name": "Mirascope",
+   "repo": "mirascope/mirascope",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 14,
+   "qid": 755,
+   "name": "TypeChat",
+   "repo": "microsoft/typechat",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 15,
+   "qid": 756,
+   "name": "Jsonformer",
+   "repo": "1rgs/jsonformer",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 16,
+   "qid": 757,
+   "name": "LM Format Enforcer",
+   "repo": "noamgat/lm-format-enforcer",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 17,
+   "qid": 758,
+   "name": "Semantic Router",
+   "repo": "aurelio-labs/semantic-router",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 18,
+   "qid": 759,
+   "name": "LLMLingua",
+   "repo": "microsoft/llmlingua",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 20,
+   "qid": 245,
+   "name": "Opik",
+   "repo": "https://github.com/comet-ml/opik",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 21,
+   "qid": 761,
+   "name": "AgentOps",
+   "repo": "agentops-ai/agentops",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 22,
+   "qid": 762,
+   "name": "Agenta",
+   "repo": "agenta-ai/agenta",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 23,
+   "qid": 763,
+   "name": "Pezzo",
+   "repo": "pezzolabs/pezzo",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 24,
+   "qid": 764,
+   "name": "Langtrace",
+   "repo": "scale3-labs/langtrace",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 25,
+   "qid": 600,
+   "name": "openllmetry",
+   "repo": "traceloop/openllmetry",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 26,
+   "qid": 601,
+   "name": "openlit",
+   "repo": "openlit/openlit",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 27,
+   "qid": 765,
+   "name": "TensorZero",
+   "repo": "tensorzero/tensorzero",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 28,
+   "qid": 766,
+   "name": "LLM CLI",
+   "repo": "simonw/llm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 29,
+   "qid": 767,
+   "name": "AIChat",
+   "repo": "sigoden/aichat",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 30,
+   "qid": 768,
+   "name": "Fabric",
+   "repo": "danielmiessler/fabric",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 31,
+   "qid": 769,
+   "name": "Mods",
+   "repo": "charmbracelet/mods",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 32,
+   "qid": 770,
+   "name": "ShellGPT",
+   "repo": "ther1d/shell_gpt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 33,
+   "qid": 771,
+   "name": "Plandex",
+   "repo": "plandex-ai/plandex",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 34,
+   "qid": 772,
+   "name": "Crush",
+   "repo": "charmbracelet/crush",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 35,
+   "qid": 773,
+   "name": "Qwen Code",
+   "repo": "qwenlm/qwen-code",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 36,
+   "qid": 774,
+   "name": "Mentat",
+   "repo": "abanteai/mentat",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 37,
+   "qid": 775,
+   "name": "Sweep",
+   "repo": "sweepai/sweep",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 38,
+   "qid": 776,
+   "name": "GPT Engineer",
+   "repo": "antonosika/gpt-engineer",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 39,
+   "qid": 777,
+   "name": "Smol Developer",
+   "repo": "smol-ai/developer",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 40,
+   "qid": 778,
+   "name": "Devika",
+   "repo": "stitionai/devika",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 41,
+   "qid": 779,
+   "name": "GPT Pilot",
+   "repo": "pythagora-io/gpt-pilot",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 42,
+   "qid": 780,
+   "name": "Tabby",
+   "repo": "tabbyml/tabby",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 43,
+   "qid": 781,
+   "name": "Refact",
+   "repo": "smallcloudai/refact",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 44,
+   "qid": 782,
+   "name": "Bolt.diy",
+   "repo": "stackblitz-labs/bolt.diy",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 45,
+   "qid": 783,
+   "name": "Open Lovable",
+   "repo": "mendableai/open-lovable",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 46,
+   "qid": 784,
+   "name": "Dyad",
+   "repo": "dyad-sh/dyad",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 47,
+   "qid": 785,
+   "name": "Screenshot to Code",
+   "repo": "abi/screenshot-to-code",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 49,
+   "qid": 786,
+   "name": "Atomic Agents",
+   "repo": "brainblend-ai/atomic-agents",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 50,
+   "qid": 787,
+   "name": "Rigging",
+   "repo": "dreadnode/rigging",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 51,
+   "qid": 788,
+   "name": "Magentic",
+   "repo": "jackmpcollins/magentic",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 52,
+   "qid": 789,
+   "name": "ControlFlow",
+   "repo": "prefecthq/controlflow",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 53,
+   "qid": 790,
+   "name": "Griptape",
+   "repo": "griptape-ai/griptape",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 54,
+   "qid": 791,
+   "name": "Julep",
+   "repo": "julep-ai/julep",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 55,
+   "qid": 792,
+   "name": "AgentScope",
+   "repo": "modelscope/agentscope",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 56,
+   "qid": 793,
+   "name": "OpenManus",
+   "repo": "foundationagents/openmanus",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 57,
+   "qid": 794,
+   "name": "OWL",
+   "repo": "camel-ai/owl",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 58,
+   "qid": 795,
+   "name": "Suna",
+   "repo": "kortix-ai/suna",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 59,
+   "qid": 796,
+   "name": "Agent-S",
+   "repo": "simular-ai/agent-s",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 60,
+   "qid": 797,
+   "name": "DeerFlow",
+   "repo": "bytedance/deer-flow",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 64,
+   "qid": 798,
+   "name": "Local Deep Research",
+   "repo": "learningcircuit/local-deep-research",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 65,
+   "qid": 799,
+   "name": "node-DeepResearch",
+   "repo": "jina-ai/node-deepresearch",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 66,
+   "qid": 800,
+   "name": "WebThinker",
+   "repo": "ruc-nlpir/webthinker",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 67,
+   "qid": 801,
+   "name": "Search-R1",
+   "repo": "petergriffinjin/search-r1",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 68,
+   "qid": 802,
+   "name": "ZeroSearch",
+   "repo": "alibaba-nlp/zerosearch",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 69,
+   "qid": 803,
+   "name": "WebAgent",
+   "repo": "alibaba-nlp/webagent",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 70,
+   "qid": 804,
+   "name": "R1-Searcher",
+   "repo": "rucaibox/r1-searcher",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 71,
+   "qid": 805,
+   "name": "AgentGPT",
+   "repo": "reworkd/agentgpt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 72,
+   "qid": 806,
+   "name": "SuperAGI",
+   "repo": "transformeroptimus/superagi",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 74,
+   "qid": 807,
+   "name": "Agent Zero",
+   "repo": "frdel/agent-zero",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 75,
+   "qid": 808,
+   "name": "JARVIS HuggingGPT",
+   "repo": "microsoft/jarvis",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 76,
+   "qid": 809,
+   "name": "TaskWeaver",
+   "repo": "microsoft/taskweaver",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 77,
+   "qid": 810,
+   "name": "UFO",
+   "repo": "microsoft/ufo",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 78,
+   "qid": 811,
+   "name": "Magentic-UI",
+   "repo": "microsoft/magentic-ui",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 79,
+   "qid": 812,
+   "name": "Agent Laboratory",
+   "repo": "samuelschmidgall/agentlaboratory",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 80,
+   "qid": 813,
+   "name": "AI Scientist",
+   "repo": "sakanaai/ai-scientist",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 81,
+   "qid": 814,
+   "name": "AI-Researcher",
+   "repo": "hkuds/ai-researcher",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 82,
+   "qid": 815,
+   "name": "AutoAgent",
+   "repo": "hkuds/autoagent",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 84,
+   "qid": 816,
+   "name": "AgentBoard",
+   "repo": "hkust-nlp/agentboard",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 86,
+   "qid": 817,
+   "name": "Gorilla",
+   "repo": "shishirpatil/gorilla",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 87,
+   "qid": 818,
+   "name": "ToolBench",
+   "repo": "openbmb/toolbench",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 88,
+   "qid": 819,
+   "name": "WebArena",
+   "repo": "web-arena-x/webarena",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 89,
+   "qid": 820,
+   "name": "VisualWebArena",
+   "repo": "web-arena-x/visualwebarena",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 90,
+   "qid": 821,
+   "name": "Mind2Web",
+   "repo": "osu-nlp-group/mind2web",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 91,
+   "qid": 822,
+   "name": "WorkArena",
+   "repo": "servicenow/workarena",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 92,
+   "qid": 823,
+   "name": "BrowserGym",
+   "repo": "servicenow/browsergym",
+   "status": "LICENSE_VERIFIED_ADAPTER_ADDED"
+  },
+  {
+   "order": 93,
+   "qid": 824,
+   "name": "OSWorld",
+   "repo": "xlang-ai/osworld",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 94,
+   "qid": 825,
+   "name": "AndroidWorld",
+   "repo": "google-research/android_world",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 95,
+   "qid": 826,
+   "name": "Android Env",
+   "repo": "google-deepmind/android_env",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 97,
+   "qid": 827,
+   "name": "SWE-Gym",
+   "repo": "swe-gym/swe-gym",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 98,
+   "qid": 828,
+   "name": "mini-SWE-agent",
+   "repo": "swe-agent/mini-swe-agent",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 99,
+   "qid": 829,
+   "name": "Terminal-Bench",
+   "repo": "laude-institute/terminal-bench",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 100,
+   "qid": 830,
+   "name": "MLE-bench",
+   "repo": "openai/mle-bench",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 101,
+   "qid": 831,
+   "name": "LiveCodeBench",
+   "repo": "livecodebench/livecodebench",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 102,
+   "qid": 832,
+   "name": "BigCodeBench",
+   "repo": "bigcode-project/bigcodebench",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 103,
+   "qid": 833,
+   "name": "EvalPlus",
+   "repo": "evalplus/evalplus",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 104,
+   "qid": 834,
+   "name": "HumanEval",
+   "repo": "openai/human-eval",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 105,
+   "qid": 835,
+   "name": "BigCode Evaluation Harness",
+   "repo": "bigcode-project/bigcode-evaluation-harness",
+   "status": "LICENSE_VERIFIED_CLONED"
+  },
+  {
+   "order": 106,
+   "qid": 836,
+   "name": "LightEval",
+   "repo": "huggingface/lighteval",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 107,
+   "qid": 837,
+   "name": "OpenCompass",
+   "repo": "open-compass/opencompass",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 108,
+   "qid": 838,
+   "name": "HELM",
+   "repo": "stanford-crfm/helm",
+   "status": "LICENSE_VERIFIED_ADAPTER_ADDED"
+  },
+  {
+   "order": 110,
+   "qid": 839,
+   "name": "Inspect Evals",
+   "repo": "ukgovernmentbeis/inspect_evals",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 111,
+   "qid": 840,
+   "name": "ARES",
+   "repo": "stanford-futuredata/ares",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 112,
+   "qid": 841,
+   "name": "RAGChecker",
+   "repo": "amazon-science/ragchecker",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 113,
+   "qid": 842,
+   "name": "FlashRAG",
+   "repo": "ruc-nlpir/flashrag",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 114,
+   "qid": 843,
+   "name": "AlpacaEval",
+   "repo": "tatsu-lab/alpaca_eval",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 115,
+   "qid": 844,
+   "name": "FastChat",
+   "repo": "lm-sys/fastchat",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 116,
+   "qid": 845,
+   "name": "Arena-Hard",
+   "repo": "lmarena/arena-hard-auto",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 117,
+   "qid": 846,
+   "name": "MMLU-Pro",
+   "repo": "tiger-ai-lab/mmlu-pro",
+   "status": "LICENSE_VERIFIED_ADAPTER_ADDED"
+  }
+ ],
+ "not_cloned": [
+  {
+   "order": 19,
+   "qid": 760,
+   "name": "Lunary",
+   "repo": "lunary-ai/lunary",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 48,
+   "qid": 489,
+   "name": "agno",
+   "repo": "agno-agi/agno",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 61,
+   "qid": 449,
+   "name": "open_deep_research",
+   "repo": "langchain-ai/open_deep_research",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 62,
+   "qid": 293,
+   "name": "assafelovic/gpt-researcher",
+   "repo": "assafelovic/gpt-researcher",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 63,
+   "qid": 448,
+   "name": "storm",
+   "repo": "stanford-oval/storm",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 73,
+   "qid": 284,
+   "name": "yoheinakajima/babyagi",
+   "repo": "yoheinakajima/babyagi",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 83,
+   "qid": 639,
+   "name": "agentbench",
+   "repo": "THUDM/AgentBench",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 85,
+   "qid": 638,
+   "name": "tau-bench",
+   "repo": "sierra-research/tau-bench",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 96,
+   "qid": 637,
+   "name": "swe-bench",
+   "repo": "SWE-bench/SWE-bench",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 109,
+   "qid": 239,
+   "name": "Inspect AI",
+   "repo": "https://github.com/UKGovernmentBEIS/inspect_ai",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 118,
+   "qid": 847,
+   "name": "Simple Evals",
+   "repo": "openai/simple-evals",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 119,
+   "qid": 848,
+   "name": "LongBench",
+   "repo": "thudm/longbench",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 120,
+   "qid": 849,
+   "name": "RULER",
+   "repo": "nvidia/ruler",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 121,
+   "qid": 850,
+   "name": "Needle In A Haystack",
+   "repo": "gkamradt/llmtest_needleinahaystack",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 122,
+   "qid": 851,
+   "name": "LoCoMo",
+   "repo": "snap-research/locomo",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 123,
+   "qid": 852,
+   "name": "LongMemEval",
+   "repo": "xiaowu0162/longmemeval",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 124,
+   "qid": 853,
+   "name": "AgentClinic",
+   "repo": "samuelschmidgall/agentclinic",
+   "status": "PENDING"
+  },
+  {
+   "order": 125,
+   "qid": 854,
+   "name": "MCP-Universe",
+   "repo": "salesforceairesearch/mcp-universe",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 126,
+   "qid": 855,
+   "name": "MCPBench",
+   "repo": "modelscope/mcpbench",
+   "status": "PENDING"
+  },
+  {
+   "order": 127,
+   "qid": 856,
+   "name": "TheAgentCompany",
+   "repo": "theagentcompany/theagentcompany",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 128,
+   "qid": 607,
+   "name": "agentdojo",
+   "repo": "ethz-spylab/agentdojo",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 129,
+   "qid": 608,
+   "name": "injecagent",
+   "repo": "uiuc-kang-lab/InjecAgent",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 130,
+   "qid": 857,
+   "name": "Agent Security Bench",
+   "repo": "agiresearch/asb",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 131,
+   "qid": 609,
+   "name": "harmbench",
+   "repo": "centerforaisafety/HarmBench",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 132,
+   "qid": 610,
+   "name": "jailbreakbench",
+   "repo": "JailbreakBench/jailbreakbench",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 133,
+   "qid": 605,
+   "name": "deepteam",
+   "repo": "confident-ai/deepteam",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 134,
+   "qid": 858,
+   "name": "promptmap",
+   "repo": "utkusen/promptmap",
+   "status": "PENDING"
+  },
+  {
+   "order": 135,
+   "qid": 583,
+   "name": "rebuff",
+   "repo": "protectai/rebuff",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 136,
+   "qid": 584,
+   "name": "vigil-llm",
+   "repo": "deadbits/vigil-llm",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 137,
+   "qid": 859,
+   "name": "LLM Attacks",
+   "repo": "llm-attacks/llm-attacks",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 138,
+   "qid": 860,
+   "name": "PAIR Jailbreaking",
+   "repo": "patrickrchao/jailbreakingllms",
+   "status": "PENDING"
+  },
+  {
+   "order": 139,
+   "qid": 861,
+   "name": "EasyJailbreak",
+   "repo": "easyjailbreak/easyjailbreak",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 140,
+   "qid": 862,
+   "name": "StrongREJECT",
+   "repo": "dsbowen/strong_reject",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 141,
+   "qid": 863,
+   "name": "WildGuard",
+   "repo": "allenai/wildguard",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 142,
+   "qid": 255,
+   "name": "PurpleLlama",
+   "repo": "https://github.com/meta-llama/PurpleLlama",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 143,
+   "qid": 606,
+   "name": "agentic-security",
+   "repo": "msoedov/agentic_security",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 144,
+   "qid": 864,
+   "name": "ToolEmu",
+   "repo": "ryoungj/toolemu",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 145,
+   "qid": 865,
+   "name": "R-Judge",
+   "repo": "lordog/r-judge",
+   "status": "PENDING"
+  },
+  {
+   "order": 146,
+   "qid": 866,
+   "name": "Agent-SafetyBench",
+   "repo": "thu-coai/agent-safetybench",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 147,
+   "qid": 867,
+   "name": "SciCode",
+   "repo": "scicode-bench/scicode",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 148,
+   "qid": 868,
+   "name": "ML-Bench",
+   "repo": "gersteinlab/ml-bench",
+   "status": "PENDING"
+  },
+  {
+   "order": 149,
+   "qid": 869,
+   "name": "DSBench",
+   "repo": "liqiangjing/dsbench",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 150,
+   "qid": 870,
+   "name": "DA-Code",
+   "repo": "yiyihum/da-code",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 151,
+   "qid": 871,
+   "name": "Spider2",
+   "repo": "xlang-ai/spider2",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 152,
+   "qid": 872,
+   "name": "Spider",
+   "repo": "taoyds/spider",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 153,
+   "qid": 873,
+   "name": "BIRD DAMO-ConvAI",
+   "repo": "alibabaresearch/damo-convai",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 154,
+   "qid": 874,
+   "name": "WebShop",
+   "repo": "princeton-nlp/webshop",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 155,
+   "qid": 875,
+   "name": "ALFWorld",
+   "repo": "alfworld/alfworld",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 156,
+   "qid": 876,
+   "name": "ScienceWorld",
+   "repo": "allenai/scienceworld",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 157,
+   "qid": 877,
+   "name": "TextWorld",
+   "repo": "microsoft/textworld",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 158,
+   "qid": 878,
+   "name": "Jericho",
+   "repo": "microsoft/jericho",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 159,
+   "qid": 879,
+   "name": "MiniWoB++",
+   "repo": "farama-foundation/miniwob-plusplus",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 160,
+   "qid": 880,
+   "name": "Minigrid",
+   "repo": "farama-foundation/minigrid",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 161,
+   "qid": 881,
+   "name": "Gymnasium",
+   "repo": "farama-foundation/gymnasium",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 162,
+   "qid": 882,
+   "name": "PettingZoo",
+   "repo": "farama-foundation/pettingzoo",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 163,
+   "qid": 883,
+   "name": "SuperSuit",
+   "repo": "farama-foundation/supersuit",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 164,
+   "qid": 884,
+   "name": "Shimmy",
+   "repo": "farama-foundation/shimmy",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 165,
+   "qid": 885,
+   "name": "Melting Pot",
+   "repo": "google-deepmind/meltingpot",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 166,
+   "qid": 886,
+   "name": "Concordia",
+   "repo": "google-deepmind/concordia",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 167,
+   "qid": 887,
+   "name": "OpenSpiel",
+   "repo": "google-deepmind/open_spiel",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 168,
+   "qid": 888,
+   "name": "PufferLib",
+   "repo": "pufferai/pufferlib",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 169,
+   "qid": 889,
+   "name": "Mava",
+   "repo": "instadeepai/mava",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 170,
+   "qid": 890,
+   "name": "EPyMARL",
+   "repo": "oxwhirl/epymarl",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 171,
+   "qid": 891,
+   "name": "PyMARL2",
+   "repo": "hijkzzz/pymarl2",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 172,
+   "qid": 892,
+   "name": "BenchMARL",
+   "repo": "facebookresearch/benchmarl",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 173,
+   "qid": 893,
+   "name": "TorchRL",
+   "repo": "pytorch/rl",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 174,
+   "qid": 894,
+   "name": "Tianshou",
+   "repo": "thu-ml/tianshou",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 175,
+   "qid": 895,
+   "name": "ElegantRL",
+   "repo": "ai4finance-foundation/elegantrl",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 176,
+   "qid": 896,
+   "name": "Acme",
+   "repo": "google-deepmind/acme",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 177,
+   "qid": 897,
+   "name": "Dopamine",
+   "repo": "google/dopamine",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 178,
+   "qid": 898,
+   "name": "RL Baselines3 Zoo",
+   "repo": "dlr-rm/rl-baselines3-zoo",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 179,
+   "qid": 899,
+   "name": "Sample Factory",
+   "repo": "alex-petrenko/sample-factory",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 180,
+   "qid": 900,
+   "name": "EnvPool",
+   "repo": "sail-sg/envpool",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 181,
+   "qid": 901,
+   "name": "Brax",
+   "repo": "google/brax",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 182,
+   "qid": 902,
+   "name": "Gymnax",
+   "repo": "roberttlange/gymnax",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 183,
+   "qid": 903,
+   "name": "JaxMARL",
+   "repo": "flairox/jaxmarl",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 184,
+   "qid": 904,
+   "name": "Jumanji",
+   "repo": "instadeepai/jumanji",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 185,
+   "qid": 905,
+   "name": "Minari",
+   "repo": "farama-foundation/minari",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 186,
+   "qid": 906,
+   "name": "D4RL",
+   "repo": "farama-foundation/d4rl",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 187,
+   "qid": 907,
+   "name": "CORL",
+   "repo": "tinkoff-ai/corl",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 188,
+   "qid": 908,
+   "name": "d3rlpy",
+   "repo": "takuseno/d3rlpy",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 189,
+   "qid": 909,
+   "name": "Decision Transformer",
+   "repo": "kzl/decision-transformer",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 190,
+   "qid": 630,
+   "name": "openrlhf",
+   "repo": "OpenRLHF/OpenRLHF",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 191,
+   "qid": 910,
+   "name": "AReaL",
+   "repo": "inclusionai/areal",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 192,
+   "qid": 911,
+   "name": "ROLL",
+   "repo": "alibaba/roll",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 193,
+   "qid": 912,
+   "name": "SkyRL",
+   "repo": "novasky-ai/skyrl",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 194,
+   "qid": 913,
+   "name": "rLLM",
+   "repo": "agentica-project/rllm",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 195,
+   "qid": 914,
+   "name": "Agent Lightning",
+   "repo": "microsoft/agent-lightning",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 196,
+   "qid": 915,
+   "name": "OpenPipe ART",
+   "repo": "openpipe/art",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 197,
+   "qid": 916,
+   "name": "prime-rl",
+   "repo": "primeintellect-ai/prime-rl",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 198,
+   "qid": 917,
+   "name": "Verifiers",
+   "repo": "willccbb/verifiers",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 199,
+   "qid": 918,
+   "name": "Reasoning Gym",
+   "repo": "open-thought/reasoning-gym",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 200,
+   "qid": 919,
+   "name": "SynLogic",
+   "repo": "minimax-ai/synlogic",
+   "status": "PENDING"
+  },
+  {
+   "order": 201,
+   "qid": 920,
+   "name": "Open-R1",
+   "repo": "huggingface/open-r1",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 202,
+   "qid": 921,
+   "name": "Open-Reasoner-Zero",
+   "repo": "open-reasoner-zero/open-reasoner-zero",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 203,
+   "qid": 922,
+   "name": "SimpleRL-Zoo",
+   "repo": "hkust-nlp/simplerl-reason",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 204,
+   "qid": 923,
+   "name": "TinyZero",
+   "repo": "jiayi-pan/tinyzero",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 205,
+   "qid": 924,
+   "name": "Logic-RL",
+   "repo": "unakar/logic-rl",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 206,
+   "qid": 925,
+   "name": "s1",
+   "repo": "simplescaling/s1",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 207,
+   "qid": 926,
+   "name": "LIMO",
+   "repo": "gair-nlp/limo",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 208,
+   "qid": 927,
+   "name": "OpenThoughts",
+   "repo": "open-thoughts/open-thoughts",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 209,
+   "qid": 928,
+   "name": "Light-R1",
+   "repo": "qihoo360/light-r1",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 210,
+   "qid": 929,
+   "name": "Skywork-OR1",
+   "repo": "skyworkai/skywork-or1",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 211,
+   "qid": 930,
+   "name": "Seed-Coder",
+   "repo": "bytedance-seed/seed-coder",
+   "status": "LICENSE_VERIFIED_ADAPTER_ADDED"
+  },
+  {
+   "order": 212,
+   "qid": 931,
+   "name": "Qwen2.5-Coder",
+   "repo": "qwenlm/qwen2.5-coder",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 213,
+   "qid": 932,
+   "name": "DeepSeek-Coder",
+   "repo": "deepseek-ai/deepseek-coder",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 214,
+   "qid": 933,
+   "name": "StarCoder2",
+   "repo": "bigcode-project/starcoder2",
+   "status": "LICENSE_VERIFIED_ADAPTER_ADDED"
+  },
+  {
+   "order": 215,
+   "qid": 934,
+   "name": "Code Llama",
+   "repo": "meta-llama/codellama",
+   "status": "LICENSE_VERIFIED_ADAPTER_ADDED"
+  },
+  {
+   "order": 216,
+   "qid": 935,
+   "name": "OpenCoder",
+   "repo": "opencoder-llm/opencoder-llm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 217,
+   "qid": 936,
+   "name": "Magicoder",
+   "repo": "ise-uiuc/magicoder",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 218,
+   "qid": 937,
+   "name": "CodeGeeX2",
+   "repo": "thudm/codegeex2",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 219,
+   "qid": 938,
+   "name": "CodeT5",
+   "repo": "salesforce/codet5",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 220,
+   "qid": 939,
+   "name": "CodeBERT",
+   "repo": "microsoft/codebert",
+   "status": "PENDING"
+  },
+  {
+   "order": 221,
+   "qid": 940,
+   "name": "InCoder",
+   "repo": "dpfried/incoder",
+   "status": "PENDING"
+  },
+  {
+   "order": 222,
+   "qid": 941,
+   "name": "Llama Models",
+   "repo": "meta-llama/llama-models",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 223,
+   "qid": 942,
+   "name": "Gemma",
+   "repo": "google-deepmind/gemma",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 224,
+   "qid": 943,
+   "name": "Phi-3 CookBook",
+   "repo": "microsoft/phi-3cookbook",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 225,
+   "qid": 944,
+   "name": "Mistral Inference",
+   "repo": "mistralai/mistral-inference",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 226,
+   "qid": 945,
+   "name": "OLMo",
+   "repo": "allenai/olmo",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 227,
+   "qid": 946,
+   "name": "OLMo-core",
+   "repo": "allenai/olmo-core",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 228,
+   "qid": 947,
+   "name": "Open Instruct",
+   "repo": "allenai/open-instruct",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 229,
+   "qid": 948,
+   "name": "SmolLM",
+   "repo": "huggingface/smollm",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 230,
+   "qid": 949,
+   "name": "InternLM",
+   "repo": "internlm/internlm",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 231,
+   "qid": 34,
+   "name": "OpenGVLab/InternVL",
+   "repo": "OpenGVLab/InternVL",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 232,
+   "qid": 950,
+   "name": "MiniMax-M1",
+   "repo": "minimax-ai/minimax-m1",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 233,
+   "qid": 951,
+   "name": "IBM Granite",
+   "repo": "ibm-granite/granite-3.0-language-models",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 234,
+   "qid": 952,
+   "name": "Yi",
+   "repo": "01-ai/yi",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 235,
+   "qid": 953,
+   "name": "Baichuan2",
+   "repo": "baichuan-inc/baichuan2",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 236,
+   "qid": 954,
+   "name": "Pythia",
+   "repo": "eleutherai/pythia",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 237,
+   "qid": 955,
+   "name": "GPT-NeoX",
+   "repo": "eleutherai/gpt-neox",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 238,
+   "qid": 956,
+   "name": "RWKV-LM",
+   "repo": "blinkdl/rwkv-lm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 239,
+   "qid": 957,
+   "name": "StableLM",
+   "repo": "stability-ai/stablelm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 240,
+   "qid": 958,
+   "name": "OpenChat",
+   "repo": "imoneoi/openchat",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 241,
+   "qid": 959,
+   "name": "Alignment Handbook",
+   "repo": "huggingface/alignment-handbook",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 242,
+   "qid": 960,
+   "name": "torchtune",
+   "repo": "pytorch/torchtune",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 243,
+   "qid": 961,
+   "name": "LitGPT",
+   "repo": "lightning-ai/litgpt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 244,
+   "qid": 962,
+   "name": "nanoGPT",
+   "repo": "karpathy/nanogpt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 245,
+   "qid": 963,
+   "name": "TinyLlama",
+   "repo": "jzhang38/tinyllama",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 246,
+   "qid": 964,
+   "name": "ColossalAI",
+   "repo": "hpcaitech/colossalai",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 247,
+   "qid": 965,
+   "name": "Levanter",
+   "repo": "stanford-crfm/levanter",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 248,
+   "qid": 966,
+   "name": "MaxText",
+   "repo": "ai-hypercomputer/maxtext",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 249,
+   "qid": 967,
+   "name": "EasyLM",
+   "repo": "young-geng/easylm",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 250,
+   "qid": 968,
+   "name": "Marin",
+   "repo": "marin-community/marin",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 251,
+   "qid": 969,
+   "name": "Meta Lingua",
+   "repo": "facebookresearch/lingua",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 252,
+   "qid": 970,
+   "name": "Nanotron",
+   "repo": "huggingface/nanotron",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 253,
+   "qid": 971,
+   "name": "TorchTitan",
+   "repo": "pytorch/torchtitan",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 254,
+   "qid": 972,
+   "name": "veScale",
+   "repo": "volcengine/vescale",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 255,
+   "qid": 973,
+   "name": "Oumi",
+   "repo": "oumi-ai/oumi",
+   "status": "PENDING"
+  },
+  {
+   "order": 256,
+   "qid": 974,
+   "name": "MS-Swift",
+   "repo": "modelscope/ms-swift",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 257,
+   "qid": 975,
+   "name": "XTuner",
+   "repo": "internlm/xtuner",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 258,
+   "qid": 976,
+   "name": "LMFlow",
+   "repo": "optimalscale/lmflow",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 259,
+   "qid": 977,
+   "name": "PaddleNLP",
+   "repo": "paddlepaddle/paddlenlp",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 260,
+   "qid": 978,
+   "name": "LMDeploy",
+   "repo": "internlm/lmdeploy",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 261,
+   "qid": 979,
+   "name": "MLC LLM",
+   "repo": "mlc-ai/mlc-llm",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 262,
+   "qid": 980,
+   "name": "TensorRT-LLM",
+   "repo": "nvidia/tensorrt-llm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 263,
+   "qid": 981,
+   "name": "LightLLM",
+   "repo": "modeltc/lightllm",
+   "status": "PENDING"
+  },
+  {
+   "order": 264,
+   "qid": 982,
+   "name": "Aphrodite Engine",
+   "repo": "aphrodite-engine/aphrodite-engine",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 265,
+   "qid": 983,
+   "name": "TabbyAPI",
+   "repo": "theroyallab/tabbyapi",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 266,
+   "qid": 984,
+   "name": "ExLlamaV2",
+   "repo": "turboderp-org/exllamav2",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 267,
+   "qid": 985,
+   "name": "ExLlamaV3",
+   "repo": "turboderp-org/exllamav3",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 268,
+   "qid": 986,
+   "name": "KTransformers",
+   "repo": "kvcache-ai/ktransformers",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 269,
+   "qid": 987,
+   "name": "Mooncake",
+   "repo": "kvcache-ai/mooncake",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 270,
+   "qid": 988,
+   "name": "LMCache",
+   "repo": "lmcache/lmcache",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 271,
+   "qid": 989,
+   "name": "DistServe",
+   "repo": "llmserve/distserve",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 272,
+   "qid": 990,
+   "name": "S-LoRA",
+   "repo": "s-lora/s-lora",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 273,
+   "qid": 991,
+   "name": "LoRAX",
+   "repo": "predibase/lorax",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 274,
+   "qid": 992,
+   "name": "llamafile",
+   "repo": "mozilla-ocho/llamafile",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 275,
+   "qid": 993,
+   "name": "Jan",
+   "repo": "janhq/jan",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 276,
+   "qid": 994,
+   "name": "KoboldCpp",
+   "repo": "lostruins/koboldcpp",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 277,
+   "qid": 995,
+   "name": "Text Generation WebUI",
+   "repo": "oobabooga/text-generation-webui",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 278,
+   "qid": 996,
+   "name": "SillyTavern",
+   "repo": "sillytavern/sillytavern",
+   "status": "PENDING"
+  },
+  {
+   "order": 279,
+   "qid": 997,
+   "name": "LibreChat",
+   "repo": "danny-avila/librechat",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 280,
+   "qid": 998,
+   "name": "LobeChat",
+   "repo": "lobehub/lobe-chat",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 281,
+   "qid": 999,
+   "name": "NextChat",
+   "repo": "chatgptnextweb/nextchat",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 282,
+   "qid": 1000,
+   "name": "big-AGI",
+   "repo": "enricoros/big-agi",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 283,
+   "qid": 1001,
+   "name": "Cherry Studio",
+   "repo": "cherryhq/cherry-studio",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 284,
+   "qid": 1002,
+   "name": "Chatbox",
+   "repo": "bin-huang/chatbox",
+   "status": "PENDING"
+  },
+  {
+   "order": 285,
+   "qid": 1003,
+   "name": "5ire",
+   "repo": "nanbingxyz/5ire",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 286,
+   "qid": 1004,
+   "name": "Page Assist",
+   "repo": "n4ze3m/page-assist",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 287,
+   "qid": 1005,
+   "name": "HF Chat UI",
+   "repo": "huggingface/chat-ui",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 288,
+   "qid": 1006,
+   "name": "Khoj",
+   "repo": "khoj-ai/khoj",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 289,
+   "qid": 1007,
+   "name": "PrivateGPT",
+   "repo": "zylon-ai/private-gpt",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 290,
+   "qid": 1008,
+   "name": "Quivr",
+   "repo": "quivrhq/quivr",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 291,
+   "qid": 1009,
+   "name": "Verba",
+   "repo": "weaviate/verba",
+   "status": "PENDING"
+  },
+  {
+   "order": 292,
+   "qid": 1010,
+   "name": "RAGFlow",
+   "repo": "infiniflow/ragflow",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 293,
+   "qid": 1011,
+   "name": "MaxKB",
+   "repo": "1panel-dev/maxkb",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 294,
+   "qid": 1012,
+   "name": "FastGPT",
+   "repo": "labring/fastgpt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 295,
+   "qid": 1013,
+   "name": "Cognita",
+   "repo": "truefoundry/cognita",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 296,
+   "qid": 1014,
+   "name": "Onyx",
+   "repo": "onyx-dot-app/onyx",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 297,
+   "qid": 1015,
+   "name": "R2R",
+   "repo": "sciphi-ai/r2r",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 298,
+   "qid": 1016,
+   "name": "RAGapp",
+   "repo": "ragapp/ragapp",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 299,
+   "qid": 1017,
+   "name": "LLM App Pathway",
+   "repo": "pathwaycom/llm-app",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 300,
+   "qid": 1018,
+   "name": "AutoRAG",
+   "repo": "marker-inc-korea/autorag",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 301,
+   "qid": 1019,
+   "name": "txtai",
+   "repo": "neuml/txtai",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 302,
+   "qid": 1020,
+   "name": "Morphik",
+   "repo": "morphik-org/morphik-core",
+   "status": "PENDING"
+  },
+  {
+   "order": 303,
+   "qid": 1021,
+   "name": "Ragbits",
+   "repo": "deepsense-ai/ragbits",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 304,
+   "qid": 1022,
+   "name": "Canopy",
+   "repo": "pinecone-io/canopy",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 305,
+   "qid": 1023,
+   "name": "SWIRL Search",
+   "repo": "swirlai/swirl-search",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 306,
+   "qid": 1024,
+   "name": "Vanna",
+   "repo": "vanna-ai/vanna",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 307,
+   "qid": 1025,
+   "name": "WrenAI",
+   "repo": "canner/wrenai",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 308,
+   "qid": 1026,
+   "name": "DB-GPT",
+   "repo": "eosphoros-ai/db-gpt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 309,
+   "qid": 1027,
+   "name": "SQLCoder",
+   "repo": "defog-ai/sqlcoder",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 310,
+   "qid": 1028,
+   "name": "Chat2DB",
+   "repo": "codephiliax/chat2db",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 311,
+   "qid": 1029,
+   "name": "DataLine",
+   "repo": "ramiawar/dataline",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 312,
+   "qid": 1030,
+   "name": "DIN-SQL",
+   "repo": "mohammadrezapourreza/few-shot-nl2sql-with-prompting",
+   "status": "PENDING"
+  },
+  {
+   "order": 313,
+   "qid": 1031,
+   "name": "DAIL-SQL",
+   "repo": "beachwang/dail-sql",
+   "status": "PENDING"
+  },
+  {
+   "order": 314,
+   "qid": 294,
+   "name": "sinaptik-ai/pandas-ai",
+   "repo": "sinaptik-ai/pandas-ai",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 315,
+   "qid": 1032,
+   "name": "LIDA",
+   "repo": "microsoft/lida",
+   "status": "PENDING"
+  },
+  {
+   "order": 316,
+   "qid": 1033,
+   "name": "Sketch",
+   "repo": "approximatelabs/sketch",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 317,
+   "qid": 1034,
+   "name": "Mito",
+   "repo": "mito-ds/mito",
+   "status": "PENDING"
+  },
+  {
+   "order": 318,
+   "qid": 1035,
+   "name": "Querybook",
+   "repo": "pinterest/querybook",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 319,
+   "qid": 1036,
+   "name": "Redash",
+   "repo": "getredash/redash",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 320,
+   "qid": 1037,
+   "name": "Lightdash",
+   "repo": "lightdash/lightdash",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 321,
+   "qid": 1038,
+   "name": "Cube",
+   "repo": "cube-js/cube",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 322,
+   "qid": 1039,
+   "name": "MetricFlow",
+   "repo": "dbt-labs/metricflow",
+   "status": "PENDING"
+  },
+  {
+   "order": 323,
+   "qid": 1040,
+   "name": "Boring Semantic Layer",
+   "repo": "boringdata/boring-semantic-layer",
+   "status": "PENDING"
+  },
+  {
+   "order": 324,
+   "qid": 1041,
+   "name": "Malloy",
+   "repo": "malloydata/malloy",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 325,
+   "qid": 1042,
+   "name": "MemOS",
+   "repo": "memtensor/memos",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 326,
+   "qid": 1043,
+   "name": "MemoryOS",
+   "repo": "bai-lab/memoryos",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 327,
+   "qid": 1044,
+   "name": "Memobase",
+   "repo": "memodb-io/memobase",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 328,
+   "qid": 1045,
+   "name": "LangMem",
+   "repo": "langchain-ai/langmem",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 329,
+   "qid": 1046,
+   "name": "Supermemory",
+   "repo": "supermemoryai/supermemory",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 330,
+   "qid": 1047,
+   "name": "MemU",
+   "repo": "nevamind-ai/memu",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 331,
+   "qid": 1048,
+   "name": "Second Me",
+   "repo": "mindverse/second-me",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 332,
+   "qid": 1049,
+   "name": "Basic Memory",
+   "repo": "basicmachines-co/basic-memory",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 333,
+   "qid": 1050,
+   "name": "Memary",
+   "repo": "kingjulio8238/memary",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 334,
+   "qid": 1051,
+   "name": "Motorhead",
+   "repo": "getmetal/motorhead",
+   "status": "PENDING"
+  },
+  {
+   "order": 335,
+   "qid": 1052,
+   "name": "Cognee",
+   "repo": "topoteretes/cognee",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 336,
+   "qid": 370,
+   "name": "anthropics/anthropic-quickstarts",
+   "repo": "anthropics/anthropic-quickstarts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 337,
+   "qid": 432,
+   "name": "skills",
+   "repo": "anthropics/skills",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 338,
+   "qid": 1053,
+   "name": "Awesome Claude Code",
+   "repo": "hesreallyhim/awesome-claude-code",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 339,
+   "qid": 1054,
+   "name": "Awesome Claude Skills",
+   "repo": "composiohq/awesome-claude-skills",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 340,
+   "qid": 1055,
+   "name": "Claude Code Agents Collection",
+   "repo": "wshobson/agents",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 341,
+   "qid": 1056,
+   "name": "Awesome Claude Code Subagents",
+   "repo": "voltagent/awesome-claude-code-subagents",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 342,
+   "qid": 372,
+   "name": "Shubhamsaboo/awesome-llm-apps",
+   "repo": "Shubhamsaboo/awesome-llm-apps",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 343,
+   "qid": 486,
+   "name": "GenAI_Agents",
+   "repo": "NirDiamant/GenAI_Agents",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 344,
+   "qid": 1057,
+   "name": "RAG Techniques",
+   "repo": "nirdiamant/rag_techniques",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 345,
+   "qid": 483,
+   "name": "Prompt_Engineering",
+   "repo": "NirDiamant/Prompt_Engineering",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 346,
+   "qid": 641,
+   "name": "agents-towards-production",
+   "repo": "NirDiamant/agents-towards-production",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 347,
+   "qid": 1058,
+   "name": "500 AI Agents Projects",
+   "repo": "ashishpatel26/500-ai-agents-projects",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 348,
+   "qid": 300,
+   "name": "e2b-dev/awesome-ai-agents",
+   "repo": "e2b-dev/awesome-ai-agents",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 349,
+   "qid": 369,
+   "name": "huggingface/agents-course",
+   "repo": "huggingface/agents-course",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 350,
+   "qid": 1059,
+   "name": "LLM Engineers Handbook",
+   "repo": "packtpublishing/llm-engineers-handbook",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 351,
+   "qid": 1060,
+   "name": "Hands-On Large Language Models",
+   "repo": "handsonllm/hands-on-large-language-models",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 352,
+   "qid": 493,
+   "name": "Made-With-ML",
+   "repo": "GokuMohandas/Made-With-ML",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 353,
+   "qid": 485,
+   "name": "generative-ai-for-beginners",
+   "repo": "microsoft/generative-ai-for-beginners",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 354,
+   "qid": 1061,
+   "name": "ML For Beginners",
+   "repo": "microsoft/ml-for-beginners",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 355,
+   "qid": 1062,
+   "name": "Data Science For Beginners",
+   "repo": "microsoft/data-science-for-beginners",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 356,
+   "qid": 1063,
+   "name": "AI For Beginners",
+   "repo": "microsoft/ai-for-beginners",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 357,
+   "qid": 1064,
+   "name": "ML Engineering",
+   "repo": "stas00/ml-engineering",
+   "status": "PENDING"
+  },
+  {
+   "order": 358,
+   "qid": 484,
+   "name": "system-prompts-and-models-of-ai-tools",
+   "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 359,
+   "qid": 1065,
+   "name": "System Prompts Leaks",
+   "repo": "asgeirtj/system_prompts_leaks",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 360,
+   "qid": 1066,
+   "name": "PromptSource",
+   "repo": "bigscience-workshop/promptsource",
+   "status": "LICENSE_VERIFIED_ADAPTER_ADDED"
+  },
+  {
+   "order": 361,
+   "qid": 1067,
+   "name": "Promptify",
+   "repo": "promptslab/promptify",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 362,
+   "qid": 1068,
+   "name": "PromptWizard",
+   "repo": "microsoft/promptwizard",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 363,
+   "qid": 1069,
+   "name": "OPRO",
+   "repo": "google-deepmind/opro",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 364,
+   "qid": 1070,
+   "name": "scispaCy",
+   "repo": "allenai/scispacy",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 365,
+   "qid": 1071,
+   "name": "medspaCy",
+   "repo": "medspacy/medspacy",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 366,
+   "qid": 1072,
+   "name": "ClinicalBERT",
+   "repo": "emilyalsentzer/clinicalbert",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 367,
+   "qid": 256,
+   "name": "Presidio",
+   "repo": "https://github.com/microsoft/presidio",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 368,
+   "qid": 1073,
+   "name": "Philter UCSF",
+   "repo": "bchsi/philter-ucsf",
+   "status": "PENDING"
+  },
+  {
+   "order": 369,
+   "qid": 1074,
+   "name": "MedCAT",
+   "repo": "cogstack/medcat",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 370,
+   "qid": 1075,
+   "name": "Apache cTAKES",
+   "repo": "apache/ctakes",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 371,
+   "qid": 1076,
+   "name": "MedGemma",
+   "repo": "google-health/medgemma",
+   "status": "PENDING"
+  },
+  {
+   "order": 372,
+   "qid": 1077,
+   "name": "OpenMRS Core",
+   "repo": "openmrs/openmrs-core",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 373,
+   "qid": 1078,
+   "name": "OpenEMR",
+   "repo": "openemr/openemr",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 374,
+   "qid": 1079,
+   "name": "Bahmni",
+   "repo": "bahmni/openmrs-module-bahmniapps",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 375,
+   "qid": 1080,
+   "name": "DHIS2 Core",
+   "repo": "dhis2/dhis2-core",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 376,
+   "qid": 1081,
+   "name": "BioGPT",
+   "repo": "microsoft/biogpt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 377,
+   "qid": 1082,
+   "name": "BioMedLM",
+   "repo": "stanford-crfm/biomedlm",
+   "status": "PENDING"
+  },
+  {
+   "order": 378,
+   "qid": 1083,
+   "name": "Meditron",
+   "repo": "epfllm/meditron",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 379,
+   "qid": 1084,
+   "name": "HuatuoGPT-o1",
+   "repo": "freedomintelligence/huatuogpt-o1",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 380,
+   "qid": 1085,
+   "name": "PubMedQA",
+   "repo": "pubmedqa/pubmedqa",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 381,
+   "qid": 1086,
+   "name": "MIMIC Code",
+   "repo": "mit-lcp/mimic-code",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 382,
+   "qid": 1087,
+   "name": "OMOP Common Data Model",
+   "repo": "ohdsi/commondatamodel",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 383,
+   "qid": 1088,
+   "name": "OHDSI Atlas",
+   "repo": "ohdsi/atlas",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 384,
+   "qid": 1089,
+   "name": "Synthea",
+   "repo": "synthetichealth/synthea",
+   "status": "PENDING"
+  },
+  {
+   "order": 385,
+   "qid": 1090,
+   "name": "PyHealth",
+   "repo": "sunlabuiuc/pyhealth",
+   "status": "PENDING"
+  },
+  {
+   "order": 386,
+   "qid": 1091,
+   "name": "TorchIO",
+   "repo": "torchio-project/torchio",
+   "status": "PENDING"
+  },
+  {
+   "order": 387,
+   "qid": 1092,
+   "name": "nnU-Net",
+   "repo": "mic-dkfz/nnunet",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 388,
+   "qid": 1093,
+   "name": "TotalSegmentator",
+   "repo": "wasserth/totalsegmentator",
+   "status": "PENDING"
+  },
+  {
+   "order": 389,
+   "qid": 1094,
+   "name": "3D Slicer",
+   "repo": "slicer/slicer",
+   "status": "PENDING"
+  },
+  {
+   "order": 390,
+   "qid": 1095,
+   "name": "pydicom",
+   "repo": "pydicom/pydicom",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 391,
+   "qid": 1096,
+   "name": "LegalBench",
+   "repo": "hazyresearch/legalbench",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 392,
+   "qid": 1097,
+   "name": "Blackstone",
+   "repo": "iclrandd/blackstone",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 393,
+   "qid": 1098,
+   "name": "OpenContracts",
+   "repo": "jsv4/opencontracts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 394,
+   "qid": 1099,
+   "name": "CUAD",
+   "repo": "theatticusproject/cuad",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 395,
+   "qid": 1100,
+   "name": "docassemble",
+   "repo": "jhpyle/docassemble",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 396,
+   "qid": 1101,
+   "name": "ChatLaw",
+   "repo": "pku-yuangroup/chatlaw",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 397,
+   "qid": 1102,
+   "name": "DISC-LawLLM",
+   "repo": "fudandisc/disc-lawllm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 398,
+   "qid": 1103,
+   "name": "Lawyer LLaMA",
+   "repo": "andrewzhe/lawyer-llama",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 399,
+   "qid": 1104,
+   "name": "Dedoc",
+   "repo": "ispras/dedoc",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 400,
+   "qid": 1105,
+   "name": "chainladder-python",
+   "repo": "casact/chainladder-python",
+   "status": "PENDING"
+  },
+  {
+   "order": 401,
+   "qid": 1106,
+   "name": "lifelib",
+   "repo": "lifelib-dev/lifelib",
+   "status": "PENDING"
+  },
+  {
+   "order": 402,
+   "qid": 1107,
+   "name": "scorecardpy",
+   "repo": "shichenxie/scorecardpy",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 403,
+   "qid": 1108,
+   "name": "OptBinning",
+   "repo": "guillermo-navas-palencia/optbinning",
+   "status": "PENDING"
+  },
+  {
+   "order": 404,
+   "qid": 1109,
+   "name": "ORE Open Source Risk Engine",
+   "repo": "opensourcerisk/engine",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 405,
+   "qid": 1110,
+   "name": "lifetimes",
+   "repo": "camdavidsonpilon/lifetimes",
+   "status": "PENDING"
+  },
+  {
+   "order": 406,
+   "qid": 1111,
+   "name": "Graph Fraud Detection Papers",
+   "repo": "safe-graph/graph-fraud-detection-papers",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 407,
+   "qid": 1112,
+   "name": "DGFraud",
+   "repo": "safe-graph/dgfraud",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 408,
+   "qid": 1113,
+   "name": "Fraud Detection Handbook",
+   "repo": "fraud-detection-handbook/fraud-detection-handbook",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 409,
+   "qid": 1114,
+   "name": "PyGOD",
+   "repo": "pygod-team/pygod",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 410,
+   "qid": 1115,
+   "name": "AMLSim",
+   "repo": "ibm/amlsim",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 411,
+   "qid": 1116,
+   "name": "Jube",
+   "repo": "jube-home/aml-fraud-transaction-monitoring",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 412,
+   "qid": 682,
+   "name": "marble",
+   "repo": "checkmarble/marble",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 413,
+   "qid": 684,
+   "name": "opensanctions",
+   "repo": "opensanctions/opensanctions",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 414,
+   "qid": 685,
+   "name": "yente",
+   "repo": "opensanctions/yente",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 415,
+   "qid": 1117,
+   "name": "nomenklatura",
+   "repo": "opensanctions/nomenklatura",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 416,
+   "qid": 1118,
+   "name": "FollowTheMoney",
+   "repo": "alephdata/followthemoney",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 417,
+   "qid": 1119,
+   "name": "Aleph",
+   "repo": "alephdata/aleph",
+   "status": "PENDING"
+  },
+  {
+   "order": 418,
+   "qid": 1120,
+   "name": "Datashare",
+   "repo": "icij/datashare",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 419,
+   "qid": 1121,
+   "name": "Open Ownership Data Standard",
+   "repo": "openownership/data-standard",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 420,
+   "qid": 1122,
+   "name": "OpenAddresses",
+   "repo": "openaddresses/openaddresses",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 421,
+   "qid": 1123,
+   "name": "Overture Maps Data",
+   "repo": "overturemaps/data",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 422,
+   "qid": 1124,
+   "name": "Global ML Building Footprints",
+   "repo": "microsoft/globalmlbuildingfootprints",
+   "status": "PENDING"
+  },
+  {
+   "order": 423,
+   "qid": 1125,
+   "name": "HomeHarvest",
+   "repo": "bunsly/homeharvest",
+   "status": "PENDING"
+  },
+  {
+   "order": 424,
+   "qid": 1126,
+   "name": "JobSpy",
+   "repo": "speedyapply/jobspy",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 425,
+   "qid": 1127,
+   "name": "OpenCATS",
+   "repo": "opencats/opencats",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 426,
+   "qid": 1128,
+   "name": "Frappe HRMS",
+   "repo": "frappe/hrms",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 427,
+   "qid": 1129,
+   "name": "Horilla",
+   "repo": "horilla-opensource/horilla",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 428,
+   "qid": 1130,
+   "name": "OrangeHRM",
+   "repo": "orangehrm/orangehrm",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 429,
+   "qid": 1131,
+   "name": "IceHrm",
+   "repo": "gamonoid/icehrm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 430,
+   "qid": 457,
+   "name": "Resume-Matcher",
+   "repo": "srbhr/Resume-Matcher",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 431,
+   "qid": 458,
+   "name": "Reactive-Resume",
+   "repo": "AmruthPillai/Reactive-Resume",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 432,
+   "qid": 1132,
+   "name": "pyresparser",
+   "repo": "omkarpathak/pyresparser",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 433,
+   "qid": 459,
+   "name": "resume-schema",
+   "repo": "jsonresume/resume-schema",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 434,
+   "qid": 1133,
+   "name": "RenderCV",
+   "repo": "rendercv/rendercv",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 435,
+   "qid": 1134,
+   "name": "AIHawk Jobs Applier",
+   "repo": "feder-cr/jobs_applier_ai_agent_aihawk",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 436,
+   "qid": 224,
+   "name": "Cal.com",
+   "repo": "https://github.com/calcom/cal.com",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 437,
+   "qid": 1135,
+   "name": "Easy Appointments",
+   "repo": "alextselegidis/easyappointments",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 438,
+   "qid": 1136,
+   "name": "Rallly",
+   "repo": "lukevella/rallly",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 439,
+   "qid": 1137,
+   "name": "Kimai",
+   "repo": "kimai/kimai",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 440,
+   "qid": 1138,
+   "name": "Solidtime",
+   "repo": "solidtime-io/solidtime",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 441,
+   "qid": 1139,
+   "name": "Peppermint",
+   "repo": "peppermint-lab/peppermint",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 442,
+   "qid": 275,
+   "name": "Zammad",
+   "repo": "https://github.com/zammad/zammad",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 443,
+   "qid": 276,
+   "name": "Frappe Helpdesk",
+   "repo": "https://github.com/frappe/helpdesk",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 444,
+   "qid": 1140,
+   "name": "Frappe LMS",
+   "repo": "frappe/lms",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 445,
+   "qid": 1141,
+   "name": "Frappe Insights",
+   "repo": "frappe/insights",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 446,
+   "qid": 1142,
+   "name": "Frappe Books",
+   "repo": "frappe/books",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 447,
+   "qid": 1143,
+   "name": "Frappe CRM",
+   "repo": "frappe/crm",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 448,
+   "qid": 1144,
+   "name": "Frappe Drive",
+   "repo": "frappe/drive",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 449,
+   "qid": 1145,
+   "name": "Frappe Builder",
+   "repo": "frappe/builder",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 450,
+   "qid": 1146,
+   "name": "Frappe Framework",
+   "repo": "frappe/frappe",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 451,
+   "qid": 1147,
+   "name": "Dolibarr",
+   "repo": "dolibarr/dolibarr",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 452,
+   "qid": 1148,
+   "name": "Metasfresh",
+   "repo": "metasfresh/metasfresh",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 453,
+   "qid": 1149,
+   "name": "iDempiere",
+   "repo": "idempiere/idempiere",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 454,
+   "qid": 1150,
+   "name": "Apache OFBiz",
+   "repo": "apache/ofbiz-framework",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 455,
+   "qid": 732,
+   "name": "inventree",
+   "repo": "inventree/InvenTree",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 456,
+   "qid": 1151,
+   "name": "Part-DB",
+   "repo": "part-db/part-db-server",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 457,
+   "qid": 1152,
+   "name": "Snipe-IT",
+   "repo": "snipe/snipe-it",
+   "status": "PENDING"
+  },
+  {
+   "order": 458,
+   "qid": 1153,
+   "name": "GLPI",
+   "repo": "glpi-project/glpi",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 459,
+   "qid": 1154,
+   "name": "Homebox",
+   "repo": "sysadminsmedia/homebox",
+   "status": "INTEGRATED_CLEANROOM_CLIENT"
+  },
+  {
+   "order": 460,
+   "qid": 1155,
+   "name": "Grocy",
+   "repo": "grocy/grocy",
+   "status": "LICENSE_VERIFIED_ADAPTER_ADDED"
+  },
+  {
+   "order": 461,
+   "qid": 1156,
+   "name": "Open Source Point of Sale",
+   "repo": "opensourcepos/opensourcepos",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 462,
+   "qid": 1157,
+   "name": "Bagisto",
+   "repo": "bagisto/bagisto",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 463,
+   "qid": 1158,
+   "name": "Sylius",
+   "repo": "sylius/sylius",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 464,
+   "qid": 1159,
+   "name": "PrestaShop",
+   "repo": "prestashop/prestashop",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 465,
+   "qid": 1160,
+   "name": "OpenCart",
+   "repo": "opencart/opencart",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 466,
+   "qid": 1161,
+   "name": "Spree Commerce",
+   "repo": "spree/spree",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 467,
+   "qid": 1162,
+   "name": "Solidus",
+   "repo": "solidusio/solidus",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 468,
+   "qid": 1163,
+   "name": "Shopware",
+   "repo": "shopware/shopware",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 469,
+   "qid": 1164,
+   "name": "Reaction Commerce",
+   "repo": "reactioncommerce/reaction",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 470,
+   "qid": 1165,
+   "name": "nopCommerce",
+   "repo": "nopsolutions/nopcommerce",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 471,
+   "qid": 1166,
+   "name": "EverShop",
+   "repo": "evershopcommerce/evershop",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 472,
+   "qid": 1167,
+   "name": "Vue Storefront",
+   "repo": "vuestorefront/vue-storefront",
+   "status": "PENDING"
+  },
+  {
+   "order": 473,
+   "qid": 1168,
+   "name": "Shopify Hydrogen",
+   "repo": "shopify/hydrogen",
+   "status": "PENDING"
+  },
+  {
+   "order": 474,
+   "qid": 1169,
+   "name": "Pretix",
+   "repo": "pretix/pretix",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 475,
+   "qid": 1170,
+   "name": "QloApps",
+   "repo": "qloapps/qloapps",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 476,
+   "qid": 1171,
+   "name": "Open Food Network",
+   "repo": "openfoodfoundation/openfoodnetwork",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 477,
+   "qid": 1172,
+   "name": "Fleetbase",
+   "repo": "fleetbase/fleetbase",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 478,
+   "qid": 1173,
+   "name": "Karrio",
+   "repo": "karrioapi/karrio",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 479,
+   "qid": 1174,
+   "name": "OpenBoxes",
+   "repo": "openboxes/openboxes",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 480,
+   "qid": 1175,
+   "name": "VROOM",
+   "repo": "vroom-project/vroom",
+   "status": "PENDING"
+  },
+  {
+   "order": 481,
+   "qid": 1176,
+   "name": "PyVRP",
+   "repo": "pyvrp/pyvrp",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 482,
+   "qid": 1177,
+   "name": "jsprit",
+   "repo": "graphhopper/jsprit",
+   "status": "PENDING"
+  },
+  {
+   "order": 483,
+   "qid": 1178,
+   "name": "Open Supply Hub",
+   "repo": "opensupplyhub/open-supply-hub",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 484,
+   "qid": 1179,
+   "name": "Salabim",
+   "repo": "salabim/salabim",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 485,
+   "qid": 1180,
+   "name": "PyJobShop",
+   "repo": "pyjobshop/pyjobshop",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 486,
+   "qid": 1181,
+   "name": "JobShopLib",
+   "repo": "pabloo22/job_shop_lib",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 487,
+   "qid": 1182,
+   "name": "PySCIPOpt",
+   "repo": "scipopt/pyscipopt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 488,
+   "qid": 1183,
+   "name": "OR-Gym",
+   "repo": "hubbs5/or-gym",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 489,
+   "qid": 1184,
+   "name": "TimesFM",
+   "repo": "google-research/timesfm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 490,
+   "qid": 1185,
+   "name": "Chronos Forecasting",
+   "repo": "amazon-science/chronos-forecasting",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 491,
+   "qid": 1186,
+   "name": "Moirai uni2ts",
+   "repo": "salesforceairesearch/uni2ts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 492,
+   "qid": 1187,
+   "name": "Lag-Llama",
+   "repo": "time-series-foundation-models/lag-llama",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 493,
+   "qid": 1188,
+   "name": "Nixtla TimeGPT",
+   "repo": "nixtla/nixtla",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 494,
+   "qid": 1189,
+   "name": "Toto",
+   "repo": "datadog/toto",
+   "status": "PENDING"
+  },
+  {
+   "order": 495,
+   "qid": 1190,
+   "name": "MOMENT",
+   "repo": "moment-timeseries-foundation-model/moment",
+   "status": "PENDING"
+  },
+  {
+   "order": 496,
+   "qid": 1191,
+   "name": "Granite TSFM",
+   "repo": "ibm-granite/granite-tsfm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 497,
+   "qid": 1192,
+   "name": "Timer Large Time Series Model",
+   "repo": "thuml/large-time-series-model",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 498,
+   "qid": 1193,
+   "name": "Time-LLM",
+   "repo": "kimmeen/time-llm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 499,
+   "qid": 1194,
+   "name": "TimeMixer",
+   "repo": "kwuking/timemixer",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 500,
+   "qid": 1195,
+   "name": "PatchTST",
+   "repo": "yuqinie98/patchtst",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 501,
+   "qid": 1196,
+   "name": "Informer",
+   "repo": "zhouhaoyi/informer2020",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 502,
+   "qid": 1197,
+   "name": "Autoformer",
+   "repo": "thuml/autoformer",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 503,
+   "qid": 1198,
+   "name": "Time-Series-Library",
+   "repo": "thuml/time-series-library",
+   "status": "PENDING"
+  },
+  {
+   "order": 504,
+   "qid": 1199,
+   "name": "iTransformer",
+   "repo": "thuml/itransformer",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 505,
+   "qid": 1200,
+   "name": "DLinear",
+   "repo": "vivva/dlinear",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 506,
+   "qid": 1201,
+   "name": "N-BEATS",
+   "repo": "servicenow/n-beats",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 507,
+   "qid": 1202,
+   "name": "NeuralForecast",
+   "repo": "nixtla/neuralforecast",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 508,
+   "qid": 230,
+   "name": "StatsForecast",
+   "repo": "https://github.com/Nixtla/statsforecast",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 509,
+   "qid": 1203,
+   "name": "MLForecast",
+   "repo": "nixtla/mlforecast",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 510,
+   "qid": 1204,
+   "name": "HierarchicalForecast",
+   "repo": "nixtla/hierarchicalforecast",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 511,
+   "qid": 1205,
+   "name": "GluonTS",
+   "repo": "awslabs/gluonts",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 512,
+   "qid": 725,
+   "name": "sktime",
+   "repo": "sktime/sktime",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 513,
+   "qid": 231,
+   "name": "Darts",
+   "repo": "https://github.com/unit8co/darts",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 514,
+   "qid": 229,
+   "name": "Prophet",
+   "repo": "https://github.com/facebook/prophet",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 515,
+   "qid": 726,
+   "name": "neuralprophet",
+   "repo": "ourownstory/neural_prophet",
+   "status": "REGISTERED"
+  },
+  {
+   "order": 516,
+   "qid": 1206,
+   "name": "Kats",
+   "repo": "facebookresearch/kats",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 517,
+   "qid": 1207,
+   "name": "Orbit",
+   "repo": "uber/orbit",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 518,
+   "qid": 1208,
+   "name": "skforecast",
+   "repo": "skforecast/skforecast",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 519,
+   "qid": 1209,
+   "name": "AutoTS",
+   "repo": "winedarksea/autots",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 520,
+   "qid": 1210,
+   "name": "tsai",
+   "repo": "timeseriesai/tsai",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 521,
+   "qid": 1211,
+   "name": "PyTorch-TS",
+   "repo": "zalandoresearch/pytorch-ts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 522,
+   "qid": 1212,
+   "name": "Sundial",
+   "repo": "thuml/sundial",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 523,
+   "qid": 1213,
+   "name": "TiRex",
+   "repo": "nx-ai/tirex",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 524,
+   "qid": 1214,
+   "name": "Time-MoE",
+   "repo": "time-moe/time-moe",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 525,
+   "qid": 1215,
+   "name": "NGBoost",
+   "repo": "stanfordmlgroup/ngboost",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 526,
+   "qid": 1216,
+   "name": "TabM",
+   "repo": "yandex-research/tabm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 527,
+   "qid": 1217,
+   "name": "TabR",
+   "repo": "yandex-research/tabular-dl-tabr",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 528,
+   "qid": 1218,
+   "name": "RTDL",
+   "repo": "yandex-research/rtdl",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 529,
+   "qid": 1219,
+   "name": "SAINT",
+   "repo": "somepago/saint",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 530,
+   "qid": 1220,
+   "name": "TabTransformer PyTorch",
+   "repo": "lucidrains/tab-transformer-pytorch",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 531,
+   "qid": 1221,
+   "name": "PyTorch Tabular",
+   "repo": "manujosephv/pytorch_tabular",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 532,
+   "qid": 1222,
+   "name": "TabICL",
+   "repo": "soda-inria/tabicl",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 533,
+   "qid": 1223,
+   "name": "CARTE",
+   "repo": "soda-inria/carte",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 534,
+   "qid": 1224,
+   "name": "skrub",
+   "repo": "skrub-data/skrub",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 535,
+   "qid": 1225,
+   "name": "Feature-engine",
+   "repo": "feature-engine/feature_engine",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 536,
+   "qid": 1226,
+   "name": "Featuretools",
+   "repo": "alteryx/featuretools",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 537,
+   "qid": 1227,
+   "name": "category_encoders",
+   "repo": "scikit-learn-contrib/category_encoders",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 538,
+   "qid": 1228,
+   "name": "imbalanced-learn",
+   "repo": "scikit-learn-contrib/imbalanced-learn",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 539,
+   "qid": 1229,
+   "name": "BorutaPy",
+   "repo": "scikit-learn-contrib/boruta_py",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 540,
+   "qid": 1230,
+   "name": "mlxtend",
+   "repo": "rasbt/mlxtend",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 541,
+   "qid": 1231,
+   "name": "Yellowbrick",
+   "repo": "districtdatalabs/yellowbrick",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 542,
+   "qid": 1232,
+   "name": "scikit-optimize",
+   "repo": "scikit-optimize/scikit-optimize",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 543,
+   "qid": 1233,
+   "name": "skorch",
+   "repo": "skorch-dev/skorch",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 544,
+   "qid": 1234,
+   "name": "GraphGPS",
+   "repo": "rampasek/graphgps",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 545,
+   "qid": 1235,
+   "name": "Open Graph Benchmark",
+   "repo": "snap-stanford/ogb",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 546,
+   "qid": 1236,
+   "name": "Spektral",
+   "repo": "danielegrattarola/spektral",
+   "status": "PENDING"
+  },
+  {
+   "order": 547,
+   "qid": 1237,
+   "name": "GraphCast",
+   "repo": "google-deepmind/graphcast",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 548,
+   "qid": 1238,
+   "name": "Jraph",
+   "repo": "google-deepmind/jraph",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 549,
+   "qid": 1239,
+   "name": "GraphSAGE",
+   "repo": "williamleif/graphsage",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 550,
+   "qid": 1240,
+   "name": "node2vec",
+   "repo": "aditya-grover/node2vec",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 551,
+   "qid": 1241,
+   "name": "Karate Club",
+   "repo": "benedekrozemberczki/karateclub",
+   "status": "PENDING"
+  },
+  {
+   "order": 552,
+   "qid": 1242,
+   "name": "PyKEEN",
+   "repo": "pykeen/pykeen",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 553,
+   "qid": 1243,
+   "name": "DGL-KE",
+   "repo": "awslabs/dgl-ke",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 554,
+   "qid": 1244,
+   "name": "AmpliGraph",
+   "repo": "accenture/ampligraph",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 555,
+   "qid": 1245,
+   "name": "TorchDrug",
+   "repo": "deepgraphlearning/torchdrug",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 556,
+   "qid": 1246,
+   "name": "nano-graphrag",
+   "repo": "gusye1234/nano-graphrag",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 557,
+   "qid": 1247,
+   "name": "LightRAG",
+   "repo": "hkuds/lightrag",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 558,
+   "qid": 1248,
+   "name": "Fast GraphRAG",
+   "repo": "circlemind-ai/fast-graphrag",
+   "status": "PENDING"
+  },
+  {
+   "order": 559,
+   "qid": 1249,
+   "name": "GraphRAG SDK",
+   "repo": "falkordb/graphrag-sdk",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 560,
+   "qid": 1250,
+   "name": "FalkorDB",
+   "repo": "falkordb/falkordb",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 561,
+   "qid": 1251,
+   "name": "Kuzu",
+   "repo": "kuzudb/kuzu",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 562,
+   "qid": 1252,
+   "name": "Memgraph",
+   "repo": "memgraph/memgraph",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 563,
+   "qid": 659,
+   "name": "neo4j",
+   "repo": "neo4j/neo4j",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 564,
+   "qid": 1253,
+   "name": "Apache AGE",
+   "repo": "apache/age",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 565,
+   "qid": 1254,
+   "name": "Apache HugeGraph",
+   "repo": "apache/incubator-hugegraph",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 566,
+   "qid": 1255,
+   "name": "Cayley",
+   "repo": "cayleygraph/cayley",
+   "status": "PENDING"
+  },
+  {
+   "order": 567,
+   "qid": 1256,
+   "name": "DuckPGQ",
+   "repo": "cwida/duckpgq-extension",
+   "status": "PENDING"
+  },
+  {
+   "order": 568,
+   "qid": 1257,
+   "name": "Neo4j LLM Graph Builder",
+   "repo": "neo4j-labs/llm-graph-builder",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 569,
+   "qid": 1258,
+   "name": "RAG-Anything",
+   "repo": "hkuds/rag-anything",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 570,
+   "qid": 1259,
+   "name": "VideoRAG",
+   "repo": "hkuds/videorag",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 571,
+   "qid": 1260,
+   "name": "MiniRAG",
+   "repo": "hkuds/minirag",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 572,
+   "qid": 1261,
+   "name": "ColPali",
+   "repo": "illuin-tech/colpali",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 573,
+   "qid": 1262,
+   "name": "Byaldi",
+   "repo": "answerdotai/byaldi",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 574,
+   "qid": 1263,
+   "name": "RAGatouille",
+   "repo": "answerdotai/ragatouille",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 575,
+   "qid": 1264,
+   "name": "ColBERT",
+   "repo": "stanford-futuredata/colbert",
+   "status": "PENDING"
+  },
+  {
+   "order": 576,
+   "qid": 1265,
+   "name": "OpenCLIP",
+   "repo": "mlfoundations/open_clip",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 577,
+   "qid": 1266,
+   "name": "CLIP",
+   "repo": "openai/clip",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 578,
+   "qid": 1267,
+   "name": "Big Vision SigLIP",
+   "repo": "google-research/big_vision",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 579,
+   "qid": 1268,
+   "name": "ImageBind",
+   "repo": "facebookresearch/imagebind",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 580,
+   "qid": 1269,
+   "name": "LanguageBind",
+   "repo": "pku-yuangroup/languagebind",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 581,
+   "qid": 1270,
+   "name": "UForm",
+   "repo": "unum-cloud/uform",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 582,
+   "qid": 1271,
+   "name": "FastEmbed",
+   "repo": "qdrant/fastembed",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 583,
+   "qid": 1272,
+   "name": "FlagEmbedding",
+   "repo": "flagopen/flagembedding",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 584,
+   "qid": 1273,
+   "name": "Model2Vec",
+   "repo": "minishlab/model2vec",
+   "status": "PENDING"
+  },
+  {
+   "order": 585,
+   "qid": 1274,
+   "name": "Marqo",
+   "repo": "marqo-ai/marqo",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 586,
+   "qid": 31,
+   "name": "PKU-YuanGroup/Video-LLaVA",
+   "repo": "PKU-YuanGroup/Video-LLaVA",
+   "status": "LICENSE_VERIFIED_ADAPTER_ADDED"
+  },
+  {
+   "order": 587,
+   "qid": 1275,
+   "name": "CLIP-as-service",
+   "repo": "jina-ai/clip-as-service",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 588,
+   "qid": 1276,
+   "name": "img2dataset",
+   "repo": "rom1504/img2dataset",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 589,
+   "qid": 1277,
+   "name": "clip-retrieval",
+   "repo": "rom1504/clip-retrieval",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 590,
+   "qid": 1278,
+   "name": "Surya OCR",
+   "repo": "datalab-to/surya",
+   "status": "PENDING"
+  },
+  {
+   "order": 591,
+   "qid": 1279,
+   "name": "Nougat",
+   "repo": "facebookresearch/nougat",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 592,
+   "qid": 1280,
+   "name": "Donut",
+   "repo": "clovaai/donut",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 593,
+   "qid": 1281,
+   "name": "UniLM LayoutLM",
+   "repo": "microsoft/unilm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 594,
+   "qid": 655,
+   "name": "layoutparser",
+   "repo": "Layout-Parser/layout-parser",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 595,
+   "qid": 1282,
+   "name": "Kraken OCR",
+   "repo": "mittagessen/kraken",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 596,
+   "qid": 1283,
+   "name": "Calamari OCR",
+   "repo": "calamari-ocr/calamari",
+   "status": "PENDING"
+  },
+  {
+   "order": 597,
+   "qid": 1284,
+   "name": "olmOCR",
+   "repo": "allenai/olmocr",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 598,
+   "qid": 1285,
+   "name": "GOT-OCR2.0",
+   "repo": "ucas-haoranwei/got-ocr2.0",
+   "status": "PENDING"
+  },
+  {
+   "order": 599,
+   "qid": 1286,
+   "name": "Dolphin",
+   "repo": "bytedance/dolphin",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 600,
+   "qid": 1287,
+   "name": "Qwen2-Audio",
+   "repo": "qwenlm/qwen2-audio",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 601,
+   "qid": 1288,
+   "name": "Qwen2.5-Omni",
+   "repo": "qwenlm/qwen2.5-omni",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 602,
+   "qid": 1289,
+   "name": "Qwen3-Omni",
+   "repo": "qwenlm/qwen3-omni",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 603,
+   "qid": 1290,
+   "name": "SALMONN",
+   "repo": "bytedance/salmonn",
+   "status": "PENDING"
+  },
+  {
+   "order": 604,
+   "qid": 1291,
+   "name": "LTU",
+   "repo": "yuangongnd/ltu",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 605,
+   "qid": 1292,
+   "name": "AudioGPT",
+   "repo": "aigc-audio/audiogpt",
+   "status": "PENDING"
+  },
+  {
+   "order": 606,
+   "qid": 1293,
+   "name": "Step-Audio",
+   "repo": "stepfun-ai/step-audio",
+   "status": "PENDING"
+  },
+  {
+   "order": 607,
+   "qid": 1294,
+   "name": "Kimi-Audio",
+   "repo": "moonshotai/kimi-audio",
+   "status": "PENDING"
+  },
+  {
+   "order": 608,
+   "qid": 1295,
+   "name": "GLM-4-Voice",
+   "repo": "thudm/glm-4-voice",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 609,
+   "qid": 1296,
+   "name": "Mini-Omni",
+   "repo": "gpt-omni/mini-omni",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 610,
+   "qid": 1297,
+   "name": "LLaMA-Omni",
+   "repo": "ictnlp/llama-omni",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 611,
+   "qid": 1298,
+   "name": "Ultravox",
+   "repo": "fixie-ai/ultravox",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 612,
+   "qid": 1299,
+   "name": "VITA",
+   "repo": "vita-mllm/vita",
+   "status": "PENDING"
+  },
+  {
+   "order": 613,
+   "qid": 1300,
+   "name": "Freeze-Omni",
+   "repo": "vita-mllm/freeze-omni",
+   "status": "PENDING"
+  },
+  {
+   "order": 614,
+   "qid": 354,
+   "name": "myshell-ai/OpenVoice",
+   "repo": "myshell-ai/OpenVoice",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 615,
+   "qid": 1301,
+   "name": "Bark",
+   "repo": "suno-ai/bark",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 616,
+   "qid": 1302,
+   "name": "Tortoise TTS",
+   "repo": "neonbjb/tortoise-tts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 617,
+   "qid": 16,
+   "name": "coqui-ai/TTS",
+   "repo": "coqui-ai/TTS",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 618,
+   "qid": 1303,
+   "name": "StyleTTS2",
+   "repo": "yl4579/styletts2",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 619,
+   "qid": 1304,
+   "name": "Chatterbox",
+   "repo": "resemble-ai/chatterbox",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 620,
+   "qid": 1305,
+   "name": "Sesame CSM",
+   "repo": "sesameailabs/csm",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 621,
+   "qid": 1306,
+   "name": "VibeVoice",
+   "repo": "microsoft/vibevoice",
+   "status": "PENDING"
+  },
+  {
+   "order": 622,
+   "qid": 1307,
+   "name": "CosyVoice",
+   "repo": "funaudiollm/cosyvoice",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 623,
+   "qid": 1308,
+   "name": "SenseVoice",
+   "repo": "funaudiollm/sensevoice",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 624,
+   "qid": 1309,
+   "name": "FunASR",
+   "repo": "modelscope/funasr",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 625,
+   "qid": 24,
+   "name": "m-bain/whisperX",
+   "repo": "m-bain/whisperX",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 626,
+   "qid": 10,
+   "name": "SYSTRAN/faster-whisper",
+   "repo": "SYSTRAN/faster-whisper",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 627,
+   "qid": 11,
+   "name": "ggml-org/whisper.cpp",
+   "repo": "ggml-org/whisper.cpp",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 628,
+   "qid": 1310,
+   "name": "Distil-Whisper",
+   "repo": "huggingface/distil-whisper",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 629,
+   "qid": 1311,
+   "name": "NVIDIA NeMo",
+   "repo": "nvidia/nemo",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 630,
+   "qid": 1312,
+   "name": "Vosk",
+   "repo": "alphacep/vosk-api",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 631,
+   "qid": 25,
+   "name": "pyannote/pyannote-audio",
+   "repo": "pyannote/pyannote-audio",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 632,
+   "qid": 7,
+   "name": "snakers4/silero-vad",
+   "repo": "snakers4/silero-vad",
+   "status": "REGISTERED"
+  },
+  {
+   "order": 633,
+   "qid": 1313,
+   "name": "TEN VAD",
+   "repo": "ten-framework/ten-vad",
+   "status": "PENDING"
+  },
+  {
+   "order": 634,
+   "qid": 1314,
+   "name": "TEN Framework",
+   "repo": "ten-framework/ten-framework",
+   "status": "PENDING"
+  },
+  {
+   "order": 635,
+   "qid": 353,
+   "name": "KoljaB/RealtimeSTT",
+   "repo": "KoljaB/RealtimeSTT",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 636,
+   "qid": 1315,
+   "name": "RealtimeTTS",
+   "repo": "koljab/realtimetts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 637,
+   "qid": 1316,
+   "name": "Open-LLM-VTuber",
+   "repo": "open-llm-vtuber/open-llm-vtuber",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 638,
+   "qid": 1317,
+   "name": "AIRI",
+   "repo": "moeru-ai/airi",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 639,
+   "qid": 1318,
+   "name": "SpeechBrain",
+   "repo": "speechbrain/speechbrain",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 640,
+   "qid": 1319,
+   "name": "Amphion",
+   "repo": "open-mmlab/amphion",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 641,
+   "qid": 1320,
+   "name": "Applio",
+   "repo": "iahispano/applio",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 642,
+   "qid": 1321,
+   "name": "RVC WebUI",
+   "repo": "rvc-project/retrieval-based-voice-conversion-webui",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 643,
+   "qid": 1322,
+   "name": "Seed-VC",
+   "repo": "plachtaa/seed-vc",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 644,
+   "qid": 1323,
+   "name": "Voice Changer",
+   "repo": "w-okada/voice-changer",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 645,
+   "qid": 1324,
+   "name": "Resemblyzer",
+   "repo": "resemble-ai/resemblyzer",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 646,
+   "qid": 1325,
+   "name": "WeSpeaker",
+   "repo": "wenet-e2e/wespeaker",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 647,
+   "qid": 1326,
+   "name": "WeNet",
+   "repo": "wenet-e2e/wenet",
+   "status": "PENDING"
+  },
+  {
+   "order": 648,
+   "qid": 1327,
+   "name": "sherpa-onnx",
+   "repo": "k2-fsa/sherpa-onnx",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 649,
+   "qid": 1328,
+   "name": "k2",
+   "repo": "k2-fsa/k2",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 650,
+   "qid": 1329,
+   "name": "icefall",
+   "repo": "k2-fsa/icefall",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 651,
+   "qid": 1330,
+   "name": "Lhotse",
+   "repo": "lhotse-speech/lhotse",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 652,
+   "qid": 1331,
+   "name": "Whisper Streaming",
+   "repo": "ufal/whisper_streaming",
+   "status": "PENDING"
+  },
+  {
+   "order": 653,
+   "qid": 1332,
+   "name": "WhisperLiveKit",
+   "repo": "quentinfuxa/whisperlivekit",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 654,
+   "qid": 1333,
+   "name": "Speaches",
+   "repo": "speaches-ai/speaches",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 655,
+   "qid": 1334,
+   "name": "Kyutai Unmute",
+   "repo": "kyutai-labs/unmute",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 656,
+   "qid": 1335,
+   "name": "Vocos",
+   "repo": "gemelo-ai/vocos",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 657,
+   "qid": 1336,
+   "name": "BigVGAN",
+   "repo": "nvidia/bigvgan",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 658,
+   "qid": 1337,
+   "name": "HiFi-GAN",
+   "repo": "jik876/hifi-gan",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 659,
+   "qid": 1338,
+   "name": "Parler-TTS",
+   "repo": "huggingface/parler-tts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 660,
+   "qid": 1339,
+   "name": "MetaVoice",
+   "repo": "metavoiceio/metavoice-src",
+   "status": "PENDING"
+  },
+  {
+   "order": 661,
+   "qid": 1340,
+   "name": "MeloTTS",
+   "repo": "myshell-ai/melotts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 662,
+   "qid": 1341,
+   "name": "GPT-SoVITS",
+   "repo": "rvc-boss/gpt-sovits",
+   "status": "PENDING"
+  },
+  {
+   "order": 663,
+   "qid": 1342,
+   "name": "IndexTTS",
+   "repo": "index-tts/index-tts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 664,
+   "qid": 1343,
+   "name": "Spark-TTS",
+   "repo": "sparkaudio/spark-tts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 665,
+   "qid": 1344,
+   "name": "LLaSA",
+   "repo": "zhenye234/llasa_training",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 666,
+   "qid": 1345,
+   "name": "Zonos",
+   "repo": "zyphra/zonos",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 667,
+   "qid": 1346,
+   "name": "Higgs Audio",
+   "repo": "boson-ai/higgs-audio",
+   "status": "PENDING"
+  },
+  {
+   "order": 668,
+   "qid": 1347,
+   "name": "NeuTTS Air",
+   "repo": "neuphonic/neutts-air",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 669,
+   "qid": 1348,
+   "name": "Kani-TTS",
+   "repo": "nineninesix-ai/kani-tts",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 670,
+   "qid": 1349,
+   "name": "Podcastfy",
+   "repo": "souzatharsis/podcastfy",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 671,
+   "qid": 1350,
+   "name": "Open Notebook",
+   "repo": "lfnovo/open-notebook",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 672,
+   "qid": 1351,
+   "name": "SurfSense",
+   "repo": "modsetter/surfsense",
+   "status": "PENDING"
+  },
+  {
+   "order": 673,
+   "qid": 1352,
+   "name": "Kedro",
+   "repo": "kedro-org/kedro",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 674,
+   "qid": 635,
+   "name": "dagster",
+   "repo": "dagster-io/dagster",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 675,
+   "qid": 1353,
+   "name": "Meltano",
+   "repo": "meltano/meltano",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 676,
+   "qid": 1354,
+   "name": "Airbyte",
+   "repo": "airbytehq/airbyte",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 677,
+   "qid": 1355,
+   "name": "dlt",
+   "repo": "dlt-hub/dlt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 678,
+   "qid": 1356,
+   "name": "Estuary Flow",
+   "repo": "estuary/flow",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 679,
+   "qid": 1357,
+   "name": "Apache SeaTunnel",
+   "repo": "apache/seatunnel",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 680,
+   "qid": 1358,
+   "name": "Apache NiFi",
+   "repo": "apache/nifi",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 681,
+   "qid": 1359,
+   "name": "Apache Hop",
+   "repo": "apache/hop",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 682,
+   "qid": 1360,
+   "name": "Apache Beam",
+   "repo": "apache/beam",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 683,
+   "qid": 502,
+   "name": "iceberg",
+   "repo": "apache/iceberg",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 684,
+   "qid": 503,
+   "name": "delta",
+   "repo": "delta-io/delta",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 685,
+   "qid": 1361,
+   "name": "Apache Hudi",
+   "repo": "apache/hudi",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 686,
+   "qid": 1362,
+   "name": "Apache Paimon",
+   "repo": "apache/paimon",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 687,
+   "qid": 1363,
+   "name": "Lance",
+   "repo": "lancedb/lance",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 688,
+   "qid": 1364,
+   "name": "Vortex",
+   "repo": "vortex-data/vortex",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 689,
+   "qid": 1365,
+   "name": "Project Nessie",
+   "repo": "projectnessie/nessie",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 690,
+   "qid": 1366,
+   "name": "lakeFS",
+   "repo": "treeverse/lakefs",
+   "status": "PENDING"
+  },
+  {
+   "order": 691,
+   "qid": 1367,
+   "name": "DVC",
+   "repo": "iterative/dvc",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 692,
+   "qid": 1368,
+   "name": "Pachyderm",
+   "repo": "pachyderm/pachyderm",
+   "status": "PENDING"
+  },
+  {
+   "order": 693,
+   "qid": 1369,
+   "name": "Dolt",
+   "repo": "dolthub/dolt",
+   "status": "PENDING"
+  },
+  {
+   "order": 694,
+   "qid": 1370,
+   "name": "Oxen",
+   "repo": "oxen-ai/oxen",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 695,
+   "qid": 1371,
+   "name": "XTDB",
+   "repo": "xtdb/xtdb",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 696,
+   "qid": 1372,
+   "name": "Trino",
+   "repo": "trinodb/trino",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 697,
+   "qid": 1373,
+   "name": "Presto",
+   "repo": "prestodb/presto",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 698,
+   "qid": 1374,
+   "name": "Apache Doris",
+   "repo": "apache/doris",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 699,
+   "qid": 1375,
+   "name": "StarRocks",
+   "repo": "starrocks/starrocks",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 700,
+   "qid": 1376,
+   "name": "Apache Druid",
+   "repo": "apache/druid",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 701,
+   "qid": 1377,
+   "name": "Apache Pinot",
+   "repo": "apache/pinot",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 702,
+   "qid": 1378,
+   "name": "Apache Kylin",
+   "repo": "apache/kylin",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 703,
+   "qid": 1379,
+   "name": "RisingWave",
+   "repo": "risingwavelabs/risingwave",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 704,
+   "qid": 1380,
+   "name": "Materialize",
+   "repo": "materializeinc/materialize",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 705,
+   "qid": 1381,
+   "name": "Arroyo",
+   "repo": "arroyosystems/arroyo",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 706,
+   "qid": 1382,
+   "name": "Bytewax",
+   "repo": "bytewax/bytewax",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 707,
+   "qid": 1383,
+   "name": "Quix Streams",
+   "repo": "quixio/quix-streams",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 708,
+   "qid": 1384,
+   "name": "Faust Streaming",
+   "repo": "faust-streaming/faust",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 709,
+   "qid": 1385,
+   "name": "Pathway",
+   "repo": "pathwaycom/pathway",
+   "status": "PENDING"
+  },
+  {
+   "order": 710,
+   "qid": 207,
+   "name": "Redpanda",
+   "repo": "https://github.com/redpanda-data/redpanda",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 711,
+   "qid": 1386,
+   "name": "Redpanda Connect",
+   "repo": "redpanda-data/connect",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 712,
+   "qid": 1387,
+   "name": "Apache Pulsar",
+   "repo": "apache/pulsar",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 713,
+   "qid": 208,
+   "name": "NATS",
+   "repo": "https://github.com/nats-io/nats-server",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 714,
+   "qid": 1388,
+   "name": "Apache RocketMQ",
+   "repo": "apache/rocketmq",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 715,
+   "qid": 1389,
+   "name": "whylogs",
+   "repo": "whylabs/whylogs",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 716,
+   "qid": 1390,
+   "name": "OpenMetadata",
+   "repo": "open-metadata/openmetadata",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 717,
+   "qid": 1391,
+   "name": "DataHub",
+   "repo": "datahub-project/datahub",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 718,
+   "qid": 1392,
+   "name": "Amundsen",
+   "repo": "amundsen-io/amundsen",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 719,
+   "qid": 1393,
+   "name": "Marquez",
+   "repo": "marquezproject/marquez",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 720,
+   "qid": 505,
+   "name": "OpenLineage",
+   "repo": "OpenLineage/OpenLineage",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 721,
+   "qid": 234,
+   "name": "Feast",
+   "repo": "https://github.com/feast-dev/feast",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 722,
+   "qid": 1394,
+   "name": "Hopsworks",
+   "repo": "logicalclocks/hopsworks",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 723,
+   "qid": 1395,
+   "name": "Featureform",
+   "repo": "featureform/featureform",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 724,
+   "qid": 1396,
+   "name": "Seldon Core",
+   "repo": "seldonio/seldon-core",
+   "status": "PENDING"
+  },
+  {
+   "order": 725,
+   "qid": 496,
+   "name": "kserve",
+   "repo": "kserve/kserve",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 726,
+   "qid": 497,
+   "name": "BentoML",
+   "repo": "bentoml/BentoML",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 727,
+   "qid": 1397,
+   "name": "Triton Inference Server",
+   "repo": "triton-inference-server/server",
+   "status": "PENDING"
+  },
+  {
+   "order": 728,
+   "qid": 1398,
+   "name": "ZenML",
+   "repo": "zenml-io/zenml",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 729,
+   "qid": 1399,
+   "name": "ClearML",
+   "repo": "clearml/clearml",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 730,
+   "qid": 1400,
+   "name": "Aim",
+   "repo": "aimhubio/aim",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 731,
+   "qid": 1401,
+   "name": "Weights and Biases",
+   "repo": "wandb/wandb",
+   "status": "PENDING"
+  },
+  {
+   "order": 732,
+   "qid": 1402,
+   "name": "CML",
+   "repo": "iterative/cml",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 733,
+   "qid": 687,
+   "name": "evidently",
+   "repo": "evidentlyai/evidently",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 734,
+   "qid": 1403,
+   "name": "NannyML",
+   "repo": "nannyml/nannyml",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 735,
+   "qid": 1404,
+   "name": "Deepchecks",
+   "repo": "deepchecks/deepchecks",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 736,
+   "qid": 243,
+   "name": "Giskard",
+   "repo": "https://github.com/Giskard-AI/giskard",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 737,
+   "qid": 1405,
+   "name": "TruLens",
+   "repo": "truera/trulens",
+   "status": "PENDING"
+  },
+  {
+   "order": 738,
+   "qid": 1406,
+   "name": "UpTrain",
+   "repo": "uptrain-ai/uptrain",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 739,
+   "qid": 1407,
+   "name": "MLRun",
+   "repo": "mlrun/mlrun",
+   "status": "PENDING"
+  },
+  {
+   "order": 740,
+   "qid": 1408,
+   "name": "Metaflow",
+   "repo": "netflix/metaflow",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 741,
+   "qid": 1409,
+   "name": "Flyte",
+   "repo": "flyteorg/flyte",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 742,
+   "qid": 359,
+   "name": "PrefectHQ/prefect",
+   "repo": "PrefectHQ/prefect",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 743,
+   "qid": 211,
+   "name": "Airflow",
+   "repo": "https://github.com/apache/airflow",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 744,
+   "qid": 1410,
+   "name": "Luigi",
+   "repo": "spotify/luigi",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 745,
+   "qid": 1411,
+   "name": "Mage AI",
+   "repo": "mage-ai/mage-ai",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 746,
+   "qid": 1412,
+   "name": "Kestra",
+   "repo": "kestra-io/kestra",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 747,
+   "qid": 1413,
+   "name": "Windmill",
+   "repo": "windmill-labs/windmill",
+   "status": "NATIVE_REGISTERED_CLONED"
+  },
+  {
+   "order": 748,
+   "qid": 1414,
+   "name": "Automatisch",
+   "repo": "automatisch/automatisch",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 749,
+   "qid": 1415,
+   "name": "Jasmin SMS Gateway",
+   "repo": "jookies/jasmin",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 750,
+   "qid": 1416,
+   "name": "FreeSWITCH",
+   "repo": "signalwire/freeswitch",
+   "status": "PENDING"
+  },
+  {
+   "order": 751,
+   "qid": 1417,
+   "name": "Asterisk",
+   "repo": "asterisk/asterisk",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 752,
+   "qid": 1418,
+   "name": "FusionPBX",
+   "repo": "fusionpbx/fusionpbx",
+   "status": "PENDING"
+  },
+  {
+   "order": 753,
+   "qid": 1419,
+   "name": "Homer SIP Capture",
+   "repo": "sipcapture/homer",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 754,
+   "qid": 1420,
+   "name": "rtpengine",
+   "repo": "sipwise/rtpengine",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 755,
+   "qid": 1421,
+   "name": "Jambonz Feature Server",
+   "repo": "jambonz/jambonz-feature-server",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 756,
+   "qid": 1422,
+   "name": "Vocode",
+   "repo": "vocodedev/vocode-core",
+   "status": "PENDING"
+  },
+  {
+   "order": 757,
+   "qid": 1423,
+   "name": "Bolna",
+   "repo": "bolna-ai/bolna",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 758,
+   "qid": 1424,
+   "name": "Dograh",
+   "repo": "dograh-hq/dograh",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 759,
+   "qid": 1425,
+   "name": "Typebot",
+   "repo": "baptistearno/typebot.io",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 760,
+   "qid": 1426,
+   "name": "WPPConnect",
+   "repo": "wppconnect-team/wppconnect",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 761,
+   "qid": 1427,
+   "name": "Baileys",
+   "repo": "whiskeysockets/baileys",
+   "status": "PENDING"
+  },
+  {
+   "order": 762,
+   "qid": 1428,
+   "name": "whatsapp-web.js",
+   "repo": "pedroslopez/whatsapp-web.js",
+   "status": "PENDING"
+  },
+  {
+   "order": 763,
+   "qid": 1429,
+   "name": "whatsmeow",
+   "repo": "tulir/whatsmeow",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 764,
+   "qid": 1430,
+   "name": "Evolution API",
+   "repo": "evolutionapi/evolution-api",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 765,
+   "qid": 1431,
+   "name": "Eclipse BaSyx Python SDK",
+   "repo": "eclipse-basyx/basyx-python-sdk",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 766,
+   "qid": 1432,
+   "name": "open62541",
+   "repo": "open62541/open62541",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 767,
+   "qid": 1433,
+   "name": "asyncua",
+   "repo": "freeopcua/opcua-asyncio",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 768,
+   "qid": 1434,
+   "name": "node-opcua",
+   "repo": "node-opcua/node-opcua",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 769,
+   "qid": 1435,
+   "name": "Eclipse Milo",
+   "repo": "eclipse-milo/milo",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 770,
+   "qid": 1436,
+   "name": "python-snap7",
+   "repo": "gijzelaerr/python-snap7",
+   "status": "PENDING"
+  },
+  {
+   "order": 771,
+   "qid": 1437,
+   "name": "pymodbus",
+   "repo": "pymodbus-dev/pymodbus",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 772,
+   "qid": 1438,
+   "name": "libmodbus",
+   "repo": "stephane/libmodbus",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 773,
+   "qid": 1439,
+   "name": "SOEM EtherCAT",
+   "repo": "openethercatsociety/soem",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 774,
+   "qid": 1440,
+   "name": "Apache PLC4X",
+   "repo": "apache/plc4x",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 775,
+   "qid": 1441,
+   "name": "Eclipse Kura",
+   "repo": "eclipse-kura/kura",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 776,
+   "qid": 1442,
+   "name": "EdgeX Foundry",
+   "repo": "edgexfoundry/edgex-go",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 777,
+   "qid": 1443,
+   "name": "Akri",
+   "repo": "project-akri/akri",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 778,
+   "qid": 1444,
+   "name": "KubeEdge",
+   "repo": "kubeedge/kubeedge",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 779,
+   "qid": 1445,
+   "name": "OpenYurt",
+   "repo": "openyurtio/openyurt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 780,
+   "qid": 1446,
+   "name": "Open Horizon",
+   "repo": "open-horizon/anax",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 781,
+   "qid": 1447,
+   "name": "balenaEngine",
+   "repo": "balena-os/balena-engine",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 782,
+   "qid": 1448,
+   "name": "Mender",
+   "repo": "mendersoftware/mender",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 783,
+   "qid": 1449,
+   "name": "RAUC",
+   "repo": "rauc/rauc",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 784,
+   "qid": 1450,
+   "name": "SWUpdate",
+   "repo": "sbabic/swupdate",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 785,
+   "qid": 1451,
+   "name": "Buildroot",
+   "repo": "buildroot/buildroot",
+   "status": "PENDING"
+  },
+  {
+   "order": 786,
+   "qid": 1452,
+   "name": "OpenWrt",
+   "repo": "openwrt/openwrt",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 787,
+   "qid": 1453,
+   "name": "NASA prog_models",
+   "repo": "nasa/prog_models",
+   "status": "UNAVAILABLE_UPSTREAM"
+  },
+  {
+   "order": 788,
+   "qid": 1454,
+   "name": "NASA prog_algs",
+   "repo": "nasa/prog_algs",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 789,
+   "qid": 1455,
+   "name": "FEDOT",
+   "repo": "aimclub/fedot",
+   "status": "PENDING"
+  },
+  {
+   "order": 790,
+   "qid": 1456,
+   "name": "CiviCRM Core",
+   "repo": "civicrm/civicrm-core",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 791,
+   "qid": 1457,
+   "name": "Salesforce NPSP",
+   "repo": "salesforcefoundation/npsp",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 792,
+   "qid": 1458,
+   "name": "Open Collective API",
+   "repo": "opencollective/opencollective-api",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 793,
+   "qid": 1459,
+   "name": "CONSUL Democracy",
+   "repo": "consuldemocracy/consuldemocracy",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 794,
+   "qid": 1460,
+   "name": "Polis",
+   "repo": "compdemocracy/polis",
+   "status": "PENDING"
+  },
+  {
+   "order": 795,
+   "qid": 1461,
+   "name": "Open States Scrapers",
+   "repo": "openstates/openstates-scrapers",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 796,
+   "qid": 1462,
+   "name": "OpenSpending",
+   "repo": "openspending/openspending",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 797,
+   "qid": 1463,
+   "name": "Frictionless Python",
+   "repo": "frictionlessdata/frictionless-py",
+   "status": "CLONED_VERIFIED_CARD"
+  },
+  {
+   "order": 798,
+   "qid": 1464,
+   "name": "CKAN",
+   "repo": "ckan/ckan",
+   "status": "PENDING"
+  },
+  {
+   "order": 799,
+   "qid": 1465,
+   "name": "DKAN",
+   "repo": "getdkan/dkan",
+   "status": "PENDING"
+  },
+  {
+   "order": 800,
+   "qid": 411,
+   "name": "opendatacube/datacube-core",
+   "repo": "opendatacube/datacube-core",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 801,
+   "qid": 1466,
+   "name": "OpenCRVS",
+   "repo": "opencrvs/opencrvs-core",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 802,
+   "qid": 1467,
+   "name": "OpenIMIS Backend",
+   "repo": "openimis/openimis-be_py",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 803,
+   "qid": 1468,
+   "name": "CommCare HQ",
+   "repo": "dimagi/commcare-hq",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 804,
+   "qid": 1469,
+   "name": "ODK Collect",
+   "repo": "getodk/collect",
+   "status": "PENDING"
+  },
+  {
+   "order": 805,
+   "qid": 1470,
+   "name": "ODK Central",
+   "repo": "getodk/central",
+   "status": "PENDING"
+  },
+  {
+   "order": 806,
+   "qid": 1471,
+   "name": "KoboToolbox KPI",
+   "repo": "kobotoolbox/kpi",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 807,
+   "qid": 1472,
+   "name": "LimeSurvey",
+   "repo": "limesurvey/limesurvey",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 808,
+   "qid": 1473,
+   "name": "Formbricks",
+   "repo": "formbricks/formbricks",
+   "status": "NATIVE_REGISTERED_CLONE_PENDING"
+  },
+  {
+   "order": 809,
+   "qid": 1474,
+   "name": "OhMyForm",
+   "repo": "ohmyform/ohmyform",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 810,
+   "qid": 1475,
+   "name": "SurveyJS",
+   "repo": "surveyjs/survey-library",
+   "status": "PENDING"
+  },
+  {
+   "order": 811,
+   "qid": 1476,
+   "name": "Form.io",
+   "repo": "formio/formio",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 812,
+   "qid": 1477,
+   "name": "React JSON Schema Form",
+   "repo": "rjsf-team/react-jsonschema-form",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 813,
+   "qid": 1478,
+   "name": "Formily",
+   "repo": "alibaba/formily",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  },
+  {
+   "order": 814,
+   "qid": 1479,
+   "name": "Ushahidi Platform",
+   "repo": "ushahidi/platform",
+   "status": "CARD_METADATA_VERIFIED_DISK_BLOCKED"
+  }
+ ]
+}

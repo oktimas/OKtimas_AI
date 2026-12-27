@@ -1,0 +1,650 @@
+1. Uv: https://github.com/astral-sh/uv
+2. Rye: https://github.com/astral-sh/rye
+3. Hatch: https://github.com/pypa/hatch
+4. PDM: https://github.com/pdm-project/pdm
+5. Poetry: https://github.com/python-poetry/poetry
+6. Mypy: https://github.com/python/mypy
+7. Pyright: https://github.com/microsoft/pyright
+8. Pytype: https://github.com/google/pytype
+9. Pyre Check: https://github.com/facebook/pyre-check
+10. Flake8: https://github.com/PyCQA/flake8
+11. Pylint: https://github.com/pylint-dev/pylint
+12. Pycodestyle: https://github.com/PyCQA/pycodestyle
+13. Pydocstyle: https://github.com/PyCQA/pydocstyle
+14. McCabe: https://github.com/PyCQA/mccabe
+15. Vulture: https://github.com/jendrikw/vulture
+16. Radon: https://github.com/rubik/radon
+17. Xenon: https://github.com/rubik/xenon
+18. PyUpgrade: https://github.com/asottile/pyupgrade
+19. YesQA: https://github.com/asottile/yesqa
+20. Pre Commit Hooks: https://github.com/pre-commit/pre-commit-hooks
+21. Commitizen Tools: https://github.com/commitizen-tools/commitizen
+22. Memray: https://github.com/bloomberg/memray
+23. Scalene: https://github.com/plasma-umass/scalene
+24. PyInstrument: https://github.com/joerick/pyinstrument
+25. Fil Profiler: https://github.com/pythonspeed/filprofiler
+26. Austin: https://github.com/P403n1x87/austin
+27. PySnooper: https://github.com/cool-RR/PySnooper
+28. IceCream: https://github.com/gruns/icecream
+29. Devtools: https://github.com/python-devtools/devtools
+30. PrettyErrors: https://github.com/onelivesleft/PrettyErrors
+31. Stackprinter: https://github.com/cknd/stackprinter
+32. Snoop: https://github.com/alexmojaki/snoop
+33. Better Exceptions: https://github.com/Qix-/better-exceptions
+34. Python Docx: https://github.com/python-openxml/python-docx
+35. OpenPyXL: https://github.com/theorchard/openpyxl (check karo)
+36. Xlrd: https://github.com/python-excel/xlrd
+37. ODFPy: https://github.com/eea/odfpy
+38. ReportLab: https://github.com/MrBitBucket/reportlab-mirror
+39. WeasyPrint: https://github.com/Kozea/WeasyPrint
+40. PyPDF: https://github.com/py-pdf/pypdf
+41. PikePDF: https://github.com/pikepdf/pikepdf
+42. PDFPlumber: https://github.com/jsvine/pdfplumber
+43. Camelot: https://github.com/camelot-dev/camelot
+44. Tabula Py: https://github.com/chezou/tabula-py
+45. PDFMiner Six: https://github.com/pdfminer/pdfminer.six
+46. PyMuPDF: https://github.com/pymupdf/PyMuPDF
+47. Borer: https://github.com/digipolisgent/borer (check karo)
+48. Odslib Py: https://github.com/jamesbrobb/odslib-py (check karo)
+49. Formulas: https://github.com/vinci1it2000/formulas
+50. PyExcel: https://github.com/pyexcel/pyexcel
+51. Tablib: https://github.com/jazzband/tablib
+52. Agate: https://github.com/wireservice/agate
+53. Rows: https://github.com/turicas/rows
+54. Patsy: https://github.com/pydata/patsy
+55. Formulaic: https://github.com/mattwthompson/formulaic
+56. Pingouin: https://github.com/raphaelvallat/pingouin
+57. Scikit Posthocs: https://github.com/maximtrp/scikit-posthocs
+58. ResearchPy: https://github.com/coreytbryan/researchpy
+59. TableOne: https://github.com/tompollard/tableone
+60. Lifelines Duration: https://github.com/CamDavidsonPilon/lifelines
+61. Zeman: https://github.com/konosp/zeman (check karo)
+62. PyOD: https://github.com/yzhao062/pyod
+63. Alibi Detect Tabular: https://github.com/SeldonIO/alibi-detect
+64. River ML: https://github.com/online-ml/river
+65. Creme Old: https://github.com/creme-ml/creme
+66. Vowpal Wabbit: https://github.com/VowpalWabbit/vowpal_wabbit
+67. LightFM Rec: https://github.com/lyst/lightfm
+68. Implicit ALS: https://github.com/benfred/implicit
+69. Surprise Rec: https://github.com/NicolasHug/Surprise
+70. LensKit LKPY: https://github.com/lenskit/lkpy
+71. RecBole Rec: https://github.com/RUCAIBox/RecBole
+72. Elliot Rec: https://github.com/sisinflab/elliot
+73. Cornac Rec: https://github.com/PreferredAI/cornac
+74. Gorse Rec: https://github.com/gorse-io/gorse
+75. Recommenders MS: https://github.com/recommenders-team/recommenders
+76. Transformers4Rec NV: https://github.com/NVIDIA-Merlin/Transformers4Rec
+77. Merlin Models NV: https://github.com/NVIDIA-Merlin/models
+78. NVTabular NV: https://github.com/NVIDIA-Merlin/NVTabular
+79. TorchRec DLRM: https://github.com/pytorch/torchrec
+80. Fuxi CTR: https://github.com/xue-pai/FuxiCTR
+81. DeepCTR Torch: https://github.com/shenweichen/DeepCTR-Torch
+82. DeepMatch: https://github.com/shenweichen/DeepMatch
+83. Deep Interest Network: https://github.com/zhougr1993/DeepInterestNetwork
+84. AutoInt: https://github.com/DeepGraphLearning/AutoInt (check karo)
+85. RxJS: https://github.com/ReactiveX/rxjs
+86. Immer: https://github.com/immerjs/immer
+87. MobX: https://github.com/mobxjs/mobx
+88. Redux Toolkit: https://github.com/reduxjs/redux-toolkit
+89. Redux Saga: https://github.com/redux-saga/redux-saga
+90. Pinia: https://github.com/vuejs/pinia
+91. VueUse: https://github.com/vueuse/vueuse
+92. Quasar: https://github.com/quasarframework/quasar
+93. Nuxt Modules: https://github.com/nuxt/modules
+94. Next Auth: https://github.com/nextauthjs/next-auth
+95. Next Themes: https://github.com/pacocoursey/next-themes
+96. Next Intl: https://github.com/amannn/next-intl
+97. Next Sitemap: https://github.com/iamvishnusankar/next-sitemap
+98. Next PWA: https://github.com/shadowwalker/next-pwa
+99. Contentlayer: https://github.com/contentlayerdev/contentlayer
+100. Fumadocs: https://github.com/fuma-nama/fumadocs
+101. Socket IO: https://github.com/socketio/socket.io
+102. Socket IO Client: https://github.com/socketio/socket.io-client
+103. WS Node: https://github.com/websockets/ws
+104. UWebSockets JS: https://github.com/uNetworking/uWebSockets.js
+105. Nodemailer: https://github.com/nodemailer/nodemailer
+106. MJML: https://github.com/mjmlio/mjml
+107. React Email: https://github.com/resend/react-email
+108. Novu Node: https://github.com/novuhq/novu
+109. Knock Node: https://github.com/knocklabs/knock-node
+110. Courier Node: https://github.com/trycourier/courier-node
+111. Resend Node: https://github.com/resend/resend-node
+112. Loops Node SDK: https://github.com/loops-so/loops-nodejs-sdk
+113. Sharp JS: https://github.com/lovell/sharp
+114. Jimp JS: https://github.com/jimp-dev/jimp
+115. Uppy Uploader: https://github.com/transloadit/uppy
+116. Dropzone JS: https://github.com/dropzone/dropzone
+117. FilePond: https://github.com/pqina/filepond
+118. Tiptap Editor: https://github.com/ueberdosis/tiptap
+119. Lexical Editor: https://github.com/facebook/lexical
+120. Slate Editor: https://github.com/ianstormtaylor/slate
+121. ProseMirror: https://github.com/ProseMirror/prosemirror
+122. Milkdown Editor: https://github.com/Milkdown/milkdown
+123. Plate Editor: https://github.com/udecode/plate
+124. BlockNote Editor: https://github.com/TypeCellOS/BlockNote
+125. Editor JS: https://github.com/codex-team/editor.js
+126. Quill Editor: https://github.com/quilljs/quill
+127. CKEditor5: https://github.com/ckeditor/ckeditor5
+128. SunEditor: https://github.com/JiHong88/SunEditor
+129. FullCalendar: https://github.com/fullcalendar/fullcalendar
+130. React Big Calendar: https://github.com/jquense/react-big-calendar
+131. React Day Picker: https://github.com/gpbl/react-day-picker
+132. Day JS: https://github.com/iamkun/dayjs
+133. Date FNS: https://github.com/date-fns/date-fns
+134. Luxon JS: https://github.com/moment/luxon
+135. Nanoid: https://github.com/ai/nanoid
+136. UUID JS: https://github.com/uuidjs/uuid
+137. Faker JS: https://github.com/faker-js/faker
+138. MSW Mock: https://github.com/mswjs/msw
+139. Nock HTTP: https://github.com/nock/nock
+140. Sinon JS: https://github.com/sinonjs/sinon
+141. C8 Coverage: https://github.com/bcoe/c8
+142. Chromedp: https://github.com/chromedp/chromedp
+143. Go Rod: https://github.com/go-rod/rod
+144. Playwright Go: https://github.com/playwright-community/playwright-go
+145. Go Fiber Contrib: https://github.com/gofiber/contrib
+146. Gin JWT: https://github.com/appleboy/gin-jwt
+147. Gin CORS: https://github.com/gin-contrib/cors
+148. Chi CORS: https://github.com/go-chi/cors
+149. Chi JWTAuth: https://github.com/go-chi/jwtauth
+150. Gorilla Mux: https://github.com/gorilla/mux
+151. Gorilla Sessions: https://github.com/gorilla/sessions
+152. Gorilla Handlers: https://github.com/gorilla/handlers
+153. Go Validator: https://github.com/go-playground/validator
+154. Go UUID: https://github.com/google/uuid
+155. ULID Go: https://github.com/oklog/ulid
+156. KSUID: https://github.com/segmentio/ksuid
+157. Decimal Go: https://github.com/shopspring/decimal
+158. Carbon Go: https://github.com/golang-module/carbon
+159. Gocron V2: https://github.com/go-co-op/gocron
+160. Cron Go: https://github.com/robfig/cron
+161. Asynq Queue: https://github.com/hibiken/asynq
+162. Machinery Tasks: https://github.com/RichardKnop/machinery
+163. River Queue: https://github.com/riverqueue/river
+164. Go Kit: https://github.com/go-kit/kit
+165. Connect Go: https://github.com/connectrpc/connect-go
+166. Twirp RPC: https://github.com/twitchtv/twirp
+167. gRPC Gateway: https://github.com/grpc-ecosystem/grpc-gateway
+168. Sonic JSON: https://github.com/bytedance/sonic
+169. EasyJSON: https://github.com/mailru/easyjson
+170. Mapstructure: https://github.com/mitchellh/mapstructure
+171. Copier Go: https://github.com/jinzhu/copier
+172. Mergo Merge: https://github.com/darccio/mergo
+173. Lo Go: https://github.com/samber/lo
+174. Go Humanize: https://github.com/dustin/go-humanize
+175. Tablewriter Go: https://github.com/olekukonko/tablewriter
+176. PTerm Go: https://github.com/pterm/pterm
+177. Survey Go: https://github.com/AlecAivazis/survey
+178. PromptUI Go: https://github.com/manifoldco/promptui
+179. Charm Wish: https://github.com/charmbracelet/wish
+180. Charm SSH: https://github.com/charmbracelet/ssh
+181. Soft Serve Git: https://github.com/charmbracelet/soft-serve
+182. Gum Charm: https://github.com/charmbracelet/gum
+183. Bubbletea: https://github.com/charmbracelet/bubbletea
+184. Lipgloss: https://github.com/charmbracelet/lipgloss
+185. Huh Forms: https://github.com/charmbracelet/huh
+186. Just Runner: https://github.com/casey/just
+187. Task Runner: https://github.com/go-task/task
+188. Mage Build: https://github.com/magefile/mage
+189. Air Live: https://github.com/cosmtrek/air
+190. Delve Debugger: https://github.com/go-delve/delve
+191. Gofumpt: https://github.com/mvdan/gofumpt
+192. Golangci Lint: https://github.com/golangci/golangci-lint
+193. Ureq Rust: https://github.com/algesten/ureq
+194. Hyper HTTP: https://github.com/hyperium/hyper
+195. Tower RS: https://github.com/tower-rs/tower
+196. Tower HTTP: https://github.com/tower-rs/tower-http
+197. Tracing RS: https://github.com/tokio-rs/tracing
+198. Metrics RS: https://github.com/metrics-rs/metrics
+199. DashMap: https://github.com/xacrimon/dashmap
+200. Sled DB: https://github.com/spacejam/sled
+201. Redb DB: https://github.com/cberner/redb
+202. SlateDB: https://github.com/slatedb/slatedb
+203. TiKV: https://github.com/tikv/tikv
+204. SurrealDB: https://github.com/surrealdb/surrealdb
+205. Lance Format: https://github.com/lancedb/lance
+206. Tokenizers Rust: https://github.com/huggingface/tokenizers
+207. Askama Templates: https://github.com/askama-rs/askama
+208. Tera Templates: https://github.com/Keats/tera
+209. Handlebars Rust: https://github.com/sunng87/handlebars-rust
+210. Glam Math: https://github.com/bitshifter/glam-rs
+211. Nalgebra: https://github.com/dimforge/nalgebra
+212. Petgraph: https://github.com/petgraph/petgraph
+213. Linfa ML: https://github.com/rust-ml/linfa
+214. Smartcore ML: https://github.com/smartcorelib/smartcore
+215. Argmin Opt: https://github.com/argmin-rs/argmin
+216. Tokei Lines: https://github.com/XAMPPRocky/tokei
+217. Procs PS: https://github.com/dalance/procs
+218. Bottom Top: https://github.com/ClementTsang/bottom
+219. Dust DU: https://github.com/bootandy/dust
+220. Duf DF: https://github.com/muesli/duf
+221. Gping Graph: https://github.com/orf/gping
+222. Helix Editor: https://github.com/helix-editor/helix
+223. GitUI: https://github.com/extrawurst/gitui
+224. LSD LS: https://github.com/lsd-rs/lsd
+225. Jackson JSON: https://github.com/FasterXML/jackson
+226. Gson JSON: https://github.com/google/gson
+227. Moshi JSON: https://github.com/square/moshi
+228. Retrofit HTTP: https://github.com/square/retrofit
+229. OkHttp: https://github.com/square/okhttp
+230. Feign HTTP: https://github.com/OpenFeign/feign
+231. Resilience4j: https://github.com/resilience4j/resilience4j
+232. Caffeine Cache: https://github.com/ben-manes/caffeine
+233. MapStruct: https://github.com/mapstruct/mapstruct
+234. Lombok: https://github.com/projectlombok/lombok
+235. JUnit5: https://github.com/junit-team/junit5
+236. Mockito: https://github.com/mockito/mockito
+237. AssertJ: https://github.com/assertj/assertj
+238. WireMock: https://github.com/wiremock/wiremock
+239. Awaitility: https://github.com/awaitility/awaitility
+240. Ehcache3: https://github.com/ehcache/ehcache3
+241. Hazelcast: https://github.com/hazelcast/hazelcast
+242. Infinispan: https://github.com/infinispan/infinispan
+243. Redisson Redis: https://github.com/redisson/redisson
+244. Lettuce Core: https://github.com/lettuce-io/lettuce-core
+245. Jedis Redis: https://github.com/redis/jedis
+246. Spring Data JPA: https://github.com/spring-projects/spring-data-jpa
+247. Spring Session: https://github.com/spring-projects/spring-session
+248. Spring Batch: https://github.com/spring-projects/spring-batch
+249. Spring Integration: https://github.com/spring-projects/spring-integration
+250. Micrometer Metrics: https://github.com/micrometer-metrics/micrometer
+251. Guava: https://github.com/google/guava
+252. Guice DI: https://github.com/google/guice
+253. Dagger DI: https://github.com/google/dagger
+254. Auto Value: https://github.com/google/auto
+255. Error Prone: https://github.com/google/error-prone
+256. Truth Assert: https://github.com/google/truth
+257. Jimfs FS: https://github.com/google/jimfs
+258. Tink Crypto: https://github.com/google/tink
+259. Ktor Server: https://github.com/ktorio/ktor
+260. Exposed ORM: https://github.com/JetBrains/Exposed
+261. Ktorm ORM: https://github.com/kotlin-orm/ktorm
+262. Koin DI: https://github.com/InsertKoinIO/koin
+263. Coil Image: https://github.com/coil-kt/coil
+264. Glide Image: https://github.com/bumptech/glide
+265. LeakCanary: https://github.com/square/leakcanary
+266. Chucker HTTP: https://github.com/ChuckerTeam/chucker
+267. Kotlin Coroutines: https://github.com/Kotlin/kotlinx.coroutines
+268. Kotlin Serialization: https://github.com/Kotlin/kotlinx.serialization
+269. Sinatra Ruby: https://github.com/sinatra/sinatra
+270. Hanami Ruby: https://github.com/hanami/hanami
+271. Grape API: https://github.com/ruby-grape/grape
+272. Sidekiq Jobs: https://github.com/sidekiq/sidekiq
+273. Devise Auth: https://github.com/heartcombo/devise
+274. Pundit AuthZ: https://github.com/varvet/pundit
+275. CodeIgniter4: https://github.com/codeigniter4/CodeIgniter4
+276. Yii2 Framework: https://github.com/yiisoft/yii2
+277. CakePHP: https://github.com/cakephp/cakephp
+278. Slim PHP: https://github.com/slimphp/Slim
+279. Laminas Project: https://github.com/laminas/laminas-mvc-skeleton (check karo)
+280. Intervention Image: https://github.com/Intervention/image
+281. League CSV: https://github.com/thephpleague/csv
+282. League Flysystem: https://github.com/thephpleague/flysystem
+283. PhpSpreadsheet: https://github.com/PHPOffice/PhpSpreadsheet
+284. Brick Money: https://github.com/brick/money
+285. Maatwebsite Excel: https://github.com/Maatwebsite/Laravel-Excel
+286. Barryvdh Debugbar: https://github.com/barryvdh/laravel-debugbar
+287. Tmux: https://github.com/tmux/tmux
+288. Tmux TPM: https://github.com/tmux-plugins/tpm
+289. Tmuxinator: https://github.com/tmuxinator/tmuxinator
+290. Zellij Term: https://github.com/zellij-org/zellij
+291. WezTerm: https://github.com/wez/wezterm
+292. Alacritty Term: https://github.com/alacritty/alacritty
+293. Kitty Term: https://github.com/kovidgoyal/kitty
+294. Foot Term: https://github.com/DNKL/foot
+295. Ghostty Term: https://github.com/ghostty-org/ghostty
+296. Rio Term: https://github.com/raphamorim/rio
+297. Fish Shell: https://github.com/fish-shell/fish-shell
+298. Nushell: https://github.com/nushell/nushell
+299. Oh My Zsh: https://github.com/ohmyzsh/ohmyzsh
+300. Starship Prompt: https://github.com/starship/starship
+301. Zoxide CD: https://github.com/ajeetdsouza/zoxide
+302. FZF Finder: https://github.com/junegunn/fzf
+303. Ripgrep Search: https://github.com/BurntSushi/ripgrep
+304. FD Find: https://github.com/sharkdp/fd
+305. Bat Cat: https://github.com/sharkdp/bat
+306. Eza LS: https://github.com/eza-community/eza
+307. Lazygit: https://github.com/jesseduffield/lazygit
+308. Lazydocker: https://github.com/jesseduffield/lazydocker
+309. K9s K8s: https://github.com/derailed/k9s
+310. Kubenav: https://github.com/kubenav/kubenav
+311. Dockge Compose: https://github.com/louislam/dockge
+312. Colima Docker: https://github.com/abiosoft/colima
+313. Rancher Desktop: https://github.com/rancher-sandbox/rancher-desktop
+314. Yazi FM: https://github.com/sxyazi/yazi
+315. Ranger FM: https://github.com/ranger/ranger
+316. NNN FM: https://github.com/jarun/nnn
+317. Rofi Launcher: https://github.com/davatorium/rofi
+318. Wofi Launcher: https://github.com/SimplyCEO/wofi
+319. Polybar Bar: https://github.com/polybar/polybar
+320. Waybar Bar: https://github.com/Alexays/Waybar
+321. Flameshot Shot: https://github.com/flameshot-org/flameshot
+322. Grim Shot: https://github.com/emersion/grim
+323. CopyQ Clipboard: https://github.com/hluk/CopyQ
+324. Greenclip Clipboard: https://github.com/erebe/greenclip
+325. Fastlane Mobile: https://github.com/fastlane/fastlane
+326. Bitrise CLI: https://github.com/bitrise-io/bitrise
+327. Sentry Wizard: https://github.com/getsentry/sentry-wizard
+328. Mixpanel Python: https://github.com/mixpanel/mixpanel-python
+329. Amplitude Python: https://github.com/amplitude/Amplitude-Python
+330. PostHog JS: https://github.com/PostHog/posthog-js
+331. Plausible Analytics: https://github.com/plausible/analytics
+332. OpenPanel Analytics: https://github.com/Openpanel-dev/openpanel
+333. Rybbit Analytics: https://github.com/rybbit-io/rybbit
+334. Citus Postgres: https://github.com/citusdata/citus
+335. Pg Cron: https://github.com/citusdata/pg_cron
+336. Pg Partman: https://github.com/pgpartman/pg_partman
+337. Pg Bouncer: https://github.com/pgbouncer/pgbouncer
+338. Patroni HA: https://github.com/zalando/patroni
+339. Stolon HA: https://github.com/sorintlab/stolon
+340. PgBackRest Backup: https://github.com/pgbackrest/pgbackrest
+341. Barman Backup: https://github.com/EnterpriseDB/barman
+342. Percona Server: https://github.com/percona/percona-server
+343. TiFlow CDC: https://github.com/pingcap/tiflow
+344. Pebble KV: https://github.com/cockroachdb/pebble
+345. Node Redis: https://github.com/redis/node-redis
+346. Redis OM Python: https://github.com/redis/redis-om-python
+347. Redis Bloom: https://github.com/RedisBloom/RedisBloom
+348. Memcached: https://github.com/memcached/memcached
+349. NATS CLI: https://github.com/nats-io/natscli
+350. Centrifugo Realtime: https://github.com/centrifugal/centrifugo
+351. Mercure Hub: https://github.com/dunglas/mercure
+352. VerneMQ MQTT: https://github.com/vernemq/vernemq
+353. HiveMQ CE: https://github.com/hivemq/hivemq-community-edition
+354. EMQX Broker: https://github.com/emqx/emqx
+355. Meilisearch JS: https://github.com/meilisearch/meilisearch-js
+356. Typesense JS: https://github.com/typesense/typesense-js
+357. Qdrant JS: https://github.com/qdrant/qdrant-js
+358. Weaviate TS Client: https://github.com/weaviate/weaviate-ts-client
+359. Vespa Py: https://github.com/vespa-engine/pyvespa
+360. Pgvector Python: https://github.com/pgvector/pgvector-python
+361. Lucene Search: https://github.com/apache/lucene
+362. Nutch Crawl: https://github.com/apache/nutch
+363. ClickHouse JS: https://github.com/ClickHouse/clickhouse-js
+364. Trino Python: https://github.com/trinodb/trino-python-client
+365. StarRocks DB: https://github.com/StarRocks/starrocks
+366. Doris Flink Connector: https://github.com/apache/doris-flink-connector
+367. Superset Helm: https://github.com/apache/superset (check karo)
+368. OTel Collector Contrib: https://github.com/open-telemetry/opentelemetry-collector-contrib
+369. OTel Python Contrib: https://github.com/open-telemetry/opentelemetry-python-contrib
+370. OTel JS Contrib: https://github.com/open-telemetry/opentelemetry-js-contrib
+371. Jaeger Python Client: https://github.com/jaegertracing/jaeger-client-python
+372. Zipkin Python: https://github.com/openzipkin/zipkin-python
+373. Prometheus Adapter: https://github.com/kubernetes-sigs/prometheus-adapter
+374. Kube State Metrics: https://github.com/kubernetes/kube-state-metrics
+375. Goldpinger Net: https://github.com/bloomberg/goldpinger
+376. Kured Reboot: https://github.com/kubereboot/kured
+377. Kueue Jobs: https://github.com/kubernetes-sigs/kueue
+378. JobSet Jobs: https://github.com/kubernetes-sigs/jobset
+379. Gateway API: https://github.com/kubernetes-sigs/gateway-api
+380. Pluto Deprecated API: https://github.com/FairwindsOps/pluto
+381. Datree Policy: https://github.com/datreeio/datree
+382. Kubeval Validate: https://github.com/instrumenta/kubeval
+383. Kubefirst GitOps: https://github.com/kubefirst/kubefirst
+384. Fleet GitOps: https://github.com/rancher/fleet
+385. Longhorn Storage: https://github.com/longhorn/longhorn
+386. OpenEBS Storage: https://github.com/openebs/openebs
+387. Rook Storage: https://github.com/rook/rook
+388. Kanister Backup: https://github.com/kanisterio/kanister
+389. Storj Decentralized: https://github.com/storj/storj
+390. CoreDNS: https://github.com/coredns/coredns
+391. Etcd KV: https://github.com/etcd-io/etcd
+392. Talos Linux: https://github.com/siderolabs/talos
+393. Kubespray Deploy: https://github.com/kubernetes-sigs/kubespray
+394. Kops Deploy: https://github.com/kubernetes/kops
+395. MicroK8s: https://github.com/canonical/microk8s
+396. OpenSSL: https://github.com/openssl/openssl
+397. Curl: https://github.com/curl/curl
+398. Wget: https://github.com/mirror/wget (check karo)
+399. Socat Relay: https://github.com/craSH/wuseman (check karo)
+400. Wireshark: https://github.com/wireshark/wireshark
+401. Scapy Packets: https://github.com/secdev/scapy
+402. Nmap Scanner: https://github.com/nmap/nmap
+403. Masscan Scanner: https://github.com/robertdavidgraham/masscan
+404. ZMap Scanner: https://github.com/zmap/zmap
+405. RustScan: https://github.com/RustScan/RustScan
+406. Iperf3: https://github.com/esnet/iperf
+407. MTR Net: https://github.com/traviscross/mtr
+408. Bandwhich Net: https://github.com/imsnif/bandwhich
+409. Trippy Tracer: https://github.com/fujiapple852/trippy
+410. LibreSpeed Test: https://github.com/librespeed/speedtest
+411. SmokePing Latency: https://github.com/oetiker/SmokePing
+412. Oxidized Config: https://github.com/ytti/oxidized
+413. NAPALM Network: https://github.com/napalm-automation/napalm
+414. Scrapli Network: https://github.com/carlmontanari/scrapli
+415. TextFSM Parse: https://github.com/google/textfsm
+416. NTC Templates: https://github.com/networktocode/ntc-templates
+417. Nautobot NMS: https://github.com/nautobot/nautobot
+418. NetBox DCIM: https://github.com/netbox-community/netbox
+419. LibreNMS Monitor: https://github.com/librenms/librenms
+420. Zabbix Monitor: https://github.com/zabbix/zabbix
+421. Icinga2 Monitor: https://github.com/Icinga/icinga2
+422. WPSCAN WP: https://github.com/wpscanteam/wpscan
+423. Nikto Scanner: https://github.com/sullo/nikto
+424. WPScan DB: https://github.com/wpscanteam/db (check karo)
+425. Commix Inject: https://github.com/commixproject/commix
+426. XSStrike XSS: https://github.com/s0md3v/XSStrike
+427. CRLFuzz: https://github.com/dwisiswant0/crlfuzz
+428. DalFox XSS: https://github.com/hahwul/dalfox
+429. FFUF Fuzz: https://github.com/ffuf/ffuf
+430. Gobuster Dir: https://github.com/OJ/gobuster
+431. Dirsearch Brute: https://github.com/maurosoria/dirsearch
+432. Amass Attack: https://github.com/owasp-amass/amass
+433. Subfinder Sub: https://github.com/projectdiscovery/subfinder
+434. Httpx Probe: https://github.com/projectdiscovery/httpx
+435. Naabu Ports: https://github.com/projectdiscovery/naabu
+436. Katana Crawl: https://github.com/projectdiscovery/katana
+437. Nuclei Templates: https://github.com/projectdiscovery/nuclei-templates
+438. Interactsh OOB: https://github.com/projectdiscovery/interactsh
+439. Uncover Shodan: https://github.com/projectdiscovery/uncover
+440. Notify Pipeline: https://github.com/projectdiscovery/notify
+441. Mapcidr CIDR: https://github.com/projectdiscovery/mapcidr
+442. Dnsx Resolve: https://github.com/projectdiscovery/dnsx
+443. Tlsx TLS: https://github.com/projectdiscovery/tlsx
+444. Shuffledns Brute: https://github.com/projectdiscovery/shuffledns
+445. Cloudlist Assets: https://github.com/projectdiscovery/cloudlist
+446. Tailor Stripe: https://github.com/stripe/stripe-python
+447. Stripe Node SDK: https://github.com/stripe/stripe-node
+448. Stripe Go SDK: https://github.com/stripe/stripe-go
+449. Stripe CLI: https://github.com/stripe/stripe-cli
+450. PayPal Node SDK: https://github.com/paypal/PayPal-node-SDK
+451. PayPal Checkout SDK: https://github.com/paypal/Checkout-Python-SDK
+452. Braintree Node SDK: https://github.com/braintree/braintree_node
+453. Adyen Node SDK: https://github.com/Adyen/adyen-node-api-library
+454. Mollie Node SDK: https://github.com/mollie/mollie-api-node
+455. Razorpay Python SDK: https://github.com/razorpay/razorpay-python
+456. Plaid Quickstart: https://github.com/plaid/quickstart
+457. Moov ISO8583: https://github.com/moov-io/iso8583
+458. Increase Node SDK: https://github.com/Increase/increase-node
+459. Dwolla V2 Node: https://github.com/Dwolla/dwolla-v2-node
+460. Firefly Docker Deploy: https://github.com/firefly-iii/docker
+461. Akaunting App: https://github.com/akaunting/akaunting
+462. OCA Server UX: https://github.com/OCA/server-ux
+463. OCA Stock Workflow: https://github.com/OCA/stock-logistics-workflow
+464. OCA Account Invoicing: https://github.com/OCA/account-invoicing
+465. Frappe Drive: https://github.com/frappe/drive
+466. Frappe Insights: https://github.com/frappe/insights
+467. Frappe Helpdesk: https://github.com/frappe/helpdesk
+468. Frappe LMS: https://github.com/frappe/lms
+469. Frappe CRM: https://github.com/frappe/crm
+470. Frappe HRMS: https://github.com/frappe/hrms
+471. ERPNext Ecommerce: https://github.com/frappe/ecommerce_integrations
+472. Twenty CRM: https://github.com/twentyhq/twenty
+473. EspoCRM Core: https://github.com/espocrm/espocrm
+474. Chatwoot CE: https://github.com/chatwoot/chatwoot
+475. Zammad Tickets: https://github.com/zammad/zammad
+476. FreeScout Helpdesk: https://github.com/freescout-helpdesk/freescout
+477. Cal Booking: https://github.com/calcom/cal.com
+478. Pretix Tickets: https://github.com/pretix/pretix
+479. Mautic Marketing: https://github.com/mautic/mautic
+480. Twilio CLI: https://github.com/twilio/twilio-cli
+481. Vonage CLI: https://github.com/Vonage/vonage-cli
+482. Plivo Go SDK: https://github.com/plivo/plivo-go
+483. Telnyx Go SDK: https://github.com/team-telnyx/telnyx-go
+484. MessageBird Go SDK: https://github.com/messagebird/messagebird-go
+485. Infobip Go SDK: https://github.com/infobip/infobip-api-go-client
+486. Courier Go SDK: https://github.com/trycourier/courier-go
+487. Resend Go SDK: https://github.com/resend/resend-go
+488. Gotify CLI: https://github.com/gotify/cli
+489. RSSHub Feeds: https://github.com/DIYgod/RSSHub
+490. Automatisch Automation: https://github.com/automatisch/automatisch
+491. Node RED Flows: https://github.com/node-red/node-red
+492. Camunda Platform: https://github.com/camunda/camunda
+493. Flowable Engine: https://github.com/flowable/flowable-engine
+494. RobotFramework RPA: https://github.com/robotframework/robotframework
+495. SeleniumBase Test: https://github.com/seleniumbase/SeleniumBase
+496. Testing Library React: https://github.com/testing-library/react-testing-library
+497. Testing Library Jest DOM: https://github.com/testing-library/jest-dom
+498. Testing Library User Event: https://github.com/testing-library/user-event
+499. Supabase Auth: https://github.com/supabase/auth
+500. Supabase JS SDK: https://github.com/supabase/supabase-js
+501. Supabase Python SDK: https://github.com/supabase/supabase-py
+502. Supabase CLI: https://github.com/supabase/cli
+503. Firebase Admin Node: https://github.com/firebase/firebase-admin-node
+504. Firebase JS SDK: https://github.com/firebase/firebase-js-sdk
+505. Appwrite JS SDK: https://github.com/appwrite/sdk-for-javascript
+506. Appwrite Python SDK: https://github.com/appwrite/sdk-for-python
+507. PocketBase Backend: https://github.com/pocketbase/pocketbase
+508. PocketBase JS SDK: https://github.com/pocketbase/js-sdk
+509. Nhost CLI: https://github.com/nhost/cli
+510. Hasura Engine: https://github.com/hasura/graphql-engine
+511. Graphile Worker: https://github.com/graphile/worker
+512. Prisma Accelerate Ext: https://github.com/prisma/extension-accelerate
+513. Neon Autoscaling: https://github.com/neondatabase/autoscaling
+514. PlanetScale CLI: https://github.com/planetscale/cli
+515. Turso CLI: https://github.com/tursodatabase/turso-cli
+516. Upstash Redis SDK: https://github.com/upstash/upstash-redis
+517. Upstash Ratelimit: https://github.com/upstash/ratelimit
+518. Balena Supervisor: https://github.com/balena-io/balena-supervisor
+519. Open Balena: https://github.com/balena-io/open-balena
+520. AWS IoT Python V2: https://github.com/aws/aws-iot-device-sdk-python-v2
+521. Azure IoT Python: https://github.com/Azure/azure-iot-sdk-python
+522. RIOT OS: https://github.com/RIOT-OS/RIOT
+523. Apache NuttX OS: https://github.com/apache/nuttx
+524. Apache NuttX Apps: https://github.com/apache/nuttx-apps
+525. Jellyfin Web: https://github.com/jellyfin/jellyfin-web
+526. Jellyfin Vue: https://github.com/jellyfin/jellyfin-vue
+527. Finamp Music: https://github.com/jmshrv/finamp
+528. Photoview Photos: https://github.com/photoview/photoview
+529. Lychee Photos: https://github.com/LycheeOrg/Lychee
+530. PiGallery2: https://github.com/bpatrik/pigallery2
+531. LibrePhotos: https://github.com/LibrePhotos/librephotos
+532. Ente Photos Web: https://github.com/ente-io/photos-web
+533. Stash Media: https://github.com/stashapp/stash
+534. RomM ROMs: https://github.com/rommapp/romm
+535. Lutris Gaming: https://github.com/lutris/lutris
+536. Heroic Launcher: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher
+537. Playnite Launcher: https://github.com/JosefNemec/Playnite
+538. Bazzite OS: https://github.com/ublue-os/bazzite
+539. ChimeraOS: https://github.com/ChimeraOS/chimeraos
+540. EmulatorJS: https://github.com/EmulatorJS/EmulatorJS
+541. Crafty Controller: https://github.com/crafty-controller/crafty-4
+542. Pterodactyl Wings: https://github.com/pterodactyl/wings
+543. LinuxGSM Servers: https://github.com/GameServerManagers/LinuxGSM
+544. OBS WebSocket: https://github.com/obsproject/obs-websocket
+545. OBS Background Removal: https://github.com/royshil/obs-backgroundremoval
+546. StreamFX OBS: https://github.com/Xaymar/obs-StreamFX
+547. Owncast Live: https://github.com/owncast/owncast
+548. MediaCMS Videos: https://github.com/mediacms-io/mediacms
+549. Video JS Player: https://github.com/videojs/video.js
+550. Plyr Player: https://github.com/sampotts/plyr
+551. Awesome Python: https://github.com/vinta/awesome-python
+552. Awesome JavaScript: https://github.com/sorrycc/awesome-javascript
+553. Awesome Go: https://github.com/avelino/awesome-go
+554. Awesome Rust: https://github.com/rust-unofficial/awesome-rust
+555. Awesome Java: https://github.com/akullpp/awesome-java
+556. Awesome PHP: https://github.com/ziadoz/awesome-php
+557. Awesome Ruby: https://github.com/markets/awesome-ruby
+558. Awesome Swift: https://github.com/matteocrippa/awesome-swift
+559. Awesome Kotlin: https://github.com/KotlinBy/awesome-kotlin
+560. Awesome Dart: https://github.com/yissachar/awesome-dart (check karo)
+561. Awesome Flutter: https://github.com/Solido/awesome-flutter
+562. Awesome React: https://github.com/enaqx/awesome-react
+563. Awesome Vue: https://github.com/vuejs/awesome-vue
+564. Awesome Angular: https://github.com/PatrickJS/awesome-angular
+565. Awesome Svelte: https://github.com/TheComputerM/awesome-svelte (check karo)
+566. Awesome NodeJS: https://github.com/sindresorhus/awesome-nodejs
+567. Awesome Deno: https://github.com/denolib/awesome-deno (check karo)
+568. Awesome Bun: https://github.com/oven-sh/awesome-bun (check karo)
+569. Awesome TypeScript: https://github.com/dhartdke/awesome-typescript (check karo)
+570. Awesome CSS: https://github.com/awesome-css-group/awesome-css (check karo)
+571. Awesome Tailwind: https://github.com/aniftyco/awesome-tailwindcss
+572. Awesome Design: https://github.com/gztchan/awesome-design (check karo)
+573. Awesome UX: https://github.com/sidas200/awesome-ux (check karo)
+574. Awesome Accessibility: https://github.com/brunopulis/awesome-a11y
+575. Awesome Mobile: https://github.com/jondot/awesome-mobile (check karo)
+576. Awesome iOS: https://github.com/vsouza/awesome-ios
+577. Awesome Android: https://github.com/JStumpp/awesome-android
+578. Awesome React Native: https://github.com/jondot/awesome-react-native
+579. Awesome Electron: https://github.com/sindresorhus/awesome-electron
+580. Awesome Tauri: https://github.com/tauri-apps/awesome-tauri (check karo)
+581. Awesome Game Dev: https://github.com/ellisonleao/magictools
+582. Awesome Unity: https://github.com/RyanNielson/awesome-unity
+583. Awesome Godot: https://github.com/godotengine/awesome-godot
+584. Awesome Music: https://github.com/ciconia/awesome-music (check karo)
+585. Awesome Audio: https://github.com/nbats/awesome-audio (check karo)
+586. Awesome Video: https://github.com/krzemienski/awesome-video (check karo)
+587. Awesome Photography: https://github.com/artsy/awesome-photography (check karo)
+588. Awesome Fonts: https://github.com/brabadu/awesome-fonts
+589. Awesome Icons: https://github.com/notlmn/awesome-icons (check karo)
+590. Awesome 3D: https://github.com/mrdoob/awesome-3d (check karo)
+591. Awesome Blender: https://github.com/agmmnn/awesome-blender
+592. Awesome GIS: https://github.com/sshuair/awesome-gis
+593. Awesome Maps: https://github.com/sorrycc/awesome-maps (check karo)
+594. Awesome Geo: https://github.com/sgillies/awesome-geo (check karo)
+595. Awesome IoT: https://github.com/HQarroum/awesome-iot (check karo)
+596. Awesome Embedded: https://github.com/nhivp/awesome-embedded (check karo)
+597. Awesome Arduino: https://github.com/Lembed/awesome-arduino (check karo)
+598. Awesome Raspberry Pi: https://github.com/thibmaek/awesome-raspberry-pi
+599. Awesome Robotics: https://github.com/Kiloreux/awesome-robotics
+600. Awesome ROS: https://github.com/fkromer/awesome-ros (check karo)
+601. Awesome Drones: https://github.com/drone-ah/awesome-drones (check karo)
+602. Awesome Quantum: https://github.com/desireevl/awesome-quantum-computing
+603. Awesome Math: https://github.com/rossant/awesome-math
+604. Awesome Statistics: https://github.com/gianlucatruda/awesome-statistics (check karo)
+605. Awesome Data Science: https://github.com/academic/awesome-datascience
+606. Awesome ML: https://github.com/josephmisiti/awesome-machine-learning
+607. Awesome DL: https://github.com/ChristosChristofidis/awesome-deep-learning
+608. Awesome NLP: https://github.com/keon/awesome-nlp
+609. Awesome CV: https://github.com/jbhuang0604/awesome-computer-vision
+610. Awesome RL: https://github.com/aikorea/awesome-rl
+611. Awesome LLM: https://github.com/Hannibal046/Awesome-LLM
+612. Awesome Agents: https://github.com/kyrolabs/awesome-agents
+613. Awesome RAG: https://github.com/thenotablefacts/Bawesome-RAG (check karo)
+614. Awesome Vector DB: https://github.com/mahmoud/awesome-vector-databases (check karo)
+615. Awesome Databases: https://github.com/numetriclabz/awesome-db (check karo)
+616. Awesome Postgres: https://github.com/dhamaniasad/awesome-postgres
+617. Awesome Mongo: https://github.com/ramnes/awesome-mongodb (check karo)
+618. Awesome Redis: https://github.com/JamieMason/awesome-redis (check karo)
+619. Awesome Kafka: https://github.com/monksy/awesome-kafka (check karo)
+620. Awesome K8s: https://github.com/ramitsurana/awesome-kubernetes
+621. Awesome Docker: https://github.com/veggiemonk/awesome-docker
+622. Awesome Terraform: https://github.com/shuaibiyy/awesome-terraform
+623. Awesome Security: https://github.com/sbilly/awesome-security
+624. Awesome Pentest: https://github.com/enaqx/awesome-pentest
+625. Awesome OSINT: https://github.com/jivoi/awesome-osint
+626. Awesome Forensics: https://github.com/Cugu/awesome-forensics
+627. Awesome Crypto: https://github.com/sobolevn/awesome-cryptography
+628. Awesome Blockchain: https://github.com/imbaniac/awesome-blockchain (check karo)
+629. Awesome Bitcoin: https://github.com/igorbarinov/awesome-bitcoin
+630. Awesome Ethereum: https://github.com/bekatom/awesome-ethereum (check karo)
+631. Awesome Solana: https://github.com/bsolana/awesome-solana (check karo)
+632. Awesome DeFi: https://github.com/inderjitbedi/awesome-defi (check karo)
+633. Awesome Finance: https://github.com/msoever/awesome-finance (check karo)
+634. Awesome Quant: https://github.com/wilsonfreitas/awesome-quant
+635. Awesome Ecommerce: https://github.com/miroslavtrneny/awesome-ecommerce (check karo)
+636. Awesome CMS: https://github.com/postlight/awesome-cms (check karo)
+637. Awesome ERP: https://github.com/collections/awesome-erp (check karo)
+638. Awesome Education: https://github.com/hsavit1/awesome-education (check karo)
+639. Awesome Health: https://github.com/kadenjenson/awesome-healthcare (check karo)
+640. Awesome Bioinfo: https://github.com/danielecook/Awesome-Bioinformatics
+641. Awesome Climate: https://github.com/climate-action-kits/awesome-climate (check karo)
+642. Awesome Energy: https://github.com/katkus/awesome-energy (check karo)
+643. Awesome Agriculture: https://github.com/beaorn/awesome-agriculture (check karo)
+644. Awesome Travel: https://github.com/cdleon/awesome-travel (check karo)
+645. Awesome Sports: https://github.com/denisreznik/awesome-sports (check karo)
+646. Awesome Fitness: https://github.com/dkhawk/awesome-fitness (check karo)
+647. Awesome Chess: https://github.com/hkirat/awesome-chess (check karo)
+648. Awesome Language Learning: https://github.com/titoBouzout/awesome-language-learning (check karo)
+649. Awesome Translation: https://github.com/mbiesiad/awesome-translations (check karo)
+650. Awesome Selfhosted: https://github.com/awesome-selfhosted/awesome-selfhosted

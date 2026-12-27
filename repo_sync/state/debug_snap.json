@@ -1,0 +1,24 @@
+{
+ "updated": "2026-12-23T11:08:50+00:00",
+ "dest": "F:\\OKTIMAS_REPOS",
+ "repos": {
+  "open-mpi/ompi": {
+   "n": "1",
+   "slug": "open-mpi/ompi",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\open-mpi__ompi.tar.gz",
+   "status": "present"
+  },
+  "MVAPICH/mvapich2": {
+   "n": "3",
+   "slug": "MVAPICH/mvapich2",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\MVAPICH__mvapich2.tar.gz",
+   "status": "present"
+  },
+  "petsc/petsc": {
+   "n": "4",
+   "slug": "petsc/petsc",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\petsc__petsc.tar.gz",
+   "status": "present"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "_comment": "948-list rows jinka GitHub slug 404 tha; official source kisi doosre host/monorepo me hai. Left = list row slug, right = actual cloned directory slug (disk inventory key).",
+ "aliases": {
+  "simpy/simpy": "team-simpy/simpy",
+  "QEF/EPW": "qef/q-e"
+ },
+ "mirror_urls": {
+  "simpy/simpy": "https://gitlab.com/team-simpy/simpy.git",
+  "QEF/EPW": "https://github.com/QEF/q-e.git",
+  "siesta-project/siesta": "https://gitlab.com/siesta-project/siesta.git"
+ }
+}

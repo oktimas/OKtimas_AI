@@ -1,0 +1,1085 @@
+{
+ "updated": "2026-12-23T11:09:02+00:00",
+ "repos": {
+  "dbader/schedule": {
+   "status": "ok",
+   "path": "T:\\OKTIMAS_SNAPSHOTS\\dbader__schedule.tar.gz",
+   "bytes": 40916,
+   "url": "https://codeload.github.com/dbader/schedule/tar.gz/refs/heads/master",
+   "num": 721,
+   "sha256": "b6de89c4a4cd8cd54bc21d6c8bc77715d188303f7e5a62b84ed16e562ebea0e6"
+  },
+  "izimobil/polib": {
+   "status": "ok",
+   "path": "T:\\OKTIMAS_SNAPSHOTS\\izimobil__polib.tar.gz",
+   "bytes": 753664,
+   "url": "https://codeload.github.com/izimobil/polib/tar.gz/refs/heads/master",
+   "num": 702,
+   "sha256": "fa990ca587a4415c271afb816c207707441a1e6a3653d197ec9e32134cbb9f54"
+  },
+  "myusuf3/delorean": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\myusuf3__delorean.tar.gz",
+   "bytes": 132638,
+   "url": "https://codeload.github.com/myusuf3/delorean/tar.gz/refs/heads/master",
+   "num": 710,
+   "sha256": "61e73b820251887d5ec79001b4bc96a17ca11a8cd80aee5bd4472477e87992a2"
+  },
+  "InteractiveAdvertisingBureau/openrtb": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\InteractiveAdvertisingBureau__openrtb.tar.gz",
+   "bytes": 503840,
+   "url": "https://codeload.github.com/InteractiveAdvertisingBureau/openrtb/tar.gz/refs/heads/main",
+   "num": 415,
+   "sha256": "05eae841b54e5815ec2a82e22c87304f72e39fe3e826533afa6fc2daf00f7218"
+  },
+  "quantopian/empyrical": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\quantopian__empyrical.tar.gz",
+   "bytes": 83869,
+   "url": "https://codeload.github.com/quantopian/empyrical/tar.gz/refs/heads/master",
+   "num": 552,
+   "sha256": "551acb3c1fff2ca9f81cf7df00bfaa155766cdded4ba21f47e0cc98b38b2116e"
+  },
+  "linux-can/can-utils": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\linux-can__can-utils.tar.gz",
+   "bytes": 270229,
+   "url": "https://codeload.github.com/linux-can/can-utils/tar.gz/refs/heads/master",
+   "num": 353,
+   "sha256": "e982de6abbeafcde482d498518e86642db748524a6ee8fda158d5ac1ced8fb7e"
+  },
+  "substack/tape": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\substack__tape.tar.gz",
+   "bytes": 130074,
+   "url": "https://codeload.github.com/substack/tape/tar.gz/refs/heads/master",
+   "num": 928,
+   "sha256": "242355e8609dac5159185da31cda25eca9ad5fbf141810faae9f3333df4427f4"
+  },
+  "mz-automation/lib60870": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\mz-automation__lib60870.tar.gz",
+   "bytes": 354099,
+   "url": "https://codeload.github.com/mz-automation/lib60870/tar.gz/refs/heads/master",
+   "num": 385,
+   "sha256": "b64c6ca71b26b70884bd2b1e53a2c00a5c4f2dbe9d4ae6dd6c8493d87ce690eb"
+  },
+  "JoelBender/BACpypes": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\JoelBender__BACpypes.tar.gz",
+   "bytes": 791712,
+   "url": "https://codeload.github.com/JoelBender/BACpypes/tar.gz/refs/heads/master",
+   "num": 392,
+   "sha256": "3f9bf5baddcc8609980eac64bb5873216d65cb9efa12e5cb8e0c1970cdc149b6"
+  },
+  "projectfluent/fluent": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\projectfluent__fluent.tar.gz",
+   "bytes": 88458,
+   "url": "https://codeload.github.com/projectfluent/fluent/tar.gz/refs/heads/main",
+   "num": 698,
+   "sha256": "c5af82a2a29885821962097c0718338ff4fac5b3e371926fa316d1e0208afe5c"
+  },
+  "dwavesystems/dwave-neal": {
+   "status": "missing",
+   "path": "G:\\OKTIMAS_SNAPSHOTS\\dwavesystems__dwave-neal.tar.gz",
+   "bytes": 32572,
+   "url": "https://codeload.github.com/dwavesystems/dwave-neal/tar.gz/refs/heads/master",
+   "num": 166,
+   "sha256": "50eaf9ef5e657431f6eadac4f5ab3cfdeb7f652909e22e0b6ee38fd23188f3bd",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "okd-project/okd": {
+   "status": "missing",
+   "path": "G:\\OKTIMAS_SNAPSHOTS\\okd-project__okd.tar.gz",
+   "bytes": 391728,
+   "url": "https://codeload.github.com/okd-project/okd/tar.gz/refs/heads/master",
+   "num": 747,
+   "sha256": "1596eeb01502f45a0ec3c13bcc3cc1b2d6141d89227953e6ce85c5b13477d62c",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "kiorky/croniter": {
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\kiorky__croniter.tar.gz",
+   "bytes": 160945,
+   "url": "https://codeload.github.com/kiorky/croniter/tar.gz/refs/heads/main",
+   "num": 720,
+   "sha256": "23381199f8409209b6cdc3cf419646705f500f380a41d39570ed4b8f45d59e0d",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "aio-libs/aiosmtpd": {
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\aio-libs__aiosmtpd.tar.gz",
+   "bytes": 153556,
+   "url": "https://codeload.github.com/aio-libs/aiosmtpd/tar.gz/refs/heads/master",
+   "num": 511,
+   "sha256": "ca9e5fcdb331207c5df50c6f480004e0808a243cf1b6f7a162a5deee252c6c5e",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "JoelBender/BACpypes3": {
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\JoelBender__BACpypes3.tar.gz",
+   "bytes": 800916,
+   "url": "https://codeload.github.com/JoelBender/BACpypes3/tar.gz/refs/heads/main",
+   "num": 393,
+   "sha256": "b7978099603a00edf30600292d909d55096e7cbdde4158b341a0389baa110f59",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "ionelmc/pytest-benchmark": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\ionelmc__pytest-benchmark.tar.gz",
+   "bytes": 362092,
+   "url": "https://codeload.github.com/ionelmc/pytest-benchmark/tar.gz/refs/heads/master",
+   "num": 648,
+   "sha256": "eadb121aa3cae209764f097f2bd4e1ce26eb46e396fdbe5233f495ed30bafd2c"
+  },
+  "hmmlearn/hmmlearn": {
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\hmmlearn__hmmlearn.tar.gz",
+   "bytes": 74943,
+   "url": "https://codeload.github.com/hmmlearn/hmmlearn/tar.gz/refs/heads/main",
+   "num": 279,
+   "sha256": "77d944f5df3d46f7613bff7d8cb490fe7b87e135982a6d88f5972f8d903cf06f",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "Bogdanp/dramatiq": {
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\Bogdanp__dramatiq.tar.gz",
+   "bytes": 1426706,
+   "url": "https://codeload.github.com/Bogdanp/dramatiq/tar.gz/refs/heads/master",
+   "num": 725,
+   "sha256": "d6a69d9e61d270622d5c82aa68193f63ee05e7bb97c4054e9100ff863a414203",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "openresty/openresty": {
+   "slug": "openresty/openresty",
+   "num": 451,
+   "url": "https://codeload.github.com/openresty/openresty/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:27:02+00:00",
+   "seconds": 6.1,
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\openresty__openresty.tar.gz",
+   "bytes": 2070864,
+   "sha256": "a1389d7c53fc635a58e05a76906bafbe81cbdcc1297f4d4e4d87461b55613cf0",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "mjs/imapclient": {
+   "slug": "mjs/imapclient",
+   "num": 513,
+   "url": "https://codeload.github.com/mjs/imapclient/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:27:36+00:00",
+   "seconds": 1.6,
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\mjs__imapclient.tar.gz",
+   "bytes": 220598,
+   "sha256": "61acaa4493d1c3e1ab71cfb3301a134730af99ae4aae031159d5c180cc6f7203",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "mirumee/ariadne": {
+   "slug": "mirumee/ariadne",
+   "num": 864,
+   "url": "https://codeload.github.com/mirumee/ariadne/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:27:43+00:00",
+   "seconds": 5.2,
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\mirumee__ariadne.tar.gz",
+   "bytes": 1341992,
+   "sha256": "94f003ec4d9a9c2de727252ed22994c11e1393f7b38b5a705b185b787d57b048",
+   "branch": "main"
+  },
+  "behave/behave": {
+   "slug": "behave/behave",
+   "num": 646,
+   "url": "https://codeload.github.com/behave/behave/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:27:46+00:00",
+   "seconds": 3.0,
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\behave__behave.tar.gz",
+   "bytes": 880139,
+   "sha256": "1a2469c9c2f784888ae9ceffb765060d652cdd9d88e8f4c3a89f0256c367234e",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "iamkun/dayjs": {
+   "slug": "iamkun/dayjs",
+   "num": 712,
+   "url": "https://codeload.github.com/iamkun/dayjs/tar.gz/refs/heads/dev",
+   "checked_at": "2026-12-15T21:27:52+00:00",
+   "seconds": 1.9,
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\iamkun__dayjs.tar.gz",
+   "bytes": 646109,
+   "sha256": "97d50d6095e6a02420bf751489c181c8628b9aa00f361e18b6fc42f298226e1f",
+   "branch": "dev",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "TurboGears/tg2": {
+   "slug": "TurboGears/tg2",
+   "num": 894,
+   "url": "https://codeload.github.com/TurboGears/tg2/tar.gz/refs/heads/development",
+   "checked_at": "2026-12-15T21:27:59+00:00",
+   "seconds": 1.5,
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\TurboGears__tg2.tar.gz",
+   "bytes": 219275,
+   "sha256": "19da85ef87a5af2596b4c460a23cac237c71651f0d085fe90d3afa543ad50a58",
+   "branch": "development",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "agronholm/apscheduler": {
+   "slug": "agronholm/apscheduler",
+   "num": 722,
+   "url": "https://codeload.github.com/agronholm/apscheduler/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:28:45+00:00",
+   "seconds": 6.6,
+   "status": "missing",
+   "path": "U:\\OKTIMAS_SNAPSHOTS\\agronholm__apscheduler.tar.gz",
+   "bytes": 3140872,
+   "sha256": "eeb38701bb52f1641bdb0ddd3f77692b5b58c712e51fc828536dfcc38c6d341e",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "memcached/memcached": {
+   "slug": "memcached/memcached",
+   "num": 830,
+   "url": "https://codeload.github.com/memcached/memcached/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:29:35+00:00",
+   "seconds": 34.8,
+   "status": "missing",
+   "path": "Y:\\OKTIMAS_SNAPSHOTS\\memcached__memcached.tar.gz",
+   "bytes": 719740,
+   "sha256": "262d611a464f4b325ace06acc36aee1a082ff37e623eb7078e1aaa5f3324430f",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "collective/icalendar": {
+   "slug": "collective/icalendar",
+   "num": 717,
+   "url": "https://codeload.github.com/collective/icalendar/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:30:42+00:00",
+   "seconds": 1.6,
+   "status": "missing",
+   "path": "Y:\\OKTIMAS_SNAPSHOTS\\collective__icalendar.tar.gz",
+   "bytes": 674572,
+   "sha256": "c662411e7c83c4383ece0c6c0576a2948cf1ab87602987fd1cb0d7b7427ddc0c",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "jupyter/jupyter": {
+   "slug": "jupyter/jupyter",
+   "num": 252,
+   "url": "https://codeload.github.com/jupyter/jupyter/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:30:56+00:00",
+   "seconds": 2.2,
+   "status": "missing",
+   "path": "Y:\\OKTIMAS_SNAPSHOTS\\jupyter__jupyter.tar.gz",
+   "bytes": 5733774,
+   "sha256": "26e25193bb6a09bf367cbb54b00ee99c6013f22689c5d2475bf4ef438f011c28",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "NLnetLabs/ldns": {
+   "slug": "NLnetLabs/ldns",
+   "num": 479,
+   "url": "https://codeload.github.com/NLnetLabs/ldns/tar.gz/refs/heads/develop",
+   "checked_at": "2026-12-15T21:30:59+00:00",
+   "seconds": 2.0,
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\NLnetLabs__ldns.tar.gz",
+   "bytes": 1009993,
+   "sha256": "a93272ca33394434247f2a4e02509626c2b1243fb5e772064f59d5b5bfcfd136",
+   "branch": "develop"
+  },
+  "microsoft/qdk-python": {
+   "slug": "microsoft/qdk-python",
+   "num": 163,
+   "url": "https://codeload.github.com/microsoft/qdk-python/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:31:40+00:00",
+   "seconds": 6.1,
+   "status": "missing",
+   "path": "Y:\\OKTIMAS_SNAPSHOTS\\microsoft__qdk-python.tar.gz",
+   "bytes": 463540,
+   "sha256": "6a1c43343c8c0dfa67b1e181ef0114acea657f552b1224d1faf9f65703bfffaf",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "projectfluent/fluent.js": {
+   "slug": "projectfluent/fluent.js",
+   "num": 699,
+   "url": "https://codeload.github.com/projectfluent/fluent.js/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:31:55+00:00",
+   "seconds": 1.5,
+   "status": "missing",
+   "path": "Y:\\OKTIMAS_SNAPSHOTS\\projectfluent__fluent.js.tar.gz",
+   "bytes": 236190,
+   "sha256": "1a0de5f3f7010182d53ec002fb27d963308f2e0de657cd9cdfe9b2f1b55b7d9e",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "honojs/hono": {
+   "slug": "honojs/hono",
+   "num": 903,
+   "url": "https://codeload.github.com/honojs/hono/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:31:59+00:00",
+   "seconds": 2.8,
+   "status": "missing",
+   "path": "Y:\\OKTIMAS_SNAPSHOTS\\honojs__hono.tar.gz",
+   "bytes": 1809756,
+   "sha256": "a1387f91863ce85bf0779ff025eb964948086a293ad7469ea5bc5afa2418ce9e",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "getdnsapi/getdns": {
+   "slug": "getdnsapi/getdns",
+   "num": 481,
+   "url": "https://codeload.github.com/getdnsapi/getdns/tar.gz/refs/heads/develop",
+   "checked_at": "2026-12-15T21:32:46+00:00",
+   "seconds": 13.8,
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\getdnsapi__getdns.tar.gz",
+   "bytes": 603293,
+   "sha256": "25ec98138c92bf06da1a235a1ed32fececa0f80752dd128e163694f0ccd3f486",
+   "branch": "develop"
+  },
+  "pallets/flask": {
+   "slug": "pallets/flask",
+   "num": 887,
+   "url": "https://codeload.github.com/pallets/flask/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:32:57+00:00",
+   "seconds": 2.4,
+   "status": "missing",
+   "path": "Y:\\OKTIMAS_SNAPSHOTS\\pallets__flask.tar.gz",
+   "bytes": 740087,
+   "sha256": "71ce28b1543be3fbbd58774f1c7dbc693f481600583ef762134f1cf0354fbe42",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "fluxcd/flux2": {
+   "slug": "fluxcd/flux2",
+   "num": 736,
+   "url": "https://codeload.github.com/fluxcd/flux2/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:33:49+00:00",
+   "seconds": 13.7,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\fluxcd__flux2.tar.gz",
+   "bytes": 1515241,
+   "sha256": "6888ce6aa19c629eb8d68fa012290bc198a0db334ac003ef0548478cbe340f97",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "avajs/ava": {
+   "slug": "avajs/ava",
+   "num": 927,
+   "url": "https://codeload.github.com/avajs/ava/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:34:10+00:00",
+   "seconds": 16.1,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\avajs__ava.tar.gz",
+   "bytes": 3258196,
+   "sha256": "513be237873eeab426c302e5ae2689b8fe257a40c08327640dd9a62556b0f7a7",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "robertmartin8/PyPortfolioOpt": {
+   "slug": "robertmartin8/PyPortfolioOpt",
+   "num": 543,
+   "url": "https://codeload.github.com/robertmartin8/PyPortfolioOpt/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:35:28+00:00",
+   "seconds": 52.0,
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\robertmartin8__PyPortfolioOpt.tar.gz",
+   "bytes": 6717870,
+   "sha256": "36d89639e5b0145069b64aeaf54d1f79d2a5e7269050063129f9456658878d31",
+   "branch": "main"
+  },
+  "projectmesa/mesa": {
+   "slug": "projectmesa/mesa",
+   "num": 315,
+   "url": "https://codeload.github.com/projectmesa/mesa/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:36:51+00:00",
+   "seconds": 1.8,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\projectmesa__mesa.tar.gz",
+   "bytes": 946126,
+   "sha256": "cca306db8050483634f764b5425884a8c7a7614e44303011e4ff5c522bb271aa",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "real-logic/artio": {
+   "slug": "real-logic/artio",
+   "num": 521,
+   "url": "https://codeload.github.com/real-logic/artio/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:36:54+00:00",
+   "seconds": 1.8,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\real-logic__artio.tar.gz",
+   "bytes": 999793,
+   "sha256": "4335bd45b55b56442ed89b8bd81fddb9bfdcc75efb24da66613606d5bf7430aa",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "xiph/theora": {
+   "slug": "xiph/theora",
+   "num": 146,
+   "url": "https://codeload.github.com/xiph/theora/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:37:09+00:00",
+   "seconds": 14.7,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\xiph__theora.tar.gz",
+   "bytes": 1221494,
+   "sha256": "560cd179e615a2babc96e476f82a0f6c2e8b0e9653ddb19ed9b5a175cd3366c3",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "nedbat/coveragepy": {
+   "slug": "nedbat/coveragepy",
+   "num": 652,
+   "url": "https://codeload.github.com/nedbat/coveragepy/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:37:39+00:00",
+   "seconds": 4.5,
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\nedbat__coveragepy.tar.gz",
+   "bytes": 1130982,
+   "sha256": "ce3114cc00664eec13271a86eba8dff7534eae0e6bb9f7e99d8eb1a9df585494",
+   "branch": "main"
+  },
+  "caddyserver/caddy": {
+   "slug": "caddyserver/caddy",
+   "num": 456,
+   "url": "https://codeload.github.com/caddyserver/caddy/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:37:48+00:00",
+   "seconds": 2.2,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\caddyserver__caddy.tar.gz",
+   "bytes": 1338828,
+   "sha256": "0796ce50000af7ca06388356b18b1f413e0095dd0f83b7f2e043aa484f3fc7b3",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "Khan/khan-exercises": {
+   "slug": "Khan/khan-exercises",
+   "num": 589,
+   "url": "https://codeload.github.com/Khan/khan-exercises/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:38:12+00:00",
+   "seconds": 23.7,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\Khan__khan-exercises.tar.gz",
+   "bytes": 4794284,
+   "sha256": "dc24d0464f9a899f13256bcb6d7406f91e776d472d8cc89eb5204eb4aa94846e",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "urql-graphql/urql": {
+   "slug": "urql-graphql/urql",
+   "num": 873,
+   "url": "https://codeload.github.com/urql-graphql/urql/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:38:50+00:00",
+   "seconds": 1.9,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\urql-graphql__urql.tar.gz",
+   "bytes": 1467175,
+   "sha256": "e86d6b834d53747aca1ca0c4fb3e43e88f0e7c48a11f5c82fcee877f6477dc45",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "dnp3/opendnp3": {
+   "slug": "dnp3/opendnp3",
+   "num": 382,
+   "url": "https://codeload.github.com/dnp3/opendnp3/tar.gz/refs/heads/release",
+   "checked_at": "2026-12-15T21:38:59+00:00",
+   "seconds": 2.3,
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\dnp3__opendnp3.tar.gz",
+   "bytes": 611262,
+   "sha256": "b81a56225daa110d80bb04b1548793ea489141256ca4a58d871e40b43d1dcaaa",
+   "branch": "release"
+  },
+  "translate/virtaal": {
+   "slug": "translate/virtaal",
+   "num": 694,
+   "url": "https://codeload.github.com/translate/virtaal/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:39:03+00:00",
+   "seconds": 2.6,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\translate__virtaal.tar.gz",
+   "bytes": 5483890,
+   "sha256": "e17345eac5d2d6157e2a9010f764c7b07f7e88268a7e2d7ecef5a26bdbe1a430",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "BrickSchema/py-brickschema": {
+   "slug": "BrickSchema/py-brickschema",
+   "num": 405,
+   "url": "https://codeload.github.com/BrickSchema/py-brickschema/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:39:41+00:00",
+   "seconds": 2.9,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\BrickSchema__py-brickschema.tar.gz",
+   "bytes": 2036600,
+   "sha256": "2c15a40269078b3ad02974127d43709d13bfc51e4bb63b91abbf68b867cc4705",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "dftbplus/dftbplus": {
+   "slug": "dftbplus/dftbplus",
+   "num": 205,
+   "url": "https://codeload.github.com/dftbplus/dftbplus/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:39:51+00:00",
+   "seconds": 6.5,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\dftbplus__dftbplus.tar.gz",
+   "bytes": 5410534,
+   "sha256": "569226f28160d3b53c57741fca6b2e418dd7f6f1a40a24faa18bcd8f34458150",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "varnishcache/varnish-cache": {
+   "slug": "varnishcache/varnish-cache",
+   "num": 449,
+   "url": "https://codeload.github.com/varnishcache/varnish-cache/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:39:55+00:00",
+   "seconds": 2.1,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\varnishcache__varnish-cache.tar.gz",
+   "bytes": 2047884,
+   "sha256": "627f46bf82e814f736fd826401cb22077b03753d670cf8bc36326a9380440716",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "ajv-validator/ajv": {
+   "slug": "ajv-validator/ajv",
+   "num": 941,
+   "url": "https://codeload.github.com/ajv-validator/ajv/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:39:59+00:00",
+   "seconds": 2.3,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\ajv-validator__ajv.tar.gz",
+   "bytes": 1347935,
+   "sha256": "33e2d52e24b40c150ec239c9bf5ca0c8f67e5e56436bb6b491a77bde65b65de4",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "bitnami-labs/sealed-secrets": {
+   "slug": "bitnami-labs/sealed-secrets",
+   "num": 764,
+   "url": "https://codeload.github.com/bitnami-labs/sealed-secrets/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:40:01+00:00",
+   "seconds": 1.7,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "jaegertracing/jaeger": {
+   "slug": "jaegertracing/jaeger",
+   "num": 787,
+   "url": "https://codeload.github.com/jaegertracing/jaeger/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:42:40+00:00",
+   "seconds": 2.9,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\jaegertracing__jaeger.tar.gz",
+   "bytes": 3597620,
+   "sha256": "f8dcdd5ee50552656f4d0671a4eb6a711db34095294aa94cfdd38ea91c091844",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "Qiskit/qiskit-aer": {
+   "slug": "Qiskit/qiskit-aer",
+   "num": 151,
+   "url": "https://codeload.github.com/Qiskit/qiskit-aer/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:42:47+00:00",
+   "seconds": 3.4,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\Qiskit__qiskit-aer.tar.gz",
+   "bytes": 7192482,
+   "sha256": "eea0c6700d97d31337f2481e4776f1a8f49ba0af72b290d975d32b8bb88c857d",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "quickfix-j/quickfixj": {
+   "slug": "quickfix-j/quickfixj",
+   "num": 518,
+   "url": "https://codeload.github.com/quickfix-j/quickfixj/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:42:52+00:00",
+   "seconds": 2.7,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\quickfix-j__quickfixj.tar.gz",
+   "bytes": 1612581,
+   "sha256": "9fb81513f169598d4727a6e6587a43a38d6c3ee0dfc793f4ff0ba0ac0e204e1c",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "apache/couchdb": {
+   "slug": "apache/couchdb",
+   "num": 837,
+   "url": "https://codeload.github.com/apache/couchdb/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:42:58+00:00",
+   "seconds": 4.5,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\apache__couchdb.tar.gz",
+   "bytes": 6311611,
+   "sha256": "e06eb43180898f1495652be544c449e2b20be08a5fe41a7945d1f02dd3aefabb",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "ccp5UK/dl-poly": {
+   "slug": "ccp5UK/dl-poly",
+   "num": 232,
+   "url": "https://codeload.github.com/ccp5UK/dl-poly/tar.gz/refs/heads/devel",
+   "checked_at": "2026-12-15T21:43:02+00:00",
+   "seconds": 2.3,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "microsoft/EconML": {
+   "slug": "microsoft/EconML",
+   "num": 284,
+   "url": "https://codeload.github.com/microsoft/EconML/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:45:10+00:00",
+   "seconds": 85.6,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "bacnet-stack/bacnet-stack": {
+   "slug": "bacnet-stack/bacnet-stack",
+   "num": 391,
+   "url": "https://codeload.github.com/bacnet-stack/bacnet-stack/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:45:42+00:00",
+   "seconds": 3.4,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "curent/andes": {
+   "slug": "curent/andes",
+   "num": 376,
+   "url": "https://codeload.github.com/curent/andes/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:45:48+00:00",
+   "seconds": 2.5,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "dwavesystems/dwave-ocean-sdk": {
+   "slug": "dwavesystems/dwave-ocean-sdk",
+   "num": 165,
+   "url": "https://codeload.github.com/dwavesystems/dwave-ocean-sdk/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:45:53+00:00",
+   "seconds": 2.6,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "webmproject/libvpx": {
+   "slug": "webmproject/libvpx",
+   "num": 142,
+   "url": "https://codeload.github.com/webmproject/libvpx/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:45:56+00:00",
+   "seconds": 2.4,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "real-logic/aeron": {
+   "slug": "real-logic/aeron",
+   "num": 522,
+   "url": "https://codeload.github.com/real-logic/aeron/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:46:00+00:00",
+   "seconds": 1.8,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "AI4Finance-Foundation/FinRL": {
+   "slug": "AI4Finance-Foundation/FinRL",
+   "num": 546,
+   "url": "https://codeload.github.com/AI4Finance-Foundation/FinRL/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:46:38+00:00",
+   "seconds": 2.1,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "Qiskit/qiskit-machine-learning": {
+   "slug": "Qiskit/qiskit-machine-learning",
+   "num": 156,
+   "url": "https://codeload.github.com/Qiskit/qiskit-machine-learning/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:46:41+00:00",
+   "seconds": 1.9,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "quantopian/alphalens": {
+   "slug": "quantopian/alphalens",
+   "num": 553,
+   "url": "https://codeload.github.com/quantopian/alphalens/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:46:43+00:00",
+   "seconds": 2.5,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "do-mpc/do-mpc": {
+   "slug": "do-mpc/do-mpc",
+   "num": 307,
+   "url": "https://codeload.github.com/do-mpc/do-mpc/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:47:36+00:00",
+   "seconds": 52.8,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\do-mpc__do-mpc.tar.gz",
+   "bytes": 53209085,
+   "sha256": "f0adec0b4e10d4ecee7c2dd70bc43a6885604e316636d0cd00fbaf91325edea0",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "virt-manager/virt-manager": {
+   "slug": "virt-manager/virt-manager",
+   "num": 785,
+   "url": "https://codeload.github.com/virt-manager/virt-manager/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:47:47+00:00",
+   "seconds": 2.4,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\virt-manager__virt-manager.tar.gz",
+   "bytes": 3529491,
+   "sha256": "60cc3cf1cb2501dc5fc3b384b7f2663fecc5f4b7d86ba5f80203098f587f4892",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "NLnetLabs/unbound": {
+   "slug": "NLnetLabs/unbound",
+   "num": 469,
+   "url": "https://codeload.github.com/NLnetLabs/unbound/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:47:58+00:00",
+   "seconds": 8.8,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\NLnetLabs__unbound.tar.gz",
+   "bytes": 6407994,
+   "sha256": "50f88a8136f88e267cdd39db3425cba0b101897480224d472ccbd9af33092ddb",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "erdogant/bnlearn": {
+   "slug": "erdogant/bnlearn",
+   "num": 282,
+   "url": "https://codeload.github.com/erdogant/bnlearn/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:48:28+00:00",
+   "seconds": 27.6,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "kedacore/keda": {
+   "slug": "kedacore/keda",
+   "num": 757,
+   "url": "https://codeload.github.com/kedacore/keda/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:50:02+00:00",
+   "seconds": 4.7,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\kedacore__keda.tar.gz",
+   "bytes": 2249269,
+   "sha256": "c7a73489f019aef3740c15f1f6b8bc214b6ef20f11a8b9d212ec7384eeda3d99",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "knative/serving": {
+   "slug": "knative/serving",
+   "num": 759,
+   "url": "https://codeload.github.com/knative/serving/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:51:06+00:00",
+   "seconds": 26.4,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\knative__serving.tar.gz",
+   "bytes": 13733068,
+   "sha256": "30818e2cf3671aa3ffd9e01dcd7a2bf58addd8ade0a75f6d6f2c2c58366614b8",
+   "branch": "main",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "elyra-ai/elyra": {
+   "slug": "elyra-ai/elyra",
+   "num": 265,
+   "url": "https://codeload.github.com/elyra-ai/elyra/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-15T21:51:44+00:00",
+   "seconds": 6.4,
+   "status": "err_OSError",
+   "bytes": 0
+  },
+  "translate/pootle": {
+   "slug": "translate/pootle",
+   "num": 692,
+   "url": "https://codeload.github.com/translate/pootle/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-15T21:53:02+00:00",
+   "seconds": 4.4,
+   "status": "missing",
+   "path": "V:\\OKTIMAS_SNAPSHOTS\\translate__pootle.tar.gz",
+   "bytes": 8471455,
+   "sha256": "20d139ddfe96f02d3c3c254e4f17204bd4283dd6a2fb6f34c88f1a07cdf45516",
+   "branch": "master",
+   "note": "file not found on any live drive at reconcile"
+  },
+  "c4dm/vamp-plugins": {
+   "slug": "c4dm/vamp-plugins",
+   "num": 78,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "karolpiczak/keyword-spotting": {
+   "slug": "karolpiczak/keyword-spotting",
+   "num": 108,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "xiph/riff": {
+   "slug": "xiph/riff",
+   "num": 149,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "XanaduAI/xanadu-cloud": {
+   "slug": "XanaduAI/xanadu-cloud",
+   "num": 161,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "rigetti/forest-benchmarks": {
+   "slug": "rigetti/forest-benchmarks",
+   "num": 169,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "ALPSProject/ALPS": {
+   "slug": "ALPSProject/ALPS",
+   "num": 180,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "syten/syten": {
+   "slug": "syten/syten",
+   "num": 182,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "Minglement/block3": {
+   "slug": "Minglement/block3",
+   "num": 184,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "ALF-Project/ALF": {
+   "slug": "ALF-Project/ALF",
+   "num": 189,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "simonpintarelli/nexus": {
+   "slug": "simonpintarelli/nexus",
+   "num": 193,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "BerkeleyGW/BerkeleyGW": {
+   "slug": "BerkeleyGW/BerkeleyGW",
+   "num": 207,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "UIUC-PPL/namd": {
+   "slug": "UIUC-PPL/namd",
+   "num": 224,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "Amber-MD/amber": {
+   "slug": "Amber-MD/amber",
+   "num": 226,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "CCP5/DL_MONTE": {
+   "slug": "CCP5/DL_MONTE",
+   "num": 233,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "pari/pari": {
+   "slug": "pari/pari",
+   "num": 242,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "MaximaProject/maxima": {
+   "slug": "MaximaProject/maxima",
+   "num": 243,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "reduce-algebra/reduce": {
+   "slug": "reduce-algebra/reduce",
+   "num": 245,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "cocoa-project/CoCoA": {
+   "slug": "cocoa-project/CoCoA",
+   "num": 248,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "BenChung/SimJulia": {
+   "slug": "BenChung/SimJulia",
+   "num": 310,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "openxc/openxc-core": {
+   "slug": "openxc/openxc-core",
+   "num": 348,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "OpenADRAlliance/OpenADR2-Specification": {
+   "slug": "OpenADRAlliance/OpenADR2-Specification",
+   "num": 358,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "dss-extensions/electricdss-tcl": {
+   "slug": "dss-extensions/electricdss-tcl",
+   "num": 368,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "oscada/oscada": {
+   "slug": "oscada/oscada",
+   "num": 401,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "pypolicyd-spf/pypolicyd-spf": {
+   "slug": "pypolicyd-spf/pypolicyd-spf",
+   "num": 503,
+   "status": "mirrorless",
+   "note": "no public git repository; source is SVN/tarball/vendor (see repo_sync/MIRRORLESS_24.md)"
+  },
+  "rigetti/quilc": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\rigetti__quilc.tar.gz",
+   "bytes": 1484415,
+   "url": "https://codeload.github.com/rigetti/quilc/tar.gz/refs/heads/master",
+   "num": 170,
+   "sha256": "6552c05f34e002315d39e35918cb8cea55c38382502a11436f206cb5f2dca47f"
+  },
+  "fredrik-johansson/python-flint": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\fredrik-johansson__python-flint.tar.gz",
+   "bytes": 483222,
+   "url": "https://codeload.github.com/fredrik-johansson/python-flint/tar.gz/refs/heads/main",
+   "num": 240,
+   "sha256": "4003ed9caedb7461f49fb16f6f8bd444028c5154e8d0bf8b78e8963968543738"
+  },
+  "rthalley/dnspython": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\rthalley__dnspython.tar.gz",
+   "bytes": 565462,
+   "url": "https://codeload.github.com/rthalley/dnspython/tar.gz/refs/heads/main",
+   "num": 480,
+   "sha256": "ebefac32e5e820286ca1b2a70537731afd807756a3ece090bad5608053bf8484"
+  },
+  "typestack/class-validator": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\typestack__class-validator.tar.gz",
+   "bytes": 198264,
+   "url": "https://codeload.github.com/typestack/class-validator/tar.gz/refs/heads/develop",
+   "num": 945,
+   "sha256": "94af832ca01b4f12db3937b260c24b42566c7b849005d8fe9b4b46c386cfb7fd"
+  },
+  "projectmesa/mesa-frames": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\projectmesa__mesa-frames.tar.gz",
+   "bytes": 573684,
+   "url": "https://codeload.github.com/projectmesa/mesa-frames/tar.gz/refs/heads/main",
+   "num": 316,
+   "sha256": "0f005a13c4a974a3d1b1ed9b5f207bf32ec14b43fb6db22908f50a71d6c45e7e"
+  },
+  "wntrblm/nox": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\wntrblm__nox.tar.gz",
+   "bytes": 4101595,
+   "url": "https://codeload.github.com/wntrblm/nox/tar.gz/refs/heads/main",
+   "num": 651,
+   "sha256": "85b78d14b3200865207e04862655d90da29b9609395dd2862e9c94a99eeb7d01"
+  },
+  "ranaroussi/quantstats": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\ranaroussi__quantstats.tar.gz",
+   "bytes": 1263078,
+   "url": "https://codeload.github.com/ranaroussi/quantstats/tar.gz/refs/heads/main",
+   "num": 549,
+   "sha256": "73e67169e8921625393e0a8731fa164861301b735a843614a57647e36e034f01"
+  },
+  "dwavesystems/dimod": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\dwavesystems__dimod.tar.gz",
+   "bytes": 671966,
+   "url": "https://codeload.github.com/dwavesystems/dimod/tar.gz/refs/heads/main",
+   "num": 167,
+   "sha256": "fd7d934019b08d01697c82a4e80017e19659cbe4be51c52bd1b43642adceaba3"
+  },
+  "bottlepy/bottle": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\bottlepy__bottle.tar.gz",
+   "bytes": 831038,
+   "url": "https://codeload.github.com/bottlepy/bottle/tar.gz/refs/heads/main",
+   "num": 890,
+   "sha256": "faeeb6e03f43d5403fc9f006d457fec20cb6d07ba00953781dab61adc9e92f28"
+  },
+  "ebroecker/canmatrix": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\ebroecker__canmatrix.tar.gz",
+   "bytes": 1043655,
+   "url": "https://codeload.github.com/ebroecker/canmatrix/tar.gz/refs/heads/development",
+   "num": 333,
+   "sha256": "34048d02e4c3111b5a7d2b46d9329851a0152312191948bc34990978e22b1532"
+  },
+  "encode/starlette": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\encode__starlette.tar.gz",
+   "bytes": 2755712,
+   "url": "https://codeload.github.com/encode/starlette/tar.gz/refs/heads/main",
+   "num": 885,
+   "sha256": "329721d0000c73aeac87c9a3223ce08319dbee0919b96567ded4c4fc195cbe23"
+  },
+  "connectrpc/connect-es": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\connectrpc__connect-es.tar.gz",
+   "bytes": 1014465,
+   "url": "https://codeload.github.com/connectrpc/connect-es/tar.gz/refs/heads/main",
+   "num": 877,
+   "sha256": "728822ed46b73ed88450586b1f1b339d747988459cfc379d70d752d09d5af19c"
+  },
+  "ecederstrand/exchangelib": {
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\ecederstrand__exchangelib.tar.gz",
+   "bytes": 3050457,
+   "url": "https://codeload.github.com/ecederstrand/exchangelib/tar.gz/refs/heads/master",
+   "num": 515,
+   "sha256": "a4cb90dc221b90c27b9d23a612de7d1a68f1aa84bdc52dc72f798b7e3fe53131"
+  },
+  "jasmine/jasmine": {
+   "slug": "jasmine/jasmine",
+   "num": 925,
+   "url": "https://codeload.github.com/jasmine/jasmine/tar.gz/refs/heads/main",
+   "checked_at": "2026-12-23T11:08:27+00:00",
+   "seconds": 49.8,
+   "status": "ok",
+   "path": "E:\\OKTIMAS_SNAPSHOTS\\jasmine__jasmine.tar.gz",
+   "bytes": 395275,
+   "sha256": "383f085b58b096b460f45feedcb6d38e837cb6c8d6a7c3f84834d668c640776b",
+   "branch": "main"
+  },
+  "stub42/pytz": {
+   "slug": "stub42/pytz",
+   "num": 704,
+   "url": "https://codeload.github.com/stub42/pytz/tar.gz/refs/heads/master",
+   "checked_at": "2026-12-23T11:08:49+00:00",
+   "seconds": 11.7,
+   "status": "ok",
+   "path": "T:\\OKTIMAS_SNAPSHOTS\\stub42__pytz.tar.gz",
+   "bytes": 697211,
+   "sha256": "7739a37232132566d503ec083fffca8093136ef08dff44ea809b916b27108c43",
+   "branch": "master"
+  }
+ }
+}

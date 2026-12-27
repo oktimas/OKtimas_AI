@@ -1,0 +1,3678 @@
+{
+ "generated_at": "2026-12-20T13:52:01+00:00",
+ "root": "C:\\oktmount\\y\\OKTIMAS_REPOS",
+ "repos": {
+  "langchain-ai/langgraph": {
+   "user_num": 1,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\langchain-ai__langgraph"
+  },
+  "microsoft/autogen": {
+   "user_num": 3,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\microsoft__autogen"
+  },
+  "huggingface/smolagents": {
+   "user_num": 5,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\huggingface__smolagents"
+  },
+  "run-llama/llama_index": {
+   "user_num": 6,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\run-llama__llama_index"
+  },
+  "deepset-ai/haystack": {
+   "user_num": 7,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\deepset-ai__haystack"
+  },
+  "microsoft/semantic-kernel": {
+   "user_num": 8,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\microsoft__semantic-kernel"
+  },
+  "google/adk-python": {
+   "user_num": 10,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\google__adk-python"
+  },
+  "openai/openai-agents-python": {
+   "user_num": 11,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\openai__openai-agents-python"
+  },
+  "vercel/ai": {
+   "user_num": 12,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\vercel__ai"
+  },
+  "significant-gravitas/autogpt": {
+   "user_num": 20,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\Significant-Gravitas__AutoGPT"
+  },
+  "yoheinakajima/babyagi": {
+   "user_num": 21,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\yoheinakajima__babyagi"
+  },
+  "browser-use/browser-use": {
+   "user_num": 24,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\browser-use__browser-use"
+  },
+  "continuedev/continue": {
+   "user_num": 31,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\continuedev__continue"
+  },
+  "aider-ai/aider": {
+   "user_num": 32,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\aider-ai__aider"
+  },
+  "cline/cline": {
+   "user_num": 33,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\cline__cline"
+  },
+  "swe-agent/swe-agent": {
+   "user_num": 37,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\swe-agent__swe-agent"
+  },
+  "stackblitz-labs/bolt.diy": {
+   "user_num": 39,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\stackblitz-labs__bolt.diy"
+  },
+  "stitionai/devika": {
+   "user_num": 40,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\stitionai__devika"
+  },
+  "e2b-dev/e2b": {
+   "user_num": 44,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\e2b-dev__E2B"
+  },
+  "berriai/litellm": {
+   "user_num": 47,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\BerriAI__litellm"
+  },
+  "openrouterteam/awesome-openrouter": {
+   "user_num": 48,
+   "status": "already-present",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\OpenRouterTeam__awesome-openrouter"
+  },
+  "weaviate/verba": {
+   "user_num": 57,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\weaviate__verba"
+  },
+  "topoteretes/cognee": {
+   "user_num": 66,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\topoteretes__cognee"
+  },
+  "weaviate/weaviate": {
+   "user_num": 76,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\weaviate__weaviate"
+  },
+  "chroma-core/chroma": {
+   "user_num": 77,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\chroma-core__chroma"
+  },
+  "vespa-engine/vespa": {
+   "user_num": 78,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\vespa-engine__vespa"
+  },
+  "truera/trulens": {
+   "user_num": 85,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\truera__trulens"
+  },
+  "ukgovernmentbeis/inspect_ai": {
+   "user_num": 91,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\ukgovernmentbeis__inspect_ai"
+  },
+  "metr/public-tasks": {
+   "user_num": 92,
+   "status": "already-present",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\METR__public-tasks"
+  },
+  "centerforaisafety/harmbench": {
+   "user_num": 93,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\centerforaisafety__harmbench"
+  },
+  "jailbreakbench/jailbreakbench": {
+   "user_num": 94,
+   "status": "already-present",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\JailbreakBench__jailbreakbench"
+  },
+  "stanfordnlp/dspy": {
+   "user_num": 99,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\stanfordnlp__dspy"
+  },
+  "zou-group/textgrad": {
+   "user_num": 100,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\zou-group__textgrad"
+  },
+  "sanic-org/sanic": {
+   "user_num": 106,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\sanic-org__sanic"
+  },
+  "tornadoweb/tornado": {
+   "user_num": 107,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\tornadoweb__tornado"
+  },
+  "pallets/quart": {
+   "user_num": 109,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\pallets__quart"
+  },
+  "falconry/falcon": {
+   "user_num": 110,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\falconry__falcon"
+  },
+  "encode/django-rest-framework": {
+   "user_num": 111,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\encode__django-rest-framework"
+  },
+  "vitalik/django-ninja": {
+   "user_num": 112,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\vitalik__django-ninja"
+  },
+  "tqdm/tqdm": {
+   "user_num": 124,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\tqdm__tqdm"
+  },
+  "benoitc/gunicorn": {
+   "user_num": 128,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\benoitc__gunicorn"
+  },
+  "celery/celery": {
+   "user_num": 129,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\celery__celery"
+  },
+  "pydantic/pydantic-ai": {
+   "user_num": 135,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\pydantic__pydantic-ai"
+  },
+  "boundaryml/baml": {
+   "user_num": 139,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\boundaryml__baml"
+  },
+  "sylphai-inc/adalflow": {
+   "user_num": 140,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\sylphai-inc__adalflow"
+  },
+  "pypa/hatch": {
+   "user_num": 143,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\pypa__hatch"
+  },
+  "pdm-project/pdm": {
+   "user_num": 144,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\pdm-project__pdm"
+  },
+  "python-pendulum/pendulum": {
+   "user_num": 149,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\python-pendulum__pendulum"
+  },
+  "arrow-py/arrow": {
+   "user_num": 150,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\arrow-py__arrow"
+  },
+  "duckdb/duckdb": {
+   "user_num": 156,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\duckdb__duckdb"
+  },
+  "tobymao/sqlglot": {
+   "user_num": 157,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\tobymao__sqlglot"
+  },
+  "fivetran/great_expectations": {
+   "user_num": 162,
+   "status": "already-present",
+   "dir": "C:\\OKTIMAS_REPOS_650P\\fivetran__great_expectations"
+  },
+  "lyst/lightfm": {
+   "user_num": 168,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\lyst__lightfm"
+  },
+  "nicolashug/surprise": {
+   "user_num": 169,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\nicolashug__surprise"
+  },
+  "rucaibox/recbole": {
+   "user_num": 170,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\rucaibox__recbole"
+  },
+  "koajs/koa": {
+   "user_num": 179,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\koajs__koa"
+  },
+  "elysiajs/elysia": {
+   "user_num": 180,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\elysiajs__elysia"
+  },
+  "lucia-auth/lucia": {
+   "user_num": 183,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\lucia-auth__lucia"
+  },
+  "pmndrs/zustand": {
+   "user_num": 184,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\pmndrs__zustand"
+  },
+  "tanstack/query": {
+   "user_num": 186,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\TanStack__query"
+  },
+  "react-hook-form/react-hook-form": {
+   "user_num": 187,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\react-hook-form__react-hook-form"
+  },
+  "statelyai/xstate": {
+   "user_num": 188,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\statelyai__xstate"
+  },
+  "motiondivision/motion": {
+   "user_num": 189,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\motiondivision__motion"
+  },
+  "mrdoob/three.js": {
+   "user_num": 195,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\mrdoob__three.js"
+  },
+  "excalidraw/excalidraw": {
+   "user_num": 197,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\excalidraw__excalidraw"
+  },
+  "ueberdosis/tiptap": {
+   "user_num": 202,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\ueberdosis__tiptap"
+  },
+  "ianstormtaylor/slate": {
+   "user_num": 204,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\ianstormtaylor__slate"
+  },
+  "typecellos/blocknote": {
+   "user_num": 205,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\TypeCellOS__BlockNote"
+  },
+  "slab/quill": {
+   "user_num": 206,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\slab__quill"
+  },
+  "vitejs/vite": {
+   "user_num": 212,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\vitejs__vite"
+  },
+  "vercel/next.js": {
+   "user_num": 213,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\vercel__next.js"
+  },
+  "withastro/astro": {
+   "user_num": 216,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\withastro__astro"
+  },
+  "qwikdev/qwik": {
+   "user_num": 219,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\QwikDev__qwik"
+  },
+  "microsoft/playwright": {
+   "user_num": 227,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\microsoft__playwright"
+  },
+  "oxc-project/oxc": {
+   "user_num": 233,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\oxc-project__oxc"
+  },
+  "kysely-org/kysely": {
+   "user_num": 239,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\kysely-org__kysely"
+  },
+  "knex/knex": {
+   "user_num": 240,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\knex__knex"
+  },
+  "labstack/echo": {
+   "user_num": 242,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\labstack__echo"
+  },
+  "go-chi/chi": {
+   "user_num": 244,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\go-chi__chi"
+  },
+  "go-gorm/gorm": {
+   "user_num": 247,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\go-gorm__gorm"
+  },
+  "ent/ent": {
+   "user_num": 248,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\ent__ent"
+  },
+  "connectrpc/connect-go": {
+   "user_num": 260,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\connectrpc__connect-go"
+  },
+  "tokio-rs/tokio": {
+   "user_num": 265,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\tokio-rs__tokio"
+  },
+  "tokio-rs/axum": {
+   "user_num": 266,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\tokio-rs__axum"
+  },
+  "actix/actix-web": {
+   "user_num": 267,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\actix__actix-web"
+  },
+  "diesel-rs/diesel": {
+   "user_num": 271,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\diesel-rs__diesel"
+  },
+  "huggingface/candle": {
+   "user_num": 279,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\huggingface__candle"
+  },
+  "helix-editor/helix": {
+   "user_num": 282,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\helix-editor__helix"
+  },
+  "tauri-apps/tauri": {
+   "user_num": 296,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\tauri-apps__tauri"
+  },
+  "yewstack/yew": {
+   "user_num": 298,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\yewstack__yew"
+  },
+  "quarkusio/quarkus": {
+   "user_num": 315,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\quarkusio__quarkus"
+  },
+  "micronaut-projects/micronaut-core": {
+   "user_num": 316,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\micronaut-projects__micronaut-core"
+  },
+  "eclipse-vertx/vert.x": {
+   "user_num": 317,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\eclipse-vertx__vert.x"
+  },
+  "hibernate/hibernate-orm": {
+   "user_num": 318,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\hibernate__hibernate-orm"
+  },
+  "jooq/jooq": {
+   "user_num": 319,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\jOOQ__jOOQ"
+  },
+  "ktorio/ktor": {
+   "user_num": 334,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\ktorio__ktor"
+  },
+  "laravel/framework": {
+   "user_num": 339,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\laravel__framework"
+  },
+  "symfony/symfony": {
+   "user_num": 340,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\symfony__symfony"
+  },
+  "django-cms/django-cms": {
+   "user_num": 362,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\django-cms__django-cms"
+  },
+  "strapi/strapi": {
+   "user_num": 363,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\strapi__strapi"
+  },
+  "directus/directus": {
+   "user_num": 364,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\directus__directus"
+  },
+  "payloadcms/payload": {
+   "user_num": 365,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\payloadcms__payload"
+  },
+  "tryghost/ghost": {
+   "user_num": 366,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\tryghost__ghost"
+  },
+  "vuejs/vitepress": {
+   "user_num": 369,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\vuejs__vitepress"
+  },
+  "cockroachdb/cockroach": {
+   "user_num": 374,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\cockroachdb__cockroach"
+  },
+  "clickhouse/clickhouse": {
+   "user_num": 379,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\clickhouse__clickhouse"
+  },
+  "trinodb/trino": {
+   "user_num": 381,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\trinodb__trino"
+  },
+  "timescale/timescaledb": {
+   "user_num": 382,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\timescale__timescaledb"
+  },
+  "apache/lucene": {
+   "user_num": 395,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\apache__lucene"
+  },
+  "vectordotdev/vector": {
+   "user_num": 403,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\vectordotdev__vector"
+  },
+  "treeverse/lakefs": {
+   "user_num": 414,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\treeverse__lakefs"
+  },
+  "prefecthq/prefect": {
+   "user_num": 422,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\PrefectHQ__prefect"
+  },
+  "apache/airflow": {
+   "user_num": 423,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\apache__airflow"
+  },
+  "streamlit/streamlit": {
+   "user_num": 430,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\streamlit__streamlit"
+  },
+  "airbytehq/airbyte": {
+   "user_num": 436,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\airbytehq__airbyte"
+  },
+  "moby/buildkit": {
+   "user_num": 442,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\moby__buildkit"
+  },
+  "helm/helm": {
+   "user_num": 445,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\helm__helm"
+  },
+  "cilium/cilium": {
+   "user_num": 450,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\cilium__cilium"
+  },
+  "cert-manager/cert-manager": {
+   "user_num": 451,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\cert-manager__cert-manager"
+  },
+  "thanos-io/thanos": {
+   "user_num": 458,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\thanos-io__thanos"
+  },
+  "gruntwork-io/terragrunt": {
+   "user_num": 467,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\gruntwork-io__terragrunt"
+  },
+  "bridgecrewio/checkov": {
+   "user_num": 475,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\bridgecrewio__checkov"
+  },
+  "velocidex/velociraptor": {
+   "user_num": 483,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\velocidex__velociraptor"
+  },
+  "fleetdm/fleet": {
+   "user_num": 484,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\fleetdm__fleet"
+  },
+  "cerbos/cerbos": {
+   "user_num": 491,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\cerbos__cerbos"
+  },
+  "siderolabs/talos": {
+   "user_num": 506,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\siderolabs__talos"
+  },
+  "stripe/stripe-python": {
+   "user_num": 511,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\stripe__stripe-python"
+  },
+  "stripe/stripe-node": {
+   "user_num": 512,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\stripe__stripe-node"
+  },
+  "braintree/braintree_python": {
+   "user_num": 514,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\braintree__braintree_python"
+  },
+  "adyen/adyen-python-api-library": {
+   "user_num": 515,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\adyen__adyen-python-api-library"
+  },
+  "firefly-iii/firefly-iii": {
+   "user_num": 524,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\firefly-iii__firefly-iii"
+  },
+  "actualbudget/actual": {
+   "user_num": 525,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\actualbudget__actual"
+  },
+  "ghostfolio/ghostfolio": {
+   "user_num": 526,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\ghostfolio__ghostfolio"
+  },
+  "beancount/beancount": {
+   "user_num": 527,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\beancount__beancount"
+  },
+  "akaunting/akaunting": {
+   "user_num": 529,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\akaunting__akaunting"
+  },
+  "dolibarr/dolibarr": {
+   "user_num": 532,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\Dolibarr__dolibarr"
+  },
+  "bagisto/bagisto": {
+   "user_num": 536,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\bagisto__bagisto"
+  },
+  "sylius/sylius": {
+   "user_num": 537,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\sylius__sylius"
+  },
+  "shopware/shopware": {
+   "user_num": 538,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\shopware__shopware"
+  },
+  "twentyhq/twenty": {
+   "user_num": 539,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\twentyhq__twenty"
+  },
+  "chatwoot/chatwoot": {
+   "user_num": 541,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\chatwoot__chatwoot"
+  },
+  "twilio/twilio-python": {
+   "user_num": 547,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\twilio__twilio-python"
+  },
+  "vonage/vonage-python-sdk": {
+   "user_num": 548,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\vonage__vonage-python-sdk"
+  },
+  "livekit/livekit": {
+   "user_num": 551,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\livekit__livekit"
+  },
+  "versatica/mediasoup": {
+   "user_num": 552,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\versatica__mediasoup"
+  },
+  "jitsi/jitsi-meet": {
+   "user_num": 554,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\jitsi__jitsi-meet"
+  },
+  "bigbluebutton/bigbluebutton": {
+   "user_num": 555,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\bigbluebutton__bigbluebutton"
+  },
+  "systran/faster-whisper": {
+   "user_num": 559,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\SYSTRAN__faster-whisper"
+  },
+  "coqui-ai/tts": {
+   "user_num": 560,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\coqui-ai__TTS"
+  },
+  "suno-ai/bark": {
+   "user_num": 561,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\suno-ai__bark"
+  },
+  "rhasspy/piper": {
+   "user_num": 562,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\rhasspy__piper"
+  },
+  "speechbrain/speechbrain": {
+   "user_num": 563,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\speechbrain__speechbrain"
+  },
+  "wenet-e2e/wenet": {
+   "user_num": 566,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\wenet-e2e__wenet"
+  },
+  "caronc/apprise": {
+   "user_num": 571,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\caronc__apprise"
+  },
+  "whiskeysockets/baileys": {
+   "user_num": 574,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\whiskeysockets__baileys"
+  },
+  "n8n-io/n8n": {
+   "user_num": 579,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\n8n-io__n8n"
+  },
+  "activepieces/activepieces": {
+   "user_num": 580,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\activepieces__activepieces"
+  },
+  "thingsboard/thingsboard": {
+   "user_num": 585,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\thingsboard__thingsboard"
+  },
+  "wled/wled": {
+   "user_num": 588,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\wled__WLED"
+  },
+  "meshtastic/firmware": {
+   "user_num": 593,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\meshtastic__firmware"
+  },
+  "godotengine/godot": {
+   "user_num": 601,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\godotengine__godot"
+  },
+  "blender/blender": {
+   "user_num": 602,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\blender__blender"
+  },
+  "isl-org/open3d": {
+   "user_num": 603,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\isl-org__open3d"
+  },
+  "ffmpeg/ffmpeg": {
+   "user_num": 604,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\FFmpeg__FFmpeg"
+  },
+  "obsproject/obs-studio": {
+   "user_num": 605,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\obsproject__obs-studio"
+  },
+  "paperless-ngx/paperless-ngx": {
+   "user_num": 608,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\paperless-ngx__paperless-ngx"
+  },
+  "nextcloud/server": {
+   "user_num": 609,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\nextcloud__server"
+  },
+  "laurent22/joplin": {
+   "user_num": 610,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\laurent22__joplin"
+  },
+  "logseq/logseq": {
+   "user_num": 611,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\logseq__logseq"
+  },
+  "makeplane/plane": {
+   "user_num": 612,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\makeplane__plane"
+  },
+  "uber/h3": {
+   "user_num": 617,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\uber__h3"
+  },
+  "radiantearth/stac-spec": {
+   "user_num": 618,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\radiantearth__stac-spec"
+  },
+  "developmentseed/titiler": {
+   "user_num": 619,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\developmentseed__titiler"
+  },
+  "organicmaps/organicmaps": {
+   "user_num": 620,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\organicmaps__organicmaps"
+  },
+  "valhalla/valhalla": {
+   "user_num": 621,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\valhalla__valhalla"
+  },
+  "openscad/openscad": {
+   "user_num": 624,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\openscad__openscad"
+  },
+  "openmc-dev/openmc": {
+   "user_num": 627,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\openmc-dev__openmc"
+  },
+  "astropy/astropy": {
+   "user_num": 633,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\astropy__astropy"
+  },
+  "sunpy/sunpy": {
+   "user_num": 634,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\sunpy__sunpy"
+  },
+  "stellarium/stellarium": {
+   "user_num": 635,
+   "status": "already-present",
+   "dir": "D:\\OKTIMAS_REPOS\\Stellarium__stellarium"
+  },
+  "bitshifter/glam-rs": {
+   "user_num": 291,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\bitshifter__glam-rs"
+  },
+  "paypal/PayPal-Python-Server-SDK": {
+   "user_num": 513,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\paypal__PayPal-Python-Server-SDK"
+  },
+  "go-chi/cors": {
+   "user_num": 303,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\go-chi__cors"
+  },
+  "Kotlin/kotlinx.coroutines": {
+   "user_num": 338,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Kotlin__kotlinx.coroutines"
+  },
+  "knadh/listmonk": {
+   "user_num": 546,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\knadh__listmonk"
+  },
+  "robfig/cron": {
+   "user_num": 306,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\robfig__cron"
+  },
+  "google/uuid": {
+   "user_num": 256,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\google__uuid"
+  },
+  "openvla/openvla": {
+   "user_num": 600,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\openvla__openvla"
+  },
+  "dbader/schedule": {
+   "user_num": 152,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\dbader__schedule"
+  },
+  "mailru/easyjson": {
+   "user_num": 309,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\mailru__easyjson"
+  },
+  "gorilla/mux": {
+   "user_num": 304,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gorilla__mux"
+  },
+  "xacrimon/dashmap": {
+   "user_num": 273,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\xacrimon__dashmap"
+  },
+  "laravel/sail": {
+   "user_num": 348,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\laravel__sail"
+  },
+  "jd/tenacity": {
+   "user_num": 123,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\jd__tenacity"
+  },
+  "brick/money": {
+   "user_num": 357,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\brick__money"
+  },
+  "celery/django-celery-beat": {
+   "user_num": 409,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\celery__django-celery-beat"
+  },
+  "pallets-eco/croniter": {
+   "user_num": 151,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pallets-eco__croniter"
+  },
+  "groq/groq-python": {
+   "user_num": 50,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\groq__groq-python"
+  },
+  "plivo/plivo-python": {
+   "user_num": 549,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\plivo__plivo-python"
+  },
+  "langchain-ai/agent-chat-ui": {
+   "user_num": 17,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\langchain-ai__agent-chat-ui"
+  },
+  "Azure/PyRIT": {
+   "user_num": 96,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Azure__PyRIT"
+  },
+  "laravel/octane": {
+   "user_num": 349,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\laravel__octane"
+  },
+  "go-co-op/gocron": {
+   "user_num": 257,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\go-co-op__gocron"
+  },
+  "deuxfleurs-org/garage": {
+   "user_num": 413,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\deuxfleurs-org__garage"
+  },
+  "laravel/scout": {
+   "user_num": 350,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\laravel__scout"
+  },
+  "algesten/ureq": {
+   "user_num": 287,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\algesten__ureq"
+  },
+  "spf13/viper": {
+   "user_num": 246,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\spf13__viper"
+  },
+  "spf13/cobra": {
+   "user_num": 245,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\spf13__cobra"
+  },
+  "smartcorelib/smartcore": {
+   "user_num": 295,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\smartcorelib__smartcore"
+  },
+  "charmbracelet/lipgloss": {
+   "user_num": 264,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\charmbracelet__lipgloss"
+  },
+  "nanobrowser/nanobrowser": {
+   "user_num": 26,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nanobrowser__nanobrowser"
+  },
+  "milvus-io/milvus-lite": {
+   "user_num": 387,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\milvus-io__milvus-lite"
+  },
+  "Delgan/loguru": {
+   "user_num": 122,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Delgan__loguru"
+  },
+  "grantjenks/python-diskcache": {
+   "user_num": 153,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\grantjenks__python-diskcache"
+  },
+  "pgvector/pgvector": {
+   "user_num": 390,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pgvector__pgvector"
+  },
+  "appleboy/gin-jwt": {
+   "user_num": 302,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\appleboy__gin-jwt"
+  },
+  "spatie/laravel-backup": {
+   "user_num": 345,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\spatie__laravel-backup"
+  },
+  "go-playground/validator": {
+   "user_num": 255,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\go-playground__validator"
+  },
+  "XAMPPRocky/tokei": {
+   "user_num": 280,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\XAMPPRocky__tokei"
+  },
+  "togethercomputer/together-python": {
+   "user_num": 49,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\togethercomputer__together-python"
+  },
+  "kubereboot/kured": {
+   "user_num": 502,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\kubereboot__kured"
+  },
+  "Bogdanp/dramatiq": {
+   "user_num": 130,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Bogdanp__dramatiq"
+  },
+  "spatie/laravel-permission": {
+   "user_num": 344,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\spatie__laravel-permission"
+  },
+  "cloudwego/hertz": {
+   "user_num": 251,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\cloudwego__hertz"
+  },
+  "tower-rs/tower": {
+   "user_num": 288,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\tower-rs__tower"
+  },
+  "bloomberg/goldpinger": {
+   "user_num": 501,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\bloomberg__goldpinger"
+  },
+  "cberner/redb": {
+   "user_num": 275,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\cberner__redb"
+  },
+  "ros2/rclpy": {
+   "user_num": 594,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ros2__rclpy"
+  },
+  "askama-rs/askama": {
+   "user_num": 290,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\askama-rs__askama"
+  },
+  "sindresorhus/got": {
+   "user_num": 172,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\sindresorhus__got"
+  },
+  "joblib/joblib": {
+   "user_num": 154,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\joblib__joblib"
+  },
+  "nodemailer/nodemailer": {
+   "user_num": 199,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nodemailer__nodemailer"
+  },
+  "fastapi/typer": {
+   "user_num": 118,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\fastapi__typer"
+  },
+  "rq/rq": {
+   "user_num": 131,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\rq__rq"
+  },
+  "gotify/server": {
+   "user_num": 570,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gotify__server"
+  },
+  "apache/casbin": {
+   "user_num": 489,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\apache__casbin"
+  },
+  "langchain-ai/open-canvas": {
+   "user_num": 16,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\langchain-ai__open-canvas"
+  },
+  "gitleaks/gitleaks": {
+   "user_num": 478,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gitleaks__gitleaks"
+  },
+  "pallets/click": {
+   "user_num": 119,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pallets__click"
+  },
+  "iamkun/dayjs": {
+   "user_num": 208,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\iamkun__dayjs"
+  },
+  "crewAIInc/crewAI-tools": {
+   "user_num": 4,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\crewAIInc__crewAI-tools"
+  },
+  "rust-ml/linfa": {
+   "user_num": 294,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\rust-ml__linfa"
+  },
+  "ai/nanoid": {
+   "user_num": 209,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ai__nanoid"
+  },
+  "charmbracelet/bubbletea": {
+   "user_num": 263,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\charmbracelet__bubbletea"
+  },
+  "nats-io/nats.go": {
+   "user_num": 253,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nats-io__nats.go"
+  },
+  "Kludex/uvicorn": {
+   "user_num": 127,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Kludex__uvicorn"
+  },
+  "unionai-oss/pandera": {
+   "user_num": 160,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\unionai-oss__pandera"
+  },
+  "Intervention/image": {
+   "user_num": 354,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Intervention__image"
+  },
+  "raspberrypi/pico-sdk": {
+   "user_num": 589,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\raspberrypi__pico-sdk"
+  },
+  "jackc/pgx": {
+   "user_num": 305,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\jackc__pgx"
+  },
+  "go-kit/kit": {
+   "user_num": 307,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\go-kit__kit"
+  },
+  "slimphp/Slim": {
+   "user_num": 343,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\slimphp__Slim"
+  },
+  "SeaQL/sea-orm-pro": {
+   "user_num": 270,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\SeaQL__sea-orm-pro"
+  },
+  "dimforge/nalgebra": {
+   "user_num": 292,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\dimforge__nalgebra"
+  },
+  "sinatra/sinatra": {
+   "user_num": 361,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\sinatra__sinatra"
+  },
+  "hibiken/asynq": {
+   "user_num": 258,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\hibiken__asynq"
+  },
+  "hibiken/asynqmon": {
+   "user_num": 407,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\hibiken__asynqmon"
+  },
+  "Kludex/starlette": {
+   "user_num": 104,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Kludex__starlette"
+  },
+  "gboeing/osmnx": {
+   "user_num": 616,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gboeing__osmnx"
+  },
+  "serde-rs/serde": {
+   "user_num": 268,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\serde-rs__serde"
+  },
+  "fastapi/sqlmodel": {
+   "user_num": 114,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\fastapi__sqlmodel"
+  },
+  "encode/httpx": {
+   "user_num": 116,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\encode__httpx"
+  },
+  "spacejam/sled": {
+   "user_num": 274,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\spacejam__sled"
+  },
+  "resilience4j/resilience4j": {
+   "user_num": 324,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\resilience4j__resilience4j"
+  },
+  "go-kratos/kratos": {
+   "user_num": 250,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\go-kratos__kratos"
+  },
+  "tokio-rs/tracing": {
+   "user_num": 272,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\tokio-rs__tracing"
+  },
+  "samber/lo": {
+   "user_num": 262,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\samber__lo"
+  },
+  "expressjs/express": {
+   "user_num": 178,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\expressjs__express"
+  },
+  "transact-rs/sqlx": {
+   "user_num": 269,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\transact-rs__sqlx"
+  },
+  "honojs/hono": {
+   "user_num": 176,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\honojs__hono"
+  },
+  "sodadata/soda-core": {
+   "user_num": 161,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\sodadata__soda-core"
+  },
+  "neo4j/neo4j-graphrag-python": {
+   "user_num": 71,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\neo4j__neo4j-graphrag-python"
+  },
+  "gin-gonic/gin": {
+   "user_num": 241,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gin-gonic__gin"
+  },
+  "thephpleague/csv": {
+   "user_num": 355,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\thephpleague__csv"
+  },
+  "riverqueue/river": {
+   "user_num": 259,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\riverqueue__river"
+  },
+  "lysine-dev/retrofit": {
+   "user_num": 322,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\lysine-dev__retrofit"
+  },
+  "fastify/fastify": {
+   "user_num": 177,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\fastify__fastify"
+  },
+  "spatie/laravel-medialibrary": {
+   "user_num": 346,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\spatie__laravel-medialibrary"
+  },
+  "pallets/flask": {
+   "user_num": 102,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pallets__flask"
+  },
+  "fluxcd/flux2": {
+   "user_num": 447,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\fluxcd__flux2"
+  },
+  "team-telnyx/telnyx-python": {
+   "user_num": 550,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\team-telnyx__telnyx-python"
+  },
+  "joke2k/faker": {
+   "user_num": 148,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\joke2k__faker"
+  },
+  "IBM/sarama": {
+   "user_num": 254,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\IBM__sarama"
+  },
+  "psf/requests": {
+   "user_num": 115,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\psf__requests"
+  },
+  "mswjs/msw": {
+   "user_num": 211,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\mswjs__msw"
+  },
+  "nsqio/nsq": {
+   "user_num": 406,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nsqio__nsq"
+  },
+  "alphacep/vosk-api": {
+   "user_num": 567,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\alphacep__vosk-api"
+  },
+  "typesense/typesense": {
+   "user_num": 79,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\typesense__typesense"
+  },
+  "open-circle/valibot": {
+   "user_num": 174,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\open-circle__valibot"
+  },
+  "pmndrs/jotai": {
+   "user_num": 185,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pmndrs__jotai"
+  },
+  "sidekiq/sidekiq": {
+   "user_num": 359,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\sidekiq__sidekiq"
+  },
+  "testcontainers/testcontainers-java": {
+   "user_num": 320,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\testcontainers__testcontainers-java"
+  },
+  "fbdesignpro/sweetviz": {
+   "user_num": 164,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\fbdesignpro__sweetviz"
+  },
+  "evolution-foundation/evolution-api": {
+   "user_num": 573,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\evolution-foundation__evolution-api"
+  },
+  "spring-cloud/spring-cloud-gateway": {
+   "user_num": 314,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\spring-cloud__spring-cloud-gateway"
+  },
+  "grpc-ecosystem/grpc-gateway": {
+   "user_num": 308,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\grpc-ecosystem__grpc-gateway"
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+   "user_num": 650,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\awesome-selfhosted__awesome-selfhosted"
+  },
+  "microsoft/playwright-python": {
+   "user_num": 133,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\microsoft__playwright-python"
+  },
+  "spring-projects/spring-data-jpa": {
+   "user_num": 313,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\spring-projects__spring-data-jpa"
+  },
+  "casey/just": {
+   "user_num": 284,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\casey__just"
+  },
+  "getzep/graphiti": {
+   "user_num": 67,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\getzep__graphiti"
+  },
+  "slsa-framework/slsa": {
+   "user_num": 497,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\slsa-framework__slsa"
+  },
+  "leptos-rs/leptos": {
+   "user_num": 297,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\leptos-rs__leptos"
+  },
+  "guidance-ai/guidance": {
+   "user_num": 138,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\guidance-ai__guidance"
+  },
+  "longhorn/longhorn": {
+   "user_num": 507,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\longhorn__longhorn"
+  },
+  "solidjs/solid-start": {
+   "user_num": 218,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\solidjs__solid-start"
+  },
+  "python-telegram-bot/python-telegram-bot": {
+   "user_num": 576,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\python-telegram-bot__python-telegram-bot"
+  },
+  "NVIDIA/garak": {
+   "user_num": 95,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\NVIDIA__garak"
+  },
+  "strawberry-graphql/strawberry": {
+   "user_num": 113,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\strawberry-graphql__strawberry"
+  },
+  "gofiber/contrib": {
+   "user_num": 301,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gofiber__contrib"
+  },
+  "rustsec/rustsec": {
+   "user_num": 286,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\rustsec__rustsec"
+  },
+  "nextest-rs/nextest": {
+   "user_num": 285,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nextest-rs__nextest"
+  },
+  "meilisearch/ecommerce-demo": {
+   "user_num": 391,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\meilisearch__ecommerce-demo"
+  },
+  "rustls/rustls": {
+   "user_num": 289,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\rustls__rustls"
+  },
+  "falcosecurity/falco": {
+   "user_num": 500,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\falcosecurity__falco"
+  },
+  "timgit/pg-boss": {
+   "user_num": 410,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\timgit__pg-boss"
+  },
+  "optuna/optuna": {
+   "user_num": 637,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\optuna__optuna"
+  },
+  "radix-ui/primitives": {
+   "user_num": 192,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\radix-ui__primitives"
+  },
+  "redis/go-redis": {
+   "user_num": 252,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\redis__go-redis"
+  },
+  "narwhals-dev/narwhals": {
+   "user_num": 159,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\narwhals-dev__narwhals"
+  },
+  "python-poetry/poetry": {
+   "user_num": 142,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\python-poetry__poetry"
+  },
+  "huggingface/tokenizers": {
+   "user_num": 278,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\huggingface__tokenizers"
+  },
+  "apache/caldera": {
+   "user_num": 482,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\apache__caldera"
+  },
+  "hanami/hanami": {
+   "user_num": 360,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\hanami__hanami"
+  },
+  "colinhacks/zod": {
+   "user_num": 173,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\colinhacks__zod"
+  },
+  "sigstore/cosign": {
+   "user_num": 477,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\sigstore__cosign"
+  },
+  "redpanda-data/benthos": {
+   "user_num": 402,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\redpanda-data__benthos"
+  },
+  "osquery/osquery": {
+   "user_num": 485,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\osquery__osquery"
+  },
+  "opensearch-project/opensearch-js": {
+   "user_num": 394,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\opensearch-project__opensearch-js"
+  },
+  "lucide-icons/lucide": {
+   "user_num": 193,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\lucide-icons__lucide"
+  },
+  "slatedb/slatedb": {
+   "user_num": 299,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\slatedb__slatedb"
+  },
+  "fullcalendar/fullcalendar": {
+   "user_num": 207,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\fullcalendar__fullcalendar"
+  },
+  "plaid/plaid-python": {
+   "user_num": 516,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\plaid__plaid-python"
+  },
+  "docker/compose": {
+   "user_num": 441,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\docker__compose"
+  },
+  "modal-labs/modal-client": {
+   "user_num": 46,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\modal-labs__modal-client"
+  },
+  "bytedance/sonic": {
+   "user_num": 261,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\bytedance__sonic"
+  },
+  "axios/axios": {
+   "user_num": 171,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\axios__axios"
+  },
+  "zeromicro/go-zero": {
+   "user_num": 249,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\zeromicro__go-zero"
+  },
+  "pterm/pterm": {
+   "user_num": 310,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pterm__pterm"
+  },
+  "scrapy/scrapy": {
+   "user_num": 132,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\scrapy__scrapy"
+  },
+  "bloomberg/memray": {
+   "user_num": 147,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\bloomberg__memray"
+  },
+  "socketio/socket.io": {
+   "user_num": 198,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\socketio__socket.io"
+  },
+  "faker-js/faker": {
+   "user_num": 210,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\faker-js__faker"
+  },
+  "dragonflydb/dragonfly": {
+   "user_num": 378,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\dragonflydb__dragonfly"
+  },
+  "elastic/elasticsearch-js": {
+   "user_num": 393,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\elastic__elasticsearch-js"
+  },
+  "microsoft/TaskWeaver": {
+   "user_num": 30,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\microsoft__TaskWeaver"
+  },
+  "withastro/starlight": {
+   "user_num": 370,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\withastro__starlight"
+  },
+  "margelo/react-native-mmkv": {
+   "user_num": 226,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\margelo__react-native-mmkv"
+  },
+  "resend/resend-node": {
+   "user_num": 572,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\resend__resend-node"
+  },
+  "louislam/uptime-kuma": {
+   "user_num": 462,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\louislam__uptime-kuma"
+  },
+  "micrometer-metrics/micrometer": {
+   "user_num": 330,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\micrometer-metrics__micrometer"
+  },
+  "bitnami/sealed-secrets": {
+   "user_num": 510,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\bitnami__sealed-secrets"
+  },
+  "pytest-dev/pytest": {
+   "user_num": 125,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pytest-dev__pytest"
+  },
+  "InsertKoinIO/koin": {
+   "user_num": 336,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\InsertKoinIO__koin"
+  },
+  "binwiederhier/ntfy": {
+   "user_num": 568,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\binwiederhier__ntfy"
+  },
+  "guardrails-ai/guardrails": {
+   "user_num": 97,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\guardrails-ai__guardrails"
+  },
+  "junit-team/junit-framework": {
+   "user_num": 327,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\junit-team__junit-framework"
+  },
+  "yzhao062/pyod": {
+   "user_num": 166,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\yzhao062__pyod"
+  },
+  "meetecho/janus-gateway": {
+   "user_num": 553,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\meetecho__janus-gateway"
+  },
+  "aio-libs/aiohttp": {
+   "user_num": 108,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\aio-libs__aiohttp"
+  },
+  "jaegertracing/jaeger": {
+   "user_num": 459,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\jaegertracing__jaeger"
+  },
+  "vibrantlabsai/ragas": {
+   "user_num": 83,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\vibrantlabsai__ragas"
+  },
+  "sveltejs/kit": {
+   "user_num": 217,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\sveltejs__kit"
+  },
+  "CTFd/CTFd": {
+   "user_num": 494,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\CTFd__CTFd"
+  },
+  "mockito/mockito": {
+   "user_num": 328,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\mockito__mockito"
+  },
+  "Textualize/rich": {
+   "user_num": 120,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Textualize__rich"
+  },
+  "microsoft/OmniParser": {
+   "user_num": 28,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\microsoft__OmniParser"
+  },
+  "projectdiscovery/nuclei": {
+   "user_num": 479,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\projectdiscovery__nuclei"
+  },
+  "crossplane/crossplane": {
+   "user_num": 469,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\crossplane__crossplane"
+  },
+  "truefoundry/cognita": {
+   "user_num": 59,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\truefoundry__cognita"
+  },
+  "wiremock/wiremock": {
+   "user_num": 329,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\wiremock__wiremock"
+  },
+  "Project-OSRM/osrm-backend": {
+   "user_num": 622,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Project-OSRM__osrm-backend"
+  },
+  "livewire/livewire": {
+   "user_num": 352,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\livewire__livewire"
+  },
+  "ankitects/anki": {
+   "user_num": 649,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ankitects__anki"
+  },
+  "plandex-ai/plandex": {
+   "user_num": 42,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\plandex-ai__plandex"
+  },
+  "d3/d3": {
+   "user_num": 194,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\d3__d3"
+  },
+  "linkerd/linkerd2": {
+   "user_num": 449,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\linkerd__linkerd2"
+  },
+  "gofiber/fiber": {
+   "user_num": 243,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gofiber__fiber"
+  },
+  "lovell/sharp": {
+   "user_num": 201,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\lovell__sharp"
+  },
+  "tink-crypto/tink": {
+   "user_num": 332,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\tink-crypto__tink"
+  },
+  "fastapi/fastapi": {
+   "user_num": 103,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\fastapi__fastapi"
+  },
+  "openfga/openfga": {
+   "user_num": 490,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\openfga__openfga"
+  },
+  "getzep/zep": {
+   "user_num": 65,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\getzep__zep"
+  },
+  "TransformerOptimus/SuperAGI": {
+   "user_num": 22,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\TransformerOptimus__SuperAGI"
+  },
+  "delta-io/delta": {
+   "user_num": 417,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\delta-io__delta"
+  },
+  "ehl-markets/R2R": {
+   "user_num": 58,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ehl-markets__R2R"
+  },
+  "gitui-org/gitui": {
+   "user_num": 283,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gitui-org__gitui"
+  },
+  "Portkey-AI/gateway": {
+   "user_num": 90,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Portkey-AI__gateway"
+  },
+  "lysine-dev/okhttp": {
+   "user_num": 323,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\lysine-dev__okhttp"
+  },
+  "nats-io/nats-server": {
+   "user_num": 399,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nats-io__nats-server"
+  },
+  "derailed/k9s": {
+   "user_num": 465,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\derailed__k9s"
+  },
+  "mem0ai/mem0": {
+   "user_num": 63,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\mem0ai__mem0"
+  },
+  "discordjs/discord.js": {
+   "user_num": 575,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\discordjs__discord.js"
+  },
+  "nextauthjs/next-auth": {
+   "user_num": 182,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nextauthjs__next-auth"
+  },
+  "arduino/arduino-cli": {
+   "user_num": 586,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\arduino__arduino-cli"
+  },
+  "JetBrains/Exposed": {
+   "user_num": 335,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\JetBrains__Exposed"
+  },
+  "Project-MONAI/MONAI": {
+   "user_num": 645,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Project-MONAI__MONAI"
+  },
+  "drizzle-team/drizzle-orm": {
+   "user_num": 238,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\drizzle-team__drizzle-orm"
+  },
+  "moov-io/ach": {
+   "user_num": 517,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\moov-io__ach"
+  },
+  "biopython/biopython": {
+   "user_num": 629,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\biopython__biopython"
+  },
+  "shadcn-ui/ui": {
+   "user_num": 191,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\shadcn-ui__ui"
+  },
+  "jellyfin/jellyfin": {
+   "user_num": 606,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\jellyfin__jellyfin"
+  },
+  "nextflow-io/nextflow": {
+   "user_num": 632,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nextflow-io__nextflow"
+  },
+  "projectlombok/lombok": {
+   "user_num": 326,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\projectlombok__lombok"
+  },
+  "scverse/scanpy": {
+   "user_num": 630,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\scverse__scanpy"
+  },
+  "qdrant/qdrant": {
+   "user_num": 74,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\qdrant__qdrant"
+  },
+  "FlowiseAI/Flowise": {
+   "user_num": 53,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\FlowiseAI__Flowise"
+  },
+  "567-labs/instructor": {
+   "user_num": 136,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\567-labs__instructor"
+  },
+  "lancedb/lancedb": {
+   "user_num": 73,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\lancedb__lancedb"
+  },
+  "AI4Finance-Foundation/FinRL": {
+   "user_num": 523,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\AI4Finance-Foundation__FinRL"
+  },
+  "rook/rook": {
+   "user_num": 508,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\rook__rook"
+  },
+  "vitest-dev/vitest": {
+   "user_num": 229,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\vitest-dev__vitest"
+  },
+  "OSU-NLP-Group/HippoRAG": {
+   "user_num": 69,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\OSU-NLP-Group__HippoRAG"
+  },
+  "SQLMesh/sqlmesh": {
+   "user_num": 420,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\SQLMesh__sqlmesh"
+  },
+  "python/mypy": {
+   "user_num": 145,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\python__mypy"
+  },
+  "pomerium/pomerium": {
+   "user_num": 492,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pomerium__pomerium"
+  },
+  "estuary/flow": {
+   "user_num": 438,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\estuary__flow"
+  },
+  "espocrm/espocrm": {
+   "user_num": 540,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\espocrm__espocrm"
+  },
+  "reworkd/AgentGPT": {
+   "user_num": 43,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\reworkd__AgentGPT"
+  },
+  "FasterXML/jackson-databind": {
+   "user_num": 321,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\FasterXML__jackson-databind"
+  },
+  "napari/napari": {
+   "user_num": 631,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\napari__napari"
+  },
+  "moveit/moveit2": {
+   "user_num": 596,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\moveit__moveit2"
+  },
+  "meilisearch/meilisearch": {
+   "user_num": 80,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\meilisearch__meilisearch"
+  },
+  "ClementTsang/bottom": {
+   "user_num": 281,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ClementTsang__bottom"
+  },
+  "surrealdb/surrealdb": {
+   "user_num": 276,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\surrealdb__surrealdb"
+  },
+  "authelia/authelia": {
+   "user_num": 487,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\authelia__authelia"
+  },
+  "Mintplex-Labs/anything-llm": {
+   "user_num": 54,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Mintplex-Labs__anything-llm"
+  },
+  "spring-projects/spring-security": {
+   "user_num": 312,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\spring-projects__spring-security"
+  },
+  "ory/kratos": {
+   "user_num": 488,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ory__kratos"
+  },
+  "petgraph/petgraph": {
+   "user_num": 293,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\petgraph__petgraph"
+  },
+  "microsoft/UFO": {
+   "user_num": 27,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\microsoft__UFO"
+  },
+  "etcd-io/etcd": {
+   "user_num": 505,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\etcd-io__etcd"
+  },
+  "coredns/coredns": {
+   "user_num": 504,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\coredns__coredns"
+  },
+  "kedacore/keda": {
+   "user_num": 452,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\kedacore__keda"
+  },
+  "PHPOffice/PhpSpreadsheet": {
+   "user_num": 356,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\PHPOffice__PhpSpreadsheet"
+  },
+  "tailwindlabs/tailwindcss": {
+   "user_num": 190,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\tailwindlabs__tailwindcss"
+  },
+  "Koenkk/zigbee2mqtt": {
+   "user_num": 584,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Koenkk__zigbee2mqtt"
+  },
+  "khoj-ai/khoj": {
+   "user_num": 61,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\khoj-ai__khoj"
+  },
+  "ben-manes/caffeine": {
+   "user_num": 325,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ben-manes__caffeine"
+  },
+  "HKUDS/LightRAG": {
+   "user_num": 68,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\HKUDS__LightRAG"
+  },
+  "hashicorp/packer": {
+   "user_num": 471,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\hashicorp__packer"
+  },
+  "apache/iceberg": {
+   "user_num": 416,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\apache__iceberg"
+  },
+  "ros-navigation/navigation2": {
+   "user_num": 595,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ros-navigation__navigation2"
+  },
+  "open-telemetry/opentelemetry-collector": {
+   "user_num": 460,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\open-telemetry__opentelemetry-collector"
+  },
+  "cakephp/cakephp": {
+   "user_num": 342,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\cakephp__cakephp"
+  },
+  "minio/minio": {
+   "user_num": 411,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\minio__minio"
+  },
+  "dlt-hub/dlt": {
+   "user_num": 437,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\dlt-hub__dlt"
+  },
+  "trpc/trpc": {
+   "user_num": 175,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\trpc__trpc"
+  },
+  "man-group/dtale": {
+   "user_num": 165,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\man-group__dtale"
+  },
+  "signalwire/freeswitch": {
+   "user_num": 556,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\signalwire__freeswitch"
+  },
+  "kamailio/kamailio": {
+   "user_num": 558,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\kamailio__kamailio"
+  },
+  "coil-kt/coil": {
+   "user_num": 337,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\coil-kt__coil"
+  },
+  "tikv/tikv": {
+   "user_num": 300,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\tikv__tikv"
+  },
+  "elastic/logstash": {
+   "user_num": 405,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\elastic__logstash"
+  },
+  "strands-agents/harness-sdk": {
+   "user_num": 9,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\strands-agents__harness-sdk"
+  },
+  "gradio-app/gradio": {
+   "user_num": 431,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gradio-app__gradio"
+  },
+  "microsoft/pyright": {
+   "user_num": 146,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\microsoft__pyright"
+  },
+  "esphome/esphome": {
+   "user_num": 582,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\esphome__esphome"
+  },
+  "statamic/cms": {
+   "user_num": 353,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\statamic__cms"
+  },
+  "containerd/containerd": {
+   "user_num": 443,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\containerd__containerd"
+  },
+  "FastLED/FastLED": {
+   "user_num": 587,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\FastLED__FastLED"
+  },
+  "dbt-labs/dbt": {
+   "user_num": 419,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\dbt-labs__dbt"
+  },
+  "dottxt-ai/outlines": {
+   "user_num": 137,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\dottxt-ai__outlines"
+  },
+  "gohugoio/hugo": {
+   "user_num": 367,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gohugoio__hugo"
+  },
+  "emqx/emqx": {
+   "user_num": 401,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\emqx__emqx"
+  },
+  "braintrustdata/braintrust-sdk-javascript": {
+   "user_num": 88,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\braintrustdata__braintrust-sdk-javascript"
+  },
+  "NVIDIA-NeMo/Guardrails": {
+   "user_num": 98,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\NVIDIA-NeMo__Guardrails"
+  },
+  "OpenFOAM/OpenFOAM-dev": {
+   "user_num": 626,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\OpenFOAM__OpenFOAM-dev"
+  },
+  "meltano/meltano": {
+   "user_num": 435,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\meltano__meltano"
+  },
+  "daytonaio/daytona": {
+   "user_num": 45,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\daytonaio__daytona"
+  },
+  "meta/lexical": {
+   "user_num": 203,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\meta__lexical"
+  },
+  "redpanda-data/redpanda": {
+   "user_num": 397,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\redpanda-data__redpanda"
+  },
+  "semgrep/semgrep": {
+   "user_num": 496,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\semgrep__semgrep"
+  },
+  "google-deepmind/mujoco": {
+   "user_num": 598,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\google-deepmind__mujoco"
+  },
+  "nuxt/nuxt": {
+   "user_num": 214,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nuxt__nuxt"
+  },
+  "kubernetes-sigs/kueue": {
+   "user_num": 503,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\kubernetes-sigs__kueue"
+  },
+  "kestra-io/kestra": {
+   "user_num": 424,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\kestra-io__kestra"
+  },
+  "fluent/fluent-bit": {
+   "user_num": 404,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\fluent__fluent-bit"
+  },
+  "resend/react-email": {
+   "user_num": 200,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\resend__react-email"
+  },
+  "FoundationAgents/MetaGPT": {
+   "user_num": 19,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\FoundationAgents__MetaGPT"
+  },
+  "learningequality/kolibri": {
+   "user_num": 647,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\learningequality__kolibri"
+  },
+  "react-navigation/react-navigation": {
+   "user_num": 224,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\react-navigation__react-navigation"
+  },
+  "ibis-project/ibis": {
+   "user_num": 158,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ibis-project__ibis"
+  },
+  "projectnessie/nessie": {
+   "user_num": 415,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\projectnessie__nessie"
+  },
+  "zaproxy/zaproxy": {
+   "user_num": 480,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\zaproxy__zaproxy"
+  },
+  "influxdata/influxdb": {
+   "user_num": 383,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\influxdata__influxdb"
+  },
+  "browserbase/stagehand": {
+   "user_num": 25,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\browserbase__stagehand"
+  },
+  "kubernetes-sigs/headlamp": {
+   "user_num": 464,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\kubernetes-sigs__headlamp"
+  },
+  "kyverno/kyverno": {
+   "user_num": 498,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\kyverno__kyverno"
+  },
+  "redis/redis": {
+   "user_num": 376,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\redis__redis"
+  },
+  "infiniflow/ragflow": {
+   "user_num": 51,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\infiniflow__ragflow"
+  },
+  "litestar-org/litestar": {
+   "user_num": 105,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\litestar-org__litestar"
+  },
+  "rdkit/rdkit": {
+   "user_num": 628,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\rdkit__rdkit"
+  },
+  "zylon-ai/private-gpt": {
+   "user_num": 60,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\zylon-ai__private-gpt"
+  },
+  "spring-projects/spring-boot": {
+   "user_num": 311,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\spring-projects__spring-boot"
+  },
+  "grafana/tempo": {
+   "user_num": 456,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\grafana__tempo"
+  },
+  "astral-sh/uv": {
+   "user_num": 141,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\astral-sh__uv"
+  },
+  "openmrs/openmrs-core": {
+   "user_num": 641,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\openmrs__openmrs-core"
+  },
+  "argoproj/argo-cd": {
+   "user_num": 446,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\argoproj__argo-cd"
+  },
+  "rabbitmq/rabbitmq-server": {
+   "user_num": 400,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\rabbitmq__rabbitmq-server"
+  },
+  "gazebosim/gz-sim": {
+   "user_num": 597,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gazebosim__gz-sim"
+  },
+  "pola-rs/polars": {
+   "user_num": 155,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pola-rs__polars"
+  },
+  "mage-ai/mage-ai": {
+   "user_num": 425,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\mage-ai__mage-ai"
+  },
+  "saleor/saleor": {
+   "user_num": 534,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\saleor__saleor"
+  },
+  "astral-sh/ruff": {
+   "user_num": 126,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\astral-sh__ruff"
+  },
+  "rclone/rclone": {
+   "user_num": 439,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\rclone__rclone"
+  },
+  "vendurehq/vendure": {
+   "user_num": 535,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\vendurehq__vendure"
+  },
+  "ansible/ansible": {
+   "user_num": 470,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ansible__ansible"
+  },
+  "The-Vibe-Company/quivr": {
+   "user_num": 62,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\The-Vibe-Company__quivr"
+  },
+  "callstack/react-native-paper": {
+   "user_num": 221,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\callstack__react-native-paper"
+  },
+  "marimo-team/marimo": {
+   "user_num": 432,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\marimo-team__marimo"
+  },
+  "huggingface/lerobot": {
+   "user_num": 599,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\huggingface__lerobot"
+  },
+  "arendst/Tasmota": {
+   "user_num": 583,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\arendst__Tasmota"
+  },
+  "confident-ai/deepeval": {
+   "user_num": 84,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\confident-ai__deepeval"
+  },
+  "django/django": {
+   "user_num": 101,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\django__django"
+  },
+  "seaweedfs/seaweedfs": {
+   "user_num": 412,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\seaweedfs__seaweedfs"
+  },
+  "lance-format/lance": {
+   "user_num": 277,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\lance-format__lance"
+  },
+  "assistant-ui/assistant-ui": {
+   "user_num": 13,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\assistant-ui__assistant-ui"
+  },
+  "letta-ai/letta": {
+   "user_num": 64,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\letta-ai__letta"
+  },
+  "prometheus/prometheus": {
+   "user_num": 453,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\prometheus__prometheus"
+  },
+  "rails/rails": {
+   "user_num": 358,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\rails__rails"
+  },
+  "apache/pulsar": {
+   "user_num": 398,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\apache__pulsar"
+  },
+  "istio/istio": {
+   "user_num": 448,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\istio__istio"
+  },
+  "biomejs/biome": {
+   "user_num": 232,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\biomejs__biome"
+  },
+  "kuzudb/kuzu": {
+   "user_num": 72,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\kuzudb__kuzu"
+  },
+  "evidence-dev/evidence": {
+   "user_num": 429,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\evidence-dev__evidence"
+  },
+  "jupyterlab/jupyterlab": {
+   "user_num": 433,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\jupyterlab__jupyterlab"
+  },
+  "langfuse/langfuse": {
+   "user_num": 87,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\langfuse__langfuse"
+  },
+  "juice-shop/juice-shop": {
+   "user_num": 495,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\juice-shop__juice-shop"
+  },
+  "jestjs/jest": {
+   "user_num": 230,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\jestjs__jest"
+  },
+  "postgis/postgis": {
+   "user_num": 615,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\postgis__postgis"
+  },
+  "valkey-io/valkey": {
+   "user_num": 377,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\valkey-io__valkey"
+  },
+  "pnpm/pnpm": {
+   "user_num": 234,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pnpm__pnpm"
+  },
+  "nativewind/nativewind": {
+   "user_num": 222,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nativewind__nativewind"
+  },
+  "immich-app/immich": {
+   "user_num": 607,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\immich-app__immich"
+  },
+  "mautic/mautic": {
+   "user_num": 545,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\mautic__mautic"
+  },
+  "feast-dev/feast": {
+   "user_num": 640,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\feast-dev__feast"
+  },
+  "prisma/orm": {
+   "user_num": 237,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\prisma__orm"
+  },
+  "apache/kafka": {
+   "user_num": 396,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\apache__kafka"
+  },
+  "netdata/netdata": {
+   "user_num": 461,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\netdata__netdata"
+  },
+  "botpress/botpress": {
+   "user_num": 578,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\botpress__botpress"
+  },
+  "Pythagora-io/gpt-pilot": {
+   "user_num": 41,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Pythagora-io__gpt-pilot"
+  },
+  "hashicorp/terraform": {
+   "user_num": 466,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\hashicorp__terraform"
+  },
+  "hashicorp/vault": {
+   "user_num": 474,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\hashicorp__vault"
+  },
+  "RooCodeInc/Roo-Code": {
+   "user_num": 34,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\RooCodeInc__Roo-Code"
+  },
+  "LibreChat-AI/LibreChat": {
+   "user_num": 56,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\LibreChat-AI__LibreChat"
+  },
+  "asterisk/asterisk": {
+   "user_num": 557,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\asterisk__asterisk"
+  },
+  "IfcOpenShell/IfcOpenShell": {
+   "user_num": 625,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\IfcOpenShell__IfcOpenShell"
+  },
+  "pulumi/pulumi": {
+   "user_num": 468,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pulumi__pulumi"
+  },
+  "milvus-io/milvus": {
+   "user_num": 75,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\milvus-io__milvus"
+  },
+  "codeigniter4/CodeIgniter4": {
+   "user_num": 341,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\codeigniter4__CodeIgniter4"
+  },
+  "betaflight/betaflight": {
+   "user_num": 592,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\betaflight__betaflight"
+  },
+  "langchain-ai/deepagents": {
+   "user_num": 18,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\langchain-ai__deepagents"
+  },
+  "openinterpreter/openinterpreter": {
+   "user_num": 38,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\openinterpreter__openinterpreter"
+  },
+  "taskforcesh/bullmq": {
+   "user_num": 408,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\taskforcesh__bullmq"
+  },
+  "online-ml/river": {
+   "user_num": 167,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\online-ml__river"
+  },
+  "pydantic/pydantic": {
+   "user_num": 117,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pydantic__pydantic"
+  },
+  "medplum/medplum": {
+   "user_num": 642,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\medplum__medplum"
+  },
+  "Textualize/textual": {
+   "user_num": 121,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Textualize__textual"
+  },
+  "nestjs/nest": {
+   "user_num": 181,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nestjs__nest"
+  },
+  "OSGeo/gdal": {
+   "user_num": 614,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\OSGeo__gdal"
+  },
+  "oppia/oppia": {
+   "user_num": 646,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\oppia__oppia"
+  },
+  "hashicorp/consul": {
+   "user_num": 473,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\hashicorp__consul"
+  },
+  "novuhq/novu": {
+   "user_num": 569,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\novuhq__novu"
+  },
+  "OHIF/Viewers": {
+   "user_num": 644,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\OHIF__Viewers"
+  },
+  "NVIDIA-NeMo/Speech": {
+   "user_num": 565,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\NVIDIA-NeMo__Speech"
+  },
+  "QuantConnect/Lean": {
+   "user_num": 519,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\QuantConnect__Lean"
+  },
+  "hummingbot/hummingbot": {
+   "user_num": 521,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\hummingbot__hummingbot"
+  },
+  "laravel/pint": {
+   "user_num": 347,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\laravel__pint"
+  },
+  "grafana/loki": {
+   "user_num": 455,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\grafana__loki"
+  },
+  "cube-js/cube": {
+   "user_num": 434,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\cube-js__cube"
+  },
+  "Arize-ai/phoenix": {
+   "user_num": 86,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Arize-ai__phoenix"
+  },
+  "cypress-io/cypress": {
+   "user_num": 228,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\cypress-io__cypress"
+  },
+  "PX4/PX4-Autopilot": {
+   "user_num": 590,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\PX4__PX4-Autopilot"
+  },
+  "opensearch-project/OpenSearch": {
+   "user_num": 81,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\opensearch-project__OpenSearch"
+  },
+  "filamentphp/filament": {
+   "user_num": 351,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\filamentphp__filament"
+  },
+  "keycloak/keycloak": {
+   "user_num": 486,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\keycloak__keycloak"
+  },
+  "datahub-project/datahub": {
+   "user_num": 440,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\datahub-project__datahub"
+  },
+  "hashicorp/nomad": {
+   "user_num": 472,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\hashicorp__nomad"
+  },
+  "grafana/mimir": {
+   "user_num": 457,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\grafana__mimir"
+  },
+  "FalkorDB/FalkorDB": {
+   "user_num": 70,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\FalkorDB__FalkorDB"
+  },
+  "Skyvern-AI/skyvern": {
+   "user_num": 23,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Skyvern-AI__skyvern"
+  },
+  "ArduPilot/ardupilot": {
+   "user_num": 591,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ArduPilot__ardupilot"
+  },
+  "neo4j/neo4j": {
+   "user_num": 385,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\neo4j__neo4j"
+  },
+  "remix-run/remix": {
+   "user_num": 215,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\remix-run__remix"
+  },
+  "OpenHands/OpenHands": {
+   "user_num": 36,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\OpenHands__OpenHands"
+  },
+  "langgenius/dify": {
+   "user_num": 52,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\langgenius__dify"
+  },
+  "Helicone/helicone": {
+   "user_num": 89,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Helicone__helicone"
+  },
+  "openebs/openebs": {
+   "user_num": 509,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\openebs__openebs"
+  },
+  "freqtrade/freqtrade": {
+   "user_num": 520,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\freqtrade__freqtrade"
+  },
+  "postgres/postgres": {
+   "user_num": 371,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\postgres__postgres"
+  },
+  "vercel/turborepo": {
+   "user_num": 235,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\vercel__turborepo"
+  },
+  "ray-project/ray": {
+   "user_num": 638,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ray-project__ray"
+  },
+  "aquasecurity/trivy": {
+   "user_num": 476,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\aquasecurity__trivy"
+  },
+  "Data-Centric-AI-Community/fg-data-profiling": {
+   "user_num": 163,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\Data-Centric-AI-Community__fg-data-profiling"
+  },
+  "tamagui/tamagui": {
+   "user_num": 223,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\tamagui__tamagui"
+  },
+  "pingcap/tidb": {
+   "user_num": 375,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pingcap__tidb"
+  },
+  "medusajs/medusa": {
+   "user_num": 533,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\medusajs__medusa"
+  },
+  "CopilotKit/CopilotKit": {
+   "user_num": 14,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\CopilotKit__CopilotKit"
+  },
+  "home-assistant/core": {
+   "user_num": 581,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\home-assistant__core"
+  },
+  "software-mansion/react-native-reanimated": {
+   "user_num": 225,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\software-mansion__react-native-reanimated"
+  },
+  "pretix/pretix": {
+   "user_num": 544,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\pretix__pretix"
+  },
+  "aaif-goose/goose": {
+   "user_num": 35,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\aaif-goose__goose"
+  },
+  "moodle/moodle": {
+   "user_num": 648,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\moodle__moodle"
+  },
+  "hapifhir/hapi-fhir": {
+   "user_num": 643,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\hapifhir__hapi-fhir"
+  },
+  "open-webui/open-webui": {
+   "user_num": 55,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\open-webui__open-webui"
+  },
+  "calcom/cal.diy": {
+   "user_num": 543,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\calcom__cal.diy"
+  },
+  "nrwl/nx": {
+   "user_num": 236,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\nrwl__nx"
+  },
+  "lightdash/lightdash": {
+   "user_num": 428,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\lightdash__lightdash"
+  },
+  "zammad/zammad": {
+   "user_num": 542,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\zammad__zammad"
+  },
+  "rapid7/metasploit-framework": {
+   "user_num": 481,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\rapid7__metasploit-framework"
+  },
+  "google/or-tools": {
+   "user_num": 636,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\google__or-tools"
+  },
+  "storybookjs/storybook": {
+   "user_num": 231,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\storybookjs__storybook"
+  },
+  "google/guava": {
+   "user_num": 331,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\google__guava"
+  },
+  "mlflow/mlflow": {
+   "user_num": 639,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\mlflow__mlflow"
+  },
+  "kubernetes/kubernetes": {
+   "user_num": 444,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\kubernetes__kubernetes"
+  },
+  "dagster-io/dagster": {
+   "user_num": 421,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\dagster-io__dagster"
+  },
+  "apache/superset": {
+   "user_num": 426,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\apache__superset"
+  },
+  "RasaHQ/rasa": {
+   "user_num": 577,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\RasaHQ__rasa"
+  },
+  "gravitational/teleport": {
+   "user_num": 493,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\gravitational__teleport"
+  },
+  "tldraw/tldraw": {
+   "user_num": 196,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\tldraw__tldraw"
+  },
+  "meta/docusaurus": {
+   "user_num": 368,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\meta__docusaurus"
+  },
+  "elastic/elasticsearch": {
+   "user_num": 82,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\elastic__elasticsearch"
+  },
+  "MariaDB/server": {
+   "user_num": 373,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\MariaDB__server"
+  },
+  "frappe/erpnext": {
+   "user_num": 531,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\frappe__erpnext"
+  },
+  "espnet/espnet": {
+   "user_num": 564,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\espnet__espnet"
+  },
+  "grafana/grafana": {
+   "user_num": 454,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\grafana__grafana"
+  },
+  "questdb/questdb": {
+   "user_num": 384,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\questdb__questdb"
+  },
+  "mastra-ai/mastra": {
+   "user_num": 15,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\mastra-ai__mastra"
+  },
+  "openbq-org/OpenBB": {
+   "user_num": 522,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\openbq-org__OpenBB"
+  },
+  "apache/hudi": {
+   "user_num": 418,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\apache__hudi"
+  },
+  "metabase/metabase": {
+   "user_num": 427,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\metabase__metabase"
+  },
+  "FreeCAD/FreeCAD": {
+   "user_num": 623,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\FreeCAD__FreeCAD"
+  },
+  "expo/expo": {
+   "user_num": 220,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\expo__expo"
+  },
+  "open-policy-agent/opa": {
+   "user_num": 499,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\open-policy-agent__opa"
+  },
+  "invoiceninja/invoiceninja": {
+   "user_num": 528,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\invoiceninja__invoiceninja"
+  },
+  "JetBrains/kotlin": {
+   "user_num": 333,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\JetBrains__kotlin"
+  },
+  "mysql/mysql-server": {
+   "user_num": 372,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\mysql__mysql-server"
+  },
+  "qgis/QGIS": {
+   "user_num": 613,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\qgis__QGIS"
+  },
+  "ccxt/ccxt": {
+   "user_num": 518,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\ccxt__ccxt"
+  },
+  "odoo/odoo": {
+   "user_num": 530,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\odoo__odoo"
+  },
+  "backstage/backstage": {
+   "user_num": 463,
+   "status": "cloned",
+   "strategy": "commit",
+   "dir": "C:\\oktmount\\y\\OKTIMAS_REPOS\\backstage__backstage"
+  }
+ }
+}

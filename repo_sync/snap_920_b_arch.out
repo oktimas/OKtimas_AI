@@ -1,0 +1,169 @@
+wave rows: 272 | to snapshot: 272
+[1/272] present   pyotp/pyotp                                    
+[2/272] present   duo-labs/py_webauthn                           
+[3/272] snapshot  privacyidea/privacyidea                       29.45 
+[4/272] snapshot  dexidp/dex                                    1.27 
+[5/272] snapshot  samba-team/samba                              62.05 
+[6/272] snapshot  pomerium/pomerium                             2.91 
+[7/272] snapshot  authelia/authelia                             14.13 
+[8/272] snapshot  hashicorp/boundary                            5.4 
+[9/272] snapshot  psono/psono-server                            0.51 
+[10/272] snapshot  lesspass/lesspass                             2.55 
+[11/272] snapshot  cloudflare/cfssl                              7.83 
+[12/272] snapshot  mit-pdos/xv6-public                           0.09 
+[13/272] snapshot  redox-os/redox                                1.24 
+wave rows: 272 | to snapshot: 272
+[1/272] present   pomerium/pomerium                              
+[2/272] present   duo-labs/py_webauthn                           
+[3/272] present   dexidp/dex                                     
+[4/272] present   privacyidea/privacyidea                        
+[5/272] present   samba-team/samba                               
+[6/272] present   pyotp/pyotp                                    
+[7/272] present   authelia/authelia                              
+[8/272] present   hashicorp/boundary                             
+[9/272] present   psono/psono-server                             
+[10/272] present   cloudflare/cfssl                               
+[11/272] present   mit-pdos/xv6-public                            
+[12/272] present   redox-os/redox                                 
+[13/272] present   lesspass/lesspass                              
+[14/272] present   mirage/mirage                                  
+[15/272] present   contiki-ng/contiki-ng                          
+[16/272] missing   NetBSD/src                                     404 on main and master
+[17/272] failed    freebsd/freebsd                                
+[18/272] failed    DragonFlyBSD/DragonFlyBSD                      
+[19/272] failed    illumos/illumos-gate                           
+[20/272] snapshot  gluster/glusterfs                             3.87 
+wave rows: 272 | to snapshot: 272
+[1/272] present   lesspass/lesspass                              
+[2/272] present   dexidp/dex                                     
+[3/272] present   psono/psono-server                             
+[4/272] present   mirage/mirage                                  
+[5/272] present   hashicorp/boundary                             
+[6/272] present   privacyidea/privacyidea                        
+[7/272] present   mit-pdos/xv6-public                            
+[8/272] present   redox-os/redox                                 
+[9/272] present   pomerium/pomerium                              
+[10/272] present   duo-labs/py_webauthn                           
+[11/272] present   contiki-ng/contiki-ng                          
+[12/272] present   samba-team/samba                               
+[13/272] present   pyotp/pyotp                                    
+[14/272] present   authelia/authelia                              
+[15/272] present   cloudflare/cfssl                               
+[16/272] missing   NetBSD/src                                     404 on main and master
+[17/272] failed    openbsd/src                                    
+wave rows: 272 | to snapshot: 272
+[1/272] snapshot  pyotp/pyotp                                   0.03 
+[2/272] failed    duo-labs/py_webauthn                           disk write: [Errno 22] Invalid argument: 'T:\\OKTIMAS_REPOS\\_archives\\duo-labs__py_webauthn.json'
+[3/272] failed    samba-team/samba                               disk write: [WinError 995] The I/O operation has been aborted because of either a thread exit or an application request: 'T:\\OKTIMAS_REPOS\\_archives'
+[4/272] failed    dexidp/dex                                     disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[5/272] failed    privacyidea/privacyidea                        disk write: [WinError 2] The system cannot find the file specified: 'T:\\OKTIMAS_REPOS\\_archives\\privacyidea__privacyidea.tar.gz.tmp' -> 'T:\\OKTIMAS_REPOS\\_
+[6/272] failed    authelia/authelia                              disk write: [WinError 2] The system cannot find the file specified: 'T:\\OKTIMAS_REPOS\\_archives\\authelia__authelia.tar.gz.tmp' -> 'T:\\OKTIMAS_REPOS\\_archiv
+wave rows: 272 | to snapshot: 272
+[1/272] present   pyotp/pyotp                                    
+[2/272] present   duo-labs/py_webauthn                           
+[3/272] failed    privacyidea/privacyidea                        disk write: [Errno 22] Invalid argument
+[4/272] failed    dexidp/dex                                     disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[5/272] failed    samba-team/samba                               disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[6/272] failed    pomerium/pomerium                              disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+wave rows: 272 | to snapshot: 272
+[space] free 0.00 GB below floor — stopping cleanly
+summary: {}
+state: C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\repo_sync\state\snap_920_b_arch.json
+
+=== attempt 1 (260 remaining) ===
+wave rows: 272 | to snapshot: 272
+[1/272] present   pyotp/pyotp                                    
+[2/272] present   duo-labs/py_webauthn                           
+[3/272] snapshot  privacyidea/privacyidea                       29.52 
+[4/272] present   dexidp/dex                                     
+[5/272] present   authelia/authelia                              
+[6/272] snapshot  pomerium/pomerium                             2.91 
+[7/272] present   hashicorp/boundary                             
+[8/272] snapshot  samba-team/samba                              62.05 
+[9/272] present   lesspass/lesspass                              
+[10/272] present   cloudflare/cfssl                               
+[11/272] present   mit-pdos/xv6-public                            
+[12/272] snapshot  psono/psono-server                            0.51 
+[13/272] present   contiki-ng/contiki-ng                          
+[14/272] present   mirage/mirage                                  
+[15/272] snapshot  redox-os/redox                                1.24 
+[16/272] missing   NetBSD/src                                     404 on main and master
+
+=== attempt 2 (255 remaining) ===
+
+=== attempt 3 (255 remaining) ===
+
+=== attempt 1 (255 remaining) ===
+
+=== attempt 2 (255 remaining) ===
+wave rows: 272 | to snapshot: 272
+
+=== attempt 3 (271 remaining) ===
+wave rows: 272 | to snapshot: 272
+
+=== attempt 4 (271 remaining) ===
+wave rows: 272 | to snapshot: 272
+[1/272] present   mit-pdos/xv6-public                            
+[2/272] present   contiki-ng/contiki-ng                          
+[3/272] missing   NetBSD/src                                     404 on main and master
+[4/272] present   mirage/mirage                                  
+[5/272] present   dexidp/dex                                     
+[6/272] present   hashicorp/boundary                             
+[7/272] present   pomerium/pomerium                              
+[8/272] present   cloudflare/cfssl                               
+[9/272] present   privacyidea/privacyidea                        
+[10/272] present   duo-labs/py_webauthn                           
+[11/272] present   lesspass/lesspass                              
+[12/272] present   psono/psono-server                             
+[13/272] present   samba-team/samba                               
+[14/272] present   pyotp/pyotp                                    
+[15/272] present   authelia/authelia                              
+[16/272] present   redox-os/redox                                 
+[17/272] failed    freebsd/freebsd                                over cap (100663296 bytes)
+[18/272] failed    openbsd/src                                    over cap (100663296 bytes)
+[19/272] failed    DragonFlyBSD/DragonFlyBSD                      over cap (100663296 bytes)
+[20/272] present   gluster/glusterfs                              
+[21/272] snapshot  BeeGFS/beegfs                                 4.33 
+[22/272] snapshot  tahoe-lafs/tahoe-lafs                         2.3 
+[23/272] failed    illumos/illumos-gate                           over cap (100663296 bytes)
+[24/272] snapshot  moonrepo/proto                                0.9 
+[25/272] snapshot  composer/composer                             0.63 
+[26/272] snapshot  chocolatey/choco                              8.07 
+[27/272] snapshot  rubygems/rubygems                             14.05 
+[28/272] snapshot  apache/maven                                  8.22 
+[29/272] snapshot  drogonframework/drogon                        0.76 
+[30/272] snapshot  CrowCpp/Crow                                  1.04 
+[31/272] snapshot  pistacheio/pistache                           0.84 
+[32/272] snapshot  yhirose/cpp-httplib                           2.14 
+[33/272] snapshot  jorisvink/kore                                1.09 
+[34/272] snapshot  helidon-io/helidon                            9.64 
+[35/272] snapshot  balderdashy/sails                             1.08 
+[36/272] snapshot  gradle/gradle                                 50.23 
+[37/272] snapshot  feathersjs/feathers                           0.33 
+[38/272] snapshot  meteor/meteor                                 10.37 
+[39/272] snapshot  beego/beego                                   0.44 
+[40/272] snapshot  revel/revel                                   0.17 
+[41/272] snapshot  kataras/iris                                  1.76 
+[42/272] snapshot  ionic-team/stencil                            2.46 
+[43/272] snapshot  preactjs/preact                               0.38 
+[44/272] snapshot  MithrilJS/mithril.js                          0.21 
+[45/272] snapshot  jquery/jquery                                 0.56 
+[46/272] snapshot  emberjs/ember.js                              2.45 
+[47/272] snapshot  lodash/lodash                                 0.9 
+[48/272] snapshot  ramda/ramda                                   0.5 
+[49/272] snapshot  immerjs/immer                                 1.02 
+[50/272] snapshot  ReactiveX/rxjs                                11.58 
+[51/272] snapshot  mobxjs/mobx                                   5.89 
+[52/272] snapshot  pmndrs/jotai                                  1.79 
+[53/272] snapshot  pmndrs/valtio                                 0.28 
+[54/272] snapshot  vercel/swr                                    0.25 
+[55/272] snapshot  axios/axios                                   0.66 
+[56/272] snapshot  sindresorhus/ky                               0.42 
+[57/272] snapshot  ai/nanoid                                     0.08 
+[58/272] snapshot  uuidjs/uuid                                   0.16 
+[59/272] snapshot  validatorjs/validator.js                      0.17 
+[60/272] snapshot  reduxjs/redux                                 15.46 
+[61/272] snapshot  auth0/node-jsonwebtoken                       0.06 
+[62/272] snapshot  pure-css/pure                                 1.25 
+[63/272] snapshot  milligram/milligram                           1.1 
+[64/272] missing   tauri-apps/tauri                               404 on main and master

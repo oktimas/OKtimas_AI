@@ -1,0 +1,4303 @@
+{
+ "generated_at": "2026-12-20T14:09:03+00:00",
+ "remote": "mega:OKTIMAS_BACKUP/650d_clones",
+ "repos": {
+  "standardnotes/extensions": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 366810,
+   "at": "2026-12-19T13:37:50+00:00"
+  },
+  "daily-co/daily-flutter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 366810,
+   "at": "2026-12-19T13:37:50+00:00"
+  },
+  "cilium/networkpolicy": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 366810,
+   "at": "2026-12-19T13:37:50+00:00"
+  },
+  "onekey-sec/unblob": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "microsoft/vscode-docker": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "syncfusion/flutter-examples": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "Azure/login": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "Start9Labs/registry": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "asyncapi/studio": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "super-linter/super-linter": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "superdb/super": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "CorsixTH/CorsixTH": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "junethack/Junethack": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "tj-actions/changed-files": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "kitops-ml/kitops": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "argoproj/argo-helm": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "ReFirmLabs/binwalk": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "hugo-themes/toha": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "vectordotdev/vrl": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "docker/setup-buildx-action": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "rrousselGit/riverpod": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "FaridSafi/react-native-gifted-chat": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "Koenkk/zigbee-herdsman": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "center-for-threat-informed-defense/attack-flow": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "alefragnani/vscode-project-manager": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "mattermost/desktop": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "gethomepage/homepage": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "doublesymmetry/react-native-track-player": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "actions/setup-java": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "syl20bnr/spacemacs": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "open-telemetry/opentelemetry-demo": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "BlenderKit/Blendkit": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "realm/realm-dart": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "TryGhost/Admin": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "Shuffle/Shuffle": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "docker/login-action": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "Redocly/redocly-cli": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "felangel/bloc": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "astral-sh/setup-uv": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "docker/metadata-action": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "microsoft/vscode-cpptools": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "fluttercommunity/flutter_workmanager": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "getgrav/grav-learn": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "lvgl/lv_demos": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "wled/WLED": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "BlenderProc/BlenderProc": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "treeverse/vscode-dvc": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "firebase/flutterfire": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "OWASP-Benchmark/BenchmarkJava": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "wix/Detox": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "GDevelopApp/GDevelop-extensions": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "audacity/audacity-manual": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "streetsidesoftware/vscode-spell-checker": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_001.tar.gz",
+   "batch": 1,
+   "bytes": 656104,
+   "at": "2026-12-18T16:34:20+00:00"
+  },
+  "rhysd/actionlint": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "microsoft/OpenXR-Unity-MixedReality-Samples": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "kubernetes-sigs/external-dns": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "docker/build-push-action": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "GodotVR/godot-xr-tools": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "replit/kaboom": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "gradle/gradle-build-action": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "arkime/arkime": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "imaNNeo/fl_chart": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "backdrop/backdrop": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "makehumancommunity/mpfb2": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "TheWidlarzGroup/react-native-video": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "neoclide/coc.nvim": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "Koenkk/zigbee-herdsman-converters": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "xvrh/lottie-flutter": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "software-mansion/react-native-svg": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "YarnSpinnerTool/YarnSpinner": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "zsviczian/obsidian-excalidraw-plugin": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "bridgecrewio/checkov": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "aws-actions/configure-aws-credentials": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "falkTX/Carla": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "appium/appium-flutter-driver": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "JamesIves/github-pages-deploy-action": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "kedacore/keda": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "WebGoat/WebGoat": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "open-telemetry/opentelemetry-js-contrib": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "openframeworks/ofSite": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "rust-lang/rust-analyzer": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "coollabsio/coolify": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "TanStack/query": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "grafana/alloy": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "animate1978/MB-Lab": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "grafana/pyroscope": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "cisagov/Malcolm": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "kubernetes/autoscaler": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "callstack/react-native-paper": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "OWASP/Top10": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "pmndrs/examples": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "Ardour/ardour": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "Unity-Technologies/XR-Interaction-Toolkit-Examples": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "dependency-check/DependencyCheck": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "juice-shop/juice-shop": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "nativewind/nativewind": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "Unity-Technologies/com.unity.perception": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "joomla/joomla-cms": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "owasp-amass/amass": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "bitnami/charts": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "lottie-react-native/lottie-react-native": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "WordPress/wordpress-develop": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "IceWhaleTech/CasaOS-AppStore": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_002.tar.gz",
+   "batch": 2,
+   "bytes": 657644,
+   "at": "2026-12-18T16:34:51+00:00"
+  },
+  "enzonotario/vitepress-openapi": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "cinder/Cinder": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "projectcalico/calico": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "ml5js/ml5-examples": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "sonic-pi-net/sonic-pi": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "flutter-webrtc/flutter-webrtc": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "scalar/scalar": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "godotengine/godot-demo-projects": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "highlight/highlight": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "redeclipse/maps": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "OpenMediaVault-Plugin-Developers/packages": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "AltimateAI/vscode-dbt-power-user": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "tasmota/templates": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "hedgewars/hw": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "OTRF/Security-Datasets": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "bevyengine/bevy-website": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "tamagui/tamagui": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "software-mansion/react-native-reanimated": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "OpenAPITools/openapi-generator": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "zaproxy/zap-extensions": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "DefectDojo/django-DefectDojo": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "mobile-dev-inc/Maestro": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "raspberrypi/documentation": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "Cyb3rWard0g/HELK": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "oxsecurity/megalinter": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "rapid7/metasploit-framework": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "appwrite/appwrite": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "ddnet/ddnet-maps": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "signalapp/Signal-Desktop": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "BabylonJS/Website": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "espressif/arduino-esp32": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "phaserjs/examples": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "OWASP/CheatSheetSeries": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "Unity-Technologies/ml-agents": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "expo/expo": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "CleverRaven/Cataclysm-DDA": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "raspberrypi/firmware": {
+   "status": "uploaded",
+   "phase": "metadata",
+   "archive": "batch_metadata_003.tar.gz",
+   "batch": 3,
+   "bytes": 486519,
+   "at": "2026-12-18T16:35:53+00:00"
+  },
+  "stoplightio/spectral-rulesets": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 366810,
+   "at": "2026-12-19T13:37:50+00:00"
+  },
+  "tpope/vim-commentary": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 366810,
+   "at": "2026-12-19T13:37:50+00:00"
+  },
+  "x64dbg/Scripts": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 366810,
+   "at": "2026-12-19T13:37:50+00:00"
+  },
+  "fkie-cad/FACT_docker": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 366810,
+   "at": "2026-12-19T13:37:50+00:00"
+  },
+  "open-policy-agent/library": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 366810,
+   "at": "2026-12-19T13:37:50+00:00"
+  },
+  "folke/twilight.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 366810,
+   "at": "2026-12-19T13:37:50+00:00"
+  },
+  "LazyVim/starter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 366810,
+   "at": "2026-12-19T13:37:50+00:00"
+  },
+  "shuding/nextra-theme-blog": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 724803,
+   "at": "2026-12-19T13:47:09+00:00"
+  },
+  "mandiant/ShimCacheParser": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 724803,
+   "at": "2026-12-19T13:47:09+00:00"
+  },
+  "microsoft/vscode-remote-try-python": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 724803,
+   "at": "2026-12-19T13:47:09+00:00"
+  },
+  "hacs/action": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 724803,
+   "at": "2026-12-19T13:47:09+00:00"
+  },
+  "grafana-cold-storage/loki-canary": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 724803,
+   "at": "2026-12-19T13:47:09+00:00"
+  },
+  "folke/zen-mode.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 724803,
+   "at": "2026-12-19T13:47:09+00:00"
+  },
+  "gruntwork-io/terragrunt-infrastructure-live-example": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 724803,
+   "at": "2026-12-19T13:47:09+00:00"
+  },
+  "tpope/vim-surround": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 724803,
+   "at": "2026-12-19T13:47:09+00:00"
+  },
+  "drupal/core-composer-scaffold": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 724803,
+   "at": "2026-12-19T13:47:09+00:00"
+  },
+  "backstage/techdocs-container": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 724803,
+   "at": "2026-12-19T13:47:09+00:00"
+  },
+  "folke/todo-comments.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 1854154,
+   "at": "2026-12-19T14:00:10+00:00"
+  },
+  "fabxc/etcd_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 1854154,
+   "at": "2026-12-19T14:00:10+00:00"
+  },
+  "coredns/deployment": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 1854154,
+   "at": "2026-12-19T14:00:10+00:00"
+  },
+  "knolleary/pubsubclient": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 1854154,
+   "at": "2026-12-19T14:00:10+00:00"
+  },
+  "uptrace/examples": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 1854154,
+   "at": "2026-12-19T14:00:10+00:00"
+  },
+  "VeryGoodOpenSource/very_good_analysis": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 1854154,
+   "at": "2026-12-19T14:00:10+00:00"
+  },
+  "SelfLender/react-native-biometrics": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 1854154,
+   "at": "2026-12-19T14:00:10+00:00"
+  },
+  "pocketbase/dart-sdk": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 1854154,
+   "at": "2026-12-19T14:00:10+00:00"
+  },
+  "petercinibulk/envied": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 1854154,
+   "at": "2026-12-19T14:00:10+00:00"
+  },
+  "platformio/platform-atmelavr": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 1854154,
+   "at": "2026-12-19T14:00:10+00:00"
+  },
+  "mbbill/undotree": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_004.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 2345527,
+   "at": "2026-12-19T14:10:12+00:00"
+  },
+  "DidierStevens/Beta": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_004.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 2345527,
+   "at": "2026-12-19T14:10:12+00:00"
+  },
+  "teeworlds/teeworlds-maps": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_004.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 2345527,
+   "at": "2026-12-19T14:10:12+00:00"
+  },
+  "redcanaryco/invoke-atomicredteam": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_004.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 2345527,
+   "at": "2026-12-19T14:10:12+00:00"
+  },
+  "terraform-aws-modules/terraform-aws-alb": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_004.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 2345527,
+   "at": "2026-12-19T14:10:12+00:00"
+  },
+  "java-james/flutter_dotenv": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_004.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 2345527,
+   "at": "2026-12-19T14:10:12+00:00"
+  },
+  "portainer/templates": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_004.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 2345527,
+   "at": "2026-12-19T14:10:12+00:00"
+  },
+  "zigpy/zigpy-deconz": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_004.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 2345527,
+   "at": "2026-12-19T14:10:12+00:00"
+  },
+  "Calinou/awesome-godot": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_004.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 2345527,
+   "at": "2026-12-19T14:10:12+00:00"
+  },
+  "PostHog/posthog-react-native": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_all_004.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 2345527,
+   "at": "2026-12-19T14:10:12+00:00"
+  },
+  "mtytel/helm_patches": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "fluxcd/flux2-kustomize-helm-example": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "awslabs/aws-fluent-plugin-kinesis": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "Automattic/jetpack-autoloader": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "hoppscotch/hopp-cli": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "google/stenographer": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "terraform-aws-modules/terraform-aws-s3-bucket": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "YunoHost/example_ynh": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "terraform-aws-modules/terraform-aws-security-group": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "WordPress/classic-editor": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "lensapp/lens-extension-samples": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "rrousselGit/flutter_hooks": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "folke/flash.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "ritwickdey/vscode-live-server-plus-plus": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "rcarriga/nvim-dap-ui": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "mason-org/mason-lspconfig.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "dotdc/grafana-dashboards-kubernetes": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "DavidAnson/vscode-markdownlint": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "woodpecker-ci/plugin-docker-buildx": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "mfussenegger/nvim-dap": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_185821all_001.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 5784762,
+   "at": "2026-12-20T14:01:51+00:00"
+  },
+  "Gekkio/GhidraBoy": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "mfussenegger/nvim-lint": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "magnusbaeck/logstash-filter-verifier": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "pandoc/lua-filters": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "stevearc/oil.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "junegunn/fzf.vim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "AppFlowy-IO/appflowy-board": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "folke/which-key.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "hrsh7th/nvim-cmp": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "Poly-Haven/polyhavenassets": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "terraform-aws-modules/terraform-aws-iam": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "godotengine/godot-asset-library": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "dessant/lock-threads": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "Baseflow/flutter_cached_network_image": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "stevearc/conform.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "stakater/application": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "formulahendry/vscode-code-runner": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "jekyll/minima": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "terraform-aws-modules/terraform-aws-vpc": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "esphome/bluetooth-proxies": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190151all_002.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 10578046,
+   "at": "2026-12-20T14:02:40+00:00"
+  },
+  "rrousselGit/provider": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "clangd/vscode-clangd": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "mkdocs-material/examples": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "nvim-lualine/lualine.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "folke/trouble.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "microsoft/vscode-black-formatter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "prometheus-community/elasticsearch_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "KilledByAPixel/LittleJS-Demos": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "sindrets/diffview.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "joplin/plugin-templates": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "dart-lang/setup-dart": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "nutti/fake-bpy-module": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "folke/noice.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "akinsho/toggleterm.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "dorny/paths-filter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "kbudde/rabbitmq_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "terraform-google-modules/terraform-google-network": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "folke/tokyonight.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "ekasetiawans/flutter_background_service": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "maximeraafat/BlenderNeRF": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190240all_003.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 12701592,
+   "at": "2026-12-20T14:03:46+00:00"
+  },
+  "Gruntfuggly/todo-tree": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "emeraldsanto/react-native-encrypted-storage": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "jeanp413/open-remote-ssh": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "FormidableLabs/victory-native": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "hnvn/flutter_shimmer": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "Baseflow/flutter-geolocator": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "purpleteam-labs/purpleteam": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "emberstack/helm-charts": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "bmewburn/vscode-intelephense": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "in-toto/attestation": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "cert-manager/cmctl": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "nvim-neo-tree/neo-tree.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "pi-hole/docker-pi-hole": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "tpope/vim-fugitive": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "ThePrimeagen/harpoon": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "actions/github-script": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "proyecto26/react-native-inappbrowser": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "CGCookie/retopoflow-docs": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "sigstore/rekor-monitor": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "Shopify/hydrogen-demo-store": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190346all_004.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 29150148,
+   "at": "2026-12-20T14:05:02+00:00"
+  },
+  "nvim-orgmode/orgmode": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "kubereboot/kured": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "astral-sh/ruff-vscode": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "platformio/platform-espressif32": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "docker/vscode-extension": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "google/json_serializable.dart": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "folke/lazy.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "mandiant/capa-rules": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "typst/hayagriva": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "mason-org/mason.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "external-secrets/kubernetes-external-secrets": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "matter-js/python-matter-server": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "asyncapi/spec": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "jgraph/drawio-desktop": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "lewis6991/gitsigns.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "bump-sh/cli": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "cert-manager/trust-manager": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "SigNoz/examples": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "blacksmithgu/obsidian-dataview": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "artifacthub/helm-charts": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "rehost_20261220_190502all_005.tar.gz",
+   "target": "gdrive3:OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23698680,
+   "at": "2026-12-20T14:09:03+00:00"
+  },
+  "WordPress/gutenberg-examples": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_007.tar.gz",
+   "batch": 7,
+   "bytes": 28487980,
+   "at": "2026-12-18T16:53:31+00:00"
+  },
+  "HiDeoo/starlight-blog": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_007.tar.gz",
+   "batch": 7,
+   "bytes": 28487980,
+   "at": "2026-12-18T16:53:31+00:00"
+  },
+  "SigmaHQ/pySigma": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_007.tar.gz",
+   "batch": 7,
+   "bytes": 28487980,
+   "at": "2026-12-18T16:53:31+00:00"
+  },
+  "oblador/react-native-keychain": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "microsoft/vscode-jupyter-powertoys": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "actions/starter-workflows": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "sigstore/gitsign": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "itinance/react-native-fs": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "bloomberg/goldpinger": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "arduino-libraries/WiFiNINA": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "openthread/wpantund": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "FreeCAD/FreeCAD-macros": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "seagle0128/.emacs.d": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "terraform-aws-modules/terraform-aws-rds": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "hacs/frontend": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "nvim-neorg/neorg": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "akinsho/bufferline.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "cloudworkz/kube-eagle": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "Lusitaniae/apache_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "nvim-telescope/telescope.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "WordPress/health-check": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "open-policy-agent/conftest": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "vscode-neovim/vscode-neovim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "batch": 8,
+   "bytes": 35857605,
+   "at": "2026-12-18T16:57:29+00:00"
+  },
+  "usernamehw/vscode-error-lens": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "cfug/dio": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "terraform-aws-modules/terraform-aws-eks": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "softprops/action-gh-release": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "ibhagwan/fzf-lua": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "prometheus/mysqld_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "me-no-dev/ESPAsyncWebServer": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "nginx/nginx-prometheus-exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "microsoft/vscode-python-environments": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "NeogitOrg/neogit": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "felangel/mason": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "axiomhq/axiom-go": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "rrousselGit/freezed": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "kyverno/policies": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "sans-blue-team/DeepBlueCLI": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "spree/spree-starter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "hashicorp/setup-terraform": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "vimwiki/vimwiki": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "zigpy/zha-device-handlers": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "FlutterGen/flutter_gen": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "batch": 9,
+   "bytes": 75728244,
+   "at": "2026-12-18T17:02:34+00:00"
+  },
+  "Vinzent03/obsidian-git": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 16080598,
+   "at": "2026-12-18T20:28:58+00:00"
+  },
+  "esphome/dashboard": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 16080598,
+   "at": "2026-12-18T20:28:58+00:00"
+  },
+  "nvim-tree/nvim-tree.lua": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 16080598,
+   "at": "2026-12-18T20:28:58+00:00"
+  },
+  "dbaeumer/vscode-eslint": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 16080598,
+   "at": "2026-12-18T20:28:58+00:00"
+  },
+  "Automattic/wp-super-cache": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 16080598,
+   "at": "2026-12-18T20:28:58+00:00"
+  },
+  "postmanlabs/newman": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 16080598,
+   "at": "2026-12-18T20:28:58+00:00"
+  },
+  "falcosecurity/rules": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 16080598,
+   "at": "2026-12-18T20:28:58+00:00"
+  },
+  "VCVRack/library": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 16080598,
+   "at": "2026-12-18T20:28:58+00:00"
+  },
+  "bblanchon/ArduinoJson": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 16080598,
+   "at": "2026-12-18T20:28:58+00:00"
+  },
+  "devcontainers/features": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 16080598,
+   "at": "2026-12-18T20:28:58+00:00"
+  },
+  "crawl/tiles": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 64702784,
+   "at": "2026-12-18T20:38:20+00:00"
+  },
+  "raspberrypi/pico-sdk": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 64702784,
+   "at": "2026-12-18T20:38:20+00:00"
+  },
+  "zoontek/react-native-permissions": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 64702784,
+   "at": "2026-12-18T20:38:20+00:00"
+  },
+  "actions/checkout": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 64702784,
+   "at": "2026-12-18T20:38:20+00:00"
+  },
+  "SirVer/ultisnips": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 64702784,
+   "at": "2026-12-18T20:38:20+00:00"
+  },
+  "easyops-cn/docusaurus-search-local": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 64702784,
+   "at": "2026-12-18T20:38:20+00:00"
+  },
+  "Bodmer/TFT_eSPI": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 64702784,
+   "at": "2026-12-18T20:38:20+00:00"
+  },
+  "JoseConseco/GoB": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 64702784,
+   "at": "2026-12-18T20:38:20+00:00"
+  },
+  "RevenueCat/purchases-flutter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 64702784,
+   "at": "2026-12-18T20:38:20+00:00"
+  },
+  "bevy-cheatbook/bevy-cheatbook": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 64702784,
+   "at": "2026-12-18T20:38:20+00:00"
+  },
+  "Baseflow/flutter-permission-handler": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 10533433,
+   "at": "2026-12-18T21:05:45+00:00"
+  },
+  "oliver006/redis_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 10533433,
+   "at": "2026-12-18T21:05:45+00:00"
+  },
+  "watabou/pixel-dungeon": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 10533433,
+   "at": "2026-12-18T21:05:45+00:00"
+  },
+  "prometheus-community/postgres_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 10533433,
+   "at": "2026-12-18T21:05:45+00:00"
+  },
+  "yzhang-gh/vscode-markdown": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "batch": 1,
+   "bytes": 10533433,
+   "at": "2026-12-18T21:05:45+00:00"
+  },
+  "pmndrs/zustand": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 29358096,
+   "at": "2026-12-18T21:09:40+00:00"
+  },
+  "SelfhostedPro/selfhosted_templates": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 29358096,
+   "at": "2026-12-18T21:09:40+00:00"
+  },
+  "vercel/swr": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 29358096,
+   "at": "2026-12-18T21:09:40+00:00"
+  },
+  "terraform-google-modules/terraform-google-kubernetes-engine": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 29358096,
+   "at": "2026-12-18T21:09:40+00:00"
+  },
+  "MaikuB/flutter_local_notifications": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "batch": 2,
+   "bytes": 29358096,
+   "at": "2026-12-18T21:09:40+00:00"
+  },
+  "peaceiris/actions-gh-pages": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 36991426,
+   "at": "2026-12-18T20:49:06+00:00"
+  },
+  "L3MON4D3/LuaSnip": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 36991426,
+   "at": "2026-12-18T20:49:06+00:00"
+  },
+  "nvim-treesitter/nvim-treesitter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 36991426,
+   "at": "2026-12-18T20:49:06+00:00"
+  },
+  "Diffeomorphic/import_daz": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 36991426,
+   "at": "2026-12-18T20:49:06+00:00"
+  },
+  "percona/mongodb_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 36991426,
+   "at": "2026-12-18T20:49:06+00:00"
+  },
+  "neovim/nvim-lspconfig": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 36991426,
+   "at": "2026-12-18T20:49:06+00:00"
+  },
+  "inkle/ink": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 36991426,
+   "at": "2026-12-18T20:49:06+00:00"
+  },
+  "Yamato-Security/hayabusa-sample-evtx": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 36991426,
+   "at": "2026-12-18T20:49:06+00:00"
+  },
+  "flutter-stripe/flutter_stripe": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 36991426,
+   "at": "2026-12-18T20:49:06+00:00"
+  },
+  "zulip/zulip-desktop": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 36991426,
+   "at": "2026-12-18T20:49:06+00:00"
+  },
+  "aztfmod/terraform-azurerm-caf": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "batch": 3,
+   "bytes": 21839017,
+   "at": "2026-12-18T21:12:36+00:00"
+  },
+  "lostintangent/gistpad": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "batch": 3,
+   "bytes": 21839017,
+   "at": "2026-12-18T21:12:36+00:00"
+  },
+  "bbatsov/prelude": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "batch": 3,
+   "bytes": 21839017,
+   "at": "2026-12-18T21:12:36+00:00"
+  },
+  "actions/download-artifact": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "batch": 3,
+   "bytes": 21839017,
+   "at": "2026-12-18T21:12:36+00:00"
+  },
+  "zigpy/zigpy-znp": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "batch": 3,
+   "bytes": 21839017,
+   "at": "2026-12-18T21:12:36+00:00"
+  },
+  "Huachao/vscode-restclient": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 40953784,
+   "at": "2026-12-18T21:17:04+00:00"
+  },
+  "microsoft/vscode-spring-boot-dashboard": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 40953784,
+   "at": "2026-12-18T21:17:04+00:00"
+  },
+  "Milad-Akarie/skeletonizer": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 40953784,
+   "at": "2026-12-18T21:17:04+00:00"
+  },
+  "OAI/OpenAPI-Specification": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 40953784,
+   "at": "2026-12-18T21:17:04+00:00"
+  },
+  "open-policy-agent/gatekeeper-library": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "batch": 4,
+   "bytes": 40953784,
+   "at": "2026-12-18T21:17:04+00:00"
+  },
+  "terraform-linters/tflint-ruleset-aws": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_005.tar.gz",
+   "batch": 5,
+   "bytes": 19524043,
+   "at": "2026-12-18T21:20:10+00:00"
+  },
+  "nathanhoad/godot_dialogue_manager": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_005.tar.gz",
+   "batch": 5,
+   "bytes": 19524043,
+   "at": "2026-12-18T21:20:10+00:00"
+  },
+  "OWASP/Nettacker": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_005.tar.gz",
+   "batch": 5,
+   "bytes": 19524043,
+   "at": "2026-12-18T21:20:10+00:00"
+  },
+  "prometheus/haproxy_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_005.tar.gz",
+   "batch": 5,
+   "bytes": 19524043,
+   "at": "2026-12-18T21:20:10+00:00"
+  },
+  "supabase/supabase-flutter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_005.tar.gz",
+   "batch": 5,
+   "bytes": 19524043,
+   "at": "2026-12-18T21:20:10+00:00"
+  },
+  "WordPress/create-block-theme": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "target": "",
+   "batch": 1,
+   "bytes": 40363907,
+   "at": "2026-12-19T12:37:43+00:00",
+   "error": "archive overwritten by later same-named batch; re-upload needed"
+  },
+  "mhutchie/vscode-git-graph": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "target": "",
+   "batch": 1,
+   "bytes": 40363907,
+   "at": "2026-12-19T12:37:43+00:00",
+   "error": "archive overwritten by later same-named batch; re-upload needed"
+  },
+  "arduino/ArduinoCore-samd": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "target": "",
+   "batch": 1,
+   "bytes": 40363907,
+   "at": "2026-12-19T12:37:43+00:00",
+   "error": "archive overwritten by later same-named batch; re-upload needed"
+  },
+  "mandiant/speakeasy": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "target": "",
+   "batch": 1,
+   "bytes": 40363907,
+   "at": "2026-12-19T12:37:43+00:00",
+   "error": "archive overwritten by later same-named batch; re-upload needed"
+  },
+  "mandiant/VM-Packages": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "target": "",
+   "batch": 1,
+   "bytes": 40363907,
+   "at": "2026-12-19T12:37:43+00:00",
+   "error": "archive overwritten by later same-named batch; re-upload needed"
+  },
+  "SilentVoid13/Templater": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 67994989,
+   "at": "2026-12-18T21:58:00+00:00"
+  },
+  "viatsko/awesome-vscode": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 67994989,
+   "at": "2026-12-18T21:58:00+00:00"
+  },
+  "raspberrypi/pico-examples": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 67994989,
+   "at": "2026-12-18T21:58:00+00:00"
+  },
+  "microsoft/vscode-recipes": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 67994989,
+   "at": "2026-12-18T21:58:00+00:00"
+  },
+  "defold/defold-examples": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 67994989,
+   "at": "2026-12-18T21:58:00+00:00"
+  },
+  "pnpm/action-setup": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 31862842,
+   "at": "2026-12-18T21:58:45+00:00"
+  },
+  "pi-hole/docs": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 31862842,
+   "at": "2026-12-18T21:58:45+00:00"
+  },
+  "objectbox/objectbox-dart": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 31862842,
+   "at": "2026-12-18T21:58:45+00:00"
+  },
+  "aachman98/Sorcar": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 31862842,
+   "at": "2026-12-18T21:58:45+00:00"
+  },
+  "redhat-developer/vscode-java": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 31862842,
+   "at": "2026-12-18T21:58:45+00:00"
+  },
+  "lervag/vimtex": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 17741239,
+   "at": "2026-12-18T21:59:28+00:00"
+  },
+  "nortikin/sverchok-extra": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 17741239,
+   "at": "2026-12-18T21:59:28+00:00"
+  },
+  "stripe/stripe-react-native": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 17741239,
+   "at": "2026-12-18T21:59:28+00:00"
+  },
+  "RevenueCat/react-native-purchases": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 17741239,
+   "at": "2026-12-18T21:59:28+00:00"
+  },
+  "prefix-dev/setup-pixi": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_004.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 4,
+   "bytes": 17741239,
+   "at": "2026-12-18T21:59:28+00:00"
+  },
+  "nvim-mini/mini.nvim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_005.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23974751,
+   "at": "2026-12-18T22:00:32+00:00"
+  },
+  "react-native-webview/react-native-webview": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_005.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23974751,
+   "at": "2026-12-18T22:00:32+00:00"
+  },
+  "actions/toolkit": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_005.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23974751,
+   "at": "2026-12-18T22:00:32+00:00"
+  },
+  "prometheus/node_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_005.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23974751,
+   "at": "2026-12-18T22:00:32+00:00"
+  },
+  "DISTRHO/Cardinal": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_005.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 5,
+   "bytes": 23974751,
+   "at": "2026-12-18T22:00:32+00:00"
+  },
+  "kubernetes-sigs/metrics-server": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 32174408,
+   "at": "2026-12-19T12:57:42+00:00"
+  },
+  "melonjs/examples": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 32174408,
+   "at": "2026-12-19T12:57:42+00:00"
+  },
+  "sigstore/fulcio": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 32174408,
+   "at": "2026-12-19T12:57:42+00:00"
+  },
+  "hacs/integration": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 32174408,
+   "at": "2026-12-19T12:57:42+00:00"
+  },
+  "readthedocs/sphinx_rtd_theme": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_001.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 32174408,
+   "at": "2026-12-19T12:57:42+00:00"
+  },
+  "stoplightio/prism": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_007.tar.gz",
+   "target": "mega:OKTIMAS_BACKUP/650d_clones",
+   "batch": 7,
+   "bytes": 15738563,
+   "at": "2026-12-18T21:42:33+00:00"
+  },
+  "react-native-maps/react-native-maps": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_007.tar.gz",
+   "target": "mega:OKTIMAS_BACKUP/650d_clones",
+   "batch": 7,
+   "bytes": 15738563,
+   "at": "2026-12-18T21:42:33+00:00"
+  },
+  "notion-enhancer/notion-enhancer": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_007.tar.gz",
+   "target": "mega:OKTIMAS_BACKUP/650d_clones",
+   "batch": 7,
+   "bytes": 15738563,
+   "at": "2026-12-18T21:42:33+00:00"
+  },
+  "actions/setup-go": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_007.tar.gz",
+   "target": "mega:OKTIMAS_BACKUP/650d_clones",
+   "batch": 7,
+   "bytes": 15738563,
+   "at": "2026-12-18T21:42:33+00:00"
+  },
+  "pmndrs/jotai": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_007.tar.gz",
+   "target": "mega:OKTIMAS_BACKUP/650d_clones",
+   "batch": 7,
+   "bytes": 15738563,
+   "at": "2026-12-18T21:42:33+00:00"
+  },
+  "mitre/stockpile": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 34491803,
+   "at": "2026-12-19T13:07:31+00:00"
+  },
+  "mitre-attack/attack-workbench-frontend": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 34491803,
+   "at": "2026-12-19T13:07:31+00:00"
+  },
+  "microsoft/pylance-release": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 34491803,
+   "at": "2026-12-19T13:07:31+00:00"
+  },
+  "react-native-share/react-native-share": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 34491803,
+   "at": "2026-12-19T13:07:31+00:00"
+  },
+  "codecov/codecov-action": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_002.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 2,
+   "bytes": 34491803,
+   "at": "2026-12-19T13:07:31+00:00"
+  },
+  "medusajs/medusa-starter-default": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 8,
+   "bytes": 68704507,
+   "at": "2026-12-18T22:01:10+00:00"
+  },
+  "rive-app/rive-flutter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 8,
+   "bytes": 68704507,
+   "at": "2026-12-18T22:01:10+00:00"
+  },
+  "golangci/golangci-lint-action": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 8,
+   "bytes": 68704507,
+   "at": "2026-12-18T22:01:10+00:00"
+  },
+  "wp-cli/wp-cli": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 8,
+   "bytes": 68704507,
+   "at": "2026-12-18T22:01:10+00:00"
+  },
+  "WithSecureOpenSource/chainsaw": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_008.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 8,
+   "bytes": 68704507,
+   "at": "2026-12-18T22:01:10+00:00"
+  },
+  "actions/runner-images": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 9,
+   "bytes": 40334874,
+   "at": "2026-12-18T22:02:25+00:00"
+  },
+  "jaredpalmer/formik": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 9,
+   "bytes": 40334874,
+   "at": "2026-12-18T22:02:25+00:00"
+  },
+  "postmanlabs/postman-runtime": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 9,
+   "bytes": 40334874,
+   "at": "2026-12-18T22:02:25+00:00"
+  },
+  "hasherezade/hollows_hunter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 9,
+   "bytes": 40334874,
+   "at": "2026-12-18T22:02:25+00:00"
+  },
+  "caprover/one-click-apps": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_009.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 9,
+   "bytes": 40334874,
+   "at": "2026-12-18T22:02:25+00:00"
+  },
+  "actions/upload-artifact": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_010.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 10,
+   "bytes": 114252110,
+   "at": "2026-12-18T22:04:50+00:00"
+  },
+  "vscode-kubernetes-tools/vscode-kubernetes-tools": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_010.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 10,
+   "bytes": 114252110,
+   "at": "2026-12-18T22:04:50+00:00"
+  },
+  "getsentry/sentry-capacitor": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_010.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 10,
+   "bytes": 114252110,
+   "at": "2026-12-18T22:04:50+00:00"
+  },
+  "infracost/infracost": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_010.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 10,
+   "bytes": 114252110,
+   "at": "2026-12-18T22:04:50+00:00"
+  },
+  "KhronosGroup/OpenXR-CTS": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_010.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 10,
+   "bytes": 114252110,
+   "at": "2026-12-18T22:04:50+00:00"
+  },
+  "arduino/ArduinoCore-avr": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_011.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 11,
+   "bytes": 60479077,
+   "at": "2026-12-18T22:06:20+00:00"
+  },
+  "radareorg/radare2-book": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_011.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 11,
+   "bytes": 60479077,
+   "at": "2026-12-18T22:06:20+00:00"
+  },
+  "danielqsj/kafka_exporter": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_011.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 11,
+   "bytes": 60479077,
+   "at": "2026-12-18T22:06:20+00:00"
+  },
+  "open-telemetry/opentelemetry-python-contrib": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_011.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 11,
+   "bytes": 60479077,
+   "at": "2026-12-18T22:06:20+00:00"
+  },
+  "wix/react-native-calendars": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_011.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 11,
+   "bytes": 60479077,
+   "at": "2026-12-18T22:06:20+00:00"
+  },
+  "nektos/act": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_012.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 12,
+   "bytes": 35684862,
+   "at": "2026-12-18T22:07:34+00:00"
+  },
+  "dense-analysis/ale": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_012.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 12,
+   "bytes": 35684862,
+   "at": "2026-12-18T22:07:34+00:00"
+  },
+  "derkork/godot-statecharts": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_012.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 12,
+   "bytes": 35684862,
+   "at": "2026-12-18T22:07:34+00:00"
+  },
+  "actions/setup-dotnet": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_012.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 12,
+   "bytes": 35684862,
+   "at": "2026-12-18T22:07:34+00:00"
+  },
+  "Sylius/Sylius-Standard": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_012.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 12,
+   "bytes": 35684862,
+   "at": "2026-12-18T22:07:34+00:00"
+  },
+  "LegendApp/legend-state": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_013.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 13,
+   "bytes": 49547669,
+   "at": "2026-12-18T22:08:05+00:00"
+  },
+  "tailwindlabs/tailwindcss-intellisense": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_013.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 13,
+   "bytes": 49547669,
+   "at": "2026-12-18T22:08:05+00:00"
+  },
+  "aframevr/aframe-school": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_013.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 13,
+   "bytes": 49547669,
+   "at": "2026-12-18T22:08:05+00:00"
+  },
+  "microsoft/live-share": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_013.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 13,
+   "bytes": 49547669,
+   "at": "2026-12-18T22:08:05+00:00"
+  },
+  "VSCodeVim/Vim": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_013.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 13,
+   "bytes": 49547669,
+   "at": "2026-12-18T22:08:05+00:00"
+  },
+  "tamasfe/taplo": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_014.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 14,
+   "bytes": 59599192,
+   "at": "2026-12-18T22:09:18+00:00"
+  },
+  "microsoft/vscode-js-debug": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_014.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 14,
+   "bytes": 59599192,
+   "at": "2026-12-18T22:09:18+00:00"
+  },
+  "actions/runner": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_014.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 14,
+   "bytes": 59599192,
+   "at": "2026-12-18T22:09:18+00:00"
+  },
+  "ncipollo/release-action": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_014.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 14,
+   "bytes": 59599192,
+   "at": "2026-12-18T22:09:18+00:00"
+  },
+  "falcosecurity/falcosidekick-ui": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_014.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 14,
+   "bytes": 59599192,
+   "at": "2026-12-18T22:09:18+00:00"
+  },
+  "kubewarden/policies": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_015.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 15,
+   "bytes": 63057516,
+   "at": "2026-12-18T22:14:16+00:00"
+  },
+  "ramboxapp/community-edition": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_015.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 15,
+   "bytes": 63057516,
+   "at": "2026-12-18T22:14:16+00:00"
+  },
+  "kubernetes/kube-state-metrics": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_015.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 15,
+   "bytes": 63057516,
+   "at": "2026-12-18T22:14:16+00:00"
+  },
+  "microsoft/vscode-cmake-tools": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_015.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 15,
+   "bytes": 63057516,
+   "at": "2026-12-18T22:14:16+00:00"
+  },
+  "klembot/twinejs": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_015.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 15,
+   "bytes": 63057516,
+   "at": "2026-12-18T22:14:16+00:00"
+  },
+  "mandiant/flare-floss": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_016.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 16,
+   "bytes": 90655809,
+   "at": "2026-12-18T22:15:21+00:00"
+  },
+  "AgoraIO-Extensions/Agora-Flutter-SDK": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_016.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 16,
+   "bytes": 90655809,
+   "at": "2026-12-18T22:15:21+00:00"
+  },
+  "sigstore/policy-controller": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_016.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 16,
+   "bytes": 90655809,
+   "at": "2026-12-18T22:15:21+00:00"
+  },
+  "oven-sh/setup-bun": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_016.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 16,
+   "bytes": 90655809,
+   "at": "2026-12-18T22:15:21+00:00"
+  },
+  "actions/labeler": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_016.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 16,
+   "bytes": 90655809,
+   "at": "2026-12-18T22:15:21+00:00"
+  },
+  "headlamp-k8s/plugins": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_017.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 17,
+   "bytes": 94042136,
+   "at": "2026-12-18T22:17:11+00:00"
+  },
+  "expo/router": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_017.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 17,
+   "bytes": 94042136,
+   "at": "2026-12-18T22:17:11+00:00"
+  },
+  "sigstore/cosign": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_017.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 17,
+   "bytes": 94042136,
+   "at": "2026-12-18T22:17:11+00:00"
+  },
+  "google-github-actions/setup-gcloud": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_017.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 17,
+   "bytes": 94042136,
+   "at": "2026-12-18T22:17:11+00:00"
+  },
+  "trustedsec/SysmonCommunityGuide": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_017.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 17,
+   "bytes": 94042136,
+   "at": "2026-12-18T22:17:11+00:00"
+  },
+  "juliansteenbakker/flutter_secure_storage": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_018.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 18,
+   "bytes": 48133223,
+   "at": "2026-12-18T22:18:32+00:00"
+  },
+  "stoplightio/elements": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_018.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 18,
+   "bytes": 48133223,
+   "at": "2026-12-18T22:18:32+00:00"
+  },
+  "Nozbe/WatermelonDB": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_018.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 18,
+   "bytes": 48133223,
+   "at": "2026-12-18T22:18:32+00:00"
+  },
+  "redhat-developer/vscode-yaml": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_018.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 18,
+   "bytes": 48133223,
+   "at": "2026-12-18T22:18:32+00:00"
+  },
+  "IO-Design-Team/hive_ce": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_018.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 18,
+   "bytes": 48133223,
+   "at": "2026-12-18T22:18:32+00:00"
+  },
+  "prometheus-community/helm-charts": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_019.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 19,
+   "bytes": 26580508,
+   "at": "2026-12-18T22:19:46+00:00"
+  },
+  "actions/stale": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_019.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 19,
+   "bytes": 26580508,
+   "at": "2026-12-18T22:19:46+00:00"
+  },
+  "openthread/ot-br-posix": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_019.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 19,
+   "bytes": 26580508,
+   "at": "2026-12-18T22:19:46+00:00"
+  },
+  "chart-kit/react-native-chart-kit": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_019.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 19,
+   "bytes": 26580508,
+   "at": "2026-12-18T22:19:46+00:00"
+  },
+  "gruntwork-io/terratest": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_019.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 19,
+   "bytes": 26580508,
+   "at": "2026-12-18T22:19:46+00:00"
+  },
+  "invertase/notifee": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_020.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 20,
+   "bytes": 43654578,
+   "at": "2026-12-18T22:20:38+00:00"
+  },
+  "react-hook-form/react-hook-form": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_020.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 20,
+   "bytes": 43654578,
+   "at": "2026-12-18T22:20:38+00:00"
+  },
+  "itchio/butler": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_020.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 20,
+   "bytes": 43654578,
+   "at": "2026-12-18T22:20:38+00:00"
+  },
+  "actions/cache": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_020.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 20,
+   "bytes": 43654578,
+   "at": "2026-12-18T22:20:38+00:00"
+  },
+  "jonataslaw/getx": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_020.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 20,
+   "bytes": 43654578,
+   "at": "2026-12-18T22:20:38+00:00"
+  },
+  "ruby/setup-ruby": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_021.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 21,
+   "bytes": 11182132,
+   "at": "2026-12-18T22:20:58+00:00"
+  },
+  "element-hq/element-desktop": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_021.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 21,
+   "bytes": 11182132,
+   "at": "2026-12-18T22:20:58+00:00"
+  },
+  "doomemacs/core": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_021.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 21,
+   "bytes": 11182132,
+   "at": "2026-12-18T22:20:58+00:00"
+  },
+  "aws-actions/amazon-ecr-login": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_021.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 21,
+   "bytes": 11182132,
+   "at": "2026-12-18T22:20:58+00:00"
+  },
+  "fluttercommunity/plus_plugins": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_021.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 21,
+   "bytes": 11182132,
+   "at": "2026-12-18T22:20:58+00:00"
+  },
+  "peter-evans/create-pull-request": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_022.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 22,
+   "bytes": 55116465,
+   "at": "2026-12-18T22:21:44+00:00"
+  },
+  "simolus3/drift": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_022.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 22,
+   "bytes": 55116465,
+   "at": "2026-12-18T22:21:44+00:00"
+  },
+  "isar/isar": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_022.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 22,
+   "bytes": 55116465,
+   "at": "2026-12-18T22:21:44+00:00"
+  },
+  "networked-aframe/networked-aframe": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_022.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 22,
+   "bytes": 55116465,
+   "at": "2026-12-18T22:21:44+00:00"
+  },
+  "amannn/action-semantic-pull-request": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_022.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 22,
+   "bytes": 55116465,
+   "at": "2026-12-18T22:21:44+00:00"
+  },
+  "projectcontour/contour": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_023.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 23,
+   "bytes": 42560012,
+   "at": "2026-12-18T22:23:01+00:00"
+  },
+  "margelo/react-native-mmkv": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_023.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 23,
+   "bytes": 42560012,
+   "at": "2026-12-18T22:23:01+00:00"
+  },
+  "actions/setup-python": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_023.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 23,
+   "bytes": 42560012,
+   "at": "2026-12-18T22:23:01+00:00"
+  },
+  "getumbrel/umbrel-apps": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_023.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 23,
+   "bytes": 42560012,
+   "at": "2026-12-18T22:23:01+00:00"
+  },
+  "fleaflet/flutter_map": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_023.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 23,
+   "bytes": 42560012,
+   "at": "2026-12-18T22:23:01+00:00"
+  },
+  "logseq/marketplace": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_024.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 24,
+   "bytes": 137072620,
+   "at": "2026-12-18T22:23:57+00:00"
+  },
+  "42Crunch/vscode-openapi": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_024.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 24,
+   "bytes": 137072620,
+   "at": "2026-12-18T22:23:57+00:00"
+  },
+  "bitnami/sealed-secrets": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_024.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 24,
+   "bytes": 137072620,
+   "at": "2026-12-18T22:23:57+00:00"
+  },
+  "actions/setup-node": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_024.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 24,
+   "bytes": 137072620,
+   "at": "2026-12-18T22:23:57+00:00"
+  },
+  "grafana/helm-charts": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_024.tar.gz",
+   "target": "O:/OKTIMAS_650D_CLONES",
+   "batch": 24,
+   "bytes": 137072620,
+   "at": "2026-12-18T22:23:57+00:00"
+  },
+  "alvr-org/ALVR": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 28719520,
+   "at": "2026-12-19T13:18:44+00:00"
+  },
+  "aws/karpenter-provider-aws": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 28719520,
+   "at": "2026-12-19T13:18:44+00:00"
+  },
+  "margelo/nitro": {
+   "status": "uploaded",
+   "phase": "source",
+   "archive": "batch_source_003.tar.gz",
+   "target": "Y:/OKTIMAS_650D_CLONES",
+   "batch": 3,
+   "bytes": 28719520,
+   "at": "2026-12-19T13:18:44+00:00"
+  }
+ }
+}

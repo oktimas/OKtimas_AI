@@ -1,0 +1,1627 @@
+{
+"reasoning": [
+"plan",
+"score",
+"vote",
+"reflect",
+"compress"
+],
+"agent-architecture": [
+"plan",
+"score",
+"vote",
+"reflect",
+"compress"
+],
+"self-improvement": [
+"islands",
+"mutations",
+"fitness_gate",
+"score",
+"compress"
+],
+"test-time-compute": [
+"plan",
+"score",
+"vote",
+"compress"
+],
+"prompt-optimization": [
+"prompt_score",
+"search_space",
+"evolve",
+"compress"
+],
+"post-training-rl": [
+"config_review",
+"train_plan",
+"loss",
+"dataset_audit"
+],
+"data-synthesis": [
+"dataset_audit",
+"filter",
+"synthesize",
+"dedup"
+],
+"model-family": [
+"model_card",
+"config_review",
+"quant_plan",
+"train_plan"
+],
+"architecture": [
+"config_review",
+"train_plan",
+"quant_plan"
+],
+"training-systems": [
+"config_review",
+"train_plan",
+"parallel_plan"
+],
+"peft-quantization": [
+"lora_plan",
+"quant_plan",
+"config_review"
+],
+"inference-serving": [
+"capacity",
+"quant_plan",
+"config_review"
+],
+"long-context": [
+"long_context_probe",
+"chunk",
+"compress"
+],
+"memory": [
+"rank",
+"chunk",
+"temporal",
+"compress"
+],
+"agent-society": [
+"plan",
+"score",
+"vote",
+"episode_stats"
+],
+"rag-graph": [
+"route",
+"rank",
+"chunk",
+"graph_extract"
+],
+"knowledge-edit": [
+"edit_plan",
+"score",
+"config_review"
+],
+"planning": [
+"plan",
+"score",
+"config_review"
+],
+"rl-environment": [
+"episode_stats",
+"compare",
+"rollout"
+],
+"rl-library": [
+"episode_stats",
+"compare",
+"gae",
+"config_review"
+],
+"world-model": [
+"rollout",
+"mcts",
+"compare"
+],
+"neuro-symbolic": [
+"plan",
+"score",
+"episode_stats",
+"compress"
+],
+"interpretability": [
+"score",
+"compare",
+"compress"
+],
+"benchmark": [
+"grade",
+"report",
+"needle",
+"normalize"
+],
+"general": [
+"plan",
+"score",
+"compress"
+],
+"dev-toolchain": [
+"toolchain_plan",
+"version_resolve",
+"env_matrix",
+"hook_plan",
+"build_cache_plan",
+"shell_render",
+"history_search",
+"path_resolve",
+"workflow_plan"
+],
+"code-intel": [
+"symbol_index",
+"refs",
+"ast_query",
+"rewrite_plan",
+"lsp_capabilities",
+"code_search"
+],
+"code-quality": [
+"lint_plan",
+"format_plan",
+"complexity",
+"dead_code",
+"sast_scan",
+"rule_map",
+"type_review",
+"taint_plan",
+"import_order",
+"prose_lint",
+"spell_scan"
+],
+"dependency-graph": [
+"dep_graph",
+"cycle_check",
+"unused_dep",
+"loc_stats",
+"dup_code"
+],
+"vcs-release": [
+"commit_plan",
+"changelog",
+"semver_bump",
+"pr_review",
+"release_plan",
+"history_plan",
+"update_plan"
+],
+"causal-inference": [
+"dag_check",
+"adjust_set",
+"effect_estimate",
+"refute_estimate",
+"instrument_check"
+],
+"uncertainty-calibration": [
+"conformal_interval",
+"coverage_check",
+"calibration_curve",
+"risk_coverage"
+],
+"anomaly-detection": [
+"anomaly_scan",
+"detect_threshold",
+"window_stats",
+"alert_plan"
+],
+"optimization": [
+"opt_space",
+"lp_solve_plan",
+"pareto_front",
+"constraint_budget"
+],
+"time-series": [
+"ts_features",
+"motif_scan",
+"forecast_plan",
+"backtest_stats"
+],
+"feature-engineering": [
+"feature_plan",
+"imbalance_plan",
+"leakage_check"
+],
+"sensitivity-uq": [
+"sobol_index",
+"sample_plan",
+"surrogate_plan"
+],
+"simulation": [
+"abm_spec",
+"queue_stats",
+"ode_solve",
+"sim_experiment"
+],
+"web-extract": [
+"extract_text",
+"extract_links",
+"page_metadata",
+"html_clean"
+],
+"feed-monitor": [
+"feed_parse",
+"watch_plan",
+"page_diff",
+"archive_plan"
+],
+"social-capture": [
+"media_plan",
+"transcript_plan",
+"profile_export_plan",
+"social_search_plan"
+],
+"osint": [
+"footprint_plan",
+"username_check",
+"metadata_extract",
+"exposure_score"
+],
+"web-archive": [
+"warc_plan",
+"replay_plan",
+"archive_plan",
+"page_diff"
+],
+"http-client": [
+"request_plan",
+"curl_build",
+"response_audit"
+],
+"attack-surface": [
+"scan_scope_check",
+"asset_enum_plan",
+"dns_plan"
+],
+"secrets-scan": [
+"secret_rules",
+"secret_scan",
+"entropy_report"
+],
+"supply-chain": [
+"sbom_plan",
+"vuln_match",
+"policy_gate"
+],
+"runtime-security": [
+"rule_eval",
+"log_parse",
+"waf_plan"
+],
+"security-ops": [
+"ioc_extract",
+"engagement_plan",
+"finding_triage",
+"detonation_plan",
+"attack_map"
+],
+"secrets-crypto": [
+"secret_plan",
+"crypto_plan",
+"cert_plan",
+"provenance_plan"
+],
+"network-ops": [
+"capture_plan",
+"throughput_plan",
+"path_analysis"
+],
+"self-hosting": [
+"deploy_plan",
+"service_catalog",
+"rollback_plan"
+],
+"identity-access": [
+"sso_plan",
+"rbac_check",
+"token_audit"
+],
+"analytics": [
+"event_plan",
+"funnel_analysis",
+"attribution_plan"
+],
+"observability": [
+"check_plan",
+"slo_plan",
+"status_page_plan"
+],
+"backup-storage": [
+"backup_plan",
+"retention_policy",
+"integrity_check"
+],
+"dns-proxy": [
+"proxy_plan",
+"tunnel_plan",
+"tls_plan"
+],
+"test-automation": [
+"test_plan",
+"property_plan",
+"mutation_plan",
+"fixture_plan"
+],
+"load-testing": [
+"load_plan",
+"scenario_plan",
+"slo_load_check"
+],
+"api-contract": [
+"contract_plan",
+"api_test_plan",
+"mock_plan",
+"compat_check"
+],
+"fuzzing": [
+"fuzz_plan",
+"corpus_plan",
+"crash_triage"
+],
+"ui-visual": [
+"visual_plan",
+"snapshot_policy",
+"visual_diff_check"
+],
+"data-validation": [
+"schema_check",
+"coerce_plan",
+"quality_rules",
+"type_map"
+],
+"api-spec": [
+"spec_lint",
+"codegen_plan",
+"doc_site_plan",
+"mock_from_spec"
+],
+"scheduling": [
+"cron_check",
+"schedule_plan",
+"queue_plan",
+"retry_policy"
+],
+"resilience": [
+"cache_plan",
+"rate_limit_plan",
+"breaker_plan",
+"bulkhead_plan"
+],
+"config-cli": [
+"config_resolve",
+"cli_scaffold",
+"log_plan",
+"tui_plan"
+],
+"messaging": [
+"topology_plan",
+"delivery_plan"
+],
+"accounting": [
+"ledger_balance",
+"invoice_plan",
+"billing_meter",
+"reconciliation"
+],
+"quant-finance": [
+"portfolio_opt",
+"risk_metrics",
+"factor_analysis",
+"backtest_stats"
+],
+"e-invoicing-tax": [
+"invoice_format",
+"id_check",
+"tax_calc",
+"fx_convert"
+],
+"audio": [
+"audio_features",
+"stem_plan",
+"tts_plan",
+"asr_plan"
+],
+"video": [
+"transcode_plan",
+"scene_split",
+"render_plan"
+],
+"image": [
+"image_plan",
+"enhance_plan",
+"augment_plan"
+],
+"music-library": [
+"tag_plan",
+"library_scan"
+],
+"graph-analytics": [
+"graph_stats",
+"centrality",
+"community_detect",
+"link_prediction"
+],
+"graph-database": [
+"graph_query",
+"sparql_plan",
+"shacl_check",
+"schema_design"
+],
+"knowledge-ontology": [
+"ontology_check",
+"concept_relate",
+"schema_map"
+],
+"datasets": [
+"dataset_card",
+"label_plan",
+"kappa_check"
+],
+"synthetic-data": [
+"synth_plan",
+"fidelity_check",
+"privacy_check"
+],
+"data-profiling": [
+"profile_table",
+"eda_report",
+"outlier_scan"
+],
+"math-symbolic": [
+"units_check",
+"symbolic_solve",
+"precision_plan"
+],
+"compute-accel": [
+"jit_plan",
+"vector_plan",
+"dataframe_scale_plan"
+],
+"sandbox-runtime": [
+"sandbox_plan",
+"isolation_check",
+"exec_plan",
+"mount_policy",
+"egress_policy"
+],
+"container-build": [
+"container_image_plan",
+"layer_audit",
+"repro_build_plan",
+"image_size_budget"
+],
+"rule-engine": [
+"rule_match",
+"decision_table",
+"cel_expr",
+"policy_matrix"
+],
+"workflow-orchestration": [
+"durable_exec_plan",
+"saga_plan",
+"signal_wait_plan",
+"orchestration_check"
+],
+"cicd-pipeline": [
+"pipeline_plan",
+"runner_matrix",
+"gate_policy"
+],
+"agent-sdk": [
+"agent_spec",
+"tool_schema",
+"handoff_plan",
+"agent_cost_plan"
+],
+"multi-agent": [
+"role_plan",
+"debate_round",
+"consensus_check",
+"turn_budget"
+],
+"agent-harness": [
+"context_budget_plan",
+"patch_plan",
+"repo_map",
+"agent_cost_plan"
+],
+"agent-workflow": [
+"spec_plan",
+"acceptance_check",
+"iteration_plan",
+"agent_cost_plan"
+],
+"mcp-host": [
+"mcp_config",
+"mcp_route",
+"mcp_capability_check",
+"mcp_gateway_plan"
+],
+"mcp-server": [
+"mcp_tool_surface",
+"mcp_risk_review",
+"mcp_args_plan"
+],
+"api-codegen": [
+"spec_parse",
+"codegen_plan_adv",
+"breaking_change_check",
+"spec_diff"
+],
+"graphql-api": [
+"gql_schema_check",
+"resolver_plan",
+"gql_query_cost",
+"federation_check"
+],
+"vector-search": [
+"ann_config",
+"index_plan",
+"recall_estimate",
+"vector_budget"
+],
+"payments-ledger": [
+"ledger_post_plan",
+"double_entry_check",
+"settlement_plan",
+"ach_validate",
+"iso20022_plan"
+],
+"smart-contract": [
+"contract_audit",
+"gas_plan",
+"tx_plan",
+"contract_risk_review"
+],
+"chain-security": [
+"fuzz_scope_plan",
+"invariant_plan",
+"symbolic_plan",
+"audit_report"
+],
+"chain-client": [
+"chain_tx_plan",
+"wallet_plan",
+"abi_call_plan",
+"chain_risk_check"
+],
+"chain-node": [
+"node_health_plan",
+"sync_budget",
+"rpc_policy",
+"chain_storage_plan"
+],
+"agent-economy": [
+"agent_wallet_policy",
+"onchain_agent_plan",
+"payment_rail_plan",
+"agent_spend_limit"
+],
+"chain-platform": [
+"indexer_plan",
+"explorer_plan",
+"oracle_plan",
+"storage_chain_plan"
+],
+"lms-platform": [
+"course_plan",
+"gradebook_policy",
+"lti_check",
+"roster_plan"
+],
+"learning-science": [
+"srs_schedule",
+"retention_estimate",
+"assessment_plan",
+"curriculum_plan"
+],
+"hpc": [
+"rank_map",
+"comm_plan",
+"scaling_model",
+"build_matrix"
+],
+"profiling": [
+"profile_plan",
+"hotspot_report",
+"roofline_check",
+"trace_budget"
+],
+"sparse-solver": [
+"solver_plan",
+"precond_plan",
+"sparsity_check",
+"fill_estimate"
+],
+"graph-partitioning": [
+"partition_plan",
+"partition_quality"
+],
+"cfd": [
+"mesh_quality",
+"cfd_budget",
+"stability_check",
+"bc_check"
+],
+"coastal-hydro": [
+"grid_plan",
+"forcing_check",
+"flood_scenario",
+"sediment_budget"
+],
+"astronomy": [
+"obs_plan",
+"fov_plan",
+"photometry_plan",
+"spectra_plan"
+],
+"gnss": [
+"signal_plan",
+"position_budget",
+"acq_plan"
+],
+"physics-engine": [
+"sim_plan",
+"timestep_check",
+"contact_budget"
+],
+"cheminformatics": [
+"mol_check",
+"smiles_stats",
+"conformer_plan",
+"descriptor_plan"
+],
+"os-kernel": [
+"kernel_plan",
+"iso_plan",
+"syscall_plan",
+"boot_budget"
+],
+"desktop-app": [
+"desktop_plan",
+"bundle_plan",
+"sign_plan",
+"runtime_budget"
+],
+"web-browser": [
+"browser_profile",
+"browser_privacy_check",
+"engine_budget"
+],
+"browser-automation": [
+"automation_plan",
+"stealth_check",
+"session_budget"
+],
+"home-automation": [
+"device_map",
+"home_scene_plan",
+"event_budget"
+],
+"ecs": [
+"entity_plan",
+"archetype_plan",
+"query_cost"
+],
+"text-analytics": [
+"topic_plan",
+"keyphrase_plan",
+"sentiment_plan",
+"dedup_plan",
+"spell_plan",
+"language_check"
+],
+"document-ai": [
+"parse_plan",
+"layout_plan",
+"table_plan",
+"ocr_budget",
+"extract_plan"
+],
+"assessment-tool": [
+"grader_plan",
+"contest_policy",
+"testcase_plan",
+"rubric_plan"
+],
+"bioinformatics": [
+"seq_qc_plan",
+"alignment_plan",
+"variant_calling_plan",
+"rna_quant_plan",
+"pipeline_resources"
+],
+"single-cell": [
+"scrna_plan",
+"qc_thresholds",
+"cluster_plan",
+"annotation_plan"
+],
+"protein-omics": [
+"structure_plan",
+"affinity_plan",
+"design_plan",
+"sequence_model_plan"
+],
+"vision-models": [
+"detection_plan",
+"segmentation_plan",
+"pose_plan",
+"ocr_plan",
+"augmentation_plan"
+],
+"vision-toolkit": [
+"model_zoo_plan",
+"tracking_plan",
+"embedding_plan",
+"face_pipeline_plan",
+"tiling_plan"
+],
+"voice-stack": [
+"voice_asr_plan",
+"voice_tts_plan",
+"wakeword_plan",
+"voice_assistant_plan",
+"alignment_plan_speech"
+],
+"talking-head": [
+"talking_head_plan",
+"lip_sync_plan",
+"portrait_plan"
+],
+"dataviz": [
+"chart_spec",
+"data_reduction_plan",
+"table_plan",
+"chart_accessibility"
+],
+"design-system": [
+"design_token_plan",
+"component_audit",
+"table_ui_plan",
+"theme_contrast_check"
+],
+"markdown-render": [
+"md_render_plan",
+"md_ast_audit",
+"md_safety_check"
+],
+"templating": [
+"template_plan",
+"template_safety_audit",
+"scaffold_plan"
+],
+"scaffolding": [
+"project_scaffold_plan",
+"template_var_plan"
+],
+"config-format": [
+"config_validate",
+"schema_diff_plan",
+"yaml_risk_check"
+],
+"data-cli": [
+"query_plan_cli",
+"csv_profile",
+"json_query_plan",
+"table_transform_plan"
+],
+"database-cli": [
+"db_session_plan",
+"query_safety_check"
+],
+"fast-serde": [
+"serde_plan",
+"schema_migration_plan"
+],
+"async-runtime": [
+"concurrency_plan",
+"progress_plan",
+"file_watch_plan"
+],
+"sat-solving": [
+"cnf_plan",
+"sat_budget",
+"solver_pick"
+],
+"carbon-sustainability": [
+"carbon_estimate",
+"energy_budget",
+"lca_plan"
+],
+"compliance-audit": [
+"control_map",
+"audit_plan",
+"oscal_check"
+],
+"adversarial-ml": [
+"attack_plan",
+"robustness_check",
+"model_scan_plan"
+],
+"navigation-sim": [
+"flight_sim_plan",
+"track_plan",
+"route_budget"
+],
+"catalog-registry": [
+"catalog_search",
+"catalog_entry",
+"catalog_audit"
+],
+"3d-reconstruction": [
+"scene_plan",
+"splat_budget",
+"camera_plan"
+],
+"robotics-middleware": [
+"ros_graph_plan",
+"qos_profile",
+"tf_tree_check",
+"launch_plan"
+],
+"autonomy-stack": [
+"drive_scenario",
+"sensor_fusion_plan",
+"flight_plan",
+"geofence_check"
+],
+"quality-management": [
+"spc_chart",
+"process_capability",
+"fmea_rpn",
+"capa_plan"
+],
+"predictive-maintenance": [
+"bearing_fault_freqs",
+"vibration_features",
+"rul_estimate"
+],
+"telecom-oss": [
+"usage_rating",
+"sla_breach",
+"capacity_plan",
+"cdr_plan"
+],
+"aml-kyc": [
+"sanctions_match",
+"entity_risk_score",
+"transaction_monitor"
+],
+"dfir-forensics": [
+"timeline_merge",
+"artifact_triage",
+"hash_manifest"
+],
+"defi-protocol": [
+"swap_quote",
+"il_estimate",
+"lp_metrics"
+],
+"zk-proofs": [
+"circuit_budget",
+"proof_size_plan",
+"setup_plan"
+],
+"clinical-informatics": [
+"hl7_parse",
+"fhir_check",
+"dicom_plan",
+"terminology_map"
+],
+"data-platform": [
+"partition_plan",
+"compaction_plan",
+"table_design",
+"query_cost"
+],
+"geo-spatial": [
+"tile_index",
+"geojson_check",
+"reproject_plan"
+],
+"precision-ag": [
+"field_coverage",
+"spray_plan",
+"isobus_plan"
+],
+"bim-plm": [
+"model_check",
+"quantity_takeoff",
+"handover_plan"
+],
+"weather-climate": [
+"grib_plan",
+"station_qc",
+"forecast_verify"
+],
+"scholarly-publishing": [
+"doi_normalize",
+"citation_parse",
+"metadata_check"
+],
+"game-engine": [
+"engine_plan",
+"engine_profile",
+"asset_pipeline"
+],
+"3d-cad": [
+"mesh_plan",
+"cad_format_check",
+"cad_export_plan"
+],
+"photo-management": [
+"photo_plan",
+"photo_metadata_schema",
+"library_plan"
+],
+"video-editing": [
+"edit_plan",
+"render_budget",
+"timeline_check"
+],
+"daw-audio": [
+"session_plan",
+"latency_budget",
+"plugin_check"
+],
+"music-notation": [
+"score_plan",
+"notation_check",
+"notation_export_matrix"
+],
+"music-programming": [
+"synth_plan",
+"dsp_budget",
+"patch_check"
+],
+"live-coding": [
+"live_plan",
+"pattern_check",
+"performance_budget"
+],
+"midi-music": [
+"midi_plan",
+"midi_check",
+"midi_device_matrix"
+],
+"audio-analysis": [
+"analysis_plan",
+"audio_feature_matrix",
+"analysis_budget"
+],
+"asr-speech": [
+"asr_engine_plan",
+"wer_budget",
+"speech_audio_check"
+],
+"rtc-media": [
+"rtc_plan",
+"sfu_budget",
+"rtc_codec_matrix"
+],
+"quic-transport": [
+"transport_plan",
+"congestion_check",
+"quic_budget"
+],
+"web-media-standards": [
+"media_api_plan",
+"media_api_check",
+"media_compat_matrix"
+],
+"codec": [
+"codec_plan",
+"codec_quality_budget",
+"codec_matrix"
+],
+"quantum-computing": [
+"circuit_plan",
+"qubit_budget",
+"quantum_backend_matrix"
+],
+"quantum-manybody": [
+"manybody_plan",
+"bond_budget",
+"manybody_check"
+],
+"quantum-chemistry": [
+"qchem_plan",
+"basis_check",
+"scf_budget"
+],
+"materials-md": [
+"md_plan",
+"md_system_check",
+"md_budget"
+],
+"notebook": [
+"notebook_plan",
+"kernel_check",
+"repro_check"
+],
+"statistics": [
+"stat_plan",
+"assumption_check",
+"power_budget"
+],
+"automotive-can": [
+"can_plan",
+"dbc_check",
+"bus_budget"
+],
+"power-grid": [
+"grid_plan",
+"powerflow_check",
+"grid_budget"
+],
+"industrial-scada": [
+"scada_plan",
+"point_map_schema",
+"protocol_check"
+],
+"adtech": [
+"ad_plan",
+"bid_budget",
+"consent_check"
+],
+"cdn": [
+"cdn_plan",
+"cache_budget",
+"tls_check"
+],
+"dns-server": [
+"dns_plan",
+"zone_check",
+"dns_budget"
+],
+"email-server": [
+"mail_plan",
+"mail_auth_check",
+"mail_budget"
+],
+"trading-infra": [
+"fix_plan",
+"fix_check",
+"fix_latency_budget"
+],
+"legaltech": [
+"legal_plan",
+"citation_check",
+"legal_doc_schema"
+],
+"proptech": [
+"property_plan",
+"listing_check",
+"rent_budget"
+],
+"docs-tooling": [
+"docs_plan",
+"docs_check",
+"docs_site_matrix"
+],
+"i18n": [
+"l10n_plan",
+"locale_check",
+"locale_matrix"
+],
+"datetime": [
+"time_plan",
+"tz_check",
+"duration_budget"
+],
+"task-queue": [
+"task_queue_plan",
+"queue_check",
+"backlog_budget"
+],
+"kubernetes": [
+"k8s_plan",
+"manifest_check",
+"cluster_budget"
+],
+"mlops-platform": [
+"serve_plan",
+"rollout_check",
+"serve_budget"
+],
+"storage-virtualization": [
+"storage_plan",
+"fs_check",
+"storage_budget"
+],
+"web-framework": [
+"web_plan",
+"route_check",
+"web_budget"
+],
+"js-toolchain": [
+"bundle_plan",
+"bundle_budget",
+"config_check"
+],
+"database": [
+"db_plan",
+"db_schema_check",
+"db_budget"
+],
+"ml-framework": [
+"ml_plan",
+"ml_config_check",
+"ml_memory_budget"
+],
+"vision-ocr": [
+"ocr_pipeline_plan",
+"ocr_input_check",
+"ocr_throughput_budget"
+],
+"map-viz": [
+"map_layer_plan",
+"map_source_check",
+"map_budget"
+],
+"ui-framework": [
+"ui_plan",
+"a11y_check",
+"ui_budget"
+],
+"css-framework": [
+"css_plan",
+"token_check",
+"css_budget"
+],
+"web-animation": [
+"anim_plan",
+"keyframe_check",
+"anim_budget"
+],
+"icon-library": [
+"icon_plan",
+"icon_check",
+"icon_budget"
+],
+"typography": [
+"type_plan",
+"font_check",
+"font_budget"
+],
+"pdf-tooling": [
+"pdf_plan",
+"pdf_structure_check",
+"pdf_budget"
+],
+"media-libs": [
+"av_plan",
+"av_stream_check",
+"av_budget"
+],
+"compiler": [
+"compiler_plan",
+"ir_check",
+"compile_budget"
+],
+"verified-compiler": [
+"vc_plan",
+"proof_obligation_check",
+"vc_budget"
+],
+"formal-methods": [
+"proof_plan",
+"property_check",
+"proof_budget"
+],
+"database-research": [
+"dbres_plan",
+"query_plan_check",
+"dbres_budget"
+],
+"routing-rpki": [
+"rpki_plan",
+"roa_check",
+"rpki_budget"
+],
+"cloud-storage": [
+"object_store_plan",
+"bucket_check",
+"object_budget"
+],
+"serverless": [
+"faas_plan",
+"handler_check",
+"faas_budget"
+],
+"baas-cms": [
+"baas_plan",
+"collection_check",
+"baas_budget"
+],
+"ecommerce-forms": [
+"shop_plan",
+"form_check",
+"order_budget"
+],
+"wiki": [
+"wiki_plan",
+"markup_check",
+"wiki_budget"
+],
+"notes": [
+"notes_plan",
+"md_check",
+"notes_budget"
+],
+"diagramming": [
+"diagram_plan",
+"diagram_syntax_check",
+"diagram_budget"
+],
+"chat-fediverse": [
+"fedi_plan",
+"fedi_protocol_check",
+"fedi_budget"
+],
+"monitoring": [
+"monitor_plan",
+"alert_check",
+"monitor_budget"
+],
+"rfid-nfc": [
+"rfid_plan",
+"tag_check",
+"rfid_budget"
+],
+"lora-zigbee": [
+"radio_plan",
+"frame_check",
+"airtime_budget"
+],
+"space-flight": [
+"mission_plan",
+"ephemeris_check",
+"mission_budget"
+],
+"disaster-response": [
+"disaster_plan",
+"intake_check",
+"disaster_budget"
+],
+"mobile-security-re": [
+"mobile_plan",
+"build_manifest_check",
+"mobile_budget"
+],
+"password-audit": [
+"crack_plan",
+"hash_check",
+"crack_budget"
+],
+"wireless-security": [
+"wifi_plan",
+"capture_check",
+"wifi_budget"
+],
+"security-wordlists": [
+"wordlist_plan",
+"payload_check",
+"wordlist_budget"
+],
+"web-pentest": [
+"pentest_plan",
+"request_check",
+"pentest_budget"
+],
+"cloud-security": [
+"cspm_plan",
+"policy_check",
+"cspm_budget"
+],
+"malware-analysis": [
+"malware_plan",
+"sample_check",
+"malware_budget"
+],
+"terminal-shell": [
+"shell_plan",
+"rc_check",
+"shell_budget"
+],
+"editor-ide": [
+"editor_plan",
+"editor_plugin_check",
+"editor_budget"
+],
+"build-package": [
+"build_plan",
+"build_manifest_check",
+"build_budget"
+],
+"ci-provisioning": [
+"ci_plan",
+"playbook_check",
+"runner_budget"
+],
+"waf": [
+"waf_deploy_plan",
+"rule_check",
+"waf_budget"
+],
+"crypto-lib": [
+"crypto_tls_plan",
+"cipher_check",
+"tls_budget"
+],
+"post-quantum": [
+"pqc_plan",
+"kem_check",
+"pqc_budget"
+],
+"zk-mpc-he": [
+"zk_plan",
+"circuit_check",
+"zk_budget"
+],
+"did-vc": [
+"did_plan",
+"credential_check",
+"did_budget"
+],
+"blockchain-defi": [
+"chain_contract_plan",
+"abi_check",
+"gas_budget"
+],
+"sdr-space": [
+"sdr_plan",
+"iq_check",
+"sdr_budget"
+],
+"bi-analytics": [
+"bi_plan",
+"metric_check",
+"bi_budget"
+],
+"python-packaging": [
+"pkg_plan",
+"pkg_metadata_check",
+"pkg_budget"
+],
+"testing": [
+"suite_plan",
+"fixture_check",
+"testtime_budget"
+],
+"serialization": [
+"serial_plan",
+"schema_compat_check",
+"payload_budget"
+],
+"array-storage": [
+"array_plan",
+"chunk_check",
+"array_budget"
+],
+"dataframe": [
+"df_plan",
+"dtype_check",
+"df_budget"
+],
+"dashboard-app": [
+"dashboard_plan",
+"callback_check",
+"dashboard_budget"
+],
+"web-framework-python": [
+"pyweb_plan",
+"asgi_check",
+"pyweb_budget"
+],
+"web-framework-go": [
+"goweb_plan",
+"middleware_check",
+"goweb_budget"
+],
+"web-framework-rust": [
+"rustweb_plan",
+"extractor_check",
+"rustweb_budget"
+],
+"web-framework-jvm": [
+"jvmweb_plan",
+"filter_check",
+"jvmweb_budget"
+],
+"frontend-framework": [
+"frontend_plan",
+"fe_route_check",
+"frontend_budget"
+],
+"js-build": [
+"jsbuild_plan",
+"bundler_config_check",
+"jsbuild_budget"
+],
+"app-testing": [
+"apptest_plan",
+"selector_check",
+"apptest_budget"
+],
+"mobile-framework": [
+"mobileapp_plan",
+"platform_check",
+"mobileapp_budget"
+],
+"web-framework-ruby-php": [
+"rubyp_plan",
+"rack_check",
+"rubyp_budget"
+],
+"web-framework-misc": [
+"miscweb_plan",
+"service_check",
+"miscweb_budget"
+],
+"orm-migration": [
+"orm_plan",
+"migration_check",
+"orm_budget"
+],
+"rust-ecosystem": [
+"rust_crate_plan",
+"rust_feature_check",
+"rust_build_budget"
+],
+"go-ecosystem": [
+"go_module_plan",
+"go_service_check",
+"go_binary_budget"
+],
+"secrets-privacy": [
+"vault_plan",
+"vault_check",
+"secret_rotation_budget"
+],
+"social-frontends": [
+"frontend_plan",
+"feed_check",
+"instance_budget"
+],
+"vpn-tunnel": [
+"tunnel_plan",
+"tunnel_check",
+"tunnel_budget"
+],
+"network-privacy": [
+"privacy_net_plan",
+"dns_privacy_check",
+"resolver_budget"
+],
+"astro-science": [
+"science_pipeline_plan",
+"science_config_check",
+"science_compute_budget"
+],
+"data-viz": [
+"viz_plan",
+"viz_check",
+"chart_budget"
+],
+"ui-components": [
+"component_adopt_plan",
+"component_api_check",
+"component_bundle_budget"
+],
+"fintech": [
+"ledger_plan",
+"payment_check",
+"settlement_budget"
+],
+"travel-sports": [
+"trip_plan",
+"dataset_check",
+"itinerary_budget"
+],
+"translation-speech": [
+"asr_plan",
+"model_quality_check",
+"inference_budget"
+],
+"civic-tech": [
+"civic_plan",
+"participation_check",
+"community_budget"
+],
+"iot-home": [
+"home_plan",
+"device_check",
+"iot_budget"
+],
+"web-3d": [
+"scene_graph_plan",
+"asset_check_3d",
+"render_budget_3d"
+],
+"e-commerce": [
+"store_plan",
+"store_catalog_check",
+"store_budget"
+],
+"crm-helpdesk": [
+"crm_plan",
+"pipeline_check",
+"ticket_budget"
+],
+"computer-use": [
+"computer_plan",
+"action_check",
+"vision_budget"
+],
+"ai-gateway": [
+"route_model",
+"fallback_plan",
+"cost_estimate",
+"gateway_rate_plan"
+],
+"spreadsheet": [
+"sheet_plan",
+"formula_check",
+"range_plan",
+"pivot_plan"
+],
+"erp-suite": [
+"module_map",
+"erp_ledger_plan",
+"stock_plan",
+"payroll_plan"
+],
+"email-marketing": [
+"campaign_plan",
+"list_hygiene",
+"send_budget",
+"deliverability_check"
+],
+"feature-flags": [
+"flag_plan",
+"rollout_pct",
+"variant_assign",
+"exposure_audit"
+],
+"desktop-automation": [
+"action_plan",
+"window_map",
+"selector_strategy",
+"risk_check"
+],
+"notification": [
+"channel_plan",
+"notify_dedup_plan",
+"escalation_plan",
+"quiet_hours"
+],
+"game-library": [
+"game_scan",
+"metadata_match",
+"playtime_stats",
+"save_backup_plan"
+],
+"iac-terraform": [
+"tf_module_plan",
+"tf_plan_review",
+"tf_state_budget",
+"tf_var_matrix"
+],
+"embedded-firmware": [
+"fw_board_plan",
+"fw_firmware_check",
+"fw_flash_budget",
+"fw_pin_map"
+],
+"search-engine": [
+"se_index_plan",
+"se_index_check",
+"se_index_budget",
+"se_query_matrix"
+]
+}

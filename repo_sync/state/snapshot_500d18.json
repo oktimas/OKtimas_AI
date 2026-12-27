@@ -1,0 +1,300 @@
+{
+ "updated": "2026-12-23T11:42:21+00:00",
+ "dest": "F:\\OKTIMAS_REPOS",
+ "repos": {
+  "mattpocock/skills": {
+   "n": "2",
+   "slug": "mattpocock/skills",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\mattpocock__skills.tar.gz",
+   "status": "present"
+  },
+  "morluto/rea": {
+   "n": "1",
+   "slug": "morluto/rea",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\morluto__rea.tar.gz",
+   "status": "present"
+  },
+  "affaan-m/ECC": {
+   "n": "4",
+   "slug": "affaan-m/ECC",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\affaan-m__ECC.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 37.63,
+   "url": "https://codeload.github.com/affaan-m/ECC/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "obra/superpowers": {
+   "n": "3",
+   "slug": "obra/superpowers",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\obra__superpowers.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.59,
+   "url": "https://codeload.github.com/obra/superpowers/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "deepseek-ai/deepseek-harness": {
+   "n": "5",
+   "slug": "deepseek-ai/deepseek-harness",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\deepseek-ai__deepseek-harness.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 57.6,
+   "url": "https://codeload.github.com/deepseek-ai/deepseek-harness/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "NousResearch/hermes-agent": {
+   "n": "6",
+   "slug": "NousResearch/hermes-agent",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\NousResearch__hermes-agent.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 120.38,
+   "url": "https://codeload.github.com/NousResearch/hermes-agent/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "anomalyco/opencode": {
+   "n": "7",
+   "slug": "anomalyco/opencode",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\anomalyco__opencode.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "n8n-io/n8n": {
+   "n": "9",
+   "slug": "n8n-io/n8n",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\n8n-io__n8n.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 72.43,
+   "url": "https://codeload.github.com/n8n-io/n8n/tar.gz/refs/heads/master",
+   "license": "unverified",
+   "license_file": "license-enforcement.md"
+  },
+  "firecrawl/firecrawl": {
+   "n": "8",
+   "slug": "firecrawl/firecrawl",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\firecrawl__firecrawl.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 9.74,
+   "url": "https://codeload.github.com/firecrawl/firecrawl/tar.gz/refs/heads/main",
+   "license": "AGPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "DietrichGebert/ponytail": {
+   "n": "10",
+   "slug": "DietrichGebert/ponytail",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\DietrichGebert__ponytail.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 11.24,
+   "url": "https://codeload.github.com/DietrichGebert/ponytail/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "anthropics/skills": {
+   "n": "11",
+   "slug": "anthropics/skills",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\anthropics__skills.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 4.5,
+   "url": "https://codeload.github.com/anthropics/skills/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE.txt"
+  },
+  "ultraworkers/claw-code": {
+   "n": "12",
+   "slug": "ultraworkers/claw-code",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\ultraworkers__claw-code.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 7.01,
+   "url": "https://codeload.github.com/ultraworkers/claw-code/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "stablyai/orca": {
+   "n": "14",
+   "slug": "stablyai/orca",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\stablyai__orca.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 107.46,
+   "url": "https://codeload.github.com/stablyai/orca/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "msitarzewski/agency-agents": {
+   "n": "15",
+   "slug": "msitarzewski/agency-agents",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\msitarzewski__agency-agents.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 1.7,
+   "url": "https://codeload.github.com/msitarzewski/agency-agents/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "langgenius/dify": {
+   "n": "16",
+   "slug": "langgenius/dify",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\langgenius__dify.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 52.78,
+   "url": "https://codeload.github.com/langgenius/dify/tar.gz/refs/heads/main",
+   "license": "unverified",
+   "license_file": "LICENSE"
+  },
+  "farion1231/cc-switch": {
+   "n": "17",
+   "slug": "farion1231/cc-switch",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\farion1231__cc-switch.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 43.29,
+   "url": "https://codeload.github.com/farion1231/cc-switch/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "Graphify-Labs/graphify": {
+   "n": "18",
+   "slug": "Graphify-Labs/graphify",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Graphify-Labs__graphify.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.17,
+   "url": "https://codeload.github.com/Graphify-Labs/graphify/tar.gz/refs/heads/main",
+   "license": "unverified",
+   "license_file": ""
+  },
+  "open-webui/open-webui": {
+   "n": "19",
+   "slug": "open-webui/open-webui",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\open-webui__open-webui.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 19.2,
+   "url": "https://codeload.github.com/open-webui/open-webui/tar.gz/refs/heads/main",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE"
+  },
+  "Snailclimb/JavaGuide": {
+   "n": "20",
+   "slug": "Snailclimb/JavaGuide",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Snailclimb__JavaGuide.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 6.83,
+   "url": "https://codeload.github.com/Snailclimb/JavaGuide/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "Significant-Gravitas/AutoGPT": {
+   "n": "13",
+   "slug": "Significant-Gravitas/AutoGPT",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Significant-Gravitas__AutoGPT.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 254.69,
+   "url": "https://codeload.github.com/Significant-Gravitas/AutoGPT/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "anthropics/claude-code": {
+   "n": "21",
+   "slug": "anthropics/claude-code",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\anthropics__claude-code.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 12.52,
+   "url": "https://codeload.github.com/anthropics/claude-code/tar.gz/refs/heads/main",
+   "license": "unverified",
+   "license_file": "LICENSE.md"
+  },
+  "langchain-ai/langchain": {
+   "n": "23",
+   "slug": "langchain-ai/langchain",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\langchain-ai__langchain.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 20.47,
+   "url": "https://codeload.github.com/langchain-ai/langchain/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "Shubhamsaboo/awesome-llm-apps": {
+   "n": "24",
+   "slug": "Shubhamsaboo/awesome-llm-apps",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Shubhamsaboo__awesome-llm-apps.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 36.24,
+   "url": "https://codeload.github.com/Shubhamsaboo/awesome-llm-apps/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "x1xhlol/system-prompts-and-models-of-ai-tools": {
+   "n": "25",
+   "slug": "x1xhlol/system-prompts-and-models-of-ai-tools",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\x1xhlol__system-prompts-and-models-of-ai-tools.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.81,
+   "url": "https://codeload.github.com/x1xhlol/system-prompts-and-models-of-ai-tools/tar.gz/refs/heads/main",
+   "license": "AGPL-3.0",
+   "license_file": "LICENSE.md"
+  },
+  "langflow-ai/langflow": {
+   "n": "22",
+   "slug": "langflow-ai/langflow",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\langflow-ai__langflow.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 144.44,
+   "url": "https://codeload.github.com/langflow-ai/langflow/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "VoltAgent/awesome-design-md": {
+   "n": "27",
+   "slug": "VoltAgent/awesome-design-md",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\VoltAgent__awesome-design-md.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 1.08,
+   "url": "https://codeload.github.com/VoltAgent/awesome-design-md/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "garrytan/gstack": {
+   "n": "26",
+   "slug": "garrytan/gstack",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\garrytan__gstack.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 34.17,
+   "url": "https://codeload.github.com/garrytan/gstack/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "openai/codex": {
+   "n": "28",
+   "slug": "openai/codex",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\openai__codex.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 26.82,
+   "url": "https://codeload.github.com/openai/codex/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  }
+ }
+}

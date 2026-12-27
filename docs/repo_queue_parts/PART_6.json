@@ -1,0 +1,5588 @@
+[
+ {
+  "queue_id": 1214,
+  "name": "Time-MoE",
+  "repo": "time-moe/time-moe",
+  "url": "https://github.com/time-moe/time-moe",
+  "key": "time-moe/time-moe",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 524,
+    "original_number": "524",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1215,
+  "name": "NGBoost",
+  "repo": "stanfordmlgroup/ngboost",
+  "url": "https://github.com/stanfordmlgroup/ngboost",
+  "key": "stanfordmlgroup/ngboost",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 525,
+    "original_number": "525",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1216,
+  "name": "TabM",
+  "repo": "yandex-research/tabm",
+  "url": "https://github.com/yandex-research/tabm",
+  "key": "yandex-research/tabm",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 526,
+    "original_number": "526",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1217,
+  "name": "TabR",
+  "repo": "yandex-research/tabular-dl-tabr",
+  "url": "https://github.com/yandex-research/tabular-dl-tabr",
+  "key": "yandex-research/tabular-dl-tabr",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 527,
+    "original_number": "527",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1218,
+  "name": "RTDL",
+  "repo": "yandex-research/rtdl",
+  "url": "https://github.com/yandex-research/rtdl",
+  "key": "yandex-research/rtdl",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 528,
+    "original_number": "528",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1219,
+  "name": "SAINT",
+  "repo": "somepago/saint",
+  "url": "https://github.com/somepago/saint",
+  "key": "somepago/saint",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 529,
+    "original_number": "529",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1220,
+  "name": "TabTransformer PyTorch",
+  "repo": "lucidrains/tab-transformer-pytorch",
+  "url": "https://github.com/lucidrains/tab-transformer-pytorch",
+  "key": "lucidrains/tab-transformer-pytorch",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 530,
+    "original_number": "530",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1221,
+  "name": "PyTorch Tabular",
+  "repo": "manujosephv/pytorch_tabular",
+  "url": "https://github.com/manujosephv/pytorch_tabular",
+  "key": "manujosephv/pytorch_tabular",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 531,
+    "original_number": "531",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1222,
+  "name": "TabICL",
+  "repo": "soda-inria/tabicl",
+  "url": "https://github.com/soda-inria/tabicl",
+  "key": "soda-inria/tabicl",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 532,
+    "original_number": "532",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1223,
+  "name": "CARTE",
+  "repo": "soda-inria/carte",
+  "url": "https://github.com/soda-inria/carte",
+  "key": "soda-inria/carte",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 533,
+    "original_number": "533",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1224,
+  "name": "skrub",
+  "repo": "skrub-data/skrub",
+  "url": "https://github.com/skrub-data/skrub",
+  "key": "skrub-data/skrub",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 534,
+    "original_number": "534",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1225,
+  "name": "Feature-engine",
+  "repo": "feature-engine/feature_engine",
+  "url": "https://github.com/feature-engine/feature_engine",
+  "key": "feature-engine/feature_engine",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 535,
+    "original_number": "535",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1226,
+  "name": "Featuretools",
+  "repo": "alteryx/featuretools",
+  "url": "https://github.com/alteryx/featuretools",
+  "key": "alteryx/featuretools",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 536,
+    "original_number": "536",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1227,
+  "name": "category_encoders",
+  "repo": "scikit-learn-contrib/category_encoders",
+  "url": "https://github.com/scikit-learn-contrib/category_encoders",
+  "key": "scikit-learn-contrib/category_encoders",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 537,
+    "original_number": "537",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1228,
+  "name": "imbalanced-learn",
+  "repo": "scikit-learn-contrib/imbalanced-learn",
+  "url": "https://github.com/scikit-learn-contrib/imbalanced-learn",
+  "key": "scikit-learn-contrib/imbalanced-learn",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 538,
+    "original_number": "538",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1229,
+  "name": "BorutaPy",
+  "repo": "scikit-learn-contrib/boruta_py",
+  "url": "https://github.com/scikit-learn-contrib/boruta_py",
+  "key": "scikit-learn-contrib/boruta_py",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 539,
+    "original_number": "539",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1230,
+  "name": "mlxtend",
+  "repo": "rasbt/mlxtend",
+  "url": "https://github.com/rasbt/mlxtend",
+  "key": "rasbt/mlxtend",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 540,
+    "original_number": "540",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1231,
+  "name": "Yellowbrick",
+  "repo": "districtdatalabs/yellowbrick",
+  "url": "https://github.com/districtdatalabs/yellowbrick",
+  "key": "districtdatalabs/yellowbrick",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 541,
+    "original_number": "541",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1232,
+  "name": "scikit-optimize",
+  "repo": "scikit-optimize/scikit-optimize",
+  "url": "https://github.com/scikit-optimize/scikit-optimize",
+  "key": "scikit-optimize/scikit-optimize",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 542,
+    "original_number": "542",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1233,
+  "name": "skorch",
+  "repo": "skorch-dev/skorch",
+  "url": "https://github.com/skorch-dev/skorch",
+  "key": "skorch-dev/skorch",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 543,
+    "original_number": "543",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1234,
+  "name": "GraphGPS",
+  "repo": "rampasek/graphgps",
+  "url": "https://github.com/rampasek/graphgps",
+  "key": "rampasek/graphgps",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 544,
+    "original_number": "544",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1235,
+  "name": "Open Graph Benchmark",
+  "repo": "snap-stanford/ogb",
+  "url": "https://github.com/snap-stanford/ogb",
+  "key": "snap-stanford/ogb",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 545,
+    "original_number": "545",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1236,
+  "name": "Spektral",
+  "repo": "danielegrattarola/spektral",
+  "url": "https://github.com/danielegrattarola/spektral",
+  "key": "danielegrattarola/spektral",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 546,
+    "original_number": "546",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1237,
+  "name": "GraphCast",
+  "repo": "google-deepmind/graphcast",
+  "url": "https://github.com/google-deepmind/graphcast",
+  "key": "google-deepmind/graphcast",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 547,
+    "original_number": "547",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1238,
+  "name": "Jraph",
+  "repo": "google-deepmind/jraph",
+  "url": "https://github.com/google-deepmind/jraph",
+  "key": "google-deepmind/jraph",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 548,
+    "original_number": "548",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1239,
+  "name": "GraphSAGE",
+  "repo": "williamleif/graphsage",
+  "url": "https://github.com/williamleif/graphsage",
+  "key": "williamleif/graphsage",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 549,
+    "original_number": "549",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1240,
+  "name": "node2vec",
+  "repo": "aditya-grover/node2vec",
+  "url": "https://github.com/aditya-grover/node2vec",
+  "key": "aditya-grover/node2vec",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 550,
+    "original_number": "550",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1241,
+  "name": "Karate Club",
+  "repo": "benedekrozemberczki/karateclub",
+  "url": "https://github.com/benedekrozemberczki/karateclub",
+  "key": "benedekrozemberczki/karateclub",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 551,
+    "original_number": "551",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1242,
+  "name": "PyKEEN",
+  "repo": "pykeen/pykeen",
+  "url": "https://github.com/pykeen/pykeen",
+  "key": "pykeen/pykeen",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 552,
+    "original_number": "552",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1243,
+  "name": "DGL-KE",
+  "repo": "awslabs/dgl-ke",
+  "url": "https://github.com/awslabs/dgl-ke",
+  "key": "awslabs/dgl-ke",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 553,
+    "original_number": "553",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1244,
+  "name": "AmpliGraph",
+  "repo": "accenture/ampligraph",
+  "url": "https://github.com/accenture/ampligraph",
+  "key": "accenture/ampligraph",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 554,
+    "original_number": "554",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1245,
+  "name": "TorchDrug",
+  "repo": "deepgraphlearning/torchdrug",
+  "url": "https://github.com/deepgraphlearning/torchdrug",
+  "key": "deepgraphlearning/torchdrug",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 555,
+    "original_number": "555",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1246,
+  "name": "nano-graphrag",
+  "repo": "gusye1234/nano-graphrag",
+  "url": "https://github.com/gusye1234/nano-graphrag",
+  "key": "gusye1234/nano-graphrag",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 556,
+    "original_number": "556",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1247,
+  "name": "LightRAG",
+  "repo": "hkuds/lightrag",
+  "url": "https://github.com/hkuds/lightrag",
+  "key": "hkuds/lightrag",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 557,
+    "original_number": "557",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1248,
+  "name": "Fast GraphRAG",
+  "repo": "circlemind-ai/fast-graphrag",
+  "url": "https://github.com/circlemind-ai/fast-graphrag",
+  "key": "circlemind-ai/fast-graphrag",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 558,
+    "original_number": "558",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1249,
+  "name": "GraphRAG SDK",
+  "repo": "falkordb/graphrag-sdk",
+  "url": "https://github.com/falkordb/graphrag-sdk",
+  "key": "falkordb/graphrag-sdk",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 559,
+    "original_number": "559",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1250,
+  "name": "FalkorDB",
+  "repo": "falkordb/falkordb",
+  "url": "https://github.com/falkordb/falkordb",
+  "key": "falkordb/falkordb",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 560,
+    "original_number": "560",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1251,
+  "name": "Kuzu",
+  "repo": "kuzudb/kuzu",
+  "url": "https://github.com/kuzudb/kuzu",
+  "key": "kuzudb/kuzu",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 561,
+    "original_number": "561",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1252,
+  "name": "Memgraph",
+  "repo": "memgraph/memgraph",
+  "url": "https://github.com/memgraph/memgraph",
+  "key": "memgraph/memgraph",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 562,
+    "original_number": "562",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1253,
+  "name": "Apache AGE",
+  "repo": "apache/age",
+  "url": "https://github.com/apache/age",
+  "key": "apache/age",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 564,
+    "original_number": "564",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1254,
+  "name": "Apache HugeGraph",
+  "repo": "apache/incubator-hugegraph",
+  "url": "https://github.com/apache/incubator-hugegraph",
+  "key": "apache/incubator-hugegraph",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 565,
+    "original_number": "565",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1255,
+  "name": "Cayley",
+  "repo": "cayleygraph/cayley",
+  "url": "https://github.com/cayleygraph/cayley",
+  "key": "cayleygraph/cayley",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 566,
+    "original_number": "566",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1256,
+  "name": "DuckPGQ",
+  "repo": "cwida/duckpgq-extension",
+  "url": "https://github.com/cwida/duckpgq-extension",
+  "key": "cwida/duckpgq-extension",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 567,
+    "original_number": "567",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1257,
+  "name": "Neo4j LLM Graph Builder",
+  "repo": "neo4j-labs/llm-graph-builder",
+  "url": "https://github.com/neo4j-labs/llm-graph-builder",
+  "key": "neo4j-labs/llm-graph-builder",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 568,
+    "original_number": "568",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1258,
+  "name": "RAG-Anything",
+  "repo": "hkuds/rag-anything",
+  "url": "https://github.com/hkuds/rag-anything",
+  "key": "hkuds/rag-anything",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 569,
+    "original_number": "569",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1259,
+  "name": "VideoRAG",
+  "repo": "hkuds/videorag",
+  "url": "https://github.com/hkuds/videorag",
+  "key": "hkuds/videorag",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 570,
+    "original_number": "570",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1260,
+  "name": "MiniRAG",
+  "repo": "hkuds/minirag",
+  "url": "https://github.com/hkuds/minirag",
+  "key": "hkuds/minirag",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 571,
+    "original_number": "571",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1261,
+  "name": "ColPali",
+  "repo": "illuin-tech/colpali",
+  "url": "https://github.com/illuin-tech/colpali",
+  "key": "illuin-tech/colpali",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 572,
+    "original_number": "572",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1262,
+  "name": "Byaldi",
+  "repo": "answerdotai/byaldi",
+  "url": "https://github.com/answerdotai/byaldi",
+  "key": "answerdotai/byaldi",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 573,
+    "original_number": "573",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1263,
+  "name": "RAGatouille",
+  "repo": "answerdotai/ragatouille",
+  "url": "https://github.com/answerdotai/ragatouille",
+  "key": "answerdotai/ragatouille",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 574,
+    "original_number": "574",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1264,
+  "name": "ColBERT",
+  "repo": "stanford-futuredata/colbert",
+  "url": "https://github.com/stanford-futuredata/colbert",
+  "key": "stanford-futuredata/colbert",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 575,
+    "original_number": "575",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1265,
+  "name": "OpenCLIP",
+  "repo": "mlfoundations/open_clip",
+  "url": "https://github.com/mlfoundations/open_clip",
+  "key": "mlfoundations/open_clip",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 576,
+    "original_number": "576",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1266,
+  "name": "CLIP",
+  "repo": "openai/clip",
+  "url": "https://github.com/openai/clip",
+  "key": "openai/clip",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 577,
+    "original_number": "577",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1267,
+  "name": "Big Vision SigLIP",
+  "repo": "google-research/big_vision",
+  "url": "https://github.com/google-research/big_vision",
+  "key": "google-research/big_vision",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 578,
+    "original_number": "578",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1268,
+  "name": "ImageBind",
+  "repo": "facebookresearch/imagebind",
+  "url": "https://github.com/facebookresearch/imagebind",
+  "key": "facebookresearch/imagebind",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 579,
+    "original_number": "579",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1269,
+  "name": "LanguageBind",
+  "repo": "pku-yuangroup/languagebind",
+  "url": "https://github.com/pku-yuangroup/languagebind",
+  "key": "pku-yuangroup/languagebind",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 580,
+    "original_number": "580",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1270,
+  "name": "UForm",
+  "repo": "unum-cloud/uform",
+  "url": "https://github.com/unum-cloud/uform",
+  "key": "unum-cloud/uform",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 581,
+    "original_number": "581",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1271,
+  "name": "FastEmbed",
+  "repo": "qdrant/fastembed",
+  "url": "https://github.com/qdrant/fastembed",
+  "key": "qdrant/fastembed",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 582,
+    "original_number": "582",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1272,
+  "name": "FlagEmbedding",
+  "repo": "flagopen/flagembedding",
+  "url": "https://github.com/flagopen/flagembedding",
+  "key": "flagopen/flagembedding",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 583,
+    "original_number": "583",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1273,
+  "name": "Model2Vec",
+  "repo": "minishlab/model2vec",
+  "url": "https://github.com/minishlab/model2vec",
+  "key": "minishlab/model2vec",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 584,
+    "original_number": "584",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1274,
+  "name": "Marqo",
+  "repo": "marqo-ai/marqo",
+  "url": "https://github.com/marqo-ai/marqo",
+  "key": "marqo-ai/marqo",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 585,
+    "original_number": "585",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1275,
+  "name": "CLIP-as-service",
+  "repo": "jina-ai/clip-as-service",
+  "url": "https://github.com/jina-ai/clip-as-service",
+  "key": "jina-ai/clip-as-service",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 587,
+    "original_number": "587",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1276,
+  "name": "img2dataset",
+  "repo": "rom1504/img2dataset",
+  "url": "https://github.com/rom1504/img2dataset",
+  "key": "rom1504/img2dataset",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 588,
+    "original_number": "588",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1277,
+  "name": "clip-retrieval",
+  "repo": "rom1504/clip-retrieval",
+  "url": "https://github.com/rom1504/clip-retrieval",
+  "key": "rom1504/clip-retrieval",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 589,
+    "original_number": "589",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1278,
+  "name": "Surya OCR",
+  "repo": "datalab-to/surya",
+  "url": "https://github.com/datalab-to/surya",
+  "key": "datalab-to/surya",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 590,
+    "original_number": "590",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1279,
+  "name": "Nougat",
+  "repo": "facebookresearch/nougat",
+  "url": "https://github.com/facebookresearch/nougat",
+  "key": "facebookresearch/nougat",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 591,
+    "original_number": "591",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1280,
+  "name": "Donut",
+  "repo": "clovaai/donut",
+  "url": "https://github.com/clovaai/donut",
+  "key": "clovaai/donut",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 592,
+    "original_number": "592",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1281,
+  "name": "UniLM LayoutLM",
+  "repo": "microsoft/unilm",
+  "url": "https://github.com/microsoft/unilm",
+  "key": "microsoft/unilm",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 593,
+    "original_number": "593",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1282,
+  "name": "Kraken OCR",
+  "repo": "mittagessen/kraken",
+  "url": "https://github.com/mittagessen/kraken",
+  "key": "mittagessen/kraken",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 595,
+    "original_number": "595",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1283,
+  "name": "Calamari OCR",
+  "repo": "calamari-ocr/calamari",
+  "url": "https://github.com/calamari-ocr/calamari",
+  "key": "calamari-ocr/calamari",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 596,
+    "original_number": "596",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1284,
+  "name": "olmOCR",
+  "repo": "allenai/olmocr",
+  "url": "https://github.com/allenai/olmocr",
+  "key": "allenai/olmocr",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 597,
+    "original_number": "597",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1285,
+  "name": "GOT-OCR2.0",
+  "repo": "ucas-haoranwei/got-ocr2.0",
+  "url": "https://github.com/ucas-haoranwei/got-ocr2.0",
+  "key": "ucas-haoranwei/got-ocr2.0",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 598,
+    "original_number": "598",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1286,
+  "name": "Dolphin",
+  "repo": "bytedance/dolphin",
+  "url": "https://github.com/bytedance/dolphin",
+  "key": "bytedance/dolphin",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 599,
+    "original_number": "599",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1287,
+  "name": "Qwen2-Audio",
+  "repo": "qwenlm/qwen2-audio",
+  "url": "https://github.com/qwenlm/qwen2-audio",
+  "key": "qwenlm/qwen2-audio",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 600,
+    "original_number": "600",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1288,
+  "name": "Qwen2.5-Omni",
+  "repo": "qwenlm/qwen2.5-omni",
+  "url": "https://github.com/qwenlm/qwen2.5-omni",
+  "key": "qwenlm/qwen2.5-omni",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 601,
+    "original_number": "601",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1289,
+  "name": "Qwen3-Omni",
+  "repo": "qwenlm/qwen3-omni",
+  "url": "https://github.com/qwenlm/qwen3-omni",
+  "key": "qwenlm/qwen3-omni",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 602,
+    "original_number": "602",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1290,
+  "name": "SALMONN",
+  "repo": "bytedance/salmonn",
+  "url": "https://github.com/bytedance/salmonn",
+  "key": "bytedance/salmonn",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 603,
+    "original_number": "603",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1291,
+  "name": "LTU",
+  "repo": "yuangongnd/ltu",
+  "url": "https://github.com/yuangongnd/ltu",
+  "key": "yuangongnd/ltu",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 604,
+    "original_number": "604",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1292,
+  "name": "AudioGPT",
+  "repo": "aigc-audio/audiogpt",
+  "url": "https://github.com/aigc-audio/audiogpt",
+  "key": "aigc-audio/audiogpt",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 605,
+    "original_number": "605",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1293,
+  "name": "Step-Audio",
+  "repo": "stepfun-ai/step-audio",
+  "url": "https://github.com/stepfun-ai/step-audio",
+  "key": "stepfun-ai/step-audio",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 606,
+    "original_number": "606",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1294,
+  "name": "Kimi-Audio",
+  "repo": "moonshotai/kimi-audio",
+  "url": "https://github.com/moonshotai/kimi-audio",
+  "key": "moonshotai/kimi-audio",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 607,
+    "original_number": "607",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1295,
+  "name": "GLM-4-Voice",
+  "repo": "thudm/glm-4-voice",
+  "url": "https://github.com/thudm/glm-4-voice",
+  "key": "thudm/glm-4-voice",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 608,
+    "original_number": "608",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1296,
+  "name": "Mini-Omni",
+  "repo": "gpt-omni/mini-omni",
+  "url": "https://github.com/gpt-omni/mini-omni",
+  "key": "gpt-omni/mini-omni",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 609,
+    "original_number": "609",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1297,
+  "name": "LLaMA-Omni",
+  "repo": "ictnlp/llama-omni",
+  "url": "https://github.com/ictnlp/llama-omni",
+  "key": "ictnlp/llama-omni",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 610,
+    "original_number": "610",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1298,
+  "name": "Ultravox",
+  "repo": "fixie-ai/ultravox",
+  "url": "https://github.com/fixie-ai/ultravox",
+  "key": "fixie-ai/ultravox",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 611,
+    "original_number": "611",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1299,
+  "name": "VITA",
+  "repo": "vita-mllm/vita",
+  "url": "https://github.com/vita-mllm/vita",
+  "key": "vita-mllm/vita",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 612,
+    "original_number": "612",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1300,
+  "name": "Freeze-Omni",
+  "repo": "vita-mllm/freeze-omni",
+  "url": "https://github.com/vita-mllm/freeze-omni",
+  "key": "vita-mllm/freeze-omni",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 613,
+    "original_number": "613",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1301,
+  "name": "Bark",
+  "repo": "suno-ai/bark",
+  "url": "https://github.com/suno-ai/bark",
+  "key": "suno-ai/bark",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 615,
+    "original_number": "615",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1302,
+  "name": "Tortoise TTS",
+  "repo": "neonbjb/tortoise-tts",
+  "url": "https://github.com/neonbjb/tortoise-tts",
+  "key": "neonbjb/tortoise-tts",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 616,
+    "original_number": "616",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1303,
+  "name": "StyleTTS2",
+  "repo": "yl4579/styletts2",
+  "url": "https://github.com/yl4579/styletts2",
+  "key": "yl4579/styletts2",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 618,
+    "original_number": "618",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1304,
+  "name": "Chatterbox",
+  "repo": "resemble-ai/chatterbox",
+  "url": "https://github.com/resemble-ai/chatterbox",
+  "key": "resemble-ai/chatterbox",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 619,
+    "original_number": "619",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1305,
+  "name": "Sesame CSM",
+  "repo": "sesameailabs/csm",
+  "url": "https://github.com/sesameailabs/csm",
+  "key": "sesameailabs/csm",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 620,
+    "original_number": "620",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1306,
+  "name": "VibeVoice",
+  "repo": "microsoft/vibevoice",
+  "url": "https://github.com/microsoft/vibevoice",
+  "key": "microsoft/vibevoice",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 621,
+    "original_number": "621",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1307,
+  "name": "CosyVoice",
+  "repo": "funaudiollm/cosyvoice",
+  "url": "https://github.com/funaudiollm/cosyvoice",
+  "key": "funaudiollm/cosyvoice",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 622,
+    "original_number": "622",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1308,
+  "name": "SenseVoice",
+  "repo": "funaudiollm/sensevoice",
+  "url": "https://github.com/funaudiollm/sensevoice",
+  "key": "funaudiollm/sensevoice",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 623,
+    "original_number": "623",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1309,
+  "name": "FunASR",
+  "repo": "modelscope/funasr",
+  "url": "https://github.com/modelscope/funasr",
+  "key": "modelscope/funasr",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 624,
+    "original_number": "624",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1310,
+  "name": "Distil-Whisper",
+  "repo": "huggingface/distil-whisper",
+  "url": "https://github.com/huggingface/distil-whisper",
+  "key": "huggingface/distil-whisper",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 628,
+    "original_number": "628",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1311,
+  "name": "NVIDIA NeMo",
+  "repo": "nvidia/nemo",
+  "url": "https://github.com/nvidia/nemo",
+  "key": "nvidia/nemo",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 629,
+    "original_number": "629",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1312,
+  "name": "Vosk",
+  "repo": "alphacep/vosk-api",
+  "url": "https://github.com/alphacep/vosk-api",
+  "key": "alphacep/vosk-api",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 630,
+    "original_number": "630",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1313,
+  "name": "TEN VAD",
+  "repo": "ten-framework/ten-vad",
+  "url": "https://github.com/ten-framework/ten-vad",
+  "key": "ten-framework/ten-vad",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 633,
+    "original_number": "633",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1314,
+  "name": "TEN Framework",
+  "repo": "ten-framework/ten-framework",
+  "url": "https://github.com/ten-framework/ten-framework",
+  "key": "ten-framework/ten-framework",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 634,
+    "original_number": "634",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1315,
+  "name": "RealtimeTTS",
+  "repo": "koljab/realtimetts",
+  "url": "https://github.com/koljab/realtimetts",
+  "key": "koljab/realtimetts",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 636,
+    "original_number": "636",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1316,
+  "name": "Open-LLM-VTuber",
+  "repo": "open-llm-vtuber/open-llm-vtuber",
+  "url": "https://github.com/open-llm-vtuber/open-llm-vtuber",
+  "key": "open-llm-vtuber/open-llm-vtuber",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 637,
+    "original_number": "637",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1317,
+  "name": "AIRI",
+  "repo": "moeru-ai/airi",
+  "url": "https://github.com/moeru-ai/airi",
+  "key": "moeru-ai/airi",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 638,
+    "original_number": "638",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1318,
+  "name": "SpeechBrain",
+  "repo": "speechbrain/speechbrain",
+  "url": "https://github.com/speechbrain/speechbrain",
+  "key": "speechbrain/speechbrain",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 639,
+    "original_number": "639",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1319,
+  "name": "Amphion",
+  "repo": "open-mmlab/amphion",
+  "url": "https://github.com/open-mmlab/amphion",
+  "key": "open-mmlab/amphion",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 640,
+    "original_number": "640",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1320,
+  "name": "Applio",
+  "repo": "iahispano/applio",
+  "url": "https://github.com/iahispano/applio",
+  "key": "iahispano/applio",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 641,
+    "original_number": "641",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1321,
+  "name": "RVC WebUI",
+  "repo": "rvc-project/retrieval-based-voice-conversion-webui",
+  "url": "https://github.com/rvc-project/retrieval-based-voice-conversion-webui",
+  "key": "rvc-project/retrieval-based-voice-conversion-webui",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 642,
+    "original_number": "642",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1322,
+  "name": "Seed-VC",
+  "repo": "plachtaa/seed-vc",
+  "url": "https://github.com/plachtaa/seed-vc",
+  "key": "plachtaa/seed-vc",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 643,
+    "original_number": "643",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1323,
+  "name": "Voice Changer",
+  "repo": "w-okada/voice-changer",
+  "url": "https://github.com/w-okada/voice-changer",
+  "key": "w-okada/voice-changer",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 644,
+    "original_number": "644",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1324,
+  "name": "Resemblyzer",
+  "repo": "resemble-ai/resemblyzer",
+  "url": "https://github.com/resemble-ai/resemblyzer",
+  "key": "resemble-ai/resemblyzer",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 645,
+    "original_number": "645",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1325,
+  "name": "WeSpeaker",
+  "repo": "wenet-e2e/wespeaker",
+  "url": "https://github.com/wenet-e2e/wespeaker",
+  "key": "wenet-e2e/wespeaker",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 646,
+    "original_number": "646",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1326,
+  "name": "WeNet",
+  "repo": "wenet-e2e/wenet",
+  "url": "https://github.com/wenet-e2e/wenet",
+  "key": "wenet-e2e/wenet",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 647,
+    "original_number": "647",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1327,
+  "name": "sherpa-onnx",
+  "repo": "k2-fsa/sherpa-onnx",
+  "url": "https://github.com/k2-fsa/sherpa-onnx",
+  "key": "k2-fsa/sherpa-onnx",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 648,
+    "original_number": "648",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1328,
+  "name": "k2",
+  "repo": "k2-fsa/k2",
+  "url": "https://github.com/k2-fsa/k2",
+  "key": "k2-fsa/k2",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 649,
+    "original_number": "649",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1329,
+  "name": "icefall",
+  "repo": "k2-fsa/icefall",
+  "url": "https://github.com/k2-fsa/icefall",
+  "key": "k2-fsa/icefall",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 650,
+    "original_number": "650",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1330,
+  "name": "Lhotse",
+  "repo": "lhotse-speech/lhotse",
+  "url": "https://github.com/lhotse-speech/lhotse",
+  "key": "lhotse-speech/lhotse",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 651,
+    "original_number": "651",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1331,
+  "name": "Whisper Streaming",
+  "repo": "ufal/whisper_streaming",
+  "url": "https://github.com/ufal/whisper_streaming",
+  "key": "ufal/whisper_streaming",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 652,
+    "original_number": "652",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1332,
+  "name": "WhisperLiveKit",
+  "repo": "quentinfuxa/whisperlivekit",
+  "url": "https://github.com/quentinfuxa/whisperlivekit",
+  "key": "quentinfuxa/whisperlivekit",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 653,
+    "original_number": "653",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1333,
+  "name": "Speaches",
+  "repo": "speaches-ai/speaches",
+  "url": "https://github.com/speaches-ai/speaches",
+  "key": "speaches-ai/speaches",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 654,
+    "original_number": "654",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1334,
+  "name": "Kyutai Unmute",
+  "repo": "kyutai-labs/unmute",
+  "url": "https://github.com/kyutai-labs/unmute",
+  "key": "kyutai-labs/unmute",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 655,
+    "original_number": "655",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1335,
+  "name": "Vocos",
+  "repo": "gemelo-ai/vocos",
+  "url": "https://github.com/gemelo-ai/vocos",
+  "key": "gemelo-ai/vocos",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 656,
+    "original_number": "656",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1336,
+  "name": "BigVGAN",
+  "repo": "nvidia/bigvgan",
+  "url": "https://github.com/nvidia/bigvgan",
+  "key": "nvidia/bigvgan",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 657,
+    "original_number": "657",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1337,
+  "name": "HiFi-GAN",
+  "repo": "jik876/hifi-gan",
+  "url": "https://github.com/jik876/hifi-gan",
+  "key": "jik876/hifi-gan",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 658,
+    "original_number": "658",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1338,
+  "name": "Parler-TTS",
+  "repo": "huggingface/parler-tts",
+  "url": "https://github.com/huggingface/parler-tts",
+  "key": "huggingface/parler-tts",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 659,
+    "original_number": "659",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1339,
+  "name": "MetaVoice",
+  "repo": "metavoiceio/metavoice-src",
+  "url": "https://github.com/metavoiceio/metavoice-src",
+  "key": "metavoiceio/metavoice-src",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 660,
+    "original_number": "660",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1340,
+  "name": "MeloTTS",
+  "repo": "myshell-ai/melotts",
+  "url": "https://github.com/myshell-ai/melotts",
+  "key": "myshell-ai/melotts",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 661,
+    "original_number": "661",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1341,
+  "name": "GPT-SoVITS",
+  "repo": "rvc-boss/gpt-sovits",
+  "url": "https://github.com/rvc-boss/gpt-sovits",
+  "key": "rvc-boss/gpt-sovits",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 662,
+    "original_number": "662",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1342,
+  "name": "IndexTTS",
+  "repo": "index-tts/index-tts",
+  "url": "https://github.com/index-tts/index-tts",
+  "key": "index-tts/index-tts",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 663,
+    "original_number": "663",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1343,
+  "name": "Spark-TTS",
+  "repo": "sparkaudio/spark-tts",
+  "url": "https://github.com/sparkaudio/spark-tts",
+  "key": "sparkaudio/spark-tts",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 664,
+    "original_number": "664",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1344,
+  "name": "LLaSA",
+  "repo": "zhenye234/llasa_training",
+  "url": "https://github.com/zhenye234/llasa_training",
+  "key": "zhenye234/llasa_training",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 665,
+    "original_number": "665",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1345,
+  "name": "Zonos",
+  "repo": "zyphra/zonos",
+  "url": "https://github.com/zyphra/zonos",
+  "key": "zyphra/zonos",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 666,
+    "original_number": "666",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1346,
+  "name": "Higgs Audio",
+  "repo": "boson-ai/higgs-audio",
+  "url": "https://github.com/boson-ai/higgs-audio",
+  "key": "boson-ai/higgs-audio",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 667,
+    "original_number": "667",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1347,
+  "name": "NeuTTS Air",
+  "repo": "neuphonic/neutts-air",
+  "url": "https://github.com/neuphonic/neutts-air",
+  "key": "neuphonic/neutts-air",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 668,
+    "original_number": "668",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1348,
+  "name": "Kani-TTS",
+  "repo": "nineninesix-ai/kani-tts",
+  "url": "https://github.com/nineninesix-ai/kani-tts",
+  "key": "nineninesix-ai/kani-tts",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 669,
+    "original_number": "669",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1349,
+  "name": "Podcastfy",
+  "repo": "souzatharsis/podcastfy",
+  "url": "https://github.com/souzatharsis/podcastfy",
+  "key": "souzatharsis/podcastfy",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 670,
+    "original_number": "670",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1350,
+  "name": "Open Notebook",
+  "repo": "lfnovo/open-notebook",
+  "url": "https://github.com/lfnovo/open-notebook",
+  "key": "lfnovo/open-notebook",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 671,
+    "original_number": "671",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1351,
+  "name": "SurfSense",
+  "repo": "modsetter/surfsense",
+  "url": "https://github.com/modsetter/surfsense",
+  "key": "modsetter/surfsense",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 672,
+    "original_number": "672",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1352,
+  "name": "Kedro",
+  "repo": "kedro-org/kedro",
+  "url": "https://github.com/kedro-org/kedro",
+  "key": "kedro-org/kedro",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 673,
+    "original_number": "673",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1353,
+  "name": "Meltano",
+  "repo": "meltano/meltano",
+  "url": "https://github.com/meltano/meltano",
+  "key": "meltano/meltano",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 675,
+    "original_number": "675",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1354,
+  "name": "Airbyte",
+  "repo": "airbytehq/airbyte",
+  "url": "https://github.com/airbytehq/airbyte",
+  "key": "airbytehq/airbyte",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 676,
+    "original_number": "676",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1355,
+  "name": "dlt",
+  "repo": "dlt-hub/dlt",
+  "url": "https://github.com/dlt-hub/dlt",
+  "key": "dlt-hub/dlt",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 677,
+    "original_number": "677",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1356,
+  "name": "Estuary Flow",
+  "repo": "estuary/flow",
+  "url": "https://github.com/estuary/flow",
+  "key": "estuary/flow",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 678,
+    "original_number": "678",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1357,
+  "name": "Apache SeaTunnel",
+  "repo": "apache/seatunnel",
+  "url": "https://github.com/apache/seatunnel",
+  "key": "apache/seatunnel",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 679,
+    "original_number": "679",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1358,
+  "name": "Apache NiFi",
+  "repo": "apache/nifi",
+  "url": "https://github.com/apache/nifi",
+  "key": "apache/nifi",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 680,
+    "original_number": "680",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1359,
+  "name": "Apache Hop",
+  "repo": "apache/hop",
+  "url": "https://github.com/apache/hop",
+  "key": "apache/hop",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 681,
+    "original_number": "681",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1360,
+  "name": "Apache Beam",
+  "repo": "apache/beam",
+  "url": "https://github.com/apache/beam",
+  "key": "apache/beam",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 682,
+    "original_number": "682",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1361,
+  "name": "Apache Hudi",
+  "repo": "apache/hudi",
+  "url": "https://github.com/apache/hudi",
+  "key": "apache/hudi",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 685,
+    "original_number": "685",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1362,
+  "name": "Apache Paimon",
+  "repo": "apache/paimon",
+  "url": "https://github.com/apache/paimon",
+  "key": "apache/paimon",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 686,
+    "original_number": "686",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1363,
+  "name": "Lance",
+  "repo": "lancedb/lance",
+  "url": "https://github.com/lancedb/lance",
+  "key": "lancedb/lance",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 687,
+    "original_number": "687",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1364,
+  "name": "Vortex",
+  "repo": "vortex-data/vortex",
+  "url": "https://github.com/vortex-data/vortex",
+  "key": "vortex-data/vortex",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 688,
+    "original_number": "688",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1365,
+  "name": "Project Nessie",
+  "repo": "projectnessie/nessie",
+  "url": "https://github.com/projectnessie/nessie",
+  "key": "projectnessie/nessie",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 689,
+    "original_number": "689",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1366,
+  "name": "lakeFS",
+  "repo": "treeverse/lakefs",
+  "url": "https://github.com/treeverse/lakefs",
+  "key": "treeverse/lakefs",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 690,
+    "original_number": "690",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1367,
+  "name": "DVC",
+  "repo": "iterative/dvc",
+  "url": "https://github.com/iterative/dvc",
+  "key": "iterative/dvc",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 691,
+    "original_number": "691",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1368,
+  "name": "Pachyderm",
+  "repo": "pachyderm/pachyderm",
+  "url": "https://github.com/pachyderm/pachyderm",
+  "key": "pachyderm/pachyderm",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 692,
+    "original_number": "692",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1369,
+  "name": "Dolt",
+  "repo": "dolthub/dolt",
+  "url": "https://github.com/dolthub/dolt",
+  "key": "dolthub/dolt",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 693,
+    "original_number": "693",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1370,
+  "name": "Oxen",
+  "repo": "oxen-ai/oxen",
+  "url": "https://github.com/oxen-ai/oxen",
+  "key": "oxen-ai/oxen",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 694,
+    "original_number": "694",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1371,
+  "name": "XTDB",
+  "repo": "xtdb/xtdb",
+  "url": "https://github.com/xtdb/xtdb",
+  "key": "xtdb/xtdb",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 695,
+    "original_number": "695",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1372,
+  "name": "Trino",
+  "repo": "trinodb/trino",
+  "url": "https://github.com/trinodb/trino",
+  "key": "trinodb/trino",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 696,
+    "original_number": "696",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1373,
+  "name": "Presto",
+  "repo": "prestodb/presto",
+  "url": "https://github.com/prestodb/presto",
+  "key": "prestodb/presto",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 697,
+    "original_number": "697",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1374,
+  "name": "Apache Doris",
+  "repo": "apache/doris",
+  "url": "https://github.com/apache/doris",
+  "key": "apache/doris",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 698,
+    "original_number": "698",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1375,
+  "name": "StarRocks",
+  "repo": "starrocks/starrocks",
+  "url": "https://github.com/starrocks/starrocks",
+  "key": "starrocks/starrocks",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 699,
+    "original_number": "699",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1376,
+  "name": "Apache Druid",
+  "repo": "apache/druid",
+  "url": "https://github.com/apache/druid",
+  "key": "apache/druid",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 700,
+    "original_number": "700",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1377,
+  "name": "Apache Pinot",
+  "repo": "apache/pinot",
+  "url": "https://github.com/apache/pinot",
+  "key": "apache/pinot",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 701,
+    "original_number": "701",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1378,
+  "name": "Apache Kylin",
+  "repo": "apache/kylin",
+  "url": "https://github.com/apache/kylin",
+  "key": "apache/kylin",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 702,
+    "original_number": "702",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1379,
+  "name": "RisingWave",
+  "repo": "risingwavelabs/risingwave",
+  "url": "https://github.com/risingwavelabs/risingwave",
+  "key": "risingwavelabs/risingwave",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 703,
+    "original_number": "703",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1380,
+  "name": "Materialize",
+  "repo": "materializeinc/materialize",
+  "url": "https://github.com/materializeinc/materialize",
+  "key": "materializeinc/materialize",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 704,
+    "original_number": "704",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1381,
+  "name": "Arroyo",
+  "repo": "arroyosystems/arroyo",
+  "url": "https://github.com/arroyosystems/arroyo",
+  "key": "arroyosystems/arroyo",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 705,
+    "original_number": "705",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1382,
+  "name": "Bytewax",
+  "repo": "bytewax/bytewax",
+  "url": "https://github.com/bytewax/bytewax",
+  "key": "bytewax/bytewax",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 706,
+    "original_number": "706",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1383,
+  "name": "Quix Streams",
+  "repo": "quixio/quix-streams",
+  "url": "https://github.com/quixio/quix-streams",
+  "key": "quixio/quix-streams",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 707,
+    "original_number": "707",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1384,
+  "name": "Faust Streaming",
+  "repo": "faust-streaming/faust",
+  "url": "https://github.com/faust-streaming/faust",
+  "key": "faust-streaming/faust",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 708,
+    "original_number": "708",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1385,
+  "name": "Pathway",
+  "repo": "pathwaycom/pathway",
+  "url": "https://github.com/pathwaycom/pathway",
+  "key": "pathwaycom/pathway",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 709,
+    "original_number": "709",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1386,
+  "name": "Redpanda Connect",
+  "repo": "redpanda-data/connect",
+  "url": "https://github.com/redpanda-data/connect",
+  "key": "redpanda-data/connect",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 711,
+    "original_number": "711",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1387,
+  "name": "Apache Pulsar",
+  "repo": "apache/pulsar",
+  "url": "https://github.com/apache/pulsar",
+  "key": "apache/pulsar",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 712,
+    "original_number": "712",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1388,
+  "name": "Apache RocketMQ",
+  "repo": "apache/rocketmq",
+  "url": "https://github.com/apache/rocketmq",
+  "key": "apache/rocketmq",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 714,
+    "original_number": "714",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1389,
+  "name": "whylogs",
+  "repo": "whylabs/whylogs",
+  "url": "https://github.com/whylabs/whylogs",
+  "key": "whylabs/whylogs",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 715,
+    "original_number": "715",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1390,
+  "name": "OpenMetadata",
+  "repo": "open-metadata/openmetadata",
+  "url": "https://github.com/open-metadata/openmetadata",
+  "key": "open-metadata/openmetadata",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 716,
+    "original_number": "716",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1391,
+  "name": "DataHub",
+  "repo": "datahub-project/datahub",
+  "url": "https://github.com/datahub-project/datahub",
+  "key": "datahub-project/datahub",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 717,
+    "original_number": "717",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1392,
+  "name": "Amundsen",
+  "repo": "amundsen-io/amundsen",
+  "url": "https://github.com/amundsen-io/amundsen",
+  "key": "amundsen-io/amundsen",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 718,
+    "original_number": "718",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1393,
+  "name": "Marquez",
+  "repo": "marquezproject/marquez",
+  "url": "https://github.com/marquezproject/marquez",
+  "key": "marquezproject/marquez",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 719,
+    "original_number": "719",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1394,
+  "name": "Hopsworks",
+  "repo": "logicalclocks/hopsworks",
+  "url": "https://github.com/logicalclocks/hopsworks",
+  "key": "logicalclocks/hopsworks",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 722,
+    "original_number": "722",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1395,
+  "name": "Featureform",
+  "repo": "featureform/featureform",
+  "url": "https://github.com/featureform/featureform",
+  "key": "featureform/featureform",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 723,
+    "original_number": "723",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1396,
+  "name": "Seldon Core",
+  "repo": "seldonio/seldon-core",
+  "url": "https://github.com/seldonio/seldon-core",
+  "key": "seldonio/seldon-core",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 724,
+    "original_number": "724",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1397,
+  "name": "Triton Inference Server",
+  "repo": "triton-inference-server/server",
+  "url": "https://github.com/triton-inference-server/server",
+  "key": "triton-inference-server/server",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 727,
+    "original_number": "727",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1398,
+  "name": "ZenML",
+  "repo": "zenml-io/zenml",
+  "url": "https://github.com/zenml-io/zenml",
+  "key": "zenml-io/zenml",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 728,
+    "original_number": "728",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1399,
+  "name": "ClearML",
+  "repo": "clearml/clearml",
+  "url": "https://github.com/clearml/clearml",
+  "key": "clearml/clearml",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 729,
+    "original_number": "729",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1400,
+  "name": "Aim",
+  "repo": "aimhubio/aim",
+  "url": "https://github.com/aimhubio/aim",
+  "key": "aimhubio/aim",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 730,
+    "original_number": "730",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1401,
+  "name": "Weights and Biases",
+  "repo": "wandb/wandb",
+  "url": "https://github.com/wandb/wandb",
+  "key": "wandb/wandb",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 731,
+    "original_number": "731",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1402,
+  "name": "CML",
+  "repo": "iterative/cml",
+  "url": "https://github.com/iterative/cml",
+  "key": "iterative/cml",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 732,
+    "original_number": "732",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1403,
+  "name": "NannyML",
+  "repo": "nannyml/nannyml",
+  "url": "https://github.com/nannyml/nannyml",
+  "key": "nannyml/nannyml",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 734,
+    "original_number": "734",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1404,
+  "name": "Deepchecks",
+  "repo": "deepchecks/deepchecks",
+  "url": "https://github.com/deepchecks/deepchecks",
+  "key": "deepchecks/deepchecks",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 735,
+    "original_number": "735",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1405,
+  "name": "TruLens",
+  "repo": "truera/trulens",
+  "url": "https://github.com/truera/trulens",
+  "key": "truera/trulens",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 737,
+    "original_number": "737",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1406,
+  "name": "UpTrain",
+  "repo": "uptrain-ai/uptrain",
+  "url": "https://github.com/uptrain-ai/uptrain",
+  "key": "uptrain-ai/uptrain",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 738,
+    "original_number": "738",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1407,
+  "name": "MLRun",
+  "repo": "mlrun/mlrun",
+  "url": "https://github.com/mlrun/mlrun",
+  "key": "mlrun/mlrun",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 739,
+    "original_number": "739",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1408,
+  "name": "Metaflow",
+  "repo": "netflix/metaflow",
+  "url": "https://github.com/netflix/metaflow",
+  "key": "netflix/metaflow",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 740,
+    "original_number": "740",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1409,
+  "name": "Flyte",
+  "repo": "flyteorg/flyte",
+  "url": "https://github.com/flyteorg/flyte",
+  "key": "flyteorg/flyte",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 741,
+    "original_number": "741",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1410,
+  "name": "Luigi",
+  "repo": "spotify/luigi",
+  "url": "https://github.com/spotify/luigi",
+  "key": "spotify/luigi",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 744,
+    "original_number": "744",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1411,
+  "name": "Mage AI",
+  "repo": "mage-ai/mage-ai",
+  "url": "https://github.com/mage-ai/mage-ai",
+  "key": "mage-ai/mage-ai",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 745,
+    "original_number": "745",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1412,
+  "name": "Kestra",
+  "repo": "kestra-io/kestra",
+  "url": "https://github.com/kestra-io/kestra",
+  "key": "kestra-io/kestra",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 746,
+    "original_number": "746",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1413,
+  "name": "Windmill",
+  "repo": "windmill-labs/windmill",
+  "url": "https://github.com/windmill-labs/windmill",
+  "key": "windmill-labs/windmill",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 747,
+    "original_number": "747",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1414,
+  "name": "Automatisch",
+  "repo": "automatisch/automatisch",
+  "url": "https://github.com/automatisch/automatisch",
+  "key": "automatisch/automatisch",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 748,
+    "original_number": "748",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1415,
+  "name": "Jasmin SMS Gateway",
+  "repo": "jookies/jasmin",
+  "url": "https://github.com/jookies/jasmin",
+  "key": "jookies/jasmin",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 749,
+    "original_number": "749",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1416,
+  "name": "FreeSWITCH",
+  "repo": "signalwire/freeswitch",
+  "url": "https://github.com/signalwire/freeswitch",
+  "key": "signalwire/freeswitch",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 750,
+    "original_number": "750",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1417,
+  "name": "Asterisk",
+  "repo": "asterisk/asterisk",
+  "url": "https://github.com/asterisk/asterisk",
+  "key": "asterisk/asterisk",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 751,
+    "original_number": "751",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1418,
+  "name": "FusionPBX",
+  "repo": "fusionpbx/fusionpbx",
+  "url": "https://github.com/fusionpbx/fusionpbx",
+  "key": "fusionpbx/fusionpbx",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 752,
+    "original_number": "752",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1419,
+  "name": "Homer SIP Capture",
+  "repo": "sipcapture/homer",
+  "url": "https://github.com/sipcapture/homer",
+  "key": "sipcapture/homer",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 753,
+    "original_number": "753",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1420,
+  "name": "rtpengine",
+  "repo": "sipwise/rtpengine",
+  "url": "https://github.com/sipwise/rtpengine",
+  "key": "sipwise/rtpengine",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 754,
+    "original_number": "754",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1421,
+  "name": "Jambonz Feature Server",
+  "repo": "jambonz/jambonz-feature-server",
+  "url": "https://github.com/jambonz/jambonz-feature-server",
+  "key": "jambonz/jambonz-feature-server",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 755,
+    "original_number": "755",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1422,
+  "name": "Vocode",
+  "repo": "vocodedev/vocode-core",
+  "url": "https://github.com/vocodedev/vocode-core",
+  "key": "vocodedev/vocode-core",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 756,
+    "original_number": "756",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1423,
+  "name": "Bolna",
+  "repo": "bolna-ai/bolna",
+  "url": "https://github.com/bolna-ai/bolna",
+  "key": "bolna-ai/bolna",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 757,
+    "original_number": "757",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1424,
+  "name": "Dograh",
+  "repo": "dograh-hq/dograh",
+  "url": "https://github.com/dograh-hq/dograh",
+  "key": "dograh-hq/dograh",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 758,
+    "original_number": "758",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1425,
+  "name": "Typebot",
+  "repo": "baptistearno/typebot.io",
+  "url": "https://github.com/baptistearno/typebot.io",
+  "key": "baptistearno/typebot.io",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 759,
+    "original_number": "759",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1426,
+  "name": "WPPConnect",
+  "repo": "wppconnect-team/wppconnect",
+  "url": "https://github.com/wppconnect-team/wppconnect",
+  "key": "wppconnect-team/wppconnect",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 760,
+    "original_number": "760",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1427,
+  "name": "Baileys",
+  "repo": "whiskeysockets/baileys",
+  "url": "https://github.com/whiskeysockets/baileys",
+  "key": "whiskeysockets/baileys",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 761,
+    "original_number": "761",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1428,
+  "name": "whatsapp-web.js",
+  "repo": "pedroslopez/whatsapp-web.js",
+  "url": "https://github.com/pedroslopez/whatsapp-web.js",
+  "key": "pedroslopez/whatsapp-web.js",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 762,
+    "original_number": "762",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1429,
+  "name": "whatsmeow",
+  "repo": "tulir/whatsmeow",
+  "url": "https://github.com/tulir/whatsmeow",
+  "key": "tulir/whatsmeow",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 763,
+    "original_number": "763",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1430,
+  "name": "Evolution API",
+  "repo": "evolutionapi/evolution-api",
+  "url": "https://github.com/evolutionapi/evolution-api",
+  "key": "evolutionapi/evolution-api",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 764,
+    "original_number": "764",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1431,
+  "name": "Eclipse BaSyx Python SDK",
+  "repo": "eclipse-basyx/basyx-python-sdk",
+  "url": "https://github.com/eclipse-basyx/basyx-python-sdk",
+  "key": "eclipse-basyx/basyx-python-sdk",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 765,
+    "original_number": "765",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1432,
+  "name": "open62541",
+  "repo": "open62541/open62541",
+  "url": "https://github.com/open62541/open62541",
+  "key": "open62541/open62541",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 766,
+    "original_number": "766",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1433,
+  "name": "asyncua",
+  "repo": "freeopcua/opcua-asyncio",
+  "url": "https://github.com/freeopcua/opcua-asyncio",
+  "key": "freeopcua/opcua-asyncio",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 767,
+    "original_number": "767",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1434,
+  "name": "node-opcua",
+  "repo": "node-opcua/node-opcua",
+  "url": "https://github.com/node-opcua/node-opcua",
+  "key": "node-opcua/node-opcua",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 768,
+    "original_number": "768",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1435,
+  "name": "Eclipse Milo",
+  "repo": "eclipse-milo/milo",
+  "url": "https://github.com/eclipse-milo/milo",
+  "key": "eclipse-milo/milo",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 769,
+    "original_number": "769",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1436,
+  "name": "python-snap7",
+  "repo": "gijzelaerr/python-snap7",
+  "url": "https://github.com/gijzelaerr/python-snap7",
+  "key": "gijzelaerr/python-snap7",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 770,
+    "original_number": "770",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1437,
+  "name": "pymodbus",
+  "repo": "pymodbus-dev/pymodbus",
+  "url": "https://github.com/pymodbus-dev/pymodbus",
+  "key": "pymodbus-dev/pymodbus",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 771,
+    "original_number": "771",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1438,
+  "name": "libmodbus",
+  "repo": "stephane/libmodbus",
+  "url": "https://github.com/stephane/libmodbus",
+  "key": "stephane/libmodbus",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 772,
+    "original_number": "772",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1439,
+  "name": "SOEM EtherCAT",
+  "repo": "openethercatsociety/soem",
+  "url": "https://github.com/openethercatsociety/soem",
+  "key": "openethercatsociety/soem",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 773,
+    "original_number": "773",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1440,
+  "name": "Apache PLC4X",
+  "repo": "apache/plc4x",
+  "url": "https://github.com/apache/plc4x",
+  "key": "apache/plc4x",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 774,
+    "original_number": "774",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1441,
+  "name": "Eclipse Kura",
+  "repo": "eclipse-kura/kura",
+  "url": "https://github.com/eclipse-kura/kura",
+  "key": "eclipse-kura/kura",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 775,
+    "original_number": "775",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1442,
+  "name": "EdgeX Foundry",
+  "repo": "edgexfoundry/edgex-go",
+  "url": "https://github.com/edgexfoundry/edgex-go",
+  "key": "edgexfoundry/edgex-go",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 776,
+    "original_number": "776",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1443,
+  "name": "Akri",
+  "repo": "project-akri/akri",
+  "url": "https://github.com/project-akri/akri",
+  "key": "project-akri/akri",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 777,
+    "original_number": "777",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1444,
+  "name": "KubeEdge",
+  "repo": "kubeedge/kubeedge",
+  "url": "https://github.com/kubeedge/kubeedge",
+  "key": "kubeedge/kubeedge",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 778,
+    "original_number": "778",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1445,
+  "name": "OpenYurt",
+  "repo": "openyurtio/openyurt",
+  "url": "https://github.com/openyurtio/openyurt",
+  "key": "openyurtio/openyurt",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 779,
+    "original_number": "779",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1446,
+  "name": "Open Horizon",
+  "repo": "open-horizon/anax",
+  "url": "https://github.com/open-horizon/anax",
+  "key": "open-horizon/anax",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 780,
+    "original_number": "780",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1447,
+  "name": "balenaEngine",
+  "repo": "balena-os/balena-engine",
+  "url": "https://github.com/balena-os/balena-engine",
+  "key": "balena-os/balena-engine",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 781,
+    "original_number": "781",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1448,
+  "name": "Mender",
+  "repo": "mendersoftware/mender",
+  "url": "https://github.com/mendersoftware/mender",
+  "key": "mendersoftware/mender",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 782,
+    "original_number": "782",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1449,
+  "name": "RAUC",
+  "repo": "rauc/rauc",
+  "url": "https://github.com/rauc/rauc",
+  "key": "rauc/rauc",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 783,
+    "original_number": "783",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1450,
+  "name": "SWUpdate",
+  "repo": "sbabic/swupdate",
+  "url": "https://github.com/sbabic/swupdate",
+  "key": "sbabic/swupdate",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 784,
+    "original_number": "784",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1451,
+  "name": "Buildroot",
+  "repo": "buildroot/buildroot",
+  "url": "https://github.com/buildroot/buildroot",
+  "key": "buildroot/buildroot",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 785,
+    "original_number": "785",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1452,
+  "name": "OpenWrt",
+  "repo": "openwrt/openwrt",
+  "url": "https://github.com/openwrt/openwrt",
+  "key": "openwrt/openwrt",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 786,
+    "original_number": "786",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1453,
+  "name": "NASA prog_models",
+  "repo": "nasa/prog_models",
+  "url": "https://github.com/nasa/prog_models",
+  "key": "nasa/prog_models",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 787,
+    "original_number": "787",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1454,
+  "name": "NASA prog_algs",
+  "repo": "nasa/prog_algs",
+  "url": "https://github.com/nasa/prog_algs",
+  "key": "nasa/prog_algs",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 788,
+    "original_number": "788",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1455,
+  "name": "FEDOT",
+  "repo": "aimclub/fedot",
+  "url": "https://github.com/aimclub/fedot",
+  "key": "aimclub/fedot",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 789,
+    "original_number": "789",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1456,
+  "name": "CiviCRM Core",
+  "repo": "civicrm/civicrm-core",
+  "url": "https://github.com/civicrm/civicrm-core",
+  "key": "civicrm/civicrm-core",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 790,
+    "original_number": "790",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1457,
+  "name": "Salesforce NPSP",
+  "repo": "salesforcefoundation/npsp",
+  "url": "https://github.com/salesforcefoundation/npsp",
+  "key": "salesforcefoundation/npsp",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 791,
+    "original_number": "791",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1458,
+  "name": "Open Collective API",
+  "repo": "opencollective/opencollective-api",
+  "url": "https://github.com/opencollective/opencollective-api",
+  "key": "opencollective/opencollective-api",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 792,
+    "original_number": "792",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1459,
+  "name": "CONSUL Democracy",
+  "repo": "consuldemocracy/consuldemocracy",
+  "url": "https://github.com/consuldemocracy/consuldemocracy",
+  "key": "consuldemocracy/consuldemocracy",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 793,
+    "original_number": "793",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1460,
+  "name": "Polis",
+  "repo": "compdemocracy/polis",
+  "url": "https://github.com/compdemocracy/polis",
+  "key": "compdemocracy/polis",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 794,
+    "original_number": "794",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1461,
+  "name": "Open States Scrapers",
+  "repo": "openstates/openstates-scrapers",
+  "url": "https://github.com/openstates/openstates-scrapers",
+  "key": "openstates/openstates-scrapers",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 795,
+    "original_number": "795",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1462,
+  "name": "OpenSpending",
+  "repo": "openspending/openspending",
+  "url": "https://github.com/openspending/openspending",
+  "key": "openspending/openspending",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 796,
+    "original_number": "796",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1463,
+  "name": "Frictionless Python",
+  "repo": "frictionlessdata/frictionless-py",
+  "url": "https://github.com/frictionlessdata/frictionless-py",
+  "key": "frictionlessdata/frictionless-py",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 797,
+    "original_number": "797",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1464,
+  "name": "CKAN",
+  "repo": "ckan/ckan",
+  "url": "https://github.com/ckan/ckan",
+  "key": "ckan/ckan",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 798,
+    "original_number": "798",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1465,
+  "name": "DKAN",
+  "repo": "getdkan/dkan",
+  "url": "https://github.com/getdkan/dkan",
+  "key": "getdkan/dkan",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 799,
+    "original_number": "799",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1466,
+  "name": "OpenCRVS",
+  "repo": "opencrvs/opencrvs-core",
+  "url": "https://github.com/opencrvs/opencrvs-core",
+  "key": "opencrvs/opencrvs-core",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 801,
+    "original_number": "801",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1467,
+  "name": "OpenIMIS Backend",
+  "repo": "openimis/openimis-be_py",
+  "url": "https://github.com/openimis/openimis-be_py",
+  "key": "openimis/openimis-be_py",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 802,
+    "original_number": "802",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1468,
+  "name": "CommCare HQ",
+  "repo": "dimagi/commcare-hq",
+  "url": "https://github.com/dimagi/commcare-hq",
+  "key": "dimagi/commcare-hq",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 803,
+    "original_number": "803",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1469,
+  "name": "ODK Collect",
+  "repo": "getodk/collect",
+  "url": "https://github.com/getodk/collect",
+  "key": "getodk/collect",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 804,
+    "original_number": "804",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1470,
+  "name": "ODK Central",
+  "repo": "getodk/central",
+  "url": "https://github.com/getodk/central",
+  "key": "getodk/central",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 805,
+    "original_number": "805",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1471,
+  "name": "KoboToolbox KPI",
+  "repo": "kobotoolbox/kpi",
+  "url": "https://github.com/kobotoolbox/kpi",
+  "key": "kobotoolbox/kpi",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 806,
+    "original_number": "806",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1472,
+  "name": "LimeSurvey",
+  "repo": "limesurvey/limesurvey",
+  "url": "https://github.com/limesurvey/limesurvey",
+  "key": "limesurvey/limesurvey",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 807,
+    "original_number": "807",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1473,
+  "name": "Formbricks",
+  "repo": "formbricks/formbricks",
+  "url": "https://github.com/formbricks/formbricks",
+  "key": "formbricks/formbricks",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 808,
+    "original_number": "808",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1474,
+  "name": "OhMyForm",
+  "repo": "ohmyform/ohmyform",
+  "url": "https://github.com/ohmyform/ohmyform",
+  "key": "ohmyform/ohmyform",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 809,
+    "original_number": "809",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1475,
+  "name": "SurveyJS",
+  "repo": "surveyjs/survey-library",
+  "url": "https://github.com/surveyjs/survey-library",
+  "key": "surveyjs/survey-library",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 810,
+    "original_number": "810",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1476,
+  "name": "Form.io",
+  "repo": "formio/formio",
+  "url": "https://github.com/formio/formio",
+  "key": "formio/formio",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 811,
+    "original_number": "811",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1477,
+  "name": "React JSON Schema Form",
+  "repo": "rjsf-team/react-jsonschema-form",
+  "url": "https://github.com/rjsf-team/react-jsonschema-form",
+  "key": "rjsf-team/react-jsonschema-form",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 812,
+    "original_number": "812",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1478,
+  "name": "Formily",
+  "repo": "alibaba/formily",
+  "url": "https://github.com/alibaba/formily",
+  "key": "alibaba/formily",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 813,
+    "original_number": "813",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ },
+ {
+  "queue_id": 1479,
+  "name": "Ushahidi Platform",
+  "repo": "ushahidi/platform",
+  "url": "https://github.com/ushahidi/platform",
+  "key": "ushahidi/platform",
+  "sources": [
+   {
+    "source": "Hassan_814_list_2026-12-06",
+    "order": 814,
+    "original_number": "814",
+    "note": ""
+   }
+  ],
+  "status": "PENDING",
+  "license_verified_this_pass": false,
+  "upstream_code_vendored": false,
+  "native_registered_verified": false,
+  "tests_verified_this_pass": false,
+  "docs_verified_this_pass": false
+ }
+]

@@ -1,0 +1,1039 @@
+
+== RUN 2026-12-06T23:35:02.990390+00:00 ==
+total_new=805
+1 OK 11s wong2__awesome-mcp-servers
+2 OK 12s appcypher__awesome-mcp-servers
+4 OK 8s tensorchord__awesome-llmops
+5 OK 23s ml-tooling__best-of-ml-python
+6 OK 17s ml-tooling__best-of-python
+7 OK 6s eugeneyan__open-llms
+8 OK 5s zjh-819__llmdatahub
+9 OK 6s deftruth__awesome-llm-inference
+10 OK 35s horseee__awesome-efficient-llm
+11 OK 14s bradyfu__awesome-multimodal-large-language-models
+12 OK 8s jamesmurdza__awesome-ai-devtools
+13 OK 8s ai-boost__awesome-ai-for-science
+15 OK 7s xiaoxinhe__awesome-graph-llm
+16 OK 23s rucaibox__llmsurvey
+17 OK 6s danielskry__awesome-rag
+18 OK 31s wangrongsheng__awesome-llm-resources
+19 OK 8s vince-lam__awesome-local-llms
+20 OK 5s ottosulin__awesome-ai-security
+21 OK 6s corca-ai__awesome-llm-security
+22 OK 6s hack-with-github__awesome-hacking
+23 OK 6s enaqx__awesome-pentest
+24 OK 4s jivoi__awesome-osint
+25 OK 5s sbilly__awesome-security
+26 OK 6s meirwah__awesome-incident-response
+27 OK 10s hslatman__awesome-threat-intelligence
+28 OK 8s cugu__awesome-forensics
+29 OK 4s rshipp__awesome-malware-analysis
+30 OK 5s awesome-foss__awesome-sysadmin
+31 STOP disk-guard free=358MB < 400MB
+== RUN END ok=28 skip=0 fail=0 ==
+
+== RUN 2026-12-07T11:52:17.687048+00:00 ==
+total_new=794
+14 SKIP already-cloned atfortes__awesome-llm-reasoning
+31 OK 5s veggiemonk__awesome-docker
+32 OK 6s ramitsurana__awesome-kubernetes
+33 OK 6s enaqx__awesome-react
+34 OK 4s vuejs__awesome-vue
+35 OK 4s sindresorhus__awesome-nodejs
+36 OK 3s dzharii__awesome-typescript
+37 OK 4s fffaraz__awesome-cpp
+38 OK 4s akullpp__awesome-java
+39 OK 3s matteocrippa__awesome-swift
+40 OK 3s vsouza__awesome-ios
+41 OK 2s jstumpp__awesome-android
+42 OK 9s solido__awesome-flutter
+43 OK 3s h4cc__awesome-elixir
+44 OK 4s krispo__awesome-haskell
+45 OK 5s lauris__awesome-scala
+46 OK 6s markets__awesome-ruby
+47 OK 4s ziadoz__awesome-php
+48 OK 5s quozd__awesome-dotnet
+
+== RUN 2026-12-07T11:54:59.858321+00:00 ==
+total_new=794
+49 OK 84s kotlinby__awesome-kotlin
+50 SKIP already-cloned mbasso__awesome-wasm
+51 OK 4s lewisjellis__awesome-lua
+14 SKIP already-cloned atfortes__awesome-llm-reasoning
+31 SKIP already-cloned veggiemonk__awesome-docker
+32 SKIP already-cloned ramitsurana__awesome-kubernetes
+33 SKIP already-cloned enaqx__awesome-react
+34 SKIP already-cloned vuejs__awesome-vue
+35 SKIP already-cloned sindresorhus__awesome-nodejs
+36 SKIP already-cloned dzharii__awesome-typescript
+37 SKIP already-cloned fffaraz__awesome-cpp
+38 SKIP already-cloned akullpp__awesome-java
+39 SKIP already-cloned matteocrippa__awesome-swift
+40 SKIP already-cloned vsouza__awesome-ios
+41 SKIP already-cloned jstumpp__awesome-android
+42 SKIP already-cloned solido__awesome-flutter
+43 SKIP already-cloned h4cc__awesome-elixir
+44 SKIP already-cloned krispo__awesome-haskell
+45 SKIP already-cloned lauris__awesome-scala
+46 SKIP already-cloned markets__awesome-ruby
+47 SKIP already-cloned ziadoz__awesome-php
+48 SKIP already-cloned quozd__awesome-dotnet
+49 SKIP already-cloned kotlinby__awesome-kotlin
+50 OK 5s mbasso__awesome-wasm
+51 SKIP already-cloned lewisjellis__awesome-lua
+52 FAIL rc=128 zigcc__awesome-zig :: fatal: destination path 'D:\OKTIMAS_REPOS\zigcc__awesome-zig' already exists and is not an empty directory.
+52 FAIL rc=128 zigcc__awesome-zig :: fatal: could not set 'core.repositoryformatversion' to '0'
+53 OK 6s nix-community__awesome-nix
+53 SKIP already-cloned nix-community__awesome-nix
+54 OK 5s alebcay__awesome-shell
+54 SKIP already-cloned alebcay__awesome-shell
+55 OK 7s agarrharr__awesome-cli-apps
+55 SKIP already-cloned agarrharr__awesome-cli-apps
+56 OK 6s rothgar__awesome-tmux
+57 FAIL rc=128 viatsko__awesome-vscode :: fatal: destination path 'D:\OKTIMAS_REPOS\viatsko__awesome-vscode' already exists and is not an empty directory.
+56 SKIP already-cloned rothgar__awesome-tmux
+57 FAIL rc=128 viatsko__awesome-vscode :: fatal: could not set 'core.repositoryformatversion' to '0'
+58 OK 5s rockerboo__awesome-neovim
+58 SKIP already-cloned rockerboo__awesome-neovim
+59 OK 5s emacs-tw__awesome-emacs
+59 SKIP already-cloned emacs-tw__awesome-emacs
+60 OK 6s fasouto__awesome-dataviz
+60 SKIP already-cloned fasouto__awesome-dataviz
+61 OK 5s calinou__awesome-gamedev
+61 SKIP already-cloned calinou__awesome-gamedev
+62 OK 7s godotengine__awesome-godot
+62 SKIP already-cloned godotengine__awesome-godot
+63 OK 6s jbhuang0604__awesome-computer-vision
+64 FAIL rc=128 keon__awesome-nlp :: fatal: destination path 'D:\OKTIMAS_REPOS\keon__awesome-nlp' already exists and is not an empty directory.
+63 SKIP already-cloned jbhuang0604__awesome-computer-vision
+64 FAIL rc=128 keon__awesome-nlp :: fatal: could not set 'core.repositoryformatversion' to '0'
+65 OK 7s aikorea__awesome-rl
+65 SKIP already-cloned aikorea__awesome-rl
+66 OK 4s wilsonfreitas__awesome-quant
+67 FAIL rc=128 bkrem__awesome-solidity :: fatal: destination path 'D:\OKTIMAS_REPOS\bkrem__awesome-solidity' already exists and is not an empty directory.
+66 SKIP already-cloned wilsonfreitas__awesome-quant
+67 FAIL rc=128 bkrem__awesome-solidity :: fatal: could not set 'core.repositoryformatversion' to '0'
+68 OK 5s kakoni__awesome-healthcare
+68 SKIP already-cloned kakoni__awesome-healthcare
+69 OK 7s danielecook__awesome-bioinformatics
+69 SKIP already-cloned danielecook__awesome-bioinformatics
+70 OK 6s sacridini__awesome-geospatial
+71 FAIL rc=128 kiloreux__awesome-robotics :: fatal: destination path 'D:\OKTIMAS_REPOS\kiloreux__awesome-robotics' already exists and is not an empty directory.
+70 SKIP already-cloned sacridini__awesome-geospatial
+71 FAIL rc=128 kiloreux__awesome-robotics :: fatal: could not set 'core.repositoryformatversion' to '0'
+72 OK 6s hqarroum__awesome-iot
+72 SKIP already-cloned hqarroum__awesome-iot
+73 OK 7s kitspace__awesome-electronics
+74 SKIP already-cloned fkromer__awesome-ros2
+75 FAIL rc=128 desireevl__awesome-quantum-software :: fatal: could not read Username for 'https://github.com': No such file or directory
+76 OK 8s lissy93__awesome-privacy
+77 OK 8s matiassingers__awesome-readme
+78 OK 3s sdras__awesome-actions
+79 OK 3s mungell__awesome-for-beginners
+80 OK 2s markusschanta__awesome-jupyter
+81 OK 2s lorien__awesome-web-scraping
+82 OK 3s heejkoo__awesome-diffusion-models
+73 SKIP already-cloned kitspace__awesome-electronics
+74 TIMEOUT 240s fkromer__awesome-ros2
+83 OK 3s comfyui-workflow__awesome-comfyui
+84 OK 4s runacapital__awesome-oss-alternatives
+85 OK 4s analysis-tools-dev__static-analysis
+86 OK 4s kdeldycke__awesome-falsehood
+87 OK 3s dovamir__awesome-design-patterns
+88 OK 2s binhnguyennus__awesome-scalability
+89 OK 6s mehdihadeli__awesome-software-architecture
+90 OK 6s dastergon__awesome-chaos-engineering
+91 OK 4s adriannovegil__awesome-observability
+92 OK 7s samber__awesome-prometheus-alerts
+93 OK 5s magsther__awesome-opentelemetry
+94 OK 4s shuaibiyy__awesome-terraform
+95 OK 4s pmuens__awesome-serverless
+96 OK 21s awesome-selfhosted__awesome-selfhosted-data
+97 OK 3s tayllan__awesome-algorithms
+75 TIMEOUT 240s desireevl__awesome-quantum-software
+76 SKIP already-cloned lissy93__awesome-privacy
+77 SKIP already-cloned matiassingers__awesome-readme
+78 SKIP already-cloned sdras__awesome-actions
+79 SKIP already-cloned mungell__awesome-for-beginners
+80 SKIP already-cloned markusschanta__awesome-jupyter
+81 SKIP already-cloned lorien__awesome-web-scraping
+82 SKIP already-cloned heejkoo__awesome-diffusion-models
+83 SKIP already-cloned comfyui-workflow__awesome-comfyui
+84 SKIP already-cloned runacapital__awesome-oss-alternatives
+85 SKIP already-cloned analysis-tools-dev__static-analysis
+86 SKIP already-cloned kdeldycke__awesome-falsehood
+87 SKIP already-cloned dovamir__awesome-design-patterns
+88 SKIP already-cloned binhnguyennus__awesome-scalability
+89 SKIP already-cloned mehdihadeli__awesome-software-architecture
+90 SKIP already-cloned dastergon__awesome-chaos-engineering
+91 SKIP already-cloned adriannovegil__awesome-observability
+92 SKIP already-cloned samber__awesome-prometheus-alerts
+93 SKIP already-cloned magsther__awesome-opentelemetry
+94 SKIP already-cloned shuaibiyy__awesome-terraform
+95 SKIP already-cloned pmuens__awesome-serverless
+96 SKIP already-cloned awesome-selfhosted__awesome-selfhosted-data
+97 SKIP already-cloned tayllan__awesome-algorithms
+98 SKIP already-cloned awesomedata__awesome-public-datasets
+99 SKIP already-cloned plexpt__awesome-chatgpt-prompts-zh
+100 OK 9s slavakurilyak__awesome-ai-agents
+98 SKIP already-cloned awesomedata__awesome-public-datasets
+99 TIMEOUT 240s plexpt__awesome-chatgpt-prompts-zh
+100 SKIP already-cloned slavakurilyak__awesome-ai-agents
+101 SKIP already-cloned kaushikb11__awesome-llm-agents
+102 SKIP already-cloned patrickjs__awesome-cursorrules
+103 OK 5s ikaijua__awesome-aitools
+101 SKIP already-cloned kaushikb11__awesome-llm-agents
+102 OK 7s patrickjs__awesome-cursorrules
+103 SKIP already-cloned ikaijua__awesome-aitools
+104 FAIL rc=128 mahseema__awesome-ai-tools :: fatal: destination path 'D:\OKTIMAS_REPOS\mahseema__awesome-ai-tools' already exists and is not an empty directory.
+104 FAIL rc=128 mahseema__awesome-ai-tools :: fatal: fetch-pack: invalid index-pack output
+105 OK 9s ai-collection__ai-collection
+105 SKIP already-cloned ai-collection__ai-collection
+106 OK 6s travisvn__awesome-claude-skills
+108 FAIL rc=128 comfyanonymous__comfyui :: fatal: destination path 'D:\OKTIMAS_REPOS\comfyanonymous__comfyui' already exists and is not an empty directory.
+106 SKIP already-cloned travisvn__awesome-claude-skills
+108 FAIL rc=128 comfyanonymous__comfyui :: fatal: could not set 'core.repositoryformatversion' to '0'
+109 OK 6s ltdrdata__comfyui-manager
+109 SKIP already-cloned ltdrdata__comfyui-manager
+110 OK 6s ltdrdata__comfyui-impact-pack
+110 SKIP already-cloned ltdrdata__comfyui-impact-pack
+111 OK 5s kosinkadink__comfyui-animatediff-evolved
+111 SKIP already-cloned kosinkadink__comfyui-animatediff-evolved
+112 OK 4s kosinkadink__comfyui-videohelpersuite
+113 SKIP already-cloned fannovel16__comfyui_controlnet_aux
+114 OK 9s pythongosssss__comfyui-custom-scripts
+115 OK 11s rgthree__rgthree-comfy
+112 SKIP already-cloned kosinkadink__comfyui-videohelpersuite
+113 OK 21s fannovel16__comfyui_controlnet_aux
+114 SKIP already-cloned pythongosssss__comfyui-custom-scripts
+115 SKIP already-cloned rgthree__rgthree-comfy
+116 FAIL rc=128 kijai__comfyui-kjnodes :: fatal: cannot copy 'C:/Program Files/Git/ucrt64/share/git-core/templates/description' to 'D:/OKTIMAS_REPOS/kijai__comfyui-kjnodes/.git/description': File exists
+116 OK 5s kijai__comfyui-kjnodes
+117 OK 5s cubiq__comfyui_essentials
+118 SKIP already-cloned wasasquatch__was-node-suite-comfyui
+119 OK 4s kosinkadink__comfyui-advanced-controlnet
+120 OK 5s cubiq__comfyui_ipadapter_plus
+121 OK 4s kijai__comfyui-florence2
+117 SKIP already-cloned cubiq__comfyui_essentials
+118 OK 19s wasasquatch__was-node-suite-comfyui
+119 SKIP already-cloned kosinkadink__comfyui-advanced-controlnet
+120 SKIP already-cloned cubiq__comfyui_ipadapter_plus
+121 SKIP already-cloned kijai__comfyui-florence2
+122 SKIP already-cloned lightricks__comfyui-ltxvideo
+123 OK 6s kijai__comfyui-hunyuanvideowrapper
+124 OK 8s fannovel16__comfyui-frame-interpolation
+125 OK 3s city96__comfyui-gguf
+126 OK 4s mit-han-lab__nunchaku
+127 OK 18s mcmonkeyprojects__swarmui
+128 OK 6s automatic1111__stable-diffusion-webui
+129 OK 7s mikubill__sd-webui-controlnet
+130 OK 4s continue-revolution__sd-webui-animatediff
+131 OK 9s modelscope__diffsynth-studio
+132 OK 19s kohya-ss__sd-scripts
+133 OK 9s yolain__comfyui-easy-use
+134 OK 4s ltdrdata__comfyui-inspire-pack
+122 OK 108s lightricks__comfyui-ltxvideo
+123 SKIP already-cloned kijai__comfyui-hunyuanvideowrapper
+124 SKIP already-cloned fannovel16__comfyui-frame-interpolation
+125 SKIP already-cloned city96__comfyui-gguf
+126 SKIP already-cloned mit-han-lab__nunchaku
+127 SKIP already-cloned mcmonkeyprojects__swarmui
+128 SKIP already-cloned automatic1111__stable-diffusion-webui
+129 SKIP already-cloned mikubill__sd-webui-controlnet
+130 SKIP already-cloned continue-revolution__sd-webui-animatediff
+131 SKIP already-cloned modelscope__diffsynth-studio
+132 SKIP already-cloned kohya-ss__sd-scripts
+133 SKIP already-cloned yolain__comfyui-easy-use
+134 SKIP already-cloned ltdrdata__comfyui-inspire-pack
+135 SKIP already-cloned jags111__efficiency-nodes-comfyui
+136 OK 4s pythongosssss__comfyui-wd14-tagger
+135 OK 78s jags111__efficiency-nodes-comfyui
+137 OK 163s comfyanonymous__comfyui_examples
+138 SKIP already-cloned acly__krita-ai-diffusion
+139 OK 6s lllyasviel__omost
+140 OK 4s huchenlei__comfyui-layerdiffuse
+141 OK 4s cubiq__comfyui_instantid
+142 OK 3s gourieff__comfyui-reactor
+143 OK 5s tencentarc__t2i-adapter
+144 OK 13s tencentarc__brushnet
+136 SKIP already-cloned pythongosssss__comfyui-wd14-tagger
+137 SKIP already-cloned comfyanonymous__comfyui_examples
+138 OK 135s acly__krita-ai-diffusion
+139 SKIP already-cloned lllyasviel__omost
+140 SKIP already-cloned huchenlei__comfyui-layerdiffuse
+141 SKIP already-cloned cubiq__comfyui_instantid
+142 SKIP already-cloned gourieff__comfyui-reactor
+143 SKIP already-cloned tencentarc__t2i-adapter
+144 SKIP already-cloned tencentarc__brushnet
+145 SKIP already-cloned tencent-hunyuan__hunyuandit
+146 OK 84s tencent-hunyuan__hunyuanvideo-avatar
+145 OK 106s tencent-hunyuan__hunyuandit
+147 OK 114s tencent-hunyuan__hunyuanimage-2.1
+146 SKIP already-cloned tencent-hunyuan__hunyuanvideo-avatar
+147 SKIP already-cloned tencent-hunyuan__hunyuanimage-2.1
+148 OK 102s tencent-hunyuan__hunyuancustom
+148 SKIP already-cloned tencent-hunyuan__hunyuancustom
+149 OK 17s stepfun-ai__step-video-t2v
+150 SKIP already-cloned kwaivgi__recammaster
+152 OK 60s photoprism__photoprism
+155 STOP disk-guard free=227MB < 400MB
+== RUN END ok=56 skip=56 fail=9 ==
+149 SKIP already-cloned stepfun-ai__step-video-t2v
+150 OK 78s kwaivgi__recammaster
+152 SKIP already-cloned photoprism__photoprism
+155 STOP disk-guard free=160MB < 400MB
+== RUN END ok=52 skip=59 fail=10 ==
+
+== RUN 2026-12-07T14:36:29.445811+00:00 ==
+total_new=683
+52 OK 6s zigcc__awesome-zig
+57 OK 10s viatsko__awesome-vscode
+64 OK 4s keon__awesome-nlp
+67 OK 4s bkrem__awesome-solidity
+71 OK 4s kiloreux__awesome-robotics
+74 TIMEOUT 240s fkromer__awesome-ros2
+
+== RUN 2026-12-07T14:44:10.161584+00:00 ==
+total_new=683
+75 TIMEOUT 240s desireevl__awesome-quantum-software
+99 FAIL rc=128 plexpt__awesome-chatgpt-prompts-zh :: fatal: could not read Username for 'https://github.com': No such file or directory
+52 SKIP already-cloned zigcc__awesome-zig
+57 SKIP already-cloned viatsko__awesome-vscode
+64 SKIP already-cloned keon__awesome-nlp
+67 SKIP already-cloned bkrem__awesome-solidity
+71 SKIP already-cloned kiloreux__awesome-robotics
+74 TIMEOUT 240s fkromer__awesome-ros2
+104 OK 2s mahseema__awesome-ai-tools
+108 OK 10s comfyanonymous__comfyui
+155 OK 28s kareadita__kavita
+156 OK 21s gotson__komga
+157 OK 10s janeczku__calibre-web
+158 OK 7s advplyr__audiobookshelf
+159 OK 12s sonarr__sonarr
+160 OK 11s radarr__radarr
+161 OK 8s prowlarr__prowlarr
+162 OK 14s lidarr__lidarr
+163 OK 14s readarr__readarr
+164 OK 28s morpheus65535__bazarr
+165 OK 6s jackett__jackett
+166 OK 2s flaresolverr__flaresolverr
+167 OK 4s fallenbagel__jellyseerr
+168 OK 5s sct__overseerr
+169 OK 10s qbittorrent__qbittorrent
+170 OK 7s transmission__transmission
+171 OK 6s aria2__aria2
+172 OK 3s haveagitgat__tdarr
+173 OK 9s handbrake__handbrake
+174 OK 10s stashapp__stash
+175 OK 16s paperless-ngx__paperless-ngx
+176 STOP disk-guard free=375MB < 400MB
+== RUN END ok=28 skip=0 fail=3 ==
+75 TIMEOUT 240s desireevl__awesome-quantum-software
+99 STOP disk-guard free=375MB < 400MB
+== RUN END ok=0 skip=5 fail=2 ==
+
+== RUN 2026-12-07T17:19:34.671631+00:00 ==
+total_new=683
+52 SKIP already-cloned zigcc__awesome-zig
+57 SKIP already-cloned viatsko__awesome-vscode
+64 SKIP already-cloned keon__awesome-nlp
+67 SKIP already-cloned bkrem__awesome-solidity
+71 SKIP already-cloned kiloreux__awesome-robotics
+74 TIMEOUT 240s fkromer__awesome-ros2
+75 TIMEOUT 240s desireevl__awesome-quantum-software
+
+== RUN 2026-12-08T18:11:53.053821+00:00 ==
+total_new=683
+52 SKIP already-cloned zigcc__awesome-zig
+57 SKIP already-cloned viatsko__awesome-vscode
+64 SKIP already-cloned keon__awesome-nlp
+67 SKIP already-cloned bkrem__awesome-solidity
+71 SKIP already-cloned kiloreux__awesome-robotics
+74 FAIL rc=128 fkromer__awesome-ros2 :: fatal: repository 'https://github.com/fkromer/awesome-ros2/' not found
+75 FAIL rc=128 desireevl__awesome-quantum-software :: fatal: repository 'https://github.com/desireevl/awesome-quantum-software/' not found
+99 FAIL rc=128 plexpt__awesome-chatgpt-prompts-zh :: fatal: repository 'https://github.com/PlexPt/awesome-chatgpt-prompts-zh/' not found
+104 SKIP already-cloned mahseema__awesome-ai-tools
+108 SKIP already-cloned comfyanonymous__comfyui
+155 SKIP already-cloned kareadita__kavita
+156 SKIP already-cloned gotson__komga
+157 SKIP already-cloned janeczku__calibre-web
+158 SKIP already-cloned advplyr__audiobookshelf
+159 SKIP already-cloned sonarr__sonarr
+160 SKIP already-cloned radarr__radarr
+161 SKIP already-cloned prowlarr__prowlarr
+162 SKIP already-cloned lidarr__lidarr
+163 SKIP already-cloned readarr__readarr
+164 SKIP already-cloned morpheus65535__bazarr
+165 SKIP already-cloned jackett__jackett
+166 SKIP already-cloned flaresolverr__flaresolverr
+167 SKIP already-cloned fallenbagel__jellyseerr
+168 SKIP already-cloned sct__overseerr
+169 SKIP already-cloned qbittorrent__qbittorrent
+170 SKIP already-cloned transmission__transmission
+171 SKIP already-cloned aria2__aria2
+172 SKIP already-cloned haveagitgat__tdarr
+173 SKIP already-cloned handbrake__handbrake
+174 SKIP already-cloned stashapp__stash
+175 SKIP already-cloned paperless-ngx__paperless-ngx
+176 OK 18s hay-kot__mealie
+177 OK 13s tandoorrecipes__recipes
+179 OK 54s actualbudget__actual
+180 OK 20s firefly-iii__firefly-iii
+181 OK 14s ghostfolio__ghostfolio
+182 OK 8s dani-garcia__vaultwarden
+183 FAIL rc=128 nextcloud__server :: and retry with 'git restore --source=HEAD :/'
+184 OK 39s owncloud__core
+185 OK 4s haiwen__seafile
+187 OK 4s filebrowser__filebrowser
+189 OK 67s laurent22__joplin
+190 OK 4s usememos__memos
+191 OK 3s linkwarden__linkwarden
+192 OK 32s karakeep-app__karakeep
+193 OK 4s sissbruecker__linkding
+194 OK 6s wallabag__wallabag
+197 SKIP already-cloned archivebox__archivebox
+198 OK 2s kiwix__libkiwix
+199 OK 24s photoview__photoview
+200 OK 16s librephotos__librephotos
+201 OK 33s ente-io__ente
+202 OK 11s bitwarden__server
+203 OK 36s goauthentik__authentik
+204 OK 65s zitadel__zitadel
+205 OK 12s pocket-id__pocket-id
+206 OK 3s lldap__lldap
+207 OK 7s kanidm__kanidm
+208 OK 20s makeplane__plane
+209 OK 79s wekan__wekan
+210 OK 4s kanboard__kanboard
+211 OK 14s appflowy-io__appflowy
+212 OK 31s toeverything__affine
+213 OK 5s outline__outline
+214 OK 5s bookstackapp__bookstack
+215 OK 6s requarks__wiki
+216 OK 5s docmost__docmost
+217 OK 21s logseq__logseq
+218 OK 132s siyuan-note__siyuan
+219 OK 44s triliumnext__trilium
+220 OK 8s hedgedoc__hedgedoc
+221 OK 12s cryptpad__cryptpad
+222 OK 4s ether__etherpad-lite
+223 OK 58s jitsi__jitsi-meet
+224 OK 63s bigbluebutton__bigbluebutton
+225 OK 2s jech__galene
+226 OK 7s mumble-voip__mumble
+227 OK 37s 42wim__matterbridge
+228 SKIP already-cloned dgtlmoon__changedetection.io
+229 OK 4s huginn__huginn
+231 OK 4s ellite__wallos
+232 OK 3s hay-kot__homebox
+233 OK 4s shlinkio__shlink
+234 OK 5s yourls__yourls
+235 OK 2s thedevs-network__kutt
+236 OK 4s dubinc__dub
+237 OK 4s privatebin__privatebin
+238 OK 51s stirling-tools__stirling-pdf
+239 OK 3s corentinth__it-tools
+240 OK 5s gchq__cyberchef
+241 OK 14s excalidraw__excalidraw
+242 OK 33s jgraph__drawio
+243 OK 6s portainer__portainer
+244 OK 17s coollabsio__coolify
+246 OK 5s caprover__caprover
+247 OK 8s dokku__dokku
+249 SKIP already-cloned pi-hole__pi-hole
+250 OK 9s louislam__uptime-kuma
+251 OK 18s lissy93__web-check
+252 OK 2s lissy93__personal-security-checklist
+253 OK 4s maybe-finance__maybe
+254 OK 18s spacedriveapp__spacedrive
+255 OK 4s plankanban__planka
+257 OK 21s documenso__documenso
+258 OK 13s jhumanj__opnform
+260 OK 5s mfts__papermark
+261 TIMEOUT 240s infisical__infisical
+262 OK 8s passbolt__passbolt_api
+263 OK 68s gravitational__teleport
+264 OK 7s netbirdio__netbird
+265 OK 3s cloudreve__cloudreve
+266 OK 3s alistgo__alist
+267 OK 2s dockur__windows
+268 OK 2s dockur__macos
+269 OK 9s tautulli__tautulli
+270 OK 64s kometa-team__kometa
+271 OK 12s jorenn92__maintainerr
+272 OK 3s unpackerr__unpackerr
+273 OK 6s recyclarr__recyclarr
+274 OK 58s libretro__retroarch
+275 OK 20s dolphin-emu__dolphin
+276 OK 21s pcsx2__pcsx2
+277 OK 6s rpcs3__rpcs3
+278 OK 18s hrydgard__ppsspp
+279 OK 40s stenzek__duckstation
+280 OK 15s mgba-emu__mgba
+281 OK 5s melonds-emu__melonds
+282 OK 15s cemu-project__cemu
+283 OK 28s xemu-project__xemu
+284 OK 17s flyinghead__flycast
+285 OK 138s mamedev__mame
+286 OK 149s scummvm__scummvm
+287 OK 19s openrct2__openrct2
+288 SKIP already-cloned openttd__openttd
+289 SKIP already-cloned cleverraven__cataclysm-dda
+290 SKIP already-cloned luanti-org__luanti
+291 SKIP already-cloned openra__openra
+292 SKIP already-cloned anuken__mindustry
+293 TIMEOUT 240s wesnoth__wesnoth
+294 OK 40s supertuxkart__stk-code
+295 OK 36s zdoom__gzdoom
+296 OK 4s chocolate-doom__chocolate-doom
+297 OK 6s dhewm__dhewm3
+298 OK 5s ioquake__ioq3
+299 OK 6s openxcom__openxcom
+300 OK 8s openmw__openmw
+301 OK 8s azahar-emu__azahar
+302 FAIL rc=128 snes9x__snes9x :: fatal: repository 'https://github.com/snes9x/snes9x/' not found
+303 OK 228s visualboyadvance-m__visualboyadvance-m
+304 STOP disk-guard free=114MB < 400MB
+== RUN END ok=106 skip=36 fail=7 ==
+
+== RUN 2026-12-10T07:25:10.848036+00:00 ==
+total_new=683
+52 OK 3s zigcc__awesome-zig
+57 OK 11s viatsko__awesome-vscode
+64 OK 6s keon__awesome-nlp
+67 OK 6s bkrem__awesome-solidity
+71 OK 5s kiloreux__awesome-robotics
+74 FAIL rc=128 fkromer__awesome-ros2 :: fatal: repository 'https://github.com/fkromer/awesome-ros2/' not found
+75 FAIL rc=128 desireevl__awesome-quantum-software :: fatal: repository 'https://github.com/desireevl/awesome-quantum-software/' not found
+99 FAIL rc=128 plexpt__awesome-chatgpt-prompts-zh :: fatal: repository 'https://github.com/PlexPt/awesome-chatgpt-prompts-zh/' not found
+104 OK 3s mahseema__awesome-ai-tools
+108 OK 15s comfyanonymous__comfyui
+155 OK 69s kareadita__kavita
+156 OK 40s gotson__komga
+157 OK 7s janeczku__calibre-web
+158 OK 4s advplyr__audiobookshelf
+159 OK 7s sonarr__sonarr
+160 OK 6s radarr__radarr
+161 OK 5s prowlarr__prowlarr
+162 OK 25s lidarr__lidarr
+163 OK 17s readarr__readarr
+164 OK 21s morpheus65535__bazarr
+165 OK 19s jackett__jackett
+166 SKIP already-cloned flaresolverr__flaresolverr
+167 OK 5s fallenbagel__jellyseerr
+168 OK 5s sct__overseerr
+169 OK 16s qbittorrent__qbittorrent
+170 OK 6s transmission__transmission
+171 OK 5s aria2__aria2
+172 OK 5s haveagitgat__tdarr
+173 OK 18s handbrake__handbrake
+174 OK 10s stashapp__stash
+175 OK 39s paperless-ngx__paperless-ngx
+176 SKIP already-cloned hay-kot__mealie
+177 SKIP already-cloned tandoorrecipes__recipes
+179 SKIP already-cloned actualbudget__actual
+180 SKIP already-cloned firefly-iii__firefly-iii
+181 SKIP already-cloned ghostfolio__ghostfolio
+182 SKIP already-cloned dani-garcia__vaultwarden
+183 OK 187s nextcloud__server
+
+== RUN 2026-12-10T09:14:09.999336+00:00 ==
+total_new=683
+52 SKIP already-cloned zigcc__awesome-zig
+57 SKIP already-cloned viatsko__awesome-vscode
+64 SKIP already-cloned keon__awesome-nlp
+67 SKIP already-cloned bkrem__awesome-solidity
+71 SKIP already-cloned kiloreux__awesome-robotics
+74 FAIL rc=128 fkromer__awesome-ros2 :: fatal: repository 'https://github.com/fkromer/awesome-ros2/' not found
+75 FAIL rc=128 desireevl__awesome-quantum-software :: fatal: repository 'https://github.com/desireevl/awesome-quantum-software/' not found
+99 FAIL rc=128 plexpt__awesome-chatgpt-prompts-zh :: fatal: repository 'https://github.com/PlexPt/awesome-chatgpt-prompts-zh/' not found
+104 SKIP already-cloned mahseema__awesome-ai-tools
+108 SKIP already-cloned comfyanonymous__comfyui
+155 SKIP already-cloned kareadita__kavita
+156 SKIP already-cloned gotson__komga
+157 SKIP already-cloned janeczku__calibre-web
+158 SKIP already-cloned advplyr__audiobookshelf
+159 SKIP already-cloned sonarr__sonarr
+160 SKIP already-cloned radarr__radarr
+161 SKIP already-cloned prowlarr__prowlarr
+162 SKIP already-cloned lidarr__lidarr
+163 SKIP already-cloned readarr__readarr
+164 SKIP already-cloned morpheus65535__bazarr
+165 SKIP already-cloned jackett__jackett
+166 SKIP already-cloned flaresolverr__flaresolverr
+167 SKIP already-cloned fallenbagel__jellyseerr
+168 SKIP already-cloned sct__overseerr
+169 SKIP already-cloned qbittorrent__qbittorrent
+170 SKIP already-cloned transmission__transmission
+171 SKIP already-cloned aria2__aria2
+172 SKIP already-cloned haveagitgat__tdarr
+173 SKIP already-cloned handbrake__handbrake
+174 SKIP already-cloned stashapp__stash
+175 SKIP already-cloned paperless-ngx__paperless-ngx
+176 SKIP already-cloned hay-kot__mealie
+177 SKIP already-cloned tandoorrecipes__recipes
+179 SKIP already-cloned actualbudget__actual
+180 SKIP already-cloned firefly-iii__firefly-iii
+181 SKIP already-cloned ghostfolio__ghostfolio
+182 SKIP already-cloned dani-garcia__vaultwarden
+183 SKIP already-cloned nextcloud__server
+184 SKIP already-cloned owncloud__core
+185 SKIP already-cloned haiwen__seafile
+187 SKIP already-cloned filebrowser__filebrowser
+189 SKIP already-cloned laurent22__joplin
+190 SKIP already-cloned usememos__memos
+191 SKIP already-cloned linkwarden__linkwarden
+192 SKIP already-cloned karakeep-app__karakeep
+193 SKIP already-cloned sissbruecker__linkding
+194 SKIP already-cloned wallabag__wallabag
+197 SKIP already-cloned archivebox__archivebox
+198 SKIP already-cloned kiwix__libkiwix
+199 SKIP already-cloned photoview__photoview
+200 SKIP already-cloned librephotos__librephotos
+201 SKIP already-cloned ente-io__ente
+202 SKIP already-cloned bitwarden__server
+203 SKIP already-cloned goauthentik__authentik
+204 SKIP already-cloned zitadel__zitadel
+205 SKIP already-cloned pocket-id__pocket-id
+206 SKIP already-cloned lldap__lldap
+207 SKIP already-cloned kanidm__kanidm
+208 SKIP already-cloned makeplane__plane
+209 SKIP already-cloned wekan__wekan
+210 SKIP already-cloned kanboard__kanboard
+211 SKIP already-cloned appflowy-io__appflowy
+212 SKIP already-cloned toeverything__affine
+213 SKIP already-cloned outline__outline
+214 SKIP already-cloned bookstackapp__bookstack
+215 SKIP already-cloned requarks__wiki
+216 SKIP already-cloned docmost__docmost
+217 SKIP already-cloned logseq__logseq
+218 SKIP already-cloned siyuan-note__siyuan
+219 SKIP already-cloned triliumnext__trilium
+220 SKIP already-cloned hedgedoc__hedgedoc
+221 SKIP already-cloned cryptpad__cryptpad
+222 SKIP already-cloned ether__etherpad-lite
+223 SKIP already-cloned jitsi__jitsi-meet
+224 SKIP already-cloned bigbluebutton__bigbluebutton
+225 SKIP already-cloned jech__galene
+226 SKIP already-cloned mumble-voip__mumble
+227 SKIP already-cloned 42wim__matterbridge
+228 SKIP already-cloned dgtlmoon__changedetection.io
+229 SKIP already-cloned huginn__huginn
+231 SKIP already-cloned ellite__wallos
+232 SKIP already-cloned hay-kot__homebox
+233 SKIP already-cloned shlinkio__shlink
+234 SKIP already-cloned yourls__yourls
+235 SKIP already-cloned thedevs-network__kutt
+236 SKIP already-cloned dubinc__dub
+237 SKIP already-cloned privatebin__privatebin
+238 SKIP already-cloned stirling-tools__stirling-pdf
+239 SKIP already-cloned corentinth__it-tools
+240 SKIP already-cloned gchq__cyberchef
+241 SKIP already-cloned excalidraw__excalidraw
+242 SKIP already-cloned jgraph__drawio
+243 SKIP already-cloned portainer__portainer
+244 SKIP already-cloned coollabsio__coolify
+246 SKIP already-cloned caprover__caprover
+247 SKIP already-cloned dokku__dokku
+249 SKIP already-cloned pi-hole__pi-hole
+250 SKIP already-cloned louislam__uptime-kuma
+251 SKIP already-cloned lissy93__web-check
+252 SKIP already-cloned lissy93__personal-security-checklist
+253 SKIP already-cloned maybe-finance__maybe
+254 SKIP already-cloned spacedriveapp__spacedrive
+255 SKIP already-cloned plankanban__planka
+257 SKIP already-cloned documenso__documenso
+258 SKIP already-cloned jhumanj__opnform
+260 SKIP already-cloned mfts__papermark
+261 SKIP already-cloned infisical__infisical
+262 SKIP already-cloned passbolt__passbolt_api
+263 SKIP already-cloned gravitational__teleport
+264 SKIP already-cloned netbirdio__netbird
+265 SKIP already-cloned cloudreve__cloudreve
+266 SKIP already-cloned alistgo__alist
+267 SKIP already-cloned dockur__windows
+268 SKIP already-cloned dockur__macos
+269 SKIP already-cloned tautulli__tautulli
+270 SKIP already-cloned kometa-team__kometa
+271 SKIP already-cloned jorenn92__maintainerr
+272 SKIP already-cloned unpackerr__unpackerr
+273 SKIP already-cloned recyclarr__recyclarr
+274 SKIP already-cloned libretro__retroarch
+275 SKIP already-cloned dolphin-emu__dolphin
+276 SKIP already-cloned pcsx2__pcsx2
+277 SKIP already-cloned rpcs3__rpcs3
+278 SKIP already-cloned hrydgard__ppsspp
+279 SKIP already-cloned stenzek__duckstation
+280 SKIP already-cloned mgba-emu__mgba
+281 SKIP already-cloned melonds-emu__melonds
+282 SKIP already-cloned cemu-project__cemu
+283 SKIP already-cloned xemu-project__xemu
+284 SKIP already-cloned flyinghead__flycast
+285 SKIP already-cloned mamedev__mame
+286 SKIP already-cloned scummvm__scummvm
+287 SKIP already-cloned openrct2__openrct2
+288 SKIP already-cloned openttd__openttd
+289 SKIP already-cloned cleverraven__cataclysm-dda
+290 SKIP already-cloned luanti-org__luanti
+291 SKIP already-cloned openra__openra
+292 SKIP already-cloned anuken__mindustry
+293 FAIL rc=128 wesnoth__wesnoth :: fatal: fetch-pack: invalid index-pack output
+294 SKIP already-cloned supertuxkart__stk-code
+295 SKIP already-cloned zdoom__gzdoom
+296 SKIP already-cloned chocolate-doom__chocolate-doom
+297 SKIP already-cloned dhewm__dhewm3
+298 SKIP already-cloned ioquake__ioq3
+299 SKIP already-cloned openxcom__openxcom
+300 SKIP already-cloned openmw__openmw
+301 SKIP already-cloned azahar-emu__azahar
+302 FAIL rc=128 snes9x__snes9x :: fatal: repository 'https://github.com/snes9x/snes9x/' not found
+303 SKIP already-cloned visualboyadvance-m__visualboyadvance-m
+304 OK 5s sourmesen__mesen2
+305 FAIL rc=128 tasemulators__bizhawk :: and retry with 'git restore --source=HEAD :/'
+306 OK 19s tasemulators__fceux
+307 STOP disk-guard free=255MB < 400MB
+== RUN END ok=2 skip=144 fail=6 ==
+
+== RUN 2026-12-20T05:27:35.193302+00:00 ==
+total_new=683
+52 FAIL rc=128 zigcc__awesome-zig :: fatal: destination path 'D:\OKTIMAS_REPOS\zigcc__awesome-zig' already exists and is not an empty directory.
+57 FAIL rc=128 viatsko__awesome-vscode :: fatal: destination path 'D:\OKTIMAS_REPOS\viatsko__awesome-vscode' already exists and is not an empty directory.
+64 OK 2s keon__awesome-nlp
+67 FAIL rc=128 bkrem__awesome-solidity :: fatal: destination path 'D:\OKTIMAS_REPOS\bkrem__awesome-solidity' already exists and is not an empty directory.
+71 OK 2s kiloreux__awesome-robotics
+74 FAIL rc=128 fkromer__awesome-ros2 :: fatal: repository 'https://github.com/fkromer/awesome-ros2/' not found
+75 FAIL rc=128 desireevl__awesome-quantum-software :: fatal: repository 'https://github.com/desireevl/awesome-quantum-software/' not found
+99 FAIL rc=128 plexpt__awesome-chatgpt-prompts-zh :: fatal: repository 'https://github.com/PlexPt/awesome-chatgpt-prompts-zh/' not found
+104 FAIL rc=128 mahseema__awesome-ai-tools :: fatal: destination path 'D:\OKTIMAS_REPOS\mahseema__awesome-ai-tools' already exists and is not an empty directory.
+108 FAIL rc=128 comfyanonymous__comfyui :: fatal: destination path 'D:\OKTIMAS_REPOS\comfyanonymous__comfyui' already exists and is not an empty directory.
+155 FAIL rc=128 kareadita__kavita :: fatal: destination path 'D:\OKTIMAS_REPOS\kareadita__kavita' already exists and is not an empty directory.
+156 FAIL rc=128 gotson__komga :: fatal: destination path 'D:\OKTIMAS_REPOS\gotson__komga' already exists and is not an empty directory.
+157 FAIL rc=128 janeczku__calibre-web :: fatal: destination path 'D:\OKTIMAS_REPOS\janeczku__calibre-web' already exists and is not an empty directory.
+158 FAIL rc=128 advplyr__audiobookshelf :: fatal: destination path 'D:\OKTIMAS_REPOS\advplyr__audiobookshelf' already exists and is not an empty directory.
+159 FAIL rc=128 sonarr__sonarr :: fatal: destination path 'D:\OKTIMAS_REPOS\sonarr__sonarr' already exists and is not an empty directory.
+160 FAIL rc=128 radarr__radarr :: fatal: destination path 'D:\OKTIMAS_REPOS\radarr__radarr' already exists and is not an empty directory.
+161 FAIL rc=128 prowlarr__prowlarr :: fatal: destination path 'D:\OKTIMAS_REPOS\prowlarr__prowlarr' already exists and is not an empty directory.
+162 FAIL rc=128 lidarr__lidarr :: fatal: destination path 'D:\OKTIMAS_REPOS\lidarr__lidarr' already exists and is not an empty directory.
+163 FAIL rc=128 readarr__readarr :: fatal: destination path 'D:\OKTIMAS_REPOS\readarr__readarr' already exists and is not an empty directory.
+164 FAIL rc=128 morpheus65535__bazarr :: fatal: destination path 'D:\OKTIMAS_REPOS\morpheus65535__bazarr' already exists and is not an empty directory.
+165 FAIL rc=128 jackett__jackett :: fatal: destination path 'D:\OKTIMAS_REPOS\jackett__jackett' already exists and is not an empty directory.
+166 OK 3s flaresolverr__flaresolverr
+167 FAIL rc=128 fallenbagel__jellyseerr :: fatal: destination path 'D:\OKTIMAS_REPOS\fallenbagel__jellyseerr' already exists and is not an empty directory.
+168 FAIL rc=128 sct__overseerr :: fatal: destination path 'D:\OKTIMAS_REPOS\sct__overseerr' already exists and is not an empty directory.
+169 FAIL rc=128 qbittorrent__qbittorrent :: fatal: destination path 'D:\OKTIMAS_REPOS\qbittorrent__qbittorrent' already exists and is not an empty directory.
+170 FAIL rc=128 transmission__transmission :: fatal: destination path 'D:\OKTIMAS_REPOS\transmission__transmission' already exists and is not an empty directory.
+171 FAIL rc=128 aria2__aria2 :: fatal: destination path 'D:\OKTIMAS_REPOS\aria2__aria2' already exists and is not an empty directory.
+172 FAIL rc=128 haveagitgat__tdarr :: fatal: destination path 'D:\OKTIMAS_REPOS\haveagitgat__tdarr' already exists and is not an empty directory.
+173 FAIL rc=128 handbrake__handbrake :: fatal: destination path 'D:\OKTIMAS_REPOS\handbrake__handbrake' already exists and is not an empty directory.
+174 FAIL rc=128 stashapp__stash :: fatal: destination path 'D:\OKTIMAS_REPOS\stashapp__stash' already exists and is not an empty directory.
+175 FAIL rc=128 paperless-ngx__paperless-ngx :: fatal: destination path 'D:\OKTIMAS_REPOS\paperless-ngx__paperless-ngx' already exists and is not an empty directory.
+176 FAIL rc=128 hay-kot__mealie :: fatal: destination path 'D:\OKTIMAS_REPOS\hay-kot__mealie' already exists and is not an empty directory.
+177 FAIL rc=128 tandoorrecipes__recipes :: fatal: destination path 'D:\OKTIMAS_REPOS\tandoorrecipes__recipes' already exists and is not an empty directory.
+179 SKIP already-cloned actualbudget__actual
+180 SKIP already-cloned firefly-iii__firefly-iii
+181 SKIP already-cloned ghostfolio__ghostfolio
+182 FAIL rc=128 dani-garcia__vaultwarden :: fatal: destination path 'D:\OKTIMAS_REPOS\dani-garcia__vaultwarden' already exists and is not an empty directory.
+183 FAIL rc=128 nextcloud__server :: fatal: destination path 'D:\OKTIMAS_REPOS\nextcloud__server' already exists and is not an empty directory.
+184 FAIL rc=128 owncloud__core :: fatal: destination path 'D:\OKTIMAS_REPOS\owncloud__core' already exists and is not an empty directory.
+185 FAIL rc=128 haiwen__seafile :: fatal: destination path 'D:\OKTIMAS_REPOS\haiwen__seafile' already exists and is not an empty directory.
+187 FAIL rc=128 filebrowser__filebrowser :: fatal: destination path 'D:\OKTIMAS_REPOS\filebrowser__filebrowser' already exists and is not an empty directory.
+189 FAIL rc=128 laurent22__joplin :: fatal: destination path 'D:\OKTIMAS_REPOS\laurent22__joplin' already exists and is not an empty directory.
+190 FAIL rc=128 usememos__memos :: fatal: destination path 'D:\OKTIMAS_REPOS\usememos__memos' already exists and is not an empty directory.
+191 FAIL rc=128 linkwarden__linkwarden :: fatal: destination path 'D:\OKTIMAS_REPOS\linkwarden__linkwarden' already exists and is not an empty directory.
+192 FAIL rc=128 karakeep-app__karakeep :: fatal: destination path 'D:\OKTIMAS_REPOS\karakeep-app__karakeep' already exists and is not an empty directory.
+193 FAIL rc=128 sissbruecker__linkding :: fatal: destination path 'D:\OKTIMAS_REPOS\sissbruecker__linkding' already exists and is not an empty directory.
+194 FAIL rc=128 wallabag__wallabag :: fatal: destination path 'D:\OKTIMAS_REPOS\wallabag__wallabag' already exists and is not an empty directory.
+197 FAIL rc=128 archivebox__archivebox :: fatal: destination path 'D:\OKTIMAS_REPOS\archivebox__archivebox' already exists and is not an empty directory.
+198 FAIL rc=128 kiwix__libkiwix :: fatal: destination path 'D:\OKTIMAS_REPOS\kiwix__libkiwix' already exists and is not an empty directory.
+199 FAIL rc=128 photoview__photoview :: fatal: destination path 'D:\OKTIMAS_REPOS\photoview__photoview' already exists and is not an empty directory.
+200 FAIL rc=128 librephotos__librephotos :: fatal: destination path 'D:\OKTIMAS_REPOS\librephotos__librephotos' already exists and is not an empty directory.
+201 FAIL rc=128 ente-io__ente :: fatal: destination path 'D:\OKTIMAS_REPOS\ente-io__ente' already exists and is not an empty directory.
+202 FAIL rc=128 bitwarden__server :: fatal: destination path 'D:\OKTIMAS_REPOS\bitwarden__server' already exists and is not an empty directory.
+203 FAIL rc=128 goauthentik__authentik :: fatal: destination path 'D:\OKTIMAS_REPOS\goauthentik__authentik' already exists and is not an empty directory.
+204 FAIL rc=128 zitadel__zitadel :: fatal: destination path 'D:\OKTIMAS_REPOS\zitadel__zitadel' already exists and is not an empty directory.
+205 FAIL rc=128 pocket-id__pocket-id :: fatal: destination path 'D:\OKTIMAS_REPOS\pocket-id__pocket-id' already exists and is not an empty directory.
+206 FAIL rc=128 lldap__lldap :: fatal: destination path 'D:\OKTIMAS_REPOS\lldap__lldap' already exists and is not an empty directory.
+207 FAIL rc=128 kanidm__kanidm :: fatal: destination path 'D:\OKTIMAS_REPOS\kanidm__kanidm' already exists and is not an empty directory.
+208 FAIL rc=128 makeplane__plane :: fatal: destination path 'D:\OKTIMAS_REPOS\makeplane__plane' already exists and is not an empty directory.
+209 FAIL rc=128 wekan__wekan :: fatal: destination path 'D:\OKTIMAS_REPOS\wekan__wekan' already exists and is not an empty directory.
+210 FAIL rc=128 kanboard__kanboard :: fatal: destination path 'D:\OKTIMAS_REPOS\kanboard__kanboard' already exists and is not an empty directory.
+211 FAIL rc=128 appflowy-io__appflowy :: fatal: destination path 'D:\OKTIMAS_REPOS\appflowy-io__appflowy' already exists and is not an empty directory.
+212 FAIL rc=128 toeverything__affine :: fatal: destination path 'D:\OKTIMAS_REPOS\toeverything__affine' already exists and is not an empty directory.
+213 FAIL rc=128 outline__outline :: fatal: destination path 'D:\OKTIMAS_REPOS\outline__outline' already exists and is not an empty directory.
+214 FAIL rc=128 bookstackapp__bookstack :: fatal: destination path 'D:\OKTIMAS_REPOS\bookstackapp__bookstack' already exists and is not an empty directory.
+215 FAIL rc=128 requarks__wiki :: fatal: destination path 'D:\OKTIMAS_REPOS\requarks__wiki' already exists and is not an empty directory.
+216 FAIL rc=128 docmost__docmost :: fatal: destination path 'D:\OKTIMAS_REPOS\docmost__docmost' already exists and is not an empty directory.
+217 FAIL rc=128 logseq__logseq :: fatal: destination path 'D:\OKTIMAS_REPOS\logseq__logseq' already exists and is not an empty directory.
+218 FAIL rc=128 siyuan-note__siyuan :: fatal: destination path 'D:\OKTIMAS_REPOS\siyuan-note__siyuan' already exists and is not an empty directory.
+219 FAIL rc=128 triliumnext__trilium :: fatal: destination path 'D:\OKTIMAS_REPOS\triliumnext__trilium' already exists and is not an empty directory.
+220 FAIL rc=128 hedgedoc__hedgedoc :: fatal: destination path 'D:\OKTIMAS_REPOS\hedgedoc__hedgedoc' already exists and is not an empty directory.
+221 FAIL rc=128 cryptpad__cryptpad :: fatal: destination path 'D:\OKTIMAS_REPOS\cryptpad__cryptpad' already exists and is not an empty directory.
+222 FAIL rc=128 ether__etherpad-lite :: fatal: destination path 'D:\OKTIMAS_REPOS\ether__etherpad-lite' already exists and is not an empty directory.
+223 FAIL rc=128 jitsi__jitsi-meet :: fatal: destination path 'D:\OKTIMAS_REPOS\jitsi__jitsi-meet' already exists and is not an empty directory.
+224 FAIL rc=128 bigbluebutton__bigbluebutton :: fatal: destination path 'D:\OKTIMAS_REPOS\bigbluebutton__bigbluebutton' already exists and is not an empty directory.
+225 FAIL rc=128 jech__galene :: fatal: destination path 'D:\OKTIMAS_REPOS\jech__galene' already exists and is not an empty directory.
+226 FAIL rc=128 mumble-voip__mumble :: fatal: destination path 'D:\OKTIMAS_REPOS\mumble-voip__mumble' already exists and is not an empty directory.
+227 FAIL rc=128 42wim__matterbridge :: fatal: destination path 'D:\OKTIMAS_REPOS\42wim__matterbridge' already exists and is not an empty directory.
+228 SKIP already-cloned dgtlmoon__changedetection.io
+229 FAIL rc=128 huginn__huginn :: fatal: destination path 'D:\OKTIMAS_REPOS\huginn__huginn' already exists and is not an empty directory.
+231 FAIL rc=128 ellite__wallos :: fatal: destination path 'D:\OKTIMAS_REPOS\ellite__wallos' already exists and is not an empty directory.
+232 FAIL rc=128 hay-kot__homebox :: fatal: destination path 'D:\OKTIMAS_REPOS\hay-kot__homebox' already exists and is not an empty directory.
+233 FAIL rc=128 shlinkio__shlink :: fatal: destination path 'D:\OKTIMAS_REPOS\shlinkio__shlink' already exists and is not an empty directory.
+234 FAIL rc=128 yourls__yourls :: fatal: destination path 'D:\OKTIMAS_REPOS\yourls__yourls' already exists and is not an empty directory.
+235 FAIL rc=128 thedevs-network__kutt :: fatal: destination path 'D:\OKTIMAS_REPOS\thedevs-network__kutt' already exists and is not an empty directory.
+236 FAIL rc=128 dubinc__dub :: fatal: destination path 'D:\OKTIMAS_REPOS\dubinc__dub' already exists and is not an empty directory.
+237 FAIL rc=128 privatebin__privatebin :: fatal: destination path 'D:\OKTIMAS_REPOS\privatebin__privatebin' already exists and is not an empty directory.
+238 FAIL rc=128 stirling-tools__stirling-pdf :: fatal: destination path 'D:\OKTIMAS_REPOS\stirling-tools__stirling-pdf' already exists and is not an empty directory.
+239 FAIL rc=128 corentinth__it-tools :: fatal: destination path 'D:\OKTIMAS_REPOS\corentinth__it-tools' already exists and is not an empty directory.
+240 FAIL rc=128 gchq__cyberchef :: fatal: destination path 'D:\OKTIMAS_REPOS\gchq__cyberchef' already exists and is not an empty directory.
+241 FAIL rc=128 excalidraw__excalidraw :: fatal: destination path 'D:\OKTIMAS_REPOS\excalidraw__excalidraw' already exists and is not an empty directory.
+242 FAIL rc=128 jgraph__drawio :: fatal: destination path 'D:\OKTIMAS_REPOS\jgraph__drawio' already exists and is not an empty directory.
+243 FAIL rc=128 portainer__portainer :: fatal: destination path 'D:\OKTIMAS_REPOS\portainer__portainer' already exists and is not an empty directory.
+244 FAIL rc=128 coollabsio__coolify :: fatal: destination path 'D:\OKTIMAS_REPOS\coollabsio__coolify' already exists and is not an empty directory.
+246 FAIL rc=128 caprover__caprover :: fatal: destination path 'D:\OKTIMAS_REPOS\caprover__caprover' already exists and is not an empty directory.
+247 FAIL rc=128 dokku__dokku :: fatal: destination path 'D:\OKTIMAS_REPOS\dokku__dokku' already exists and is not an empty directory.
+249 FAIL rc=128 pi-hole__pi-hole :: fatal: destination path 'D:\OKTIMAS_REPOS\pi-hole__pi-hole' already exists and is not an empty directory.
+250 FAIL rc=128 louislam__uptime-kuma :: fatal: destination path 'D:\OKTIMAS_REPOS\louislam__uptime-kuma' already exists and is not an empty directory.
+251 FAIL rc=128 lissy93__web-check :: fatal: destination path 'D:\OKTIMAS_REPOS\lissy93__web-check' already exists and is not an empty directory.
+252 FAIL rc=128 lissy93__personal-security-checklist :: fatal: destination path 'D:\OKTIMAS_REPOS\lissy93__personal-security-checklist' already exists and is not an empty directory.
+253 SKIP already-cloned maybe-finance__maybe
+254 FAIL rc=128 spacedriveapp__spacedrive :: fatal: destination path 'D:\OKTIMAS_REPOS\spacedriveapp__spacedrive' already exists and is not an empty directory.
+255 FAIL rc=128 plankanban__planka :: fatal: destination path 'D:\OKTIMAS_REPOS\plankanban__planka' already exists and is not an empty directory.
+257 FAIL rc=128 documenso__documenso :: fatal: destination path 'D:\OKTIMAS_REPOS\documenso__documenso' already exists and is not an empty directory.
+258 FAIL rc=128 jhumanj__opnform :: fatal: destination path 'D:\OKTIMAS_REPOS\jhumanj__opnform' already exists and is not an empty directory.
+260 FAIL rc=128 mfts__papermark :: fatal: destination path 'D:\OKTIMAS_REPOS\mfts__papermark' already exists and is not an empty directory.
+261 FAIL rc=128 infisical__infisical :: fatal: destination path 'D:\OKTIMAS_REPOS\infisical__infisical' already exists and is not an empty directory.
+262 FAIL rc=128 passbolt__passbolt_api :: fatal: destination path 'D:\OKTIMAS_REPOS\passbolt__passbolt_api' already exists and is not an empty directory.
+263 FAIL rc=128 gravitational__teleport :: fatal: destination path 'D:\OKTIMAS_REPOS\gravitational__teleport' already exists and is not an empty directory.
+264 FAIL rc=128 netbirdio__netbird :: fatal: destination path 'D:\OKTIMAS_REPOS\netbirdio__netbird' already exists and is not an empty directory.
+265 FAIL rc=128 cloudreve__cloudreve :: fatal: destination path 'D:\OKTIMAS_REPOS\cloudreve__cloudreve' already exists and is not an empty directory.
+266 FAIL rc=128 alistgo__alist :: fatal: destination path 'D:\OKTIMAS_REPOS\alistgo__alist' already exists and is not an empty directory.
+267 FAIL rc=128 dockur__windows :: fatal: destination path 'D:\OKTIMAS_REPOS\dockur__windows' already exists and is not an empty directory.
+268 FAIL rc=128 dockur__macos :: fatal: destination path 'D:\OKTIMAS_REPOS\dockur__macos' already exists and is not an empty directory.
+269 FAIL rc=128 tautulli__tautulli :: fatal: destination path 'D:\OKTIMAS_REPOS\tautulli__tautulli' already exists and is not an empty directory.
+270 FAIL rc=128 kometa-team__kometa :: fatal: destination path 'D:\OKTIMAS_REPOS\kometa-team__kometa' already exists and is not an empty directory.
+271 FAIL rc=128 jorenn92__maintainerr :: fatal: destination path 'D:\OKTIMAS_REPOS\jorenn92__maintainerr' already exists and is not an empty directory.
+272 FAIL rc=128 unpackerr__unpackerr :: fatal: destination path 'D:\OKTIMAS_REPOS\unpackerr__unpackerr' already exists and is not an empty directory.
+273 FAIL rc=128 recyclarr__recyclarr :: fatal: destination path 'D:\OKTIMAS_REPOS\recyclarr__recyclarr' already exists and is not an empty directory.
+274 FAIL rc=128 libretro__retroarch :: fatal: destination path 'D:\OKTIMAS_REPOS\libretro__retroarch' already exists and is not an empty directory.
+275 FAIL rc=128 dolphin-emu__dolphin :: fatal: destination path 'D:\OKTIMAS_REPOS\dolphin-emu__dolphin' already exists and is not an empty directory.
+276 FAIL rc=128 pcsx2__pcsx2 :: fatal: destination path 'D:\OKTIMAS_REPOS\pcsx2__pcsx2' already exists and is not an empty directory.
+277 FAIL rc=128 rpcs3__rpcs3 :: fatal: destination path 'D:\OKTIMAS_REPOS\rpcs3__rpcs3' already exists and is not an empty directory.
+278 FAIL rc=128 hrydgard__ppsspp :: fatal: destination path 'D:\OKTIMAS_REPOS\hrydgard__ppsspp' already exists and is not an empty directory.
+279 FAIL rc=128 stenzek__duckstation :: fatal: destination path 'D:\OKTIMAS_REPOS\stenzek__duckstation' already exists and is not an empty directory.
+280 FAIL rc=128 mgba-emu__mgba :: fatal: destination path 'D:\OKTIMAS_REPOS\mgba-emu__mgba' already exists and is not an empty directory.
+281 FAIL rc=128 melonds-emu__melonds :: fatal: destination path 'D:\OKTIMAS_REPOS\melonds-emu__melonds' already exists and is not an empty directory.
+282 FAIL rc=128 cemu-project__cemu :: fatal: destination path 'D:\OKTIMAS_REPOS\cemu-project__cemu' already exists and is not an empty directory.
+283 FAIL rc=128 xemu-project__xemu :: fatal: destination path 'D:\OKTIMAS_REPOS\xemu-project__xemu' already exists and is not an empty directory.
+284 FAIL rc=128 flyinghead__flycast :: fatal: destination path 'D:\OKTIMAS_REPOS\flyinghead__flycast' already exists and is not an empty directory.
+285 FAIL rc=128 mamedev__mame :: fatal: destination path 'D:\OKTIMAS_REPOS\mamedev__mame' already exists and is not an empty directory.
+286 FAIL rc=128 scummvm__scummvm :: fatal: destination path 'D:\OKTIMAS_REPOS\scummvm__scummvm' already exists and is not an empty directory.
+287 FAIL rc=128 openrct2__openrct2 :: fatal: destination path 'D:\OKTIMAS_REPOS\openrct2__openrct2' already exists and is not an empty directory.
+288 OK 9s openttd__openttd
+289 OK 31s cleverraven__cataclysm-dda
+290 OK 10s luanti-org__luanti
+291 OK 16s openra__openra
+292 OK 32s anuken__mindustry
+293 TIMEOUT 240s wesnoth__wesnoth
+294 FAIL rc=128 supertuxkart__stk-code :: fatal: destination path 'D:\OKTIMAS_REPOS\supertuxkart__stk-code' already exists and is not an empty directory.
+295 FAIL rc=128 zdoom__gzdoom :: fatal: destination path 'D:\OKTIMAS_REPOS\zdoom__gzdoom' already exists and is not an empty directory.
+296 FAIL rc=128 chocolate-doom__chocolate-doom :: fatal: destination path 'D:\OKTIMAS_REPOS\chocolate-doom__chocolate-doom' already exists and is not an empty directory.
+297 FAIL rc=128 dhewm__dhewm3 :: fatal: destination path 'D:\OKTIMAS_REPOS\dhewm__dhewm3' already exists and is not an empty directory.
+298 FAIL rc=128 ioquake__ioq3 :: fatal: destination path 'D:\OKTIMAS_REPOS\ioquake__ioq3' already exists and is not an empty directory.
+299 FAIL rc=128 openxcom__openxcom :: fatal: destination path 'D:\OKTIMAS_REPOS\openxcom__openxcom' already exists and is not an empty directory.
+300 FAIL rc=128 openmw__openmw :: fatal: destination path 'D:\OKTIMAS_REPOS\openmw__openmw' already exists and is not an empty directory.
+301 FAIL rc=128 azahar-emu__azahar :: fatal: destination path 'D:\OKTIMAS_REPOS\azahar-emu__azahar' already exists and is not an empty directory.
+302 FAIL rc=128 snes9x__snes9x :: fatal: repository 'https://github.com/snes9x/snes9x/' not found
+303 FAIL rc=128 visualboyadvance-m__visualboyadvance-m :: fatal: destination path 'D:\OKTIMAS_REPOS\visualboyadvance-m__visualboyadvance-m' already exists and is not an empty directory.
+304 FAIL rc=128 sourmesen__mesen2 :: fatal: destination path 'D:\OKTIMAS_REPOS\sourmesen__mesen2' already exists and is not an empty directory.
+305 OK 56s tasemulators__bizhawk
+306 FAIL rc=128 tasemulators__fceux :: fatal: destination path 'D:\OKTIMAS_REPOS\tasemulators__fceux' already exists and is not an empty directory.
+307 OK 10s grumpycoders__pcsx-redux
+308 OK 3s mupen64plus__mupen64plus-core
+309 OK 18s libretro__lakka-libreelec
+310 OK 189s batocera-linux__batocera.linux
+311 OK 2s retropie__retropie-setup
+312 OK 5s heroic-games-launcher__heroicgameslauncher
+313 OK 10s josefnemec__playnite
+314 OK 3s lizardbyte__sunshine
+315 OK 3s moonlight-stream__moonlight-qt
+316 OK 78s joncampbell123__dosbox-x
+317 OK 10s dosbox-staging__dosbox-staging
+318 OK 2s caiiiycuk__js-dos
+319 TIMEOUT 240s pioneerspacesim__pioneer
+320 TIMEOUT 240s endless-sky__endless-sky
+321 OK 63s freeciv__freeciv
+322 OK 38s yairm210__unciv
+323 OK 15s teeworlds__teeworlds
+324 OK 2s tmewett__broguece
+325 OK 45s crawl__crawl
+326 OK 6s nethack__nethack
+327 OK 11s pret__pokeemerald
+328 OK 9s pret__pokered
+329 OK 2s id-software__doom
+330 OK 3s id-software__quake
+331 OK 27s ppy__osu
+332 OK 64s ppy__osu-framework
+333 OK 122s stepmania__stepmania
+334 TIMEOUT 240s trinitycore__trinitycore
+335 OK 135s azerothcore__azerothcore-wotlk
+336 OK 16s vcmi__vcmi
+337 OK 7s prismlauncher__prismlauncher
+338 OK 5s papermc__paper
+339 OK 2s papermc__velocity
+340 OK 4s fabricmc__fabric
+341 OK 4s minecraftforge__minecraftforge
+342 OK 3s geysermc__geyser
+343 OK 3s itzg__docker-minecraft-server
+344 OK 7s pmmp__pocketmine-mp
+345 OK 4s pterodactyl__panel
+346 OK 4s pelican-dev__panel
+347 OK 2s gameservermanagers__linuxgsm
+349 TIMEOUT 240s babylonjs__babylon.js
+350 TIMEOUT 240s playcanvas__engine
+351 OK 6s pmndrs__react-three-fiber
+352 OK 89s pmndrs__drei
+353 OK 121s aframevr__aframe
+354 OK 127s ar-js-org__ar.js
+355 OK 3s khronosgroup__openxr-sdk
+356 OK 62s khronosgroup__gltf
+357 OK 3s khronosgroup__gltf-sample-viewer
+358 OK 34s khronosgroup__vulkan-samples
+359 OK 88s valvesoftware__openvr
+360 OK 2s alvr-org__alvr
+361 OK 3s wivrn__wivrn
+362 OK 2s immersive-web__webxr
+363 OK 55s google__model-viewer
+364 OK 46s kitware__vtk
+365 OK 73s pyvista__pyvista
+366 OK 27s isl-org__open3d
+367 OK 8s mikedh__trimesh
+368 OK 9s libigl__libigl
+369 OK 92s cgal__cgal
+370 OK 32s pointcloudlibrary__pcl
+371 OK 13s cloudcompare__cloudcompare
+372 OK 54s cnr-isti-vclab__meshlab
+
+== RUN 2026-12-20T06:50:55.235771+00:00 ==
+total_new=683
+52 OK 2s zigcc__awesome-zig
+57 OK 13s viatsko__awesome-vscode
+64 SKIP already-cloned keon__awesome-nlp
+67 OK 2s bkrem__awesome-solidity
+71 SKIP already-cloned kiloreux__awesome-robotics
+74 FAIL rc=128 fkromer__awesome-ros2 :: fatal: repository 'https://github.com/fkromer/awesome-ros2/' not found
+75 FAIL rc=128 desireevl__awesome-quantum-software :: fatal: repository 'https://github.com/desireevl/awesome-quantum-software/' not found
+99 FAIL rc=128 plexpt__awesome-chatgpt-prompts-zh :: fatal: repository 'https://github.com/PlexPt/awesome-chatgpt-prompts-zh/' not found
+104 OK 2s mahseema__awesome-ai-tools
+108 OK 20s comfyanonymous__comfyui
+155 OK 45s kareadita__kavita
+156 OK 67s gotson__komga
+157 OK 5s janeczku__calibre-web
+158 OK 5s advplyr__audiobookshelf
+374 TIMEOUT 240s o3de__o3de
+159 OK 8s sonarr__sonarr
+160 OK 6s radarr__radarr
+161 OK 4s prowlarr__prowlarr
+162 OK 26s lidarr__lidarr
+163 OK 10s readarr__readarr
+164 OK 26s morpheus65535__bazarr
+165 OK 4s jackett__jackett
+166 SKIP already-cloned flaresolverr__flaresolverr
+167 OK 5s fallenbagel__jellyseerr
+168 OK 4s sct__overseerr
+169 OK 6s qbittorrent__qbittorrent
+170 OK 5s transmission__transmission
+171 OK 4s aria2__aria2
+172 OK 2s haveagitgat__tdarr
+173 OK 6s handbrake__handbrake
+174 OK 5s stashapp__stash
+175 OK 13s paperless-ngx__paperless-ngx
+176 OK 10s hay-kot__mealie
+177 OK 9s tandoorrecipes__recipes
+179 SKIP already-cloned actualbudget__actual
+180 SKIP already-cloned firefly-iii__firefly-iii
+181 SKIP already-cloned ghostfolio__ghostfolio
+182 OK 3s dani-garcia__vaultwarden
+183 OK 78s nextcloud__server
+184 OK 20s owncloud__core
+185 OK 2s haiwen__seafile
+187 OK 4s filebrowser__filebrowser
+189 OK 137s laurent22__joplin
+190 OK 5s usememos__memos
+191 OK 4s linkwarden__linkwarden
+375 TIMEOUT 240s stride3d__stride
+192 OK 58s karakeep-app__karakeep
+193 OK 8s sissbruecker__linkding
+376 OK 44s raysan5__raylib
+194 OK 3s wallabag__wallabag
+377 OK 22s libsdl-org__sdl
+378 FAIL rc=128 sfml__sfml :: fatal: destination path 'D:\OKTIMAS_REPOS\sfml__sfml' already exists and is not an empty directory.
+197 OK 28s archivebox__archivebox
+198 OK 2s kiwix__libkiwix
+199 OK 71s photoview__photoview
+379 OK 95s bkaradzic__bgfx
+200 OK 32s librephotos__librephotos
+201 OK 72s ente-io__ente
+202 OK 26s bitwarden__server
+203 OK 43s goauthentik__authentik
+204 OK 179s zitadel__zitadel
+205 OK 4s pocket-id__pocket-id
+206 OK 3s lldap__lldap
+207 OK 13s kanidm__kanidm
+208 OK 34s makeplane__plane
+209 OK 73s wekan__wekan
+210 OK 5s kanboard__kanboard
+211 OK 13s appflowy-io__appflowy
+212 OK 69s toeverything__affine
+213 OK 11s outline__outline
+214 OK 6s bookstackapp__bookstack
+215 OK 6s requarks__wiki
+216 OK 7s docmost__docmost
+217 OK 25s logseq__logseq
+380 TIMEOUT 240s google__filament
+381 OK 2s diligentgraphics__diligentengine
+382 OK 13s gfx-rs__wgpu
+383 OK 36s linebender__vello
+384 OK 70s google__skia
+385 OK 3s ocornut__imgui
+386 OK 16s hoffstadt__dearpygui
+387 OK 5s pyglet__pyglet
+388 OK 4s pygame__pygame
+218 TIMEOUT 240s siyuan-note__siyuan
+219 OK 60s triliumnext__trilium
+220 OK 4s hedgedoc__hedgedoc
+389 OK 133s pythonarcade__arcade
+221 OK 54s cryptpad__cryptpad
+222 OK 8s ether__etherpad-lite
+390 OK 47s panda3d__panda3d
+391 OK 7s pokepetter__ursina
+392 OK 3s immediate-mode-ui__nuklear
+223 OK 127s jitsi__jitsi-meet
+224 OK 163s bigbluebutton__bigbluebutton
+225 OK 3s jech__galene
+226 OK 12s mumble-voip__mumble
+227 OK 40s 42wim__matterbridge
+228 SKIP already-cloned dgtlmoon__changedetection.io
+229 OK 4s huginn__huginn
+231 OK 3s ellite__wallos
+232 OK 2s hay-kot__homebox
+233 OK 3s shlinkio__shlink
+234 OK 4s yourls__yourls
+235 OK 4s thedevs-network__kutt
+236 OK 7s dubinc__dub
+237 OK 6s privatebin__privatebin
+238 OK 76s stirling-tools__stirling-pdf
+239 OK 10s corentinth__it-tools
+240 OK 17s gchq__cyberchef
+241 OK 31s excalidraw__excalidraw
+242 STOP disk-guard free=269MB < 400MB
+== RUN END ok=80 skip=7 fail=4 ==
+393 TIMEOUT 240s stellarium__stellarium
+394 FAIL rc=128 kde__kstars :: and retry with 'git restore --source=HEAD :/'
+395 OK 4s celestiaproject__celestia
+396 OK 19s openspace__openspace
+397 STOP disk-guard free=114MB < 400MB
+== RUN END ok=86 skip=5 fail=149 ==
+
+== RUN 2026-12-23T15:44:00.484385+00:00 ==
+total_new=683

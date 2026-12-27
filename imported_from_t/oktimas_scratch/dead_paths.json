@@ -1,0 +1,4678 @@
+[
+ {
+  "mod": "brain.ag2_integration",
+  "path": "brain/ag2_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2345
+ },
+ {
+  "mod": "brain.agent_native_integration",
+  "path": "brain/agent_native_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2632
+ },
+ {
+  "mod": "brain.agent_skills_eval_integration",
+  "path": "brain/agent_skills_eval_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2817
+ },
+ {
+  "mod": "brain.agentes_chat_integration",
+  "path": "brain/agentes_chat_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2654
+ },
+ {
+  "mod": "brain.agentscope_i_integration",
+  "path": "brain/agentscope_i_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2671
+ },
+ {
+  "mod": "brain.agentscope_java_integration",
+  "path": "brain/agentscope_java_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2769
+ },
+ {
+  "mod": "brain.ai_phone_agent_integration",
+  "path": "brain/ai_phone_agent_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2709
+ },
+ {
+  "mod": "brain.aisoc_integration",
+  "path": "brain/aisoc_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2392
+ },
+ {
+  "mod": "brain.alkove_integration",
+  "path": "brain/alkove_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2465
+ },
+ {
+  "mod": "brain.arcbox_integration",
+  "path": "brain/arcbox_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2467
+ },
+ {
+  "mod": "brain.artex_integration",
+  "path": "brain/artex_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2390
+ },
+ {
+  "mod": "brain.astrbot_integration",
+  "path": "brain/astrbot_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2500
+ },
+ {
+  "mod": "brain.autoresearchclaw_integration",
+  "path": "brain/autoresearchclaw_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2779
+ },
+ {
+  "mod": "brain.benchmarks_integration",
+  "path": "brain/benchmarks_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2583
+ },
+ {
+  "mod": "brain.bindu_integration",
+  "path": "brain/bindu_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2403
+ },
+ {
+  "mod": "brain.bisheng_integration",
+  "path": "brain/bisheng_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2478
+ },
+ {
+  "mod": "brain.bitterbot_desktop_integration",
+  "path": "brain/bitterbot_desktop_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2819
+ },
+ {
+  "mod": "brain.boss_agent_cli_integration",
+  "path": "brain/boss_agent_cli_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2750
+ },
+ {
+  "mod": "brain.browser_hands_integration",
+  "path": "brain/browser_hands_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2669
+ },
+ {
+  "mod": "brain.browser_harness_integration",
+  "path": "brain/browser_harness_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2781
+ },
+ {
+  "mod": "brain.browserpilot_integration",
+  "path": "brain/browserpilot_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2633
+ },
+ {
+  "mod": "brain.cc_switch_integration",
+  "path": "brain/cc_switch_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2527
+ },
+ {
+  "mod": "brain.celesto_integration",
+  "path": "brain/celesto_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2502
+ },
+ {
+  "mod": "brain.claude_plugins_official_integration",
+  "path": "brain/claude_plugins_official_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 3052
+ },
+ {
+  "mod": "brain.clearml_i_integration",
+  "path": "brain/clearml_i_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2548
+ },
+ {
+  "mod": "brain.codewhale_integration",
+  "path": "brain/codewhale_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2531
+ },
+ {
+  "mod": "brain.compozy_integration",
+  "path": "brain/compozy_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2449
+ },
+ {
+  "mod": "brain.deepseek_harness_integration",
+  "path": "brain/deepseek_harness_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2780
+ },
+ {
+  "mod": "brain.deeptutor_integration",
+  "path": "brain/deeptutor_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2538
+ },
+ {
+  "mod": "brain.dormice_integration",
+  "path": "brain/dormice_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2482
+ },
+ {
+  "mod": "brain.dynolab_integration",
+  "path": "brain/dynolab_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2449
+ },
+ {
+  "mod": "brain.ecc_integration",
+  "path": "brain/ecc_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2306
+ },
+ {
+  "mod": "brain.ekko_studio_integration",
+  "path": "brain/ekko_studio_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2625
+ },
+ {
+  "mod": "brain.empire_a16z_infra_ai_town_integration",
+  "path": "brain/empire_a16z_infra_ai_town_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2787
+ },
+ {
+  "mod": "brain.empire_abosamoor_polyglot_integration",
+  "path": "brain/empire_abosamoor_polyglot_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2840
+ },
+ {
+  "mod": "brain.empire_accenture_ampligraph_integration",
+  "path": "brain/empire_accenture_ampligraph_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2918
+ },
+ {
+  "mod": "brain.empire_adapter_hub_adapters_integration",
+  "path": "brain/empire_adapter_hub_adapters_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2947
+ },
+ {
+  "mod": "brain.empire_adaptive_intelligent_robotics_qdax_integration",
+  "path": "brain/empire_adaptive_intelligent_robotics_qdax_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3042
+ },
+ {
+  "mod": "brain.empire_agda_agda_integration",
+  "path": "brain/empire_agda_agda_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2630
+ },
+ {
+  "mod": "brain.empire_agent_rl_research_integration",
+  "path": "brain/empire_agent_rl_research_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2908
+ },
+ {
+  "mod": "brain.empire_agentica_project_deepscaler_integration",
+  "path": "brain/empire_agentica_project_deepscaler_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3099
+ },
+ {
+  "mod": "brain.empire_agentica_project_rllm_integration",
+  "path": "brain/empire_agentica_project_rllm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2967
+ },
+ {
+  "mod": "brain.empire_agi_edgerunners_plan_and_solve_prompting_integration",
+  "path": "brain/empire_agi_edgerunners_plan_and_solve_prompting_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3228
+ },
+ {
+  "mod": "brain.empire_agiresearch_a_mem_integration",
+  "path": "brain/empire_agiresearch_a_mem_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2733
+ },
+ {
+  "mod": "brain.empire_agiresearch_aios_integration",
+  "path": "brain/empire_agiresearch_aios_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2809
+ },
+ {
+  "mod": "brain.empire_agiresearch_cerebrum_integration",
+  "path": "brain/empire_agiresearch_cerebrum_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2853
+ },
+ {
+  "mod": "brain.empire_agiresearch_openagi_integration",
+  "path": "brain/empire_agiresearch_openagi_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2812
+ },
+ {
+  "mod": "brain.empire_ai4bharat_indictrans2_integration",
+  "path": "brain/empire_ai4bharat_indictrans2_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2887
+ },
+ {
+  "mod": "brain.empire_ai_hypercomputer_maxtext_integration",
+  "path": "brain/empire_ai_hypercomputer_maxtext_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2994
+ },
+ {
+  "mod": "brain.empire_aibasel_downward_integration",
+  "path": "brain/empire_aibasel_downward_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2690
+ },
+ {
+  "mod": "brain.empire_aibasel_pyperplan_integration",
+  "path": "brain/empire_aibasel_pyperplan_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2735
+ },
+ {
+  "mod": "brain.empire_aidc_ai_marco_o1_integration",
+  "path": "brain/empire_aidc_ai_marco_o1_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2818
+ },
+ {
+  "mod": "brain.empire_aimagelab_mammoth_integration",
+  "path": "brain/empire_aimagelab_mammoth_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2862
+ },
+ {
+  "mod": "brain.empire_aiplan4eu_unified_planning_integration",
+  "path": "brain/empire_aiplan4eu_unified_planning_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2901
+ },
+ {
+  "mod": "brain.empire_aiwaves_cn_agents_integration",
+  "path": "brain/empire_aiwaves_cn_agents_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2802
+ },
+ {
+  "mod": "brain.empire_aiwaves_cn_recurrentgpt_integration",
+  "path": "brain/empire_aiwaves_cn_recurrentgpt_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2902
+ },
+ {
+  "mod": "brain.empire_akariasai_self_rag_integration",
+  "path": "brain/empire_akariasai_self_rag_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2733
+ },
+ {
+  "mod": "brain.empire_alex_petrenko_sample_factory_integration",
+  "path": "brain/empire_alex_petrenko_sample_factory_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3017
+ },
+ {
+  "mod": "brain.empire_alfworld_alfworld_integration",
+  "path": "brain/empire_alfworld_alfworld_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2849
+ },
+ {
+  "mod": "brain.empire_alibaba_roll_integration",
+  "path": "brain/empire_alibaba_roll_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2855
+ },
+ {
+  "mod": "brain.empire_alignmentresearch_tuned_lens_integration",
+  "path": "brain/empire_alignmentresearch_tuned_lens_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3041
+ },
+ {
+  "mod": "brain.empire_allenai_clin_integration",
+  "path": "brain/empire_allenai_clin_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2803
+ },
+ {
+  "mod": "brain.empire_allenai_comet_atomic_2020_integration",
+  "path": "brain/empire_allenai_comet_atomic_2020_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3030
+ },
+ {
+  "mod": "brain.empire_allenai_dolma_integration",
+  "path": "brain/empire_allenai_dolma_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2824
+ },
+ {
+  "mod": "brain.empire_allenai_olmo_core_integration",
+  "path": "brain/empire_allenai_olmo_core_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2907
+ },
+ {
+  "mod": "brain.empire_allenai_olmo_integration",
+  "path": "brain/empire_allenai_olmo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2833
+ },
+ {
+  "mod": "brain.empire_allenai_open_instruct_integration",
+  "path": "brain/empire_allenai_open_instruct_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2959
+ },
+ {
+  "mod": "brain.empire_allenai_reward_bench_integration",
+  "path": "brain/empire_allenai_reward_bench_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2909
+ },
+ {
+  "mod": "brain.empire_allenai_scienceworld_integration",
+  "path": "brain/empire_allenai_scienceworld_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2920
+ },
+ {
+  "mod": "brain.empire_amazon_science_auto_cot_integration",
+  "path": "brain/empire_amazon_science_auto_cot_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2947
+ },
+ {
+  "mod": "brain.empire_anchen1011_fireact_integration",
+  "path": "brain/empire_anchen1011_fireact_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2883
+ },
+ {
+  "mod": "brain.empire_andyzoujm_representation_engineering_integration",
+  "path": "brain/empire_andyzoujm_representation_engineering_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3187
+ },
+ {
+  "mod": "brain.empire_anoopkunchukuttan_indic_nlp_library_integration",
+  "path": "brain/empire_anoopkunchukuttan_indic_nlp_library_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 3014
+ },
+ {
+  "mod": "brain.empire_answerdotai_modernbert_integration",
+  "path": "brain/empire_answerdotai_modernbert_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2899
+ },
+ {
+  "mod": "brain.empire_answerdotai_rerankers_integration",
+  "path": "brain/empire_answerdotai_rerankers_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2799
+ },
+ {
+  "mod": "brain.empire_anthropics_evals_integration",
+  "path": "brain/empire_anthropics_evals_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2859
+ },
+ {
+  "mod": "brain.empire_anthropics_hh_rlhf_integration",
+  "path": "brain/empire_anthropics_hh_rlhf_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2938
+ },
+ {
+  "mod": "brain.empire_apache_jena_integration",
+  "path": "brain/empire_apache_jena_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2788
+ },
+ {
+  "mod": "brain.empire_apple_ml_gsm_symbolic_integration",
+  "path": "brain/empire_apple_ml_gsm_symbolic_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2962
+ },
+ {
+  "mod": "brain.empire_apple_toolsandbox_integration",
+  "path": "brain/empire_apple_toolsandbox_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2878
+ },
+ {
+  "mod": "brain.empire_arbor_sim_arbor_integration",
+  "path": "brain/empire_arbor_sim_arbor_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2753
+ },
+ {
+  "mod": "brain.empire_arcee_ai_distillkit_integration",
+  "path": "brain/empire_arcee_ai_distillkit_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2926
+ },
+ {
+  "mod": "brain.empire_arcee_ai_mergekit_integration",
+  "path": "brain/empire_arcee_ai_mergekit_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2912
+ },
+ {
+  "mod": "brain.empire_arcprize_arc_agi_2_integration",
+  "path": "brain/empire_arcprize_arc_agi_2_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2847
+ },
+ {
+  "mod": "brain.empire_argilla_io_distilabel_integration",
+  "path": "brain/empire_argilla_io_distilabel_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2969
+ },
+ {
+  "mod": "brain.empire_argosopentech_argos_translate_integration",
+  "path": "brain/empire_argosopentech_argos_translate_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2932
+ },
+ {
+  "mod": "brain.empire_arthurconmy_automatic_circuit_discovery_integration",
+  "path": "brain/empire_arthurconmy_automatic_circuit_discovery_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3215
+ },
+ {
+  "mod": "brain.empire_artidoro_qlora_integration",
+  "path": "brain/empire_artidoro_qlora_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2863
+ },
+ {
+  "mod": "brain.empire_arvid_pku_godel_agent_integration",
+  "path": "brain/empire_arvid_pku_godel_agent_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2876
+ },
+ {
+  "mod": "brain.empire_arviz_devs_arviz_integration",
+  "path": "brain/empire_arviz_devs_arviz_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2752
+ },
+ {
+  "mod": "brain.empire_asaparov_prontoqa_integration",
+  "path": "brain/empire_asaparov_prontoqa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2831
+ },
+ {
+  "mod": "brain.empire_asmaloney_act_r_integration",
+  "path": "brain/empire_asmaloney_act_r_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2743
+ },
+ {
+  "mod": "brain.empire_atfortes_awesome_llm_reasoning_integration",
+  "path": "brain/empire_atfortes_awesome_llm_reasoning_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2925
+ },
+ {
+  "mod": "brain.empire_autogptq_autogptq_integration",
+  "path": "brain/empire_autogptq_autogptq_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2876
+ },
+ {
+  "mod": "brain.empire_avian2_unidecode_integration",
+  "path": "brain/empire_avian2_unidecode_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2806
+ },
+ {
+  "mod": "brain.empire_awslabs_dgl_ke_integration",
+  "path": "brain/empire_awslabs_dgl_ke_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2822
+ },
+ {
+  "mod": "brain.empire_baai_agents_cradle_integration",
+  "path": "brain/empire_baai_agents_cradle_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2752
+ },
+ {
+  "mod": "brain.empire_balrog_ai_balrog_integration",
+  "path": "brain/empire_balrog_ai_balrog_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2833
+ },
+ {
+  "mod": "brain.empire_beeevita_evoprompt_integration",
+  "path": "brain/empire_beeevita_evoprompt_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2814
+ },
+ {
+  "mod": "brain.empire_beir_cellar_beir_integration",
+  "path": "brain/empire_beir_cellar_beir_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2702
+ },
+ {
+  "mod": "brain.empire_bespokelabs_curator_integration",
+  "path": "brain/empire_bespokelabs_curator_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3043
+ },
+ {
+  "mod": "brain.empire_billxbf_rewoo_integration",
+  "path": "brain/empire_billxbf_rewoo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2774
+ },
+ {
+  "mod": "brain.empire_bindsnet_bindsnet_integration",
+  "path": "brain/empire_bindsnet_bindsnet_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2762
+ },
+ {
+  "mod": "brain.empire_bklieger_groq_g1_integration",
+  "path": "brain/empire_bklieger_groq_g1_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2741
+ },
+ {
+  "mod": "brain.empire_blackjax_devs_blackjax_integration",
+  "path": "brain/empire_blackjax_devs_blackjax_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2798
+ },
+ {
+  "mod": "brain.empire_blazegraph_database_integration",
+  "path": "brain/empire_blazegraph_database_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2886
+ },
+ {
+  "mod": "brain.empire_booydar_babilong_integration",
+  "path": "brain/empire_booydar_babilong_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2782
+ },
+ {
+  "mod": "brain.empire_brainpy_brainpy_integration",
+  "path": "brain/empire_brainpy_brainpy_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2739
+ },
+ {
+  "mod": "brain.empire_brian_team_brian2_integration",
+  "path": "brain/empire_brian_team_brian2_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2774
+ },
+ {
+  "mod": "brain.empire_bytedtsinghua_sia_dapo_integration",
+  "path": "brain/empire_bytedtsinghua_sia_dapo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3041
+ },
+ {
+  "mod": "brain.empire_camel_ai_oasis_integration",
+  "path": "brain/empire_camel_ai_oasis_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2748
+ },
+ {
+  "mod": "brain.empire_camel_lab_camel_tools_integration",
+  "path": "brain/empire_camel_lab_camel_tools_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2820
+ },
+ {
+  "mod": "brain.empire_casper_hansen_autoawq_integration",
+  "path": "brain/empire_casper_hansen_autoawq_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2917
+ },
+ {
+  "mod": "brain.empire_castorini_pyserini_integration",
+  "path": "brain/empire_castorini_pyserini_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2747
+ },
+ {
+  "mod": "brain.empire_castorini_rank_llm_integration",
+  "path": "brain/empire_castorini_rank_llm_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2761
+ },
+ {
+  "mod": "brain.empire_catid_self_discover_integration",
+  "path": "brain/empire_catid_self_discover_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2911
+ },
+ {
+  "mod": "brain.empire_centerforaisafety_hle_integration",
+  "path": "brain/empire_centerforaisafety_hle_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2889
+ },
+ {
+  "mod": "brain.empire_clips_pattern_integration",
+  "path": "brain/empire_clips_pattern_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2750
+ },
+ {
+  "mod": "brain.empire_codelion_openevolve_integration",
+  "path": "brain/empire_codelion_openevolve_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2856
+ },
+ {
+  "mod": "brain.empire_codereclaimers_neat_python_integration",
+  "path": "brain/empire_codereclaimers_neat_python_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2977
+ },
+ {
+  "mod": "brain.empire_commonsense_conceptnet5_integration",
+  "path": "brain/empire_commonsense_conceptnet5_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2959
+ },
+ {
+  "mod": "brain.empire_composable_models_llm_multiagent_debate_integration",
+  "path": "brain/empire_composable_models_llm_multiagent_debate_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3128
+ },
+ {
+  "mod": "brain.empire_contextualai_halos_integration",
+  "path": "brain/empire_contextualai_halos_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2934
+ },
+ {
+  "mod": "brain.empire_continualai_avalanche_integration",
+  "path": "brain/empire_continualai_avalanche_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2917
+ },
+ {
+  "mod": "brain.empire_craftjarvis_jarvis_1_integration",
+  "path": "brain/empire_craftjarvis_jarvis_1_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2811
+ },
+ {
+  "mod": "brain.empire_cranial_xix_llm_pddl_integration",
+  "path": "brain/empire_cranial_xix_llm_pddl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2774
+ },
+ {
+  "mod": "brain.empire_cvc5_cvc5_integration",
+  "path": "brain/empire_cvc5_cvc5_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2626
+ },
+ {
+  "mod": "brain.empire_d_star_ai_dsrag_integration",
+  "path": "brain/empire_d_star_ai_dsrag_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2725
+ },
+ {
+  "mod": "brain.empire_dafny_lang_dafny_integration",
+  "path": "brain/empire_dafny_lang_dafny_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2749
+ },
+ {
+  "mod": "brain.empire_danijar_crafter_integration",
+  "path": "brain/empire_danijar_crafter_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2819
+ },
+ {
+  "mod": "brain.empire_danijar_dreamerv2_integration",
+  "path": "brain/empire_danijar_dreamerv2_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2746
+ },
+ {
+  "mod": "brain.empire_danijar_dreamerv3_integration",
+  "path": "brain/empire_danijar_dreamerv3_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2732
+ },
+ {
+  "mod": "brain.empire_databricks_megablocks_integration",
+  "path": "brain/empire_databricks_megablocks_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2946
+ },
+ {
+  "mod": "brain.empire_databrickslabs_dolly_integration",
+  "path": "brain/empire_databrickslabs_dolly_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2926
+ },
+ {
+  "mod": "brain.empire_davidbau_baukit_integration",
+  "path": "brain/empire_davidbau_baukit_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2894
+ },
+ {
+  "mod": "brain.empire_dbpedia_extraction_framework_integration",
+  "path": "brain/empire_dbpedia_extraction_framework_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3080
+ },
+ {
+  "mod": "brain.empire_deepseek_ai_deepep_integration",
+  "path": "brain/empire_deepseek_ai_deepep_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2910
+ },
+ {
+  "mod": "brain.empire_deepseek_ai_deepgemm_integration",
+  "path": "brain/empire_deepseek_ai_deepgemm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2931
+ },
+ {
+  "mod": "brain.empire_deepseek_ai_deepseek_coder_v2_integration",
+  "path": "brain/empire_deepseek_ai_deepseek_coder_v2_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3097
+ },
+ {
+  "mod": "brain.empire_deepseek_ai_deepseek_math_integration",
+  "path": "brain/empire_deepseek_ai_deepseek_math_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3023
+ },
+ {
+  "mod": "brain.empire_deepseek_ai_deepseek_moe_integration",
+  "path": "brain/empire_deepseek_ai_deepseek_moe_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2965
+ },
+ {
+  "mod": "brain.empire_deepseek_ai_deepseek_prover_v2_integration",
+  "path": "brain/empire_deepseek_ai_deepseek_prover_v2_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3158
+ },
+ {
+  "mod": "brain.empire_deepseek_ai_deepseek_v2_integration",
+  "path": "brain/empire_deepseek_ai_deepseek_v2_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2999
+ },
+ {
+  "mod": "brain.empire_deepseek_ai_flashmla_integration",
+  "path": "brain/empire_deepseek_ai_flashmla_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2938
+ },
+ {
+  "mod": "brain.empire_deepspeedai_deepspeed_integration",
+  "path": "brain/empire_deepspeedai_deepspeed_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2947
+ },
+ {
+  "mod": "brain.empire_deepspeedai_deepspeedexamples_integration",
+  "path": "brain/empire_deepspeedai_deepspeedexamples_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3084
+ },
+ {
+  "mod": "brain.empire_denys88_rl_games_integration",
+  "path": "brain/empire_denys88_rl_games_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2825
+ },
+ {
+  "mod": "brain.empire_dinobby_reconcile_integration",
+  "path": "brain/empire_dinobby_reconcile_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2781
+ },
+ {
+  "mod": "brain.empire_dlr_rm_rl_baselines3_zoo_integration",
+  "path": "brain/empire_dlr_rm_rl_baselines3_zoo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2949
+ },
+ {
+  "mod": "brain.empire_dlr_rm_stable_baselines3_integration",
+  "path": "brain/empire_dlr_rm_stable_baselines3_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2966
+ },
+ {
+  "mod": "brain.empire_dmlc_dgl_integration",
+  "path": "brain/empire_dmlc_dgl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2715
+ },
+ {
+  "mod": "brain.empire_dotnet_infer_integration",
+  "path": "brain/empire_dotnet_infer_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2695
+ },
+ {
+  "mod": "brain.empire_dunnolab_xland_minigrid_integration",
+  "path": "brain/empire_dunnolab_xland_minigrid_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2966
+ },
+ {
+  "mod": "brain.empire_dvlab_research_longlora_integration",
+  "path": "brain/empire_dvlab_research_longlora_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2954
+ },
+ {
+  "mod": "brain.empire_edantoledo_stoix_integration",
+  "path": "brain/empire_edantoledo_stoix_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2834
+ },
+ {
+  "mod": "brain.empire_eladlev_autoprompt_integration",
+  "path": "brain/empire_eladlev_autoprompt_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2845
+ },
+ {
+  "mod": "brain.empire_eladsegal_strategyqa_integration",
+  "path": "brain/empire_eladsegal_strategyqa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2856
+ },
+ {
+  "mod": "brain.empire_eleutherai_elk_integration",
+  "path": "brain/empire_eleutherai_elk_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2833
+ },
+ {
+  "mod": "brain.empire_eleutherai_gpt_neox_integration",
+  "path": "brain/empire_eleutherai_gpt_neox_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2945
+ },
+ {
+  "mod": "brain.empire_eleutherai_pythia_integration",
+  "path": "brain/empire_eleutherai_pythia_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2907
+ },
+ {
+  "mod": "brain.empire_eleutherai_the_pile_integration",
+  "path": "brain/empire_eleutherai_the_pile_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2893
+ },
+ {
+  "mod": "brain.empire_ellisk42_ec_integration",
+  "path": "brain/empire_ellisk42_ec_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2693
+ },
+ {
+  "mod": "brain.empire_eloialonso_diamond_integration",
+  "path": "brain/empire_eloialonso_diamond_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2737
+ },
+ {
+  "mod": "brain.empire_eloialonso_iris_integration",
+  "path": "brain/empire_eloialonso_iris_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2697
+ },
+ {
+  "mod": "brain.empire_embeddings_benchmark_mteb_integration",
+  "path": "brain/empire_embeddings_benchmark_mteb_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2828
+ },
+ {
+  "mod": "brain.empire_erdogant_bnlearn_integration",
+  "path": "brain/empire_erdogant_bnlearn_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2725
+ },
+ {
+  "mod": "brain.empire_eric_mitchell_direct_preference_optimization_integration",
+  "path": "brain/empire_eric_mitchell_direct_preference_optimization_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3348
+ },
+ {
+  "mod": "brain.empire_etched_ai_open_oasis_integration",
+  "path": "brain/empire_etched_ai_open_oasis_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2847
+ },
+ {
+  "mod": "brain.empire_eureka_research_eureka_integration",
+  "path": "brain/empire_eureka_research_eureka_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2840
+ },
+ {
+  "mod": "brain.empire_evoagentx_evoagentx_integration",
+  "path": "brain/empire_evoagentx_evoagentx_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2847
+ },
+ {
+  "mod": "brain.empire_ezelikman_quiet_star_integration",
+  "path": "brain/empire_ezelikman_quiet_star_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2919
+ },
+ {
+  "mod": "brain.empire_ezelikman_star_integration",
+  "path": "brain/empire_ezelikman_star_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2819
+ },
+ {
+  "mod": "brain.empire_facebookresearch_atlas_integration",
+  "path": "brain/empire_facebookresearch_atlas_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2803
+ },
+ {
+  "mod": "brain.empire_facebookresearch_blt_integration",
+  "path": "brain/empire_facebookresearch_blt_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2952
+ },
+ {
+  "mod": "brain.empire_facebookresearch_coconut_integration",
+  "path": "brain/empire_facebookresearch_coconut_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2966
+ },
+ {
+  "mod": "brain.empire_facebookresearch_contriever_integration",
+  "path": "brain/empire_facebookresearch_contriever_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2879
+ },
+ {
+  "mod": "brain.empire_facebookresearch_cruxeval_integration",
+  "path": "brain/empire_facebookresearch_cruxeval_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2971
+ },
+ {
+  "mod": "brain.empire_facebookresearch_diplomacy_cicero_integration",
+  "path": "brain/empire_facebookresearch_diplomacy_cicero_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2980
+ },
+ {
+  "mod": "brain.empire_facebookresearch_dpr_integration",
+  "path": "brain/empire_facebookresearch_dpr_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2757
+ },
+ {
+  "mod": "brain.empire_facebookresearch_fairscale_integration",
+  "path": "brain/empire_facebookresearch_fairscale_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3025
+ },
+ {
+  "mod": "brain.empire_facebookresearch_fairseq_integration",
+  "path": "brain/empire_facebookresearch_fairseq_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2863
+ },
+ {
+  "mod": "brain.empire_facebookresearch_higher_integration",
+  "path": "brain/empire_facebookresearch_higher_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2966
+ },
+ {
+  "mod": "brain.empire_facebookresearch_ijepa_integration",
+  "path": "brain/empire_facebookresearch_ijepa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2801
+ },
+ {
+  "mod": "brain.empire_facebookresearch_jepa_integration",
+  "path": "brain/empire_facebookresearch_jepa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2841
+ },
+ {
+  "mod": "brain.empire_facebookresearch_kilt_integration",
+  "path": "brain/empire_facebookresearch_kilt_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2774
+ },
+ {
+  "mod": "brain.empire_facebookresearch_large_concept_model_integration",
+  "path": "brain/empire_facebookresearch_large_concept_model_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3152
+ },
+ {
+  "mod": "brain.empire_facebookresearch_nle_integration",
+  "path": "brain/empire_facebookresearch_nle_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2931
+ },
+ {
+  "mod": "brain.empire_facebookresearch_nwm_integration",
+  "path": "brain/empire_facebookresearch_nwm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2820
+ },
+ {
+  "mod": "brain.empire_facebookresearch_pearl_integration",
+  "path": "brain/empire_facebookresearch_pearl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2897
+ },
+ {
+  "mod": "brain.empire_facebookresearch_seamless_communication_integration",
+  "path": "brain/empire_facebookresearch_seamless_communication_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 3199
+ },
+ {
+  "mod": "brain.empire_facebookresearch_vjepa2_integration",
+  "path": "brain/empire_facebookresearch_vjepa2_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2787
+ },
+ {
+  "mod": "brain.empire_fangwei123456_spikingjelly_integration",
+  "path": "brain/empire_fangwei123456_spikingjelly_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2875
+ },
+ {
+  "mod": "brain.empire_farama_foundation_chatarena_integration",
+  "path": "brain/empire_farama_foundation_chatarena_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2892
+ },
+ {
+  "mod": "brain.empire_farama_foundation_d4rl_integration",
+  "path": "brain/empire_farama_foundation_d4rl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2928
+ },
+ {
+  "mod": "brain.empire_farama_foundation_metaworld_integration",
+  "path": "brain/empire_farama_foundation_metaworld_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2991
+ },
+ {
+  "mod": "brain.empire_farama_foundation_minari_integration",
+  "path": "brain/empire_farama_foundation_minari_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2976
+ },
+ {
+  "mod": "brain.empire_farama_foundation_minigrid_integration",
+  "path": "brain/empire_farama_foundation_minigrid_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2996
+ },
+ {
+  "mod": "brain.empire_farama_foundation_pettingzoo_integration",
+  "path": "brain/empire_farama_foundation_pettingzoo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3007
+ },
+ {
+  "mod": "brain.empire_fasterdecoding_medusa_integration",
+  "path": "brain/empire_fasterdecoding_medusa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2949
+ },
+ {
+  "mod": "brain.empire_fchollet_arc_agi_integration",
+  "path": "brain/empire_fchollet_arc_agi_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2815
+ },
+ {
+  "mod": "brain.empire_fla_org_flash_linear_attention_integration",
+  "path": "brain/empire_fla_org_flash_linear_attention_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3086
+ },
+ {
+  "mod": "brain.empire_flairox_jaxmarl_integration",
+  "path": "brain/empire_flairox_jaxmarl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2869
+ },
+ {
+  "mod": "brain.empire_fminference_flexllmgen_integration",
+  "path": "brain/empire_fminference_flexllmgen_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2965
+ },
+ {
+  "mod": "brain.empire_fminference_h2o_integration",
+  "path": "brain/empire_fminference_h2o_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2886
+ },
+ {
+  "mod": "brain.empire_foundationagents_aflow_integration",
+  "path": "brain/empire_foundationagents_aflow_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2871
+ },
+ {
+  "mod": "brain.empire_franxyao_chain_of_thought_hub_integration",
+  "path": "brain/empire_franxyao_chain_of_thought_hub_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3017
+ },
+ {
+  "mod": "brain.empire_fxsjy_jieba_integration",
+  "path": "brain/empire_fxsjy_jieba_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2662
+ },
+ {
+  "mod": "brain.empire_gair_nlp_factool_integration",
+  "path": "brain/empire_gair_nlp_factool_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2898
+ },
+ {
+  "mod": "brain.empire_gair_nlp_limo_integration",
+  "path": "brain/empire_gair_nlp_limo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2949
+ },
+ {
+  "mod": "brain.empire_gair_nlp_o1_journey_integration",
+  "path": "brain/empire_gair_nlp_o1_journey_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2869
+ },
+ {
+  "mod": "brain.empire_gair_nlp_torl_integration",
+  "path": "brain/empire_gair_nlp_torl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2899
+ },
+ {
+  "mod": "brain.empire_gepa_ai_gepa_integration",
+  "path": "brain/empire_gepa_ai_gepa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2710
+ },
+ {
+  "mod": "brain.empire_getzep_graphiti_integration",
+  "path": "brain/empire_getzep_graphiti_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2750
+ },
+ {
+  "mod": "brain.empire_gibsonai_memori_integration",
+  "path": "brain/empire_gibsonai_memori_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2737
+ },
+ {
+  "mod": "brain.empire_gkamradt_llmtest_needleinahaystack_integration",
+  "path": "brain/empire_gkamradt_llmtest_needleinahaystack_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3083
+ },
+ {
+  "mod": "brain.empire_goedel_lm_goedel_prover_integration",
+  "path": "brain/empire_goedel_lm_goedel_prover_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2853
+ },
+ {
+  "mod": "brain.empire_google_brax_integration",
+  "path": "brain/empire_google_brax_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2778
+ },
+ {
+  "mod": "brain.empire_google_deepmind_acme_integration",
+  "path": "brain/empire_google_deepmind_acme_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2894
+ },
+ {
+  "mod": "brain.empire_google_deepmind_alphadev_integration",
+  "path": "brain/empire_google_deepmind_alphadev_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2890
+ },
+ {
+  "mod": "brain.empire_google_deepmind_alphageometry_integration",
+  "path": "brain/empire_google_deepmind_alphageometry_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3018
+ },
+ {
+  "mod": "brain.empire_google_deepmind_alphatensor_integration",
+  "path": "brain/empire_google_deepmind_alphatensor_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2952
+ },
+ {
+  "mod": "brain.empire_google_deepmind_bbeh_integration",
+  "path": "brain/empire_google_deepmind_bbeh_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2906
+ },
+ {
+  "mod": "brain.empire_google_deepmind_clrs_integration",
+  "path": "brain/empire_google_deepmind_clrs_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2865
+ },
+ {
+  "mod": "brain.empire_google_deepmind_code_contests_integration",
+  "path": "brain/empire_google_deepmind_code_contests_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3058
+ },
+ {
+  "mod": "brain.empire_google_deepmind_concordia_integration",
+  "path": "brain/empire_google_deepmind_concordia_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2902
+ },
+ {
+  "mod": "brain.empire_google_deepmind_dm_control_integration",
+  "path": "brain/empire_google_deepmind_dm_control_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3000
+ },
+ {
+  "mod": "brain.empire_google_deepmind_funsearch_integration",
+  "path": "brain/empire_google_deepmind_funsearch_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2922
+ },
+ {
+  "mod": "brain.empire_google_deepmind_hanabi_learning_environment_integration",
+  "path": "brain/empire_google_deepmind_hanabi_learning_environment_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3272
+ },
+ {
+  "mod": "brain.empire_google_deepmind_lab_integration",
+  "path": "brain/empire_google_deepmind_lab_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2874
+ },
+ {
+  "mod": "brain.empire_google_deepmind_meltingpot_integration",
+  "path": "brain/empire_google_deepmind_meltingpot_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2856
+ },
+ {
+  "mod": "brain.empire_google_deepmind_natural_plan_integration",
+  "path": "brain/empire_google_deepmind_natural_plan_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2935
+ },
+ {
+  "mod": "brain.empire_google_deepmind_open_spiel_integration",
+  "path": "brain/empire_google_deepmind_open_spiel_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2916
+ },
+ {
+  "mod": "brain.empire_google_deepmind_opro_integration",
+  "path": "brain/empire_google_deepmind_opro_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2847
+ },
+ {
+  "mod": "brain.empire_google_deepmind_optax_integration",
+  "path": "brain/empire_google_deepmind_optax_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2969
+ },
+ {
+  "mod": "brain.empire_google_deepmind_recurrentgemma_integration",
+  "path": "brain/empire_google_deepmind_recurrentgemma_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3105
+ },
+ {
+  "mod": "brain.empire_google_deepmind_reverb_integration",
+  "path": "brain/empire_google_deepmind_reverb_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2948
+ },
+ {
+  "mod": "brain.empire_google_deepmind_rlax_integration",
+  "path": "brain/empire_google_deepmind_rlax_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2882
+ },
+ {
+  "mod": "brain.empire_google_deepmind_scalable_agent_integration",
+  "path": "brain/empire_google_deepmind_scalable_agent_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3087
+ },
+ {
+  "mod": "brain.empire_google_dopamine_integration",
+  "path": "brain/empire_google_dopamine_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2826
+ },
+ {
+  "mod": "brain.empire_google_flax_integration",
+  "path": "brain/empire_google_flax_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2807
+ },
+ {
+  "mod": "brain.empire_google_research_planet_integration",
+  "path": "brain/empire_google_research_planet_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2820
+ },
+ {
+  "mod": "brain.empire_google_research_seed_rl_integration",
+  "path": "brain/empire_google_research_seed_rl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2980
+ },
+ {
+  "mod": "brain.empire_google_research_t5x_integration",
+  "path": "brain/empire_google_research_t5x_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2910
+ },
+ {
+  "mod": "brain.empire_grayswanai_circuit_breakers_integration",
+  "path": "brain/empire_grayswanai_circuit_breakers_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3041
+ },
+ {
+  "mod": "brain.empire_gusye1234_nano_graphrag_integration",
+  "path": "brain/empire_gusye1234_nano_graphrag_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2811
+ },
+ {
+  "mod": "brain.empire_handsonllm_hands_on_large_language_models_integration",
+  "path": "brain/empire_handsonllm_hands_on_large_language_models_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3134
+ },
+ {
+  "mod": "brain.empire_hannibal046_awesome_llm_integration",
+  "path": "brain/empire_hannibal046_awesome_llm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2873
+ },
+ {
+  "mod": "brain.empire_hao_ai_lab_lookaheaddecoding_integration",
+  "path": "brain/empire_hao_ai_lab_lookaheaddecoding_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3054
+ },
+ {
+  "mod": "brain.empire_haoliuhl_ringattention_integration",
+  "path": "brain/empire_haoliuhl_ringattention_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2980
+ },
+ {
+  "mod": "brain.empire_hardmaru_worldmodelsexperiments_integration",
+  "path": "brain/empire_hardmaru_worldmodelsexperiments_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2941
+ },
+ {
+  "mod": "brain.empire_hazyresearch_based_integration",
+  "path": "brain/empire_hazyresearch_based_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2905
+ },
+ {
+  "mod": "brain.empire_hazyresearch_safari_integration",
+  "path": "brain/empire_hazyresearch_safari_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2921
+ },
+ {
+  "mod": "brain.empire_hazyresearch_thunderkittens_integration",
+  "path": "brain/empire_hazyresearch_thunderkittens_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3042
+ },
+ {
+  "mod": "brain.empire_hegelai_prompttools_integration",
+  "path": "brain/empire_hegelai_prompttools_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2892
+ },
+ {
+  "mod": "brain.empire_helsinki_nlp_opus_mt_integration",
+  "path": "brain/empire_helsinki_nlp_opus_mt_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2841
+ },
+ {
+  "mod": "brain.empire_hendrycks_apps_integration",
+  "path": "brain/empire_hendrycks_apps_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2809
+ },
+ {
+  "mod": "brain.empire_hendrycks_math_integration",
+  "path": "brain/empire_hendrycks_math_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2807
+ },
+ {
+  "mod": "brain.empire_hendrycks_test_integration",
+  "path": "brain/empire_hendrycks_test_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2834
+ },
+ {
+  "mod": "brain.empire_hijkzzz_awesome_llm_strawberry_integration",
+  "path": "brain/empire_hijkzzz_awesome_llm_strawberry_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2964
+ },
+ {
+  "mod": "brain.empire_hinthornw_promptimizer_integration",
+  "path": "brain/empire_hinthornw_promptimizer_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2872
+ },
+ {
+  "mod": "brain.empire_hkust_nlp_simplerl_reason_integration",
+  "path": "brain/empire_hkust_nlp_simplerl_reason_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3062
+ },
+ {
+  "mod": "brain.empire_horseee_llm_pruner_integration",
+  "path": "brain/empire_horseee_llm_pruner_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2915
+ },
+ {
+  "mod": "brain.empire_hotpotqa_hotpot_integration",
+  "path": "brain/empire_hotpotqa_hotpot_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2816
+ },
+ {
+  "mod": "brain.empire_hpcaitech_colossalai_integration",
+  "path": "brain/empire_hpcaitech_colossalai_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2942
+ },
+ {
+  "mod": "brain.empire_htm_community_htm_core_integration",
+  "path": "brain/empire_htm_community_htm_core_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2805
+ },
+ {
+  "mod": "brain.empire_huggingface_alignment_handbook_integration",
+  "path": "brain/empire_huggingface_alignment_handbook_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2947
+ },
+ {
+  "mod": "brain.empire_huggingface_datatrove_integration",
+  "path": "brain/empire_huggingface_datatrove_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2901
+ },
+ {
+  "mod": "brain.empire_huggingface_math_verify_integration",
+  "path": "brain/empire_huggingface_math_verify_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2853
+ },
+ {
+  "mod": "brain.empire_huggingface_nanotron_integration",
+  "path": "brain/empire_huggingface_nanotron_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2855
+ },
+ {
+  "mod": "brain.empire_huggingface_optimum_integration",
+  "path": "brain/empire_huggingface_optimum_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2927
+ },
+ {
+  "mod": "brain.empire_huggingface_peft_integration",
+  "path": "brain/empire_huggingface_peft_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2769
+ },
+ {
+  "mod": "brain.empire_huggingface_smollm_integration",
+  "path": "brain/empire_huggingface_smollm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2854
+ },
+ {
+  "mod": "brain.empire_huggingface_text_embeddings_inference_integration",
+  "path": "brain/empire_huggingface_text_embeddings_inference_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 3106
+ },
+ {
+  "mod": "brain.empire_huggingface_text_generation_inference_integration",
+  "path": "brain/empire_huggingface_text_generation_inference_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3059
+ },
+ {
+  "mod": "brain.empire_huggingface_trl_integration",
+  "path": "brain/empire_huggingface_trl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2782
+ },
+ {
+  "mod": "brain.empire_humancompatibleai_overcooked_ai_integration",
+  "path": "brain/empire_humancompatibleai_overcooked_ai_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3055
+ },
+ {
+  "mod": "brain.empire_humanoidagents_humanoidagents_integration",
+  "path": "brain/empire_humanoidagents_humanoidagents_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2938
+ },
+ {
+  "mod": "brain.empire_huskyinsalt_crag_integration",
+  "path": "brain/empire_huskyinsalt_crag_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2735
+ },
+ {
+  "mod": "brain.empire_hyp1231_awesome_llm_powered_agent_integration",
+  "path": "brain/empire_hyp1231_awesome_llm_powered_agent_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2965
+ },
+ {
+  "mod": "brain.empire_icaros_usc_pyribs_integration",
+  "path": "brain/empire_icaros_usc_pyribs_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2808
+ },
+ {
+  "mod": "brain.empire_idavidrein_gpqa_integration",
+  "path": "brain/empire_idavidrein_gpqa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2807
+ },
+ {
+  "mod": "brain.empire_idea_finai_tog_integration",
+  "path": "brain/empire_idea_finai_tog_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2727
+ },
+ {
+  "mod": "brain.empire_iiis_ai_cumulative_reasoning_integration",
+  "path": "brain/empire_iiis_ai_cumulative_reasoning_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3077
+ },
+ {
+  "mod": "brain.empire_iinemo_lm_polygraph_integration",
+  "path": "brain/empire_iinemo_lm_polygraph_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2905
+ },
+ {
+  "mod": "brain.empire_inclusionai_areal_integration",
+  "path": "brain/empire_inclusionai_areal_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2923
+ },
+ {
+  "mod": "brain.empire_infer_actively_pymdp_integration",
+  "path": "brain/empire_infer_actively_pymdp_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2770
+ },
+ {
+  "mod": "brain.empire_inseq_team_inseq_integration",
+  "path": "brain/empire_inseq_team_inseq_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2898
+ },
+ {
+  "mod": "brain.empire_instadeepai_jumanji_integration",
+  "path": "brain/empire_instadeepai_jumanji_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2896
+ },
+ {
+  "mod": "brain.empire_instadeepai_mava_integration",
+  "path": "brain/empire_instadeepai_mava_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2850
+ },
+ {
+  "mod": "brain.empire_internlm_internlm_integration",
+  "path": "brain/empire_internlm_internlm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2922
+ },
+ {
+  "mod": "brain.empire_internlm_lmdeploy_integration",
+  "path": "brain/empire_internlm_lmdeploy_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2901
+ },
+ {
+  "mod": "brain.empire_isabelle_prover_mirror_isabelle_integration",
+  "path": "brain/empire_isabelle_prover_mirror_isabelle_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2963
+ },
+ {
+  "mod": "brain.empire_ist_daslab_gptq_integration",
+  "path": "brain/empire_ist_daslab_gptq_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2844
+ },
+ {
+  "mod": "brain.empire_ist_daslab_sparsegpt_integration",
+  "path": "brain/empire_ist_daslab_sparsegpt_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2924
+ },
+ {
+  "mod": "brain.empire_jakdot_pyactr_integration",
+  "path": "brain/empire_jakdot_pyactr_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2684
+ },
+ {
+  "mod": "brain.empire_jalammar_ecco_integration",
+  "path": "brain/empire_jalammar_ecco_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2838
+ },
+ {
+  "mod": "brain.empire_jannerm_trajectory_transformer_integration",
+  "path": "brain/empire_jannerm_trajectory_transformer_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3069
+ },
+ {
+  "mod": "brain.empire_jennyzzt_dgm_integration",
+  "path": "brain/empire_jennyzzt_dgm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2760
+ },
+ {
+  "mod": "brain.empire_jeshraghian_snntorch_integration",
+  "path": "brain/empire_jeshraghian_snntorch_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2796
+ },
+ {
+  "mod": "brain.empire_jessevig_bertviz_integration",
+  "path": "brain/empire_jessevig_bertviz_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2904
+ },
+ {
+  "mod": "brain.empire_jfilter_clean_text_integration",
+  "path": "brain/empire_jfilter_clean_text_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2882
+ },
+ {
+  "mod": "brain.empire_jiaweizzhao_galore_integration",
+  "path": "brain/empire_jiaweizzhao_galore_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2896
+ },
+ {
+  "mod": "brain.empire_jiayi_pan_tinyzero_integration",
+  "path": "brain/empire_jiayi_pan_tinyzero_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2969
+ },
+ {
+  "mod": "brain.empire_jina_ai_late_chunking_integration",
+  "path": "brain/empire_jina_ai_late_chunking_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2819
+ },
+ {
+  "mod": "brain.empire_jlko_semantic_uncertainty_integration",
+  "path": "brain/empire_jlko_semantic_uncertainty_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3024
+ },
+ {
+  "mod": "brain.empire_jmschrei_pomegranate_integration",
+  "path": "brain/empire_jmschrei_pomegranate_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2765
+ },
+ {
+  "mod": "brain.empire_joonspk_research_generative_agents_integration",
+  "path": "brain/empire_joonspk_research_generative_agents_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3057
+ },
+ {
+  "mod": "brain.empire_jquesnelle_yarn_integration",
+  "path": "brain/empire_jquesnelle_yarn_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2847
+ },
+ {
+  "mod": "brain.empire_jzhang38_tinyllama_integration",
+  "path": "brain/empire_jzhang38_tinyllama_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2927
+ },
+ {
+  "mod": "brain.empire_karthikv792_llms_planning_integration",
+  "path": "brain/empire_karthikv792_llms_planning_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2842
+ },
+ {
+  "mod": "brain.empire_keirp_automatic_prompt_engineer_integration",
+  "path": "brain/empire_keirp_automatic_prompt_engineer_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2980
+ },
+ {
+  "mod": "brain.empire_kingjulio8238_memary_integration",
+  "path": "brain/empire_kingjulio8238_memary_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2782
+ },
+ {
+  "mod": "brain.empire_kmeng01_memit_integration",
+  "path": "brain/empire_kmeng01_memit_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2710
+ },
+ {
+  "mod": "brain.empire_kmeng01_rome_integration",
+  "path": "brain/empire_kmeng01_rome_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2662
+ },
+ {
+  "mod": "brain.empire_kvcache_ai_ktransformers_integration",
+  "path": "brain/empire_kvcache_ai_ktransformers_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3001
+ },
+ {
+  "mod": "brain.empire_kvcache_ai_mooncake_integration",
+  "path": "brain/empire_kvcache_ai_mooncake_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2908
+ },
+ {
+  "mod": "brain.empire_kzl_decision_transformer_integration",
+  "path": "brain/empire_kzl_decision_transformer_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2987
+ },
+ {
+  "mod": "brain.empire_lab_v2_pyreason_integration",
+  "path": "brain/empire_lab_v2_pyreason_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2734
+ },
+ {
+  "mod": "brain.empire_laekov_fastmoe_integration",
+  "path": "brain/empire_laekov_fastmoe_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2842
+ },
+ {
+  "mod": "brain.empire_laion_ai_open_assistant_integration",
+  "path": "brain/empire_laion_ai_open_assistant_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3006
+ },
+ {
+  "mod": "brain.empire_langchain_ai_langmem_integration",
+  "path": "brain/empire_langchain_ai_langmem_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2773
+ },
+ {
+  "mod": "brain.empire_lapisrocks_languageagenttreesearch_integration",
+  "path": "brain/empire_lapisrocks_languageagenttreesearch_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3121
+ },
+ {
+  "mod": "brain.empire_laude_institute_terminal_bench_integration",
+  "path": "brain/empire_laude_institute_terminal_bench_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3048
+ },
+ {
+  "mod": "brain.empire_lava_nc_lava_integration",
+  "path": "brain/empire_lava_nc_lava_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2741
+ },
+ {
+  "mod": "brain.empire_lean_dojo_leancopilot_integration",
+  "path": "brain/empire_lean_dojo_leancopilot_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2819
+ },
+ {
+  "mod": "brain.empire_lean_dojo_leandojo_integration",
+  "path": "brain/empire_lean_dojo_leandojo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2769
+ },
+ {
+  "mod": "brain.empire_lean_dojo_reprover_integration",
+  "path": "brain/empire_lean_dojo_reprover_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2773
+ },
+ {
+  "mod": "brain.empire_leaplabthu_expel_integration",
+  "path": "brain/empire_leaplabthu_expel_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2847
+ },
+ {
+  "mod": "brain.empire_learnables_learn2learn_integration",
+  "path": "brain/empire_learnables_learn2learn_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2933
+ },
+ {
+  "mod": "brain.empire_lgw863_logiqa_dataset_integration",
+  "path": "brain/empire_lgw863_logiqa_dataset_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2952
+ },
+ {
+  "mod": "brain.empire_libretranslate_libretranslate_integration",
+  "path": "brain/empire_libretranslate_libretranslate_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 3028
+ },
+ {
+  "mod": "brain.empire_linkedin_liger_kernel_integration",
+  "path": "brain/empire_linkedin_liger_kernel_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2973
+ },
+ {
+  "mod": "brain.empire_livebench_livebench_integration",
+  "path": "brain/empire_livebench_livebench_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2894
+ },
+ {
+  "mod": "brain.empire_lmcache_lmcache_integration",
+  "path": "brain/empire_lmcache_lmcache_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2861
+ },
+ {
+  "mod": "brain.empire_lmzintgraf_varibad_integration",
+  "path": "brain/empire_lmzintgraf_varibad_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2875
+ },
+ {
+  "mod": "brain.empire_locuslab_wanda_integration",
+  "path": "brain/empire_locuslab_wanda_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2811
+ },
+ {
+  "mod": "brain.empire_logictensornetworks_logictensornetworks_integration",
+  "path": "brain/empire_logictensornetworks_logictensornetworks_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3041
+ },
+ {
+  "mod": "brain.empire_ltzheng_synapse_integration",
+  "path": "brain/empire_ltzheng_synapse_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2869
+ },
+ {
+  "mod": "brain.empire_luchris429_purejaxrl_integration",
+  "path": "brain/empire_luchris429_purejaxrl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2898
+ },
+ {
+  "mod": "brain.empire_lucidrains_self_rewarding_lm_pytorch_integration",
+  "path": "brain/empire_lucidrains_self_rewarding_lm_pytorch_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3228
+ },
+ {
+  "mod": "brain.empire_lucidrains_titans_pytorch_integration",
+  "path": "brain/empire_lucidrains_titans_pytorch_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3012
+ },
+ {
+  "mod": "brain.empire_lucidrains_toolformer_pytorch_integration",
+  "path": "brain/empire_lucidrains_toolformer_pytorch_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3026
+ },
+ {
+  "mod": "brain.empire_lupantech_mathvista_integration",
+  "path": "brain/empire_lupantech_mathvista_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2882
+ },
+ {
+  "mod": "brain.empire_madaan_self_refine_integration",
+  "path": "brain/empire_madaan_self_refine_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2891
+ },
+ {
+  "mod": "brain.empire_magpie_align_magpie_integration",
+  "path": "brain/empire_magpie_align_magpie_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2874
+ },
+ {
+  "mod": "brain.empire_maitrix_org_llm_reasoners_integration",
+  "path": "brain/empire_maitrix_org_llm_reasoners_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2996
+ },
+ {
+  "mod": "brain.empire_mandyyyyii_scibench_integration",
+  "path": "brain/empire_mandyyyyii_scibench_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2838
+ },
+ {
+  "mod": "brain.empire_marian_nmt_marian_dev_integration",
+  "path": "brain/empire_marian_nmt_marian_dev_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2865
+ },
+ {
+  "mod": "brain.empire_marlbenchmark_on_policy_integration",
+  "path": "brain/empire_marlbenchmark_on_policy_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2960
+ },
+ {
+  "mod": "brain.empire_maximerobeyns_self_improving_coding_agent_integration",
+  "path": "brain/empire_maximerobeyns_self_improving_coding_agent_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3106
+ },
+ {
+  "mod": "brain.empire_mbzuai_oryx_awesome_llm_post_training_integration",
+  "path": "brain/empire_mbzuai_oryx_awesome_llm_post_training_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3127
+ },
+ {
+  "mod": "brain.empire_mcgill_nlp_llm2vec_integration",
+  "path": "brain/empire_mcgill_nlp_llm2vec_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2811
+ },
+ {
+  "mod": "brain.empire_memodb_io_memobase_integration",
+  "path": "brain/empire_memodb_io_memobase_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2793
+ },
+ {
+  "mod": "brain.empire_memtensor_memos_integration",
+  "path": "brain/empire_memtensor_memos_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2735
+ },
+ {
+  "mod": "brain.empire_meta_math_metamath_integration",
+  "path": "brain/empire_meta_math_metamath_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2939
+ },
+ {
+  "mod": "brain.empire_metamath_set_mm_integration",
+  "path": "brain/empire_metamath_set_mm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2775
+ },
+ {
+  "mod": "brain.empire_metauto_ai_gptswarm_integration",
+  "path": "brain/empire_metauto_ai_gptswarm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2861
+ },
+ {
+  "mod": "brain.empire_metr_task_standard_integration",
+  "path": "brain/empire_metr_task_standard_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2871
+ },
+ {
+  "mod": "brain.empire_metr_vivaria_integration",
+  "path": "brain/empire_metr_vivaria_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2775
+ },
+ {
+  "mod": "brain.empire_michaelhodel_re_arc_integration",
+  "path": "brain/empire_michaelhodel_re_arc_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2834
+ },
+ {
+  "mod": "brain.empire_michaeltmatthews_craftax_integration",
+  "path": "brain/empire_michaeltmatthews_craftax_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2945
+ },
+ {
+  "mod": "brain.empire_microsoft_bitnet_integration",
+  "path": "brain/empire_microsoft_bitnet_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2849
+ },
+ {
+  "mod": "brain.empire_microsoft_everything_of_thoughts_xot_integration",
+  "path": "brain/empire_microsoft_everything_of_thoughts_xot_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3136
+ },
+ {
+  "mod": "brain.empire_microsoft_jericho_integration",
+  "path": "brain/empire_microsoft_jericho_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2854
+ },
+ {
+  "mod": "brain.empire_microsoft_lmops_integration",
+  "path": "brain/empire_microsoft_lmops_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2730
+ },
+ {
+  "mod": "brain.empire_microsoft_longrope_integration",
+  "path": "brain/empire_microsoft_longrope_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2897
+ },
+ {
+  "mod": "brain.empire_microsoft_lora_integration",
+  "path": "brain/empire_microsoft_lora_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2834
+ },
+ {
+  "mod": "brain.empire_microsoft_malmo_integration",
+  "path": "brain/empire_microsoft_malmo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2722
+ },
+ {
+  "mod": "brain.empire_microsoft_minference_integration",
+  "path": "brain/empire_microsoft_minference_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2937
+ },
+ {
+  "mod": "brain.empire_microsoft_phi_3cookbook_integration",
+  "path": "brain/empire_microsoft_phi_3cookbook_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2985
+ },
+ {
+  "mod": "brain.empire_microsoft_pike_rag_integration",
+  "path": "brain/empire_microsoft_pike_rag_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2779
+ },
+ {
+  "mod": "brain.empire_microsoft_promptwizard_integration",
+  "path": "brain/empire_microsoft_promptwizard_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2886
+ },
+ {
+  "mod": "brain.empire_microsoft_rstar_integration",
+  "path": "brain/empire_microsoft_rstar_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2850
+ },
+ {
+  "mod": "brain.empire_microsoft_sammo_integration",
+  "path": "brain/empire_microsoft_sammo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2778
+ },
+ {
+  "mod": "brain.empire_microsoft_stop_integration",
+  "path": "brain/empire_microsoft_stop_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2788
+ },
+ {
+  "mod": "brain.empire_microsoft_textworld_integration",
+  "path": "brain/empire_microsoft_textworld_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2879
+ },
+ {
+  "mod": "brain.empire_microsoft_tinytroupe_integration",
+  "path": "brain/empire_microsoft_tinytroupe_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2779
+ },
+ {
+  "mod": "brain.empire_microsoft_tora_integration",
+  "path": "brain/empire_microsoft_tora_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2848
+ },
+ {
+  "mod": "brain.empire_microsoft_torchscale_integration",
+  "path": "brain/empire_microsoft_torchscale_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2934
+ },
+ {
+  "mod": "brain.empire_microsoft_trace_integration",
+  "path": "brain/empire_microsoft_trace_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2772
+ },
+ {
+  "mod": "brain.empire_microsoft_tutel_integration",
+  "path": "brain/empire_microsoft_tutel_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2831
+ },
+ {
+  "mod": "brain.empire_mila_iqia_babyai_integration",
+  "path": "brain/empire_mila_iqia_babyai_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2850
+ },
+ {
+  "mod": "brain.empire_milescranmer_pysr_integration",
+  "path": "brain/empire_milescranmer_pysr_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2780
+ },
+ {
+  "mod": "brain.empire_minedojo_minedojo_integration",
+  "path": "brain/empire_minedojo_minedojo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2772
+ },
+ {
+  "mod": "brain.empire_minedojo_voyager_integration",
+  "path": "brain/empire_minedojo_voyager_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2734
+ },
+ {
+  "mod": "brain.empire_minerllabs_minerl_integration",
+  "path": "brain/empire_minerllabs_minerl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2757
+ },
+ {
+  "mod": "brain.empire_minimax_ai_minimax_m1_integration",
+  "path": "brain/empire_minimax_ai_minimax_m1_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2990
+ },
+ {
+  "mod": "brain.empire_mit_han_lab_llm_awq_integration",
+  "path": "brain/empire_mit_han_lab_llm_awq_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2885
+ },
+ {
+  "mod": "brain.empire_mit_han_lab_smoothquant_integration",
+  "path": "brain/empire_mit_han_lab_smoothquant_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2949
+ },
+ {
+  "mod": "brain.empire_mit_han_lab_streaming_llm_integration",
+  "path": "brain/empire_mit_han_lab_streaming_llm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3018
+ },
+ {
+  "mod": "brain.empire_ml_kuleuven_deepproblog_integration",
+  "path": "brain/empire_ml_kuleuven_deepproblog_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2818
+ },
+ {
+  "mod": "brain.empire_ml_kuleuven_problog_integration",
+  "path": "brain/empire_ml_kuleuven_problog_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2778
+ },
+ {
+  "mod": "brain.empire_mlabonne_llm_course_integration",
+  "path": "brain/empire_mlabonne_llm_course_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2840
+ },
+ {
+  "mod": "brain.empire_mlc_ai_mlc_llm_integration",
+  "path": "brain/empire_mlc_ai_mlc_llm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2840
+ },
+ {
+  "mod": "brain.empire_mlfoundations_dclm_integration",
+  "path": "brain/empire_mlfoundations_dclm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2904
+ },
+ {
+  "mod": "brain.empire_modelscope_data_juicer_integration",
+  "path": "brain/empire_modelscope_data_juicer_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2972
+ },
+ {
+  "mod": "brain.empire_modelscope_evalscope_integration",
+  "path": "brain/empire_modelscope_evalscope_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2848
+ },
+ {
+  "mod": "brain.empire_moonshotai_kimi_k1_5_integration",
+  "path": "brain/empire_moonshotai_kimi_k1_5_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2996
+ },
+ {
+  "mod": "brain.empire_moonshotai_kimi_k2_integration",
+  "path": "brain/empire_moonshotai_kimi_k2_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2913
+ },
+ {
+  "mod": "brain.empire_moonshotai_kimina_prover_preview_integration",
+  "path": "brain/empire_moonshotai_kimina_prover_preview_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2972
+ },
+ {
+  "mod": "brain.empire_mosaicml_composer_integration",
+  "path": "brain/empire_mosaicml_composer_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2886
+ },
+ {
+  "mod": "brain.empire_mosaicml_llm_foundry_integration",
+  "path": "brain/empire_mosaicml_llm_foundry_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2946
+ },
+ {
+  "mod": "brain.empire_mozilla_ocho_llamafile_integration",
+  "path": "brain/empire_mozilla_ocho_llamafile_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2963
+ },
+ {
+  "mod": "brain.empire_nengo_nengo_integration",
+  "path": "brain/empire_nengo_nengo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2687
+ },
+ {
+  "mod": "brain.empire_nengo_nengo_spa_integration",
+  "path": "brain/empire_nengo_nengo_spa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2747
+ },
+ {
+  "mod": "brain.empire_nest_nest_simulator_integration",
+  "path": "brain/empire_nest_nest_simulator_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2809
+ },
+ {
+  "mod": "brain.empire_neuronsimulator_nrn_integration",
+  "path": "brain/empire_neuronsimulator_nrn_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2809
+ },
+ {
+  "mod": "brain.empire_nicklashansen_tdmpc2_integration",
+  "path": "brain/empire_nicklashansen_tdmpc2_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2786
+ },
+ {
+  "mod": "brain.empire_nlpxucan_wizardlm_integration",
+  "path": "brain/empire_nlpxucan_wizardlm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2920
+ },
+ {
+  "mod": "brain.empire_nnaisense_evotorch_integration",
+  "path": "brain/empire_nnaisense_evotorch_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2861
+ },
+ {
+  "mod": "brain.empire_noahshinn_reflexion_integration",
+  "path": "brain/empire_noahshinn_reflexion_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2852
+ },
+ {
+  "mod": "brain.empire_norse_norse_integration",
+  "path": "brain/empire_norse_norse_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2700
+ },
+ {
+  "mod": "brain.empire_nousresearch_atropos_integration",
+  "path": "brain/empire_nousresearch_atropos_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2950
+ },
+ {
+  "mod": "brain.empire_nousresearch_hermes_function_calling_integration",
+  "path": "brain/empire_nousresearch_hermes_function_calling_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3183
+ },
+ {
+  "mod": "brain.empire_novasky_ai_skyrl_integration",
+  "path": "brain/empire_novasky_ai_skyrl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2905
+ },
+ {
+  "mod": "brain.empire_novasky_ai_skythought_integration",
+  "path": "brain/empire_novasky_ai_skythought_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2977
+ },
+ {
+  "mod": "brain.empire_numenta_nupic_legacy_integration",
+  "path": "brain/empire_numenta_nupic_legacy_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2749
+ },
+ {
+  "mod": "brain.empire_nvidia_apex_integration",
+  "path": "brain/empire_nvidia_apex_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2817
+ },
+ {
+  "mod": "brain.empire_nvidia_cosmos_integration",
+  "path": "brain/empire_nvidia_cosmos_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2735
+ },
+ {
+  "mod": "brain.empire_nvidia_megatron_lm_integration",
+  "path": "brain/empire_nvidia_megatron_lm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2895
+ },
+ {
+  "mod": "brain.empire_nvidia_nemo_rl_integration",
+  "path": "brain/empire_nvidia_nemo_rl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2879
+ },
+ {
+  "mod": "brain.empire_nvidia_nemo_skills_integration",
+  "path": "brain/empire_nvidia_nemo_skills_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2961
+ },
+ {
+  "mod": "brain.empire_nvidia_ngpt_integration",
+  "path": "brain/empire_nvidia_ngpt_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2783
+ },
+ {
+  "mod": "brain.empire_nvidia_ruler_integration",
+  "path": "brain/empire_nvidia_ruler_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2789
+ },
+ {
+  "mod": "brain.empire_nvlabs_dora_integration",
+  "path": "brain/empire_nvlabs_dora_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2824
+ },
+ {
+  "mod": "brain.empire_nx_ai_xlstm_integration",
+  "path": "brain/empire_nx_ai_xlstm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2819
+ },
+ {
+  "mod": "brain.empire_open_reasoner_zero_open_reasoner_zero_integration",
+  "path": "brain/empire_open_reasoner_zero_open_reasoner_zero_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3236
+ },
+ {
+  "mod": "brain.empire_open_source_o1_open_o1_integration",
+  "path": "brain/empire_open_source_o1_open_o1_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2875
+ },
+ {
+  "mod": "brain.empire_open_thought_reasoning_gym_integration",
+  "path": "brain/empire_open_thought_reasoning_gym_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3063
+ },
+ {
+  "mod": "brain.empire_open_thoughts_open_thoughts_integration",
+  "path": "brain/empire_open_thoughts_open_thoughts_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3069
+ },
+ {
+  "mod": "brain.empire_openai_baselines_integration",
+  "path": "brain/empire_openai_baselines_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2821
+ },
+ {
+  "mod": "brain.empire_openai_evolution_strategies_starter_integration",
+  "path": "brain/empire_openai_evolution_strategies_starter_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3114
+ },
+ {
+  "mod": "brain.empire_openai_gpt_oss_integration",
+  "path": "brain/empire_openai_gpt_oss_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2886
+ },
+ {
+  "mod": "brain.empire_openai_minif2f_integration",
+  "path": "brain/empire_openai_minif2f_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2736
+ },
+ {
+  "mod": "brain.empire_openai_preparedness_integration",
+  "path": "brain/empire_openai_preparedness_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2879
+ },
+ {
+  "mod": "brain.empire_openai_prm800k_integration",
+  "path": "brain/empire_openai_prm800k_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2788
+ },
+ {
+  "mod": "brain.empire_openai_procgen_integration",
+  "path": "brain/empire_openai_procgen_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2805
+ },
+ {
+  "mod": "brain.empire_openai_random_network_distillation_integration",
+  "path": "brain/empire_openai_random_network_distillation_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3192
+ },
+ {
+  "mod": "brain.empire_openai_simple_evals_integration",
+  "path": "brain/empire_openai_simple_evals_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2879
+ },
+ {
+  "mod": "brain.empire_openai_sparse_autoencoder_integration",
+  "path": "brain/empire_openai_sparse_autoencoder_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3001
+ },
+ {
+  "mod": "brain.empire_openai_spinningup_integration",
+  "path": "brain/empire_openai_spinningup_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2843
+ },
+ {
+  "mod": "brain.empire_openai_swelancer_benchmark_integration",
+  "path": "brain/empire_openai_swelancer_benchmark_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3001
+ },
+ {
+  "mod": "brain.empire_openai_transformer_debugger_integration",
+  "path": "brain/empire_openai_transformer_debugger_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3047
+ },
+ {
+  "mod": "brain.empire_openai_weak_to_strong_integration",
+  "path": "brain/empire_openai_weak_to_strong_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2972
+ },
+ {
+  "mod": "brain.empire_openbmb_infinitebench_integration",
+  "path": "brain/empire_openbmb_infinitebench_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2828
+ },
+ {
+  "mod": "brain.empire_openbmb_ultrafeedback_integration",
+  "path": "brain/empire_openbmb_ultrafeedback_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2975
+ },
+ {
+  "mod": "brain.empire_opencog_atomspace_integration",
+  "path": "brain/empire_opencog_atomspace_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2751
+ },
+ {
+  "mod": "brain.empire_opendilab_di_engine_integration",
+  "path": "brain/empire_opendilab_di_engine_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2807
+ },
+ {
+  "mod": "brain.empire_opendilab_lightzero_integration",
+  "path": "brain/empire_opendilab_lightzero_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2769
+ },
+ {
+  "mod": "brain.empire_opengvlab_gitm_integration",
+  "path": "brain/empire_opengvlab_gitm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2747
+ },
+ {
+  "mod": "brain.empire_opennars_opennars_for_applications_integration",
+  "path": "brain/empire_opennars_opennars_for_applications_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2991
+ },
+ {
+  "mod": "brain.empire_opennars_opennars_integration",
+  "path": "brain/empire_opennars_opennars_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2771
+ },
+ {
+  "mod": "brain.empire_opennmt_ctranslate2_integration",
+  "path": "brain/empire_opennmt_ctranslate2_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2850
+ },
+ {
+  "mod": "brain.empire_opennmt_opennmt_py_integration",
+  "path": "brain/empire_opennmt_opennmt_py_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2799
+ },
+ {
+  "mod": "brain.empire_openpipe_art_integration",
+  "path": "brain/empire_openpipe_art_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2830
+ },
+ {
+  "mod": "brain.empire_openspg_kag_integration",
+  "path": "brain/empire_openspg_kag_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2732
+ },
+ {
+  "mod": "brain.empire_openspg_openspg_integration",
+  "path": "brain/empire_openspg_openspg_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2772
+ },
+ {
+  "mod": "brain.empire_osu_nlp_group_hipporag_integration",
+  "path": "brain/empire_osu_nlp_group_hipporag_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2900
+ },
+ {
+  "mod": "brain.empire_osu_nlp_group_llm_planner_integration",
+  "path": "brain/empire_osu_nlp_group_llm_planner_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2838
+ },
+ {
+  "mod": "brain.empire_osu_nlp_group_travelplanner_integration",
+  "path": "brain/empire_osu_nlp_group_travelplanner_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2865
+ },
+ {
+  "mod": "brain.empire_oxwhirl_pymarl_integration",
+  "path": "brain/empire_oxwhirl_pymarl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2853
+ },
+ {
+  "mod": "brain.empire_oxwhirl_smac_integration",
+  "path": "brain/empire_oxwhirl_smac_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2771
+ },
+ {
+  "mod": "brain.empire_parthsarthi03_raptor_integration",
+  "path": "brain/empire_parthsarthi03_raptor_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2811
+ },
+ {
+  "mod": "brain.empire_pathak22_noreward_rl_integration",
+  "path": "brain/empire_pathak22_noreward_rl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2921
+ },
+ {
+  "mod": "brain.empire_patrick_kidger_equinox_integration",
+  "path": "brain/empire_patrick_kidger_equinox_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2981
+ },
+ {
+  "mod": "brain.empire_pgmpy_pgmpy_integration",
+  "path": "brain/empire_pgmpy_pgmpy_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2657
+ },
+ {
+  "mod": "brain.empire_pku_alignment_safe_rlhf_integration",
+  "path": "brain/empire_pku_alignment_safe_rlhf_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3017
+ },
+ {
+  "mod": "brain.empire_potassco_clingo_integration",
+  "path": "brain/empire_potassco_clingo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2717
+ },
+ {
+  "mod": "brain.empire_potsawee_selfcheckgpt_integration",
+  "path": "brain/empire_potsawee_selfcheckgpt_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2947
+ },
+ {
+  "mod": "brain.empire_predibase_lorax_integration",
+  "path": "brain/empire_predibase_lorax_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2869
+ },
+ {
+  "mod": "brain.empire_prime_rl_prime_integration",
+  "path": "brain/empire_prime_rl_prime_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2911
+ },
+ {
+  "mod": "brain.empire_primeintellect_ai_prime_rl_integration",
+  "path": "brain/empire_primeintellect_ai_prime_rl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3059
+ },
+ {
+  "mod": "brain.empire_princeton_nlp_llm_shearing_integration",
+  "path": "brain/empire_princeton_nlp_llm_shearing_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2997
+ },
+ {
+  "mod": "brain.empire_princeton_nlp_simpo_integration",
+  "path": "brain/empire_princeton_nlp_simpo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2927
+ },
+ {
+  "mod": "brain.empire_princeton_nlp_tree_of_thought_llm_integration",
+  "path": "brain/empire_princeton_nlp_tree_of_thought_llm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3093
+ },
+ {
+  "mod": "brain.empire_princetonuniversity_psyneulink_integration",
+  "path": "brain/empire_princetonuniversity_psyneulink_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2927
+ },
+ {
+  "mod": "brain.empire_probcomp_gen_jl_integration",
+  "path": "brain/empire_probcomp_gen_jl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2760
+ },
+ {
+  "mod": "brain.empire_pufferai_pufferlib_integration",
+  "path": "brain/empire_pufferai_pufferlib_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2867
+ },
+ {
+  "mod": "brain.empire_py499372727_agentsims_integration",
+  "path": "brain/empire_py499372727_agentsims_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2811
+ },
+ {
+  "mod": "brain.empire_pyg_team_pytorch_geometric_integration",
+  "path": "brain/empire_pyg_team_pytorch_geometric_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2974
+ },
+ {
+  "mod": "brain.empire_pykeen_pykeen_integration",
+  "path": "brain/empire_pykeen_pykeen_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2791
+ },
+ {
+  "mod": "brain.empire_pyro_ppl_numpyro_integration",
+  "path": "brain/empire_pyro_ppl_numpyro_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2758
+ },
+ {
+  "mod": "brain.empire_pyro_ppl_pyro_integration",
+  "path": "brain/empire_pyro_ppl_pyro_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2708
+ },
+ {
+  "mod": "brain.empire_pytorch_ao_integration",
+  "path": "brain/empire_pytorch_ao_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2766
+ },
+ {
+  "mod": "brain.empire_pytorch_rl_integration",
+  "path": "brain/empire_pytorch_rl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2729
+ },
+ {
+  "mod": "brain.empire_pytorch_torchtitan_integration",
+  "path": "brain/empire_pytorch_torchtitan_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2908
+ },
+ {
+  "mod": "brain.empire_qdrant_fastembed_integration",
+  "path": "brain/empire_qdrant_fastembed_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2808
+ },
+ {
+  "mod": "brain.empire_qhjqhj00_memorag_integration",
+  "path": "brain/empire_qhjqhj00_memorag_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2814
+ },
+ {
+  "mod": "brain.empire_qwenlm_processbench_integration",
+  "path": "brain/empire_qwenlm_processbench_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2926
+ },
+ {
+  "mod": "brain.empire_qwenlm_qwen2_5_coder_integration",
+  "path": "brain/empire_qwenlm_qwen2_5_coder_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2972
+ },
+ {
+  "mod": "brain.empire_qwenlm_qwen2_5_math_integration",
+  "path": "brain/empire_qwenlm_qwen2_5_math_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2970
+ },
+ {
+  "mod": "brain.empire_qwenlm_qwen3_integration",
+  "path": "brain/empire_qwenlm_qwen3_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2997
+ },
+ {
+  "mod": "brain.empire_qwenlm_qwq_integration",
+  "path": "brain/empire_qwenlm_qwq_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2815
+ },
+ {
+  "mod": "brain.empire_r01_ai_yi_integration",
+  "path": "brain/empire_r01_ai_yi_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2794
+ },
+ {
+  "mod": "brain.empire_r0russwest0_agent_r1_integration",
+  "path": "brain/empire_r0russwest0_agent_r1_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2958
+ },
+ {
+  "mod": "brain.empire_r0russwest0_awesome_agent_rl_integration",
+  "path": "brain/empire_r0russwest0_awesome_agent_rl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2924
+ },
+ {
+  "mod": "brain.empire_r1x_technologies_1xgpt_integration",
+  "path": "brain/empire_r1x_technologies_1xgpt_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2818
+ },
+ {
+  "mod": "brain.empire_ragen_ai_ragen_integration",
+  "path": "brain/empire_ragen_ai_ragen_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2825
+ },
+ {
+  "mod": "brain.empire_ramanans1_plan2explore_integration",
+  "path": "brain/empire_ramanans1_plan2explore_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2960
+ },
+ {
+  "mod": "brain.empire_rapidfuzz_rapidfuzz_integration",
+  "path": "brain/empire_rapidfuzz_rapidfuzz_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2796
+ },
+ {
+  "mod": "brain.empire_rasbt_llms_from_scratch_integration",
+  "path": "brain/empire_rasbt_llms_from_scratch_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2907
+ },
+ {
+  "mod": "brain.empire_rdflib_rdflib_integration",
+  "path": "brain/empire_rdflib_rdflib_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2818
+ },
+ {
+  "mod": "brain.empire_reactivebayes_rxinfer_jl_integration",
+  "path": "brain/empire_reactivebayes_rxinfer_jl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2829
+ },
+ {
+  "mod": "brain.empire_reasoning_machines_pal_integration",
+  "path": "brain/empire_reasoning_machines_pal_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2935
+ },
+ {
+  "mod": "brain.empire_reasoning_survey_awesome_reasoning_foundation_models_integration",
+  "path": "brain/empire_reasoning_survey_awesome_reasoning_foundation_models_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3235
+ },
+ {
+  "mod": "brain.empire_replicable_marl_marllib_integration",
+  "path": "brain/empire_replicable_marl_marllib_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2964
+ },
+ {
+  "mod": "brain.empire_retool_rl_retool_integration",
+  "path": "brain/empire_retool_rl_retool_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2929
+ },
+ {
+  "mod": "brain.empire_rmanluo_reasoning_on_graphs_integration",
+  "path": "brain/empire_rmanluo_reasoning_on_graphs_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2897
+ },
+ {
+  "mod": "brain.empire_roberttlange_evosax_integration",
+  "path": "brain/empire_roberttlange_evosax_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2877
+ },
+ {
+  "mod": "brain.empire_roberttlange_gymnax_integration",
+  "path": "brain/empire_roberttlange_gymnax_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2894
+ },
+ {
+  "mod": "brain.empire_rspeer_python_ftfy_integration",
+  "path": "brain/empire_rspeer_python_ftfy_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2786
+ },
+ {
+  "mod": "brain.empire_ruc_nlpir_flashrag_integration",
+  "path": "brain/empire_ruc_nlpir_flashrag_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2728
+ },
+ {
+  "mod": "brain.empire_rucaibox_halueval_integration",
+  "path": "brain/empire_rucaibox_halueval_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2863
+ },
+ {
+  "mod": "brain.empire_rucaibox_r1_searcher_integration",
+  "path": "brain/empire_rucaibox_r1_searcher_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2950
+ },
+ {
+  "mod": "brain.empire_ryoungj_toolemu_integration",
+  "path": "brain/empire_ryoungj_toolemu_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2841
+ },
+ {
+  "mod": "brain.empire_s_lora_s_lora_integration",
+  "path": "brain/empire_s_lora_s_lora_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2843
+ },
+ {
+  "mod": "brain.empire_safeailab_eagle_integration",
+  "path": "brain/empire_safeailab_eagle_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2846
+ },
+ {
+  "mod": "brain.empire_safety_research_circuit_tracer_integration",
+  "path": "brain/empire_safety_research_circuit_tracer_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3063
+ },
+ {
+  "mod": "brain.empire_sail_sg_envpool_integration",
+  "path": "brain/empire_sail_sg_envpool_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2846
+ },
+ {
+  "mod": "brain.empire_sail_sg_oat_integration",
+  "path": "brain/empire_sail_sg_oat_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2818
+ },
+ {
+  "mod": "brain.empire_sail_sg_understand_r1_zero_integration",
+  "path": "brain/empire_sail_sg_understand_r1_zero_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3062
+ },
+ {
+  "mod": "brain.empire_sakanaai_shinkaevolve_integration",
+  "path": "brain/empire_sakanaai_shinkaevolve_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2852
+ },
+ {
+  "mod": "brain.empire_salesforceairesearch_crmarena_integration",
+  "path": "brain/empire_salesforceairesearch_crmarena_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2974
+ },
+ {
+  "mod": "brain.empire_salesforceairesearch_xlam_integration",
+  "path": "brain/empire_salesforceairesearch_xlam_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3002
+ },
+ {
+  "mod": "brain.empire_salt_nlp_dylan_integration",
+  "path": "brain/empire_salt_nlp_dylan_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2747
+ },
+ {
+  "mod": "brain.empire_samsungsailmontreal_tinyrecursivemodels_integration",
+  "path": "brain/empire_samsungsailmontreal_tinyrecursivemodels_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3218
+ },
+ {
+  "mod": "brain.empire_sapientinc_hrm_integration",
+  "path": "brain/empire_sapientinc_hrm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2860
+ },
+ {
+  "mod": "brain.empire_saprmarks_dictionary_learning_integration",
+  "path": "brain/empire_saprmarks_dictionary_learning_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3059
+ },
+ {
+  "mod": "brain.empire_scalingintelligence_archon_integration",
+  "path": "brain/empire_scalingintelligence_archon_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2947
+ },
+ {
+  "mod": "brain.empire_scallop_lang_scallop_integration",
+  "path": "brain/empire_scallop_lang_scallop_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2769
+ },
+ {
+  "mod": "brain.empire_seacowx_opentom_integration",
+  "path": "brain/empire_seacowx_opentom_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2863
+ },
+ {
+  "mod": "brain.empire_seatgeek_thefuzz_integration",
+  "path": "brain/empire_seatgeek_thefuzz_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2720
+ },
+ {
+  "mod": "brain.empire_shengranhu_adas_integration",
+  "path": "brain/empire_shengranhu_adas_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2782
+ },
+ {
+  "mod": "brain.empire_shmsw25_factscore_integration",
+  "path": "brain/empire_shmsw25_factscore_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2857
+ },
+ {
+  "mod": "brain.empire_sierra_research_tau2_bench_integration",
+  "path": "brain/empire_sierra_research_tau2_bench_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2924
+ },
+ {
+  "mod": "brain.empire_simple_bench_simplebench_integration",
+  "path": "brain/empire_simple_bench_simplebench_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2914
+ },
+ {
+  "mod": "brain.empire_simplescaling_s1_integration",
+  "path": "brain/empire_simplescaling_s1_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2913
+ },
+ {
+  "mod": "brain.empire_sj001_ai_feynman_integration",
+  "path": "brain/empire_sj001_ai_feynman_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2755
+ },
+ {
+  "mod": "brain.empire_sjtu_ipads_powerinfer_integration",
+  "path": "brain/empire_sjtu_ipads_powerinfer_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2930
+ },
+ {
+  "mod": "brain.empire_skytliang_multi_agents_debate_integration",
+  "path": "brain/empire_skytliang_multi_agents_debate_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2958
+ },
+ {
+  "mod": "brain.empire_skywalker023_fantom_integration",
+  "path": "brain/empire_skywalker023_fantom_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2834
+ },
+ {
+  "mod": "brain.empire_skyworkai_skywork_or1_integration",
+  "path": "brain/empire_skyworkai_skywork_or1_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3007
+ },
+ {
+  "mod": "brain.empire_skyworkai_skywork_reward_integration",
+  "path": "brain/empire_skyworkai_skywork_reward_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3054
+ },
+ {
+  "mod": "brain.empire_snap_research_locomo_integration",
+  "path": "brain/empire_snap_research_locomo_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2801
+ },
+ {
+  "mod": "brain.empire_soargroup_soar_integration",
+  "path": "brain/empire_soargroup_soar_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2742
+ },
+ {
+  "mod": "brain.empire_sotopia_lab_sotopia_integration",
+  "path": "brain/empire_sotopia_lab_sotopia_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2785
+ },
+ {
+  "mod": "brain.empire_souffle_lang_souffle_integration",
+  "path": "brain/empire_souffle_lang_souffle_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2812
+ },
+ {
+  "mod": "brain.empire_spcl_graph_of_thoughts_integration",
+  "path": "brain/empire_spcl_graph_of_thoughts_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2945
+ },
+ {
+  "mod": "brain.empire_squeezeailab_llmcompiler_integration",
+  "path": "brain/empire_squeezeailab_llmcompiler_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2939
+ },
+ {
+  "mod": "brain.empire_stanford_crfm_levanter_integration",
+  "path": "brain/empire_stanford_crfm_levanter_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2962
+ },
+ {
+  "mod": "brain.empire_stanfordnlp_pyvene_integration",
+  "path": "brain/empire_stanfordnlp_pyvene_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2914
+ },
+ {
+  "mod": "brain.empire_starsuzi_adaptive_rag_integration",
+  "path": "brain/empire_starsuzi_adaptive_rag_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2801
+ },
+ {
+  "mod": "brain.empire_sunnynexus_search_o1_integration",
+  "path": "brain/empire_sunnynexus_search_o1_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2825
+ },
+ {
+  "mod": "brain.empire_supergpqa_supergpqa_integration",
+  "path": "brain/empire_supergpqa_supergpqa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2923
+ },
+ {
+  "mod": "brain.empire_supermemoryai_supermemory_integration",
+  "path": "brain/empire_supermemoryai_supermemory_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2848
+ },
+ {
+  "mod": "brain.empire_suzgunmirac_big_bench_hard_integration",
+  "path": "brain/empire_suzgunmirac_big_bench_hard_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2989
+ },
+ {
+  "mod": "brain.empire_swi_prolog_swipl_devel_integration",
+  "path": "brain/empire_swi_prolog_swipl_devel_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2810
+ },
+ {
+  "mod": "brain.empire_swiftsage_swiftsage_integration",
+  "path": "brain/empire_swiftsage_swiftsage_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3029
+ },
+ {
+  "mod": "brain.empire_sylinrl_truthfulqa_integration",
+  "path": "brain/empire_sylinrl_truthfulqa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2900
+ },
+ {
+  "mod": "brain.empire_takuseno_d3rlpy_integration",
+  "path": "brain/empire_takuseno_d3rlpy_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2823
+ },
+ {
+  "mod": "brain.empire_tatsu_lab_stanford_alpaca_integration",
+  "path": "brain/empire_tatsu_lab_stanford_alpaca_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3002
+ },
+ {
+  "mod": "brain.empire_tencent_cogkernel_integration",
+  "path": "brain/empire_tencent_cogkernel_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2827
+ },
+ {
+  "mod": "brain.empire_tensorflow_probability_integration",
+  "path": "brain/empire_tensorflow_probability_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2810
+ },
+ {
+  "mod": "brain.empire_texttron_browsecomp_plus_integration",
+  "path": "brain/empire_texttron_browsecomp_plus_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2939
+ },
+ {
+  "mod": "brain.empire_the_virtual_brain_tvb_root_integration",
+  "path": "brain/empire_the_virtual_brain_tvb_root_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2859
+ },
+ {
+  "mod": "brain.empire_thousandbrainsproject_tbp_monty_integration",
+  "path": "brain/empire_thousandbrainsproject_tbp_monty_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2925
+ },
+ {
+  "mod": "brain.empire_thu_ml_tianshou_integration",
+  "path": "brain/empire_thu_ml_tianshou_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2805
+ },
+ {
+  "mod": "brain.empire_thudm_agenttuning_integration",
+  "path": "brain/empire_thudm_agenttuning_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2909
+ },
+ {
+  "mod": "brain.empire_thudm_glm_4_integration",
+  "path": "brain/empire_thudm_glm_4_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2832
+ },
+ {
+  "mod": "brain.empire_thudm_longbench_integration",
+  "path": "brain/empire_thudm_longbench_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2827
+ },
+ {
+  "mod": "brain.empire_thudm_longwriter_integration",
+  "path": "brain/empire_thudm_longwriter_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2902
+ },
+ {
+  "mod": "brain.empire_thudm_slime_integration",
+  "path": "brain/empire_thudm_slime_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2833
+ },
+ {
+  "mod": "brain.empire_thunlp_chateval_integration",
+  "path": "brain/empire_thunlp_chateval_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2767
+ },
+ {
+  "mod": "brain.empire_thunlp_opendelta_integration",
+  "path": "brain/empire_thunlp_opendelta_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2893
+ },
+ {
+  "mod": "brain.empire_thunlp_openke_integration",
+  "path": "brain/empire_thunlp_openke_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2791
+ },
+ {
+  "mod": "brain.empire_tiger_ai_lab_mammoth_integration",
+  "path": "brain/empire_tiger_ai_lab_mammoth_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2973
+ },
+ {
+  "mod": "brain.empire_tiger_ai_lab_mmlu_pro_integration",
+  "path": "brain/empire_tiger_ai_lab_mmlu_pro_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2920
+ },
+ {
+  "mod": "brain.empire_tiger_ai_lab_program_of_thoughts_integration",
+  "path": "brain/empire_tiger_ai_lab_program_of_thoughts_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3077
+ },
+ {
+  "mod": "brain.empire_tiger_ai_lab_theoremqa_integration",
+  "path": "brain/empire_tiger_ai_lab_theoremqa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2882
+ },
+ {
+  "mod": "brain.empire_tinkoff_ai_corl_integration",
+  "path": "brain/empire_tinkoff_ai_corl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2818
+ },
+ {
+  "mod": "brain.empire_tlaplus_tlaplus_integration",
+  "path": "brain/empire_tlaplus_tlaplus_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2721
+ },
+ {
+  "mod": "brain.empire_togethercomputer_moa_integration",
+  "path": "brain/empire_togethercomputer_moa_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2842
+ },
+ {
+  "mod": "brain.empire_togethercomputer_redpajama_data_integration",
+  "path": "brain/empire_togethercomputer_redpajama_data_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3094
+ },
+ {
+  "mod": "brain.empire_toni_sm_skrl_integration",
+  "path": "brain/empire_toni_sm_skrl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2761
+ },
+ {
+  "mod": "brain.empire_trishullab_putnambench_integration",
+  "path": "brain/empire_trishullab_putnambench_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2844
+ },
+ {
+  "mod": "brain.empire_tristandeleu_pytorch_meta_integration",
+  "path": "brain/empire_tristandeleu_pytorch_meta_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2983
+ },
+ {
+  "mod": "brain.empire_trueagi_io_hyperon_experimental_integration",
+  "path": "brain/empire_trueagi_io_hyperon_experimental_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2931
+ },
+ {
+  "mod": "brain.empire_tsinghua_fib_lab_agentsociety_integration",
+  "path": "brain/empire_tsinghua_fib_lab_agentsociety_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2926
+ },
+ {
+  "mod": "brain.empire_turboderp_org_exllamav2_integration",
+  "path": "brain/empire_turboderp_org_exllamav2_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2947
+ },
+ {
+  "mod": "brain.empire_turinglang_turing_jl_integration",
+  "path": "brain/empire_turinglang_turing_jl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2738
+ },
+ {
+  "mod": "brain.empire_uber_research_go_explore_integration",
+  "path": "brain/empire_uber_research_go_explore_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3004
+ },
+ {
+  "mod": "brain.empire_uclaml_spin_integration",
+  "path": "brain/empire_uclaml_spin_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2845
+ },
+ {
+  "mod": "brain.empire_uclaml_sppo_integration",
+  "path": "brain/empire_uclaml_sppo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2834
+ },
+ {
+  "mod": "brain.empire_unakar_logic_rl_integration",
+  "path": "brain/empire_unakar_logic_rl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2929
+ },
+ {
+  "mod": "brain.empire_uoe_agents_epymarl_integration",
+  "path": "brain/empire_uoe_agents_epymarl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2911
+ },
+ {
+  "mod": "brain.empire_urduhack_urduhack_integration",
+  "path": "brain/empire_urduhack_urduhack_integration.py",
+  "tracked": false,
+  "age_h": 1.6,
+  "size": 2726
+ },
+ {
+  "mod": "brain.empire_victorvikram_conceptarc_integration",
+  "path": "brain/empire_victorvikram_conceptarc_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2898
+ },
+ {
+  "mod": "brain.empire_victorwz_longmem_integration",
+  "path": "brain/empire_victorwz_longmem_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2891
+ },
+ {
+  "mod": "brain.empire_vwxyzjn_cleanrl_integration",
+  "path": "brain/empire_vwxyzjn_cleanrl_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2834
+ },
+ {
+  "mod": "brain.empire_wellecks_llmstep_integration",
+  "path": "brain/empire_wellecks_llmstep_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2747
+ },
+ {
+  "mod": "brain.empire_werner_duvaud_muzero_general_integration",
+  "path": "brain/empire_werner_duvaud_muzero_general_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2835
+ },
+ {
+  "mod": "brain.empire_wikidata_wikidata_toolkit_integration",
+  "path": "brain/empire_wikidata_wikidata_toolkit_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3008
+ },
+ {
+  "mod": "brain.empire_wildeval_zeroeval_integration",
+  "path": "brain/empire_wildeval_zeroeval_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2862
+ },
+ {
+  "mod": "brain.empire_willccbb_verifiers_integration",
+  "path": "brain/empire_willccbb_verifiers_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2934
+ },
+ {
+  "mod": "brain.empire_woooodyy_agentgym_integration",
+  "path": "brain/empire_woooodyy_agentgym_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2890
+ },
+ {
+  "mod": "brain.empire_woooodyy_llm_agent_paper_list_integration",
+  "path": "brain/empire_woooodyy_llm_agent_paper_list_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2954
+ },
+ {
+  "mod": "brain.empire_xfactlab_orpo_integration",
+  "path": "brain/empire_xfactlab_orpo_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2845
+ },
+ {
+  "mod": "brain.empire_xiaowu0162_longmemeval_integration",
+  "path": "brain/empire_xiaowu0162_longmemeval_integration.py",
+  "tracked": false,
+  "age_h": 0.7,
+  "size": 2811
+ },
+ {
+  "mod": "brain.empire_xuefuzhao_openmoe_integration",
+  "path": "brain/empire_xuefuzhao_openmoe_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2897
+ },
+ {
+  "mod": "brain.empire_yale_lily_folio_integration",
+  "path": "brain/empire_yale_lily_folio_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2818
+ },
+ {
+  "mod": "brain.empire_yangling0818_buffer_of_thought_llm_integration",
+  "path": "brain/empire_yangling0818_buffer_of_thought_llm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3104
+ },
+ {
+  "mod": "brain.empire_yewr_efficientzero_integration",
+  "path": "brain/empire_yewr_efficientzero_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2767
+ },
+ {
+  "mod": "brain.empire_yizhongw_self_instruct_integration",
+  "path": "brain/empire_yizhongw_self_instruct_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2980
+ },
+ {
+  "mod": "brain.empire_young_geng_easylm_integration",
+  "path": "brain/empire_young_geng_easylm_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2888
+ },
+ {
+  "mod": "brain.empire_ysymyth_awesome_language_agents_integration",
+  "path": "brain/empire_ysymyth_awesome_language_agents_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3063
+ },
+ {
+  "mod": "brain.empire_ysymyth_react_integration",
+  "path": "brain/empire_ysymyth_react_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2768
+ },
+ {
+  "mod": "brain.empire_zai_org_glm_4_5_integration",
+  "path": "brain/empire_zai_org_glm_4_5_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2892
+ },
+ {
+  "mod": "brain.empire_zayne_sprague_musr_integration",
+  "path": "brain/empire_zayne_sprague_musr_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2816
+ },
+ {
+  "mod": "brain.empire_zhchen18_tombench_integration",
+  "path": "brain/empire_zhchen18_tombench_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2810
+ },
+ {
+  "mod": "brain.empire_zhongwanjun_memorybank_siliconfriend_integration",
+  "path": "brain/empire_zhongwanjun_memorybank_siliconfriend_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 3025
+ },
+ {
+  "mod": "brain.empire_zjunlp_easyedit_integration",
+  "path": "brain/empire_zjunlp_easyedit_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2691
+ },
+ {
+  "mod": "brain.empire_zorazrw_agent_workflow_memory_integration",
+  "path": "brain/empire_zorazrw_agent_workflow_memory_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2997
+ },
+ {
+  "mod": "brain.empire_zou_group_textgrad_integration",
+  "path": "brain/empire_zou_group_textgrad_integration.py",
+  "tracked": true,
+  "age_h": 9.3,
+  "size": 2852
+ },
+ {
+  "mod": "brain.fastbrowse_integration",
+  "path": "brain/fastbrowse_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2602
+ },
+ {
+  "mod": "brain.frontieragent_integration",
+  "path": "brain/frontieragent_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2688
+ },
+ {
+  "mod": "brain.future_agi_integration",
+  "path": "brain/future_agi_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2584
+ },
+ {
+  "mod": "brain.fuzzyai_integration",
+  "path": "brain/fuzzyai_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2472
+ },
+ {
+  "mod": "brain.gemini_cli_i_integration",
+  "path": "brain/gemini_cli_i_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2640
+ },
+ {
+  "mod": "brain.goose_i_integration",
+  "path": "brain/goose_i_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2453
+ },
+ {
+  "mod": "brain.graph_of_thoughts_integration",
+  "path": "brain/graph_of_thoughts_integration.py",
+  "tracked": true,
+  "age_h": 19.0,
+  "size": 2607
+ },
+ {
+  "mod": "brain.graphify_integration",
+  "path": "brain/graphify_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2518
+ },
+ {
+  "mod": "brain.headroom_integration",
+  "path": "brain/headroom_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2522
+ },
+ {
+  "mod": "brain.hermes_desktop_integration",
+  "path": "brain/hermes_desktop_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2699
+ },
+ {
+  "mod": "brain.hive_integration",
+  "path": "brain/hive_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2365
+ },
+ {
+  "mod": "brain.jarvis_registry_integration",
+  "path": "brain/jarvis_registry_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2770
+ },
+ {
+  "mod": "brain.jcode_integration",
+  "path": "brain/jcode_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2379
+ },
+ {
+  "mod": "brain.langchain_chatchat_integration",
+  "path": "brain/langchain_chatchat_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2880
+ },
+ {
+  "mod": "brain.lcu_integration",
+  "path": "brain/lcu_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2309
+ },
+ {
+  "mod": "brain.magic_context_integration",
+  "path": "brain/magic_context_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2669
+ },
+ {
+  "mod": "brain.mcp_google_map_integration",
+  "path": "brain/mcp_google_map_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2701
+ },
+ {
+  "mod": "brain.mission_control_integration",
+  "path": "brain/mission_control_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2749
+ },
+ {
+  "mod": "brain.mod_audio_stream_integration",
+  "path": "brain/mod_audio_stream_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2792
+ },
+ {
+  "mod": "brain.next_ai_draw_io_integration",
+  "path": "brain/next_ai_draw_io_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2766
+ },
+ {
+  "mod": "brain.oh_my_openagent_integration",
+  "path": "brain/oh_my_openagent_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2770
+ },
+ {
+  "mod": "brain.open_daytona_integration",
+  "path": "brain/open_daytona_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2685
+ },
+ {
+  "mod": "brain.openbua_integration",
+  "path": "brain/openbua_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2480
+ },
+ {
+  "mod": "brain.openjev_integration",
+  "path": "brain/openjev_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2480
+ },
+ {
+  "mod": "brain.openllm_integration",
+  "path": "brain/openllm_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2498
+ },
+ {
+  "mod": "brain.openlore_integration",
+  "path": "brain/openlore_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2506
+ },
+ {
+  "mod": "brain.orcareplay_integration",
+  "path": "brain/orcareplay_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2598
+ },
+ {
+  "mod": "brain.pentest_swarm_ai_integration",
+  "path": "brain/pentest_swarm_ai_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2790
+ },
+ {
+  "mod": "brain.posttrainbench_integration",
+  "path": "brain/posttrainbench_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2707
+ },
+ {
+  "mod": "brain.promptinject_integration",
+  "path": "brain/promptinject_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2680
+ },
+ {
+  "mod": "brain.qwenpaw_integration",
+  "path": "brain/qwenpaw_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2510
+ },
+ {
+  "mod": "brain.qz_browser_agent_integration",
+  "path": "brain/qz_browser_agent_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2794
+ },
+ {
+  "mod": "brain.ragflow_i_integration",
+  "path": "brain/ragflow_i_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2526
+ },
+ {
+  "mod": "brain.rakazo_integration",
+  "path": "brain/rakazo_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2434
+ },
+ {
+  "mod": "brain.rpa_integration",
+  "path": "brain/rpa_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2323
+ },
+ {
+  "mod": "brain.runtime_integration",
+  "path": "brain/runtime_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2476
+ },
+ {
+  "mod": "brain.safelabs_eval_integration",
+  "path": "brain/safelabs_eval_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2732
+ },
+ {
+  "mod": "brain.scrapling_integration",
+  "path": "brain/scrapling_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2575
+ },
+ {
+  "mod": "brain.serve_integration",
+  "path": "brain/serve_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2398
+ },
+ {
+  "mod": "brain.sip_to_ai_integration",
+  "path": "brain/sip_to_ai_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2544
+ },
+ {
+  "mod": "brain.spring_ai_alibaba_integration",
+  "path": "brain/spring_ai_alibaba_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2830
+ },
+ {
+  "mod": "brain.suparagent_integration",
+  "path": "brain/suparagent_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2586
+ },
+ {
+  "mod": "brain.uqlm_integration",
+  "path": "brain/uqlm_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2393
+ },
+ {
+  "mod": "brain.vane_integration",
+  "path": "brain/vane_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2349
+ },
+ {
+  "mod": "brain.vpod_integration",
+  "path": "brain/vpod_integration.py",
+  "tracked": false,
+  "age_h": 9.6,
+  "size": 2393
+ }
+]

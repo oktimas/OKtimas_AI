@@ -207,3 +207,13 @@ docs/repo911/INDEX.json
 brain/pca.key
 brain/pca/*.key
 
+
+# ---- tool caches / vendored python libs / generated test output (not OKTIMAS source) ----
+.freebuff/
+_pylibs/
+oktimas.egg-info/
+run_tests_out/
+run_tests_trace_out/
+/temp
+/temp-shm
+/temp-wal

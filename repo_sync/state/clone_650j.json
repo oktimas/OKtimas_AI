@@ -1,0 +1,3492 @@
+{
+ "generated_at": "2026-12-15T23:03:32+00:00",
+ "root": "D:\\OKTIMAS_REPOS_650J",
+ "repos": {
+  "wention/BeautifulSoup4": {
+   "user_num": 166,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\wention__BeautifulSoup4"
+  },
+  "paypal/paypalhttp_python": {
+   "user_num": 421,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\paypal__paypalhttp_python"
+  },
+  "jodogne/Orthanc": {
+   "user_num": 553,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\jodogne__Orthanc"
+  },
+  "openvla/openvla": {
+   "user_num": 516,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openvla__openvla"
+  },
+  "mistralai/mistral-inference": {
+   "user_num": 101,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\mistralai__mistral-inference"
+  },
+  "jd/tenacity": {
+   "user_num": 152,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\jd__tenacity"
+  },
+  "ollama/ollama-python": {
+   "user_num": 67,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ollama__ollama-python"
+  },
+  "scrapy/parsel": {
+   "user_num": 168,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\scrapy__parsel"
+  },
+  "groq/groq-python": {
+   "user_num": 97,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\groq__groq-python"
+  },
+  "spf13/viper": {
+   "user_num": 257,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\spf13__viper"
+  },
+  "plivo/plivo-python": {
+   "user_num": 469,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\plivo__plivo-python"
+  },
+  "segmentio/kafka-go": {
+   "user_num": 266,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\segmentio__kafka-go"
+  },
+  "spf13/cobra": {
+   "user_num": 256,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\spf13__cobra"
+  },
+  "yoheinakajima/babyagi": {
+   "user_num": 55,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\yoheinakajima__babyagi"
+  },
+  "huggingface/evaluate": {
+   "user_num": 30,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__evaluate"
+  },
+  "nanobrowser/nanobrowser": {
+   "user_num": 59,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\nanobrowser__nanobrowser"
+  },
+  "Delgan/loguru": {
+   "user_num": 150,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Delgan__loguru"
+  },
+  "pgvector/pgvector": {
+   "user_num": 374,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pgvector__pgvector"
+  },
+  "revel/revel": {
+   "user_num": 250,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\revel__revel"
+  },
+  "togethercomputer/together-python": {
+   "user_num": 96,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\togethercomputer__together-python"
+  },
+  "rachis-org/rachis": {
+   "user_num": 600,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\rachis-org__rachis"
+  },
+  "abetlen/llama-cpp-python": {
+   "user_num": 108,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\abetlen__llama-cpp-python"
+  },
+  "rayon-rs/rayon": {
+   "user_num": 280,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\rayon-rs__rayon"
+  },
+  "domlysz/BlenderGIS": {
+   "user_num": 580,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\domlysz__BlenderGIS"
+  },
+  "cloudwego/hertz": {
+   "user_num": 261,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cloudwego__hertz"
+  },
+  "ros2/rclpy": {
+   "user_num": 509,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ros2__rclpy"
+  },
+  "piccolo-orm/piccolo": {
+   "user_num": 141,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\piccolo-orm__piccolo"
+  },
+  "fastapi/typer": {
+   "user_num": 146,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\fastapi__typer"
+  },
+  "gotify/server": {
+   "user_num": 228,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gotify__server"
+  },
+  "apache/casbin": {
+   "user_num": 402,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\apache__casbin"
+  },
+  "gitleaks/gitleaks": {
+   "user_num": 406,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gitleaks__gitleaks"
+  },
+  "pallets/click": {
+   "user_num": 147,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pallets__click"
+  },
+  "huggingface/optimum": {
+   "user_num": 116,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__optimum"
+  },
+  "Kludex/uvicorn": {
+   "user_num": 158,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Kludex__uvicorn"
+  },
+  "tensorflow/addons": {
+   "user_num": 13,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tensorflow__addons"
+  },
+  "projectdiscovery/naabu": {
+   "user_num": 409,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\projectdiscovery__naabu"
+  },
+  "nats-io/nats.go": {
+   "user_num": 264,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\nats-io__nats.go"
+  },
+  "hynek/structlog": {
+   "user_num": 151,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hynek__structlog"
+  },
+  "tailwindlabs/headlessui": {
+   "user_num": 219,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tailwindlabs__headlessui"
+  },
+  "MasoniteFramework/masonite": {
+   "user_num": 124,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\MasoniteFramework__masonite"
+  },
+  "raspberrypi/pico-sdk": {
+   "user_num": 503,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\raspberrypi__pico-sdk"
+  },
+  "pion/webrtc": {
+   "user_num": 474,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pion__webrtc"
+  },
+  "huggingface/smolagents": {
+   "user_num": 31,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__smolagents"
+  },
+  "gboeing/osmnx": {
+   "user_num": 567,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gboeing__osmnx"
+  },
+  "eza-community/eza": {
+   "user_num": 642,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\eza-community__eza"
+  },
+  "Kludex/starlette": {
+   "user_num": 132,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Kludex__starlette"
+  },
+  "serde-rs/serde": {
+   "user_num": 272,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\serde-rs__serde"
+  },
+  "junegunn/fzf": {
+   "user_num": 639,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\junegunn__fzf"
+  },
+  "TechnitiumSoftware/DnsServer": {
+   "user_num": 393,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\TechnitiumSoftware__DnsServer"
+  },
+  "encode/httpx": {
+   "user_num": 143,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\encode__httpx"
+  },
+  "huggingface/text-embeddings-inference": {
+   "user_num": 104,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__text-embeddings-inference"
+  },
+  "psf/black": {
+   "user_num": 157,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\psf__black"
+  },
+  "pytorch/torchchat": {
+   "user_num": 115,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pytorch__torchchat"
+  },
+  "tokio-rs/tracing": {
+   "user_num": 279,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tokio-rs__tracing"
+  },
+  "go-kratos/kratos": {
+   "user_num": 260,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\go-kratos__kratos"
+  },
+  "fastapi/sqlmodel": {
+   "user_num": 138,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\fastapi__sqlmodel"
+  },
+  "projectdiscovery/subfinder": {
+   "user_num": 408,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\projectdiscovery__subfinder"
+  },
+  "transact-rs/sqlx": {
+   "user_num": 273,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\transact-rs__sqlx"
+  },
+  "gin-gonic/gin": {
+   "user_num": 252,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gin-gonic__gin"
+  },
+  "MithrilJS/mithril.js": {
+   "user_num": 177,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\MithrilJS__mithril.js"
+  },
+  "Bahmni/bahmni-core": {
+   "user_num": 547,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Bahmni__bahmni-core"
+  },
+  "vllm-project/production-stack": {
+   "user_num": 103,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\vllm-project__production-stack"
+  },
+  "beego/beego": {
+   "user_num": 249,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\beego__beego"
+  },
+  "XTLS/Xray-core": {
+   "user_num": 386,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\XTLS__Xray-core"
+  },
+  "joke2k/faker": {
+   "user_num": 154,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\joke2k__faker"
+  },
+  "IBM/sarama": {
+   "user_num": 265,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\IBM__sarama"
+  },
+  "keras-team/keras-hub": {
+   "user_num": 15,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\keras-team__keras-hub"
+  },
+  "team-telnyx/telnyx-python": {
+   "user_num": 470,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\team-telnyx__telnyx-python"
+  },
+  "tensorflow/hub": {
+   "user_num": 11,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tensorflow__hub"
+  },
+  "psf/requests": {
+   "user_num": 142,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\psf__requests"
+  },
+  "huggingface/text-generation-inference": {
+   "user_num": 24,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__text-generation-inference"
+  },
+  "alphacep/vosk-api": {
+   "user_num": 490,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\alphacep__vosk-api"
+  },
+  "hiyouga/LlamaFactory": {
+   "user_num": 112,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hiyouga__LlamaFactory"
+  },
+  "cloudwego/kitex": {
+   "user_num": 262,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cloudwego__kitex"
+  },
+  "FerretDB/FerretDB": {
+   "user_num": 353,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\FerretDB__FerretDB"
+  },
+  "pmndrs/jotai": {
+   "user_num": 211,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pmndrs__jotai"
+  },
+  "testcontainers/testcontainers-java": {
+   "user_num": 290,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\testcontainers__testcontainers-java"
+  },
+  "gobuffalo/buffalo": {
+   "user_num": 248,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gobuffalo__buffalo"
+  },
+  "microsoft/playwright-python": {
+   "user_num": 169,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\microsoft__playwright-python"
+  },
+  "getzep/graphiti": {
+   "user_num": 84,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\getzep__graphiti"
+  },
+  "preactjs/preact": {
+   "user_num": 186,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\preactjs__preact"
+  },
+  "leptos-rs/leptos": {
+   "user_num": 277,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\leptos-rs__leptos"
+  },
+  "strawberry-graphql/strawberry": {
+   "user_num": 136,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\strawberry-graphql__strawberry"
+  },
+  "kataras/iris": {
+   "user_num": 251,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\kataras__iris"
+  },
+  "optuna/optuna": {
+   "user_num": 612,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\optuna__optuna"
+  },
+  "lxml/lxml": {
+   "user_num": 167,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\lxml__lxml"
+  },
+  "radix-ui/primitives": {
+   "user_num": 218,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\radix-ui__primitives"
+  },
+  "shadowsocks/shadowsocks-c": {
+   "user_num": 385,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\shadowsocks__shadowsocks-c"
+  },
+  "redis/go-redis": {
+   "user_num": 263,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\redis__go-redis"
+  },
+  "keras-team/keras-cv": {
+   "user_num": 14,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\keras-team__keras-cv"
+  },
+  "jashkenas/backbone": {
+   "user_num": 179,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\jashkenas__backbone"
+  },
+  "apache/caldera": {
+   "user_num": 413,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\apache__caldera"
+  },
+  "sigstore/cosign": {
+   "user_num": 405,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\sigstore__cosign"
+  },
+  "osquery/osquery": {
+   "user_num": 416,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\osquery__osquery"
+  },
+  "lucide-icons/lucide": {
+   "user_num": 220,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\lucide-icons__lucide"
+  },
+  "freescout-help-desk/freescout": {
+   "user_num": 451,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\freescout-help-desk__freescout"
+  },
+  "OpenVPN/openvpn": {
+   "user_num": 389,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\OpenVPN__openvpn"
+  },
+  "plaid/plaid-python": {
+   "user_num": 424,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\plaid__plaid-python"
+  },
+  "docker/compose": {
+   "user_num": 309,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\docker__compose"
+  },
+  "openai/openai-python": {
+   "user_num": 99,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openai__openai-python"
+  },
+  "composer/composer": {
+   "user_num": 297,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\composer__composer"
+  },
+  "OpenRouterTeam/openrouter-examples": {
+   "user_num": 95,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\OpenRouterTeam__openrouter-examples"
+  },
+  "googleapis/python-genai": {
+   "user_num": 100,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\googleapis__python-genai"
+  },
+  "zeromicro/go-zero": {
+   "user_num": 247,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\zeromicro__go-zero"
+  },
+  "scrapy/scrapy": {
+   "user_num": 165,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\scrapy__scrapy"
+  },
+  "dragonflydb/dragonfly": {
+   "user_num": 361,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\dragonflydb__dragonfly"
+  },
+  "jquery/jquery": {
+   "user_num": 171,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\jquery__jquery"
+  },
+  "openmrs/openmrs-esm-patient-chart": {
+   "user_num": 554,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openmrs__openmrs-esm-patient-chart"
+  },
+  "sharkdp/bat": {
+   "user_num": 641,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\sharkdp__bat"
+  },
+  "browser-use/browser-use": {
+   "user_num": 57,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\browser-use__browser-use"
+  },
+  "zulip/zulip-mobile": {
+   "user_num": 466,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\zulip__zulip-mobile"
+  },
+  "anthropics/anthropic-sdk-python": {
+   "user_num": 98,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\anthropics__anthropic-sdk-python"
+  },
+  "binwiederhier/ntfy": {
+   "user_num": 227,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\binwiederhier__ntfy"
+  },
+  "poliastro/poliastro": {
+   "user_num": 603,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\poliastro__poliastro"
+  },
+  "grpc/grpc-go": {
+   "user_num": 246,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\grpc__grpc-go"
+  },
+  "meetecho/janus-gateway": {
+   "user_num": 475,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\meetecho__janus-gateway"
+  },
+  "vibrantlabsai/ragas": {
+   "user_num": 87,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\vibrantlabsai__ragas"
+  },
+  "infernojs/inferno": {
+   "user_num": 178,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\infernojs__inferno"
+  },
+  "CTFd/CTFd": {
+   "user_num": 417,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\CTFd__CTFd"
+  },
+  "starship/starship": {
+   "user_num": 637,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\starship__starship"
+  },
+  "solidjs/solid": {
+   "user_num": 184,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\solidjs__solid"
+  },
+  "pytorch/text": {
+   "user_num": 6,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pytorch__text"
+  },
+  "Textualize/rich": {
+   "user_num": 148,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Textualize__rich"
+  },
+  "vuejs/core": {
+   "user_num": 181,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\vuejs__core"
+  },
+  "projectdiscovery/nuclei": {
+   "user_num": 407,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\projectdiscovery__nuclei"
+  },
+  "microsoft/OmniParser": {
+   "user_num": 61,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\microsoft__OmniParser"
+  },
+  "crossplane/crossplane": {
+   "user_num": 340,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\crossplane__crossplane"
+  },
+  "truefoundry/cognita": {
+   "user_num": 79,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\truefoundry__cognita"
+  },
+  "Project-OSRM/osrm-backend": {
+   "user_num": 575,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Project-OSRM__osrm-backend"
+  },
+  "mwaskom/seaborn": {
+   "user_num": 118,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\mwaskom__seaborn"
+  },
+  "knadh/listmonk": {
+   "user_num": 455,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\knadh__listmonk"
+  },
+  "ankitects/anki": {
+   "user_num": 562,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ankitects__anki"
+  },
+  "ggml-org/whisper.cpp": {
+   "user_num": 20,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ggml-org__whisper.cpp"
+  },
+  "linkerd/linkerd2": {
+   "user_num": 317,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\linkerd__linkerd2"
+  },
+  "gofiber/fiber": {
+   "user_num": 254,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gofiber__fiber"
+  },
+  "cohere-ai/cohere-toolkit": {
+   "user_num": 102,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cohere-ai__cohere-toolkit"
+  },
+  "d3/d3": {
+   "user_num": 222,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\d3__d3"
+  },
+  "openfga/openfga": {
+   "user_num": 403,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openfga__openfga"
+  },
+  "getzep/zep": {
+   "user_num": 82,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\getzep__zep"
+  },
+  "LibrePCB/LibrePCB": {
+   "user_num": 577,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\LibrePCB__LibrePCB"
+  },
+  "ehl-markets/R2R": {
+   "user_num": 78,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ehl-markets__R2R"
+  },
+  "meta-pytorch/torchtune": {
+   "user_num": 114,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\meta-pytorch__torchtune"
+  },
+  "nats-io/nats-server": {
+   "user_num": 382,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\nats-io__nats-server"
+  },
+  "arduino/arduino-cli": {
+   "user_num": 498,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\arduino__arduino-cli"
+  },
+  "derailed/k9s": {
+   "user_num": 336,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\derailed__k9s"
+  },
+  "mem0ai/mem0": {
+   "user_num": 80,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\mem0ai__mem0"
+  },
+  "nextauthjs/next-auth": {
+   "user_num": 209,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\nextauthjs__next-auth"
+  },
+  "moov-io/ach": {
+   "user_num": 425,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\moov-io__ach"
+  },
+  "jekyll/jekyll": {
+   "user_num": 650,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\jekyll__jekyll"
+  },
+  "JetBrains/Exposed": {
+   "user_num": 295,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\JetBrains__Exposed"
+  },
+  "Project-MONAI/MONAI": {
+   "user_num": 551,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Project-MONAI__MONAI"
+  },
+  "pytorch/ignite": {
+   "user_num": 8,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pytorch__ignite"
+  },
+  "nushell/nushell": {
+   "user_num": 636,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\nushell__nushell"
+  },
+  "biopython/biopython": {
+   "user_num": 591,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\biopython__biopython"
+  },
+  "juanfont/headscale": {
+   "user_num": 391,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\juanfont__headscale"
+  },
+  "node-red/node-red": {
+   "user_num": 245,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\node-red__node-red"
+  },
+  "rust-lang/cargo": {
+   "user_num": 268,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\rust-lang__cargo"
+  },
+  "keplergl/kepler.gl": {
+   "user_num": 568,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\keplergl__kepler.gl"
+  },
+  "shadcn-ui/ui": {
+   "user_num": 217,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\shadcn-ui__ui"
+  },
+  "jellyfin/jellyfin": {
+   "user_num": 524,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\jellyfin__jellyfin"
+  },
+  "onnx/onnx": {
+   "user_num": 17,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\onnx__onnx"
+  },
+  "axolotl-ai-cloud/axolotl": {
+   "user_num": 111,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\axolotl-ai-cloud__axolotl"
+  },
+  "nextflow-io/nextflow": {
+   "user_num": 597,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\nextflow-io__nextflow"
+  },
+  "openmc-dev/openmc": {
+   "user_num": 585,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openmc-dev__openmc"
+  },
+  "scverse/scanpy": {
+   "user_num": 592,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\scverse__scanpy"
+  },
+  "lancedb/lancedb": {
+   "user_num": 373,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\lancedb__lancedb"
+  },
+  "FlowiseAI/Flowise": {
+   "user_num": 73,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\FlowiseAI__Flowise"
+  },
+  "kovidgoyal/kitty": {
+   "user_num": 634,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\kovidgoyal__kitty"
+  },
+  "hashicorp/vagrant": {
+   "user_num": 343,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hashicorp__vagrant"
+  },
+  "openscad/openscad": {
+   "user_num": 579,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openscad__openscad"
+  },
+  "obsproject/obs-studio": {
+   "user_num": 523,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\obsproject__obs-studio"
+  },
+  "OSU-NLP-Group/HippoRAG": {
+   "user_num": 86,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\OSU-NLP-Group__HippoRAG"
+  },
+  "espocrm/espocrm": {
+   "user_num": 447,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\espocrm__espocrm"
+  },
+  "SQLMesh/sqlmesh": {
+   "user_num": 621,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\SQLMesh__sqlmesh"
+  },
+  "stenciljs/core": {
+   "user_num": 175,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\stenciljs__core"
+  },
+  "napari/napari": {
+   "user_num": 594,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\napari__napari"
+  },
+  "hugapi/hug": {
+   "user_num": 128,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hugapi__hug"
+  },
+  "moveit/moveit2": {
+   "user_num": 511,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\moveit__moveit2"
+  },
+  "authelia/authelia": {
+   "user_num": 400,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\authelia__authelia"
+  },
+  "OpenMDAO/OpenMDAO": {
+   "user_num": 608,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\OpenMDAO__OpenMDAO"
+  },
+  "spring-projects/spring-security": {
+   "user_num": 283,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\spring-projects__spring-security"
+  },
+  "ory/kratos": {
+   "user_num": 401,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ory__kratos"
+  },
+  "snakemake/snakemake": {
+   "user_num": 598,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\snakemake__snakemake"
+  },
+  "Mintplex-Labs/anything-llm": {
+   "user_num": 70,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Mintplex-Labs__anything-llm"
+  },
+  "apache/maven": {
+   "user_num": 291,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\apache__maven"
+  },
+  "ollama/ollama": {
+   "user_num": 21,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ollama__ollama"
+  },
+  "etcd-io/etcd": {
+   "user_num": 398,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\etcd-io__etcd"
+  },
+  "livekit/agents": {
+   "user_num": 472,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\livekit__agents"
+  },
+  "ogx-ai/ogx": {
+   "user_num": 64,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ogx-ai__ogx"
+  },
+  "microsoft/semantic-kernel": {
+   "user_num": 37,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\microsoft__semantic-kernel"
+  },
+  "beancount/beancount": {
+   "user_num": 460,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\beancount__beancount"
+  },
+  "hashicorp/boundary": {
+   "user_num": 347,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hashicorp__boundary"
+  },
+  "dropwizard/dropwizard": {
+   "user_num": 287,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\dropwizard__dropwizard"
+  },
+  "tailwindlabs/tailwindcss": {
+   "user_num": 216,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tailwindlabs__tailwindcss"
+  },
+  "Koenkk/zigbee2mqtt": {
+   "user_num": 494,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Koenkk__zigbee2mqtt"
+  },
+  "khoj-ai/khoj": {
+   "user_num": 74,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\khoj-ai__khoj"
+  },
+  "emberjs/ember.js": {
+   "user_num": 172,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\emberjs__ember.js"
+  },
+  "huggingface/datasets": {
+   "user_num": 29,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__datasets"
+  },
+  "MouseLand/cellpose": {
+   "user_num": 593,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\MouseLand__cellpose"
+  },
+  "HKUDS/LightRAG": {
+   "user_num": 85,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\HKUDS__LightRAG"
+  },
+  "hashicorp/packer": {
+   "user_num": 342,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hashicorp__packer"
+  },
+  "huggingface/diffusers": {
+   "user_num": 28,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__diffusers"
+  },
+  "ros-navigation/navigation2": {
+   "user_num": 510,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ros-navigation__navigation2"
+  },
+  "cakephp/cakephp": {
+   "user_num": 299,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cakephp__cakephp"
+  },
+  "restatedev/restate": {
+   "user_num": 238,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\restatedev__restate"
+  },
+  "syncthing/syncthing": {
+   "user_num": 529,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\syncthing__syncthing"
+  },
+  "sveltejs/svelte": {
+   "user_num": 183,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\sveltejs__svelte"
+  },
+  "openmm/openmm": {
+   "user_num": 588,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openmm__openmm"
+  },
+  "gradio-app/gradio": {
+   "user_num": 627,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gradio-app__gradio"
+  },
+  "signalwire/freeswitch": {
+   "user_num": 478,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\signalwire__freeswitch"
+  },
+  "kamailio/kamailio": {
+   "user_num": 480,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\kamailio__kamailio"
+  },
+  "esphome/esphome": {
+   "user_num": 492,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\esphome__esphome"
+  },
+  "containerd/containerd": {
+   "user_num": 312,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\containerd__containerd"
+  },
+  "SuiteCRM/SuiteCRM": {
+   "user_num": 448,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\SuiteCRM__SuiteCRM"
+  },
+  "microsoft/autogen": {
+   "user_num": 36,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\microsoft__autogen"
+  },
+  "FastLED/FastLED": {
+   "user_num": 500,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\FastLED__FastLED"
+  },
+  "gohugoio/hugo": {
+   "user_num": 649,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gohugoio__hugo"
+  },
+  "emqx/emqx": {
+   "user_num": 384,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\emqx__emqx"
+  },
+  "dbt-labs/dbt": {
+   "user_num": 619,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\dbt-labs__dbt"
+  },
+  "braintrustdata/braintrust-sdk-javascript": {
+   "user_num": 92,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\braintrustdata__braintrust-sdk-javascript"
+  },
+  "jesseduffield/lazygit": {
+   "user_num": 643,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\jesseduffield__lazygit"
+  },
+  "google-deepmind/mujoco": {
+   "user_num": 514,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\google-deepmind__mujoco"
+  },
+  "SolidInvoice/SolidInvoice": {
+   "user_num": 545,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\SolidInvoice__SolidInvoice"
+  },
+  "kestra-io/kestra": {
+   "user_num": 243,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\kestra-io__kestra"
+  },
+  "SagerNet/sing-box": {
+   "user_num": 387,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\SagerNet__sing-box"
+  },
+  "FoundationAgents/MetaGPT": {
+   "user_num": 52,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\FoundationAgents__MetaGPT"
+  },
+  "CS-SI/Orekit": {
+   "user_num": 605,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\CS-SI__Orekit"
+  },
+  "marko-js/marko": {
+   "user_num": 176,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\marko-js__marko"
+  },
+  "learningequality/kolibri": {
+   "user_num": 558,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\learningequality__kolibri"
+  },
+  "zaproxy/zaproxy": {
+   "user_num": 410,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\zaproxy__zaproxy"
+  },
+  "infiniflow/ragflow": {
+   "user_num": 72,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\infiniflow__ragflow"
+  },
+  "fish-shell/fish-shell": {
+   "user_num": 635,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\fish-shell__fish-shell"
+  },
+  "influxdata/influxdb": {
+   "user_num": 366,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\influxdata__influxdb"
+  },
+  "kubernetes-sigs/headlamp": {
+   "user_num": 335,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\kubernetes-sigs__headlamp"
+  },
+  "litestar-org/litestar": {
+   "user_num": 133,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\litestar-org__litestar"
+  },
+  "rdkit/rdkit": {
+   "user_num": 589,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\rdkit__rdkit"
+  },
+  "zylon-ai/private-gpt": {
+   "user_num": 76,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\zylon-ai__private-gpt"
+  },
+  "spring-projects/spring-boot": {
+   "user_num": 282,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\spring-projects__spring-boot"
+  },
+  "grafana/tempo": {
+   "user_num": 325,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\grafana__tempo"
+  },
+  "vendurehq/vendure": {
+   "user_num": 439,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\vendurehq__vendure"
+  },
+  "EricLBuehler/mistral.rs": {
+   "user_num": 107,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\EricLBuehler__mistral.rs"
+  },
+  "openmrs/openmrs-core": {
+   "user_num": 546,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openmrs__openmrs-core"
+  },
+  "rabbitmq/rabbitmq-server": {
+   "user_num": 383,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\rabbitmq__rabbitmq-server"
+  },
+  "gazebosim/gz-sim": {
+   "user_num": 512,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gazebosim__gz-sim"
+  },
+  "mage-ai/mage-ai": {
+   "user_num": 244,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\mage-ai__mage-ai"
+  },
+  "michaelfeil/infinity": {
+   "user_num": 105,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\michaelfeil__infinity"
+  },
+  "saleor/saleor": {
+   "user_num": 438,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\saleor__saleor"
+  },
+  "spring-projects/spring-framework": {
+   "user_num": 281,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\spring-projects__spring-framework"
+  },
+  "fivetran/great_expectations": {
+   "user_num": 618,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\fivetran__great_expectations"
+  },
+  "astral-sh/ruff": {
+   "user_num": 156,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\astral-sh__ruff"
+  },
+  "PrefectHQ/prefect": {
+   "user_num": 240,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\PrefectHQ__prefect"
+  },
+  "ansible/ansible": {
+   "user_num": 341,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ansible__ansible"
+  },
+  "The-Vibe-Company/quivr": {
+   "user_num": 75,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\The-Vibe-Company__quivr"
+  },
+  "huggingface/lerobot": {
+   "user_num": 515,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__lerobot"
+  },
+  "docker/cli": {
+   "user_num": 310,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\docker__cli"
+  },
+  "marimo-team/marimo": {
+   "user_num": 628,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\marimo-team__marimo"
+  },
+  "moby/moby": {
+   "user_num": 308,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\moby__moby"
+  },
+  "GIScience/openrouteservice": {
+   "user_num": 573,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\GIScience__openrouteservice"
+  },
+  "arendst/Tasmota": {
+   "user_num": 493,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\arendst__Tasmota"
+  },
+  "letta-ai/letta": {
+   "user_num": 81,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\letta-ai__letta"
+  },
+  "prometheus/prometheus": {
+   "user_num": 322,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\prometheus__prometheus"
+  },
+  "rails/rails": {
+   "user_num": 301,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\rails__rails"
+  },
+  "apache/pulsar": {
+   "user_num": 381,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\apache__pulsar"
+  },
+  "openremote/core": {
+   "user_num": 497,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openremote__core"
+  },
+  "istio/istio": {
+   "user_num": 316,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\istio__istio"
+  },
+  "crewAIInc/crewAI": {
+   "user_num": 35,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\crewAIInc__crewAI"
+  },
+  "postgis/postgis": {
+   "user_num": 565,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\postgis__postgis"
+  },
+  "langfuse/langfuse": {
+   "user_num": 91,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\langfuse__langfuse"
+  },
+  "evidence-dev/evidence": {
+   "user_num": 625,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\evidence-dev__evidence"
+  },
+  "juice-shop/juice-shop": {
+   "user_num": 418,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\juice-shop__juice-shop"
+  },
+  "git/git": {
+   "user_num": 644,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\git__git"
+  },
+  "feast-dev/feast": {
+   "user_num": 617,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\feast-dev__feast"
+  },
+  "immich-app/immich": {
+   "user_num": 525,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\immich-app__immich"
+  },
+  "apache/kafka": {
+   "user_num": 379,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\apache__kafka"
+  },
+  "mautic/mautic": {
+   "user_num": 454,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\mautic__mautic"
+  },
+  "botpress/botpress": {
+   "user_num": 40,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\botpress__botpress"
+  },
+  "netdata/netdata": {
+   "user_num": 332,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\netdata__netdata"
+  },
+  "hashicorp/terraform": {
+   "user_num": 337,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hashicorp__terraform"
+  },
+  "RooCodeInc/Roo-Code": {
+   "user_num": 46,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\RooCodeInc__Roo-Code"
+  },
+  "go-gitea/gitea": {
+   "user_num": 645,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\go-gitea__gitea"
+  },
+  "asterisk/asterisk": {
+   "user_num": 479,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\asterisk__asterisk"
+  },
+  "IfcOpenShell/IfcOpenShell": {
+   "user_num": 581,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\IfcOpenShell__IfcOpenShell"
+  },
+  "spree/spree": {
+   "user_num": 442,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\spree__spree"
+  },
+  "cornerstonejs/cornerstone3D": {
+   "user_num": 552,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cornerstonejs__cornerstone3D"
+  },
+  "pulumi/pulumi": {
+   "user_num": 339,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pulumi__pulumi"
+  },
+  "dhis2/dhis2-core": {
+   "user_num": 555,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\dhis2__dhis2-core"
+  },
+  "neovim/neovim": {
+   "user_num": 631,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\neovim__neovim"
+  },
+  "milvus-io/milvus": {
+   "user_num": 370,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\milvus-io__milvus"
+  },
+  "codeigniter4/CodeIgniter4": {
+   "user_num": 298,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\codeigniter4__CodeIgniter4"
+  },
+  "specklesystems/speckle-server": {
+   "user_num": 582,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\specklesystems__speckle-server"
+  },
+  "bokeh/bokeh": {
+   "user_num": 120,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\bokeh__bokeh"
+  },
+  "betaflight/betaflight": {
+   "user_num": 506,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\betaflight__betaflight"
+  },
+  "photoprism/photoprism": {
+   "user_num": 526,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\photoprism__photoprism"
+  },
+  "plotly/plotly.py": {
+   "user_num": 119,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\plotly__plotly.py"
+  },
+  "openinterpreter/openinterpreter": {
+   "user_num": 48,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openinterpreter__openinterpreter"
+  },
+  "bagisto/bagisto": {
+   "user_num": 440,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\bagisto__bagisto"
+  },
+  "gromacs/gromacs": {
+   "user_num": 587,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gromacs__gromacs"
+  },
+  "kubeflow/pipelines": {
+   "user_num": 616,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\kubeflow__pipelines"
+  },
+  "matplotlib/matplotlib": {
+   "user_num": 117,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\matplotlib__matplotlib"
+  },
+  "Textualize/textual": {
+   "user_num": 149,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Textualize__textual"
+  },
+  "OSGeo/gdal": {
+   "user_num": 564,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\OSGeo__gdal"
+  },
+  "oppia/oppia": {
+   "user_num": 557,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\oppia__oppia"
+  },
+  "hashicorp/consul": {
+   "user_num": 345,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hashicorp__consul"
+  },
+  "FFmpeg/FFmpeg": {
+   "user_num": 522,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\FFmpeg__FFmpeg"
+  },
+  "intel/neural-compressor": {
+   "user_num": 18,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\intel__neural-compressor"
+  },
+  "langchain-ai/langgraph": {
+   "user_num": 34,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\langchain-ai__langgraph"
+  },
+  "OHIF/Viewers": {
+   "user_num": 550,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\OHIF__Viewers"
+  },
+  "NVIDIA-NeMo/Speech": {
+   "user_num": 488,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\NVIDIA-NeMo__Speech"
+  },
+  "novuhq/novu": {
+   "user_num": 226,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\novuhq__novu"
+  },
+  "ggml-org/llama.cpp": {
+   "user_num": 19,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ggml-org__llama.cpp"
+  },
+  "deepset-ai/haystack": {
+   "user_num": 38,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\deepset-ai__haystack"
+  },
+  "NVIDIA/DALI": {
+   "user_num": 16,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\NVIDIA__DALI"
+  },
+  "mavlink/qgroundcontrol": {
+   "user_num": 508,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\mavlink__qgroundcontrol"
+  },
+  "hummingbot/hummingbot": {
+   "user_num": 429,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hummingbot__hummingbot"
+  },
+  "zed-industries/zed": {
+   "user_num": 633,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\zed-industries__zed"
+  },
+  "run-llama/llama_index": {
+   "user_num": 32,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\run-llama__llama_index"
+  },
+  "grafana/loki": {
+   "user_num": 324,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\grafana__loki"
+  },
+  "QuantConnect/Lean": {
+   "user_num": 427,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\QuantConnect__Lean"
+  },
+  "Arize-ai/phoenix": {
+   "user_num": 90,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Arize-ai__phoenix"
+  },
+  "huggingface/transformers": {
+   "user_num": 22,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__transformers"
+  },
+  "deepchem/deepchem": {
+   "user_num": 590,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\deepchem__deepchem"
+  },
+  "shopware/shopware": {
+   "user_num": 443,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\shopware__shopware"
+  },
+  "isl-org/Open3D": {
+   "user_num": 520,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\isl-org__Open3D"
+  },
+  "duckdb/duckdb": {
+   "user_num": 363,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\duckdb__duckdb"
+  },
+  "cypress-io/cypress": {
+   "user_num": 197,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cypress-io__cypress"
+  },
+  "PX4/PX4-Autopilot": {
+   "user_num": 504,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\PX4__PX4-Autopilot"
+  },
+  "keycloak/keycloak": {
+   "user_num": 399,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\keycloak__keycloak"
+  },
+  "redcanaryco/atomic-red-team": {
+   "user_num": 412,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\redcanaryco__atomic-red-team"
+  },
+  "sgl-project/sglang": {
+   "user_num": 66,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\sgl-project__sglang"
+  },
+  "element-hq/element-web": {
+   "user_num": 464,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\element-hq__element-web"
+  },
+  "element-hq/synapse": {
+   "user_num": 465,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\element-hq__synapse"
+  },
+  "hashicorp/nomad": {
+   "user_num": 344,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hashicorp__nomad"
+  },
+  "zulip/zulip": {
+   "user_num": 461,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\zulip__zulip"
+  },
+  "grafana/mimir": {
+   "user_num": 326,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\grafana__mimir"
+  },
+  "angular/angular": {
+   "user_num": 182,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\angular__angular"
+  },
+  "Skyvern-AI/skyvern": {
+   "user_num": 56,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Skyvern-AI__skyvern"
+  },
+  "ArduPilot/ardupilot": {
+   "user_num": 505,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ArduPilot__ardupilot"
+  },
+  "OpenHands/OpenHands": {
+   "user_num": 41,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\OpenHands__OpenHands"
+  },
+  "galaxyproject/galaxy": {
+   "user_num": 599,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\galaxyproject__galaxy"
+  },
+  "langgenius/dify": {
+   "user_num": 71,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\langgenius__dify"
+  },
+  "PrestaShop/PrestaShop": {
+   "user_num": 444,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\PrestaShop__PrestaShop"
+  },
+  "LostRuins/koboldcpp": {
+   "user_num": 109,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\LostRuins__koboldcpp"
+  },
+  "continuedev/continue": {
+   "user_num": 44,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\continuedev__continue"
+  },
+  "freqtrade/freqtrade": {
+   "user_num": 428,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\freqtrade__freqtrade"
+  },
+  "apache/airflow": {
+   "user_num": 242,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\apache__airflow"
+  },
+  "ray-project/ray": {
+   "user_num": 613,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ray-project__ray"
+  },
+  "gradle/gradle": {
+   "user_num": 292,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gradle__gradle"
+  },
+  "lammps/lammps": {
+   "user_num": 586,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\lammps__lammps"
+  },
+  "pingcap/tidb": {
+   "user_num": 357,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pingcap__tidb"
+  },
+  "medusajs/medusa": {
+   "user_num": 437,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\medusajs__medusa"
+  },
+  "aquasecurity/trivy": {
+   "user_num": 349,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\aquasecurity__trivy"
+  },
+  "home-assistant/core": {
+   "user_num": 491,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\home-assistant__core"
+  },
+  "pretix/pretix": {
+   "user_num": 453,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pretix__pretix"
+  },
+  "unslothai/unsloth": {
+   "user_num": 110,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\unslothai__unsloth"
+  },
+  "tensorflow/datasets": {
+   "user_num": 12,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tensorflow__datasets"
+  },
+  "open-webui/open-webui": {
+   "user_num": 69,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\open-webui__open-webui"
+  },
+  "aaif-goose/goose": {
+   "user_num": 47,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\aaif-goose__goose"
+  },
+  "moodle/moodle": {
+   "user_num": 559,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\moodle__moodle"
+  },
+  "n8n-io/n8n": {
+   "user_num": 230,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\n8n-io__n8n"
+  },
+  "rust-lang/rust": {
+   "user_num": 267,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\rust-lang__rust"
+  },
+  "frappe/frappe": {
+   "user_num": 434,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\frappe__frappe"
+  },
+  "zammad/zammad": {
+   "user_num": 450,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\zammad__zammad"
+  },
+  "calcom/cal.diy": {
+   "user_num": 452,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\calcom__cal.diy"
+  },
+  "lightdash/lightdash": {
+   "user_num": 624,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\lightdash__lightdash"
+  },
+  "react/react": {
+   "user_num": 180,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\react__react"
+  },
+  "rapid7/metasploit-framework": {
+   "user_num": 411,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\rapid7__metasploit-framework"
+  },
+  "pytorch/vision": {
+   "user_num": 4,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pytorch__vision"
+  },
+  "yugabyte/yugabyte-db": {
+   "user_num": 358,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\yugabyte__yugabyte-db"
+  },
+  "arduino/Arduino": {
+   "user_num": 499,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\arduino__Arduino"
+  },
+  "mattermost/mattermost": {
+   "user_num": 462,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\mattermost__mattermost"
+  },
+  "blender/blender": {
+   "user_num": 519,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\blender__blender"
+  },
+  "tensorflow/tensorflow": {
+   "user_num": 2,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tensorflow__tensorflow"
+  },
+  "mlflow/mlflow": {
+   "user_num": 615,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\mlflow__mlflow"
+  },
+  "dagster-io/dagster": {
+   "user_num": 241,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\dagster-io__dagster"
+  },
+  "kubernetes/kubernetes": {
+   "user_num": 307,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\kubernetes__kubernetes"
+  },
+  "RasaHQ/rasa": {
+   "user_num": 39,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\RasaHQ__rasa"
+  },
+  "apache/superset": {
+   "user_num": 622,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\apache__superset"
+  },
+  "tldraw/tldraw": {
+   "user_num": 224,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tldraw__tldraw"
+  },
+  "meta/docusaurus": {
+   "user_num": 647,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\meta__docusaurus"
+  },
+  "microsoft/vscode": {
+   "user_num": 630,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\microsoft__vscode"
+  },
+  "pytorch/pytorch": {
+   "user_num": 1,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pytorch__pytorch"
+  },
+  "pytorch/audio": {
+   "user_num": 5,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pytorch__audio"
+  },
+  "frappe/erpnext": {
+   "user_num": 433,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\frappe__erpnext"
+  },
+  "grafana/grafana": {
+   "user_num": 323,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\grafana__grafana"
+  },
+  "espnet/espnet": {
+   "user_num": 487,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\espnet__espnet"
+  },
+  "RocketChat/Rocket.Chat": {
+   "user_num": 463,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\RocketChat__Rocket.Chat"
+  },
+  "questdb/questdb": {
+   "user_num": 367,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\questdb__questdb"
+  },
+  "openedx/openedx-platform": {
+   "user_num": 561,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openedx__openedx-platform"
+  },
+  "SeleniumHQ/selenium": {
+   "user_num": 170,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\SeleniumHQ__selenium"
+  },
+  "openbq-org/OpenBB": {
+   "user_num": 430,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\openbq-org__OpenBB"
+  },
+  "metabase/metabase": {
+   "user_num": 623,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\metabase__metabase"
+  },
+  "gitlabhq/gitlabhq": {
+   "user_num": 646,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gitlabhq__gitlabhq"
+  },
+  "FreeCAD/FreeCAD": {
+   "user_num": 578,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\FreeCAD__FreeCAD"
+  },
+  "opf/openproject": {
+   "user_num": 538,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\opf__openproject"
+  },
+  "cyberbotics/webots": {
+   "user_num": 513,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cyberbotics__webots"
+  },
+  "invoiceninja/invoiceninja": {
+   "user_num": 543,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\invoiceninja__invoiceninja"
+  },
+  "BerriAI/litellm": {
+   "user_num": 68,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\BerriAI__litellm"
+  },
+  "JetBrains/kotlin": {
+   "user_num": 293,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\JetBrains__kotlin"
+  },
+  "raspberrypi/linux": {
+   "user_num": 502,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\raspberrypi__linux"
+  },
+  "qgis/QGIS": {
+   "user_num": 563,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\qgis__QGIS"
+  },
+  "ccxt/ccxt": {
+   "user_num": 426,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ccxt__ccxt"
+  },
+  "backstage/backstage": {
+   "user_num": 334,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\backstage__backstage"
+  },
+  "odoo/odoo": {
+   "user_num": 432,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\odoo__odoo"
+  },
+  "WireGuard/wireguard-go": {
+   "user_num": 388,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\WireGuard__wireguard-go"
+  },
+  "arcee-ai/mergekit": {
+   "user_num": 113,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\arcee-ai__mergekit"
+  },
+  "Vonage/vonage-python-sdk": {
+   "user_num": 468,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Vonage__vonage-python-sdk"
+  },
+  "suno-ai/bark": {
+   "user_num": 484,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\suno-ai__bark"
+  },
+  "go-chi/chi": {
+   "user_num": 255,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\go-chi__chi"
+  },
+  "koajs/koa": {
+   "user_num": 206,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\koajs__koa"
+  },
+  "go-gorm/gorm": {
+   "user_num": 258,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\go-gorm__gorm"
+  },
+  "braintree/braintree_python": {
+   "user_num": 422,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\braintree__braintree_python"
+  },
+  "BurntSushi/ripgrep": {
+   "user_num": 640,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\BurntSushi__ripgrep"
+  },
+  "tqdm/tqdm": {
+   "user_num": 153,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tqdm__tqdm"
+  },
+  "ajeetdsouza/zoxide": {
+   "user_num": 638,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ajeetdsouza__zoxide"
+  },
+  "pmndrs/zustand": {
+   "user_num": 210,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pmndrs__zustand"
+  },
+  "tokio-rs/axum": {
+   "user_num": 270,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tokio-rs__axum"
+  },
+  "huggingface/accelerate": {
+   "user_num": 27,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__accelerate"
+  },
+  "labstack/echo": {
+   "user_num": 253,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\labstack__echo"
+  },
+  "radiantearth/stac-spec": {
+   "user_num": 570,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\radiantearth__stac-spec"
+  },
+  "tortoise/tortoise-orm": {
+   "user_num": 139,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tortoise__tortoise-orm"
+  },
+  "falconry/falcon": {
+   "user_num": 127,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\falconry__falcon"
+  },
+  "pi-hole/pi-hole": {
+   "user_num": 395,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pi-hole__pi-hole"
+  },
+  "sanic-org/sanic": {
+   "user_num": 126,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\sanic-org__sanic"
+  },
+  "alpinejs/alpine": {
+   "user_num": 173,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\alpinejs__alpine"
+  },
+  "pentacent/keila": {
+   "user_num": 456,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\pentacent__keila"
+  },
+  "vitalik/django-ninja": {
+   "user_num": 135,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\vitalik__django-ninja"
+  },
+  "benoitc/gunicorn": {
+   "user_num": 159,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\benoitc__gunicorn"
+  },
+  "huginn/huginn": {
+   "user_num": 234,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huginn__huginn"
+  },
+  "tornadoweb/tornado": {
+   "user_num": 125,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tornadoweb__tornado"
+  },
+  "stackblitz-labs/bolt.diy": {
+   "user_num": 49,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\stackblitz-labs__bolt.diy"
+  },
+  "coleifer/peewee": {
+   "user_num": 140,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\coleifer__peewee"
+  },
+  "tokio-rs/tokio": {
+   "user_num": 269,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tokio-rs__tokio"
+  },
+  "actix/actix-web": {
+   "user_num": 271,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\actix__actix-web"
+  },
+  "huggingface/candle": {
+   "user_num": 106,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__candle"
+  },
+  "treeverse/dvc": {
+   "user_num": 614,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\treeverse__dvc"
+  },
+  "livekit/livekit": {
+   "user_num": 471,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\livekit__livekit"
+  },
+  "SeaQL/sea-orm": {
+   "user_num": 274,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\SeaQL__sea-orm"
+  },
+  "yewstack/yew": {
+   "user_num": 276,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\yewstack__yew"
+  },
+  "caronc/apprise": {
+   "user_num": 229,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\caronc__apprise"
+  },
+  "taigaio/taiga-back": {
+   "user_num": 536,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\taigaio__taiga-back"
+  },
+  "Adyen/adyen-python-api-library": {
+   "user_num": 423,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Adyen__adyen-python-api-library"
+  },
+  "wenet-e2e/wenet": {
+   "user_num": 489,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\wenet-e2e__wenet"
+  },
+  "cerbos/cerbos": {
+   "user_num": 404,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cerbos__cerbos"
+  },
+  "huggingface/tokenizers": {
+   "user_num": 23,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__tokenizers"
+  },
+  "helm/helm": {
+   "user_num": 313,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\helm__helm"
+  },
+  "react-hook-form/react-hook-form": {
+   "user_num": 213,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\react-hook-form__react-hook-form"
+  },
+  "ent/ent": {
+   "user_num": 259,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ent__ent"
+  },
+  "huggingface/peft": {
+   "user_num": 26,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__peft"
+  },
+  "microsoft/TaskWeaver": {
+   "user_num": 63,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\microsoft__TaskWeaver"
+  },
+  "celery/celery": {
+   "user_num": 160,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\celery__celery"
+  },
+  "SYSTRAN/faster-whisper": {
+   "user_num": 482,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\SYSTRAN__faster-whisper"
+  },
+  "louislam/uptime-kuma": {
+   "user_num": 333,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\louislam__uptime-kuma"
+  },
+  "m-bain/whisperX": {
+   "user_num": 481,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\m-bain__whisperX"
+  },
+  "stripe/stripe-node": {
+   "user_num": 420,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\stripe__stripe-node"
+  },
+  "stripe/stripe-python": {
+   "user_num": 419,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\stripe__stripe-python"
+  },
+  "weaviate/Verba": {
+   "user_num": 77,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\weaviate__Verba"
+  },
+  "tobymao/sqlglot": {
+   "user_num": 620,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tobymao__sqlglot"
+  },
+  "huggingface/trl": {
+   "user_num": 25,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\huggingface__trl"
+  },
+  "keras-team/keras": {
+   "user_num": 3,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\keras-team__keras"
+  },
+  "lit/lit": {
+   "user_num": 174,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\lit__lit"
+  },
+  "TransformerOptimus/SuperAGI": {
+   "user_num": 51,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\TransformerOptimus__SuperAGI"
+  },
+  "encode/django-rest-framework": {
+   "user_num": 134,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\encode__django-rest-framework"
+  },
+  "Portkey-AI/gateway": {
+   "user_num": 94,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Portkey-AI__gateway"
+  },
+  "Velocidex/velociraptor": {
+   "user_num": 414,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Velocidex__velociraptor"
+  },
+  "moby/buildkit": {
+   "user_num": 311,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\moby__buildkit"
+  },
+  "developmentseed/titiler": {
+   "user_num": 571,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\developmentseed__titiler"
+  },
+  "hpcaitech/ColossalAI": {
+   "user_num": 10,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hpcaitech__ColossalAI"
+  },
+  "timescale/timescaledb": {
+   "user_num": 365,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\timescale__timescaledb"
+  },
+  "SWE-agent/SWE-agent": {
+   "user_num": 42,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\SWE-agent__SWE-agent"
+  },
+  "wled/WLED": {
+   "user_num": 501,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\wled__WLED"
+  },
+  "sunpy/sunpy": {
+   "user_num": 602,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\sunpy__sunpy"
+  },
+  "vitejs/vite": {
+   "user_num": 191,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\vitejs__vite"
+  },
+  "gruntwork-io/terragrunt": {
+   "user_num": 338,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\gruntwork-io__terragrunt"
+  },
+  "skyfielders/python-skyfield": {
+   "user_num": 604,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\skyfielders__python-skyfield"
+  },
+  "akaunting/akaunting": {
+   "user_num": 544,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\akaunting__akaunting"
+  },
+  "uber/h3": {
+   "user_num": 569,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\uber__h3"
+  },
+  "helix-editor/helix": {
+   "user_num": 632,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\helix-editor__helix"
+  },
+  "reworkd/AgentGPT": {
+   "user_num": 50,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\reworkd__AgentGPT"
+  },
+  "meshtastic/firmware": {
+   "user_num": 507,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\meshtastic__firmware"
+  },
+  "AppFlowy-IO/AppFlowy": {
+   "user_num": 533,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\AppFlowy-IO__AppFlowy"
+  },
+  "bridgecrewio/checkov": {
+   "user_num": 348,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\bridgecrewio__checkov"
+  },
+  "tailscale/tailscale": {
+   "user_num": 390,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tailscale__tailscale"
+  },
+  "microsoft/UFO": {
+   "user_num": 60,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\microsoft__UFO"
+  },
+  "speechbrain/speechbrain": {
+   "user_num": 486,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\speechbrain__speechbrain"
+  },
+  "laravel/framework": {
+   "user_num": 296,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\laravel__framework"
+  },
+  "cert-manager/cert-manager": {
+   "user_num": 320,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cert-manager__cert-manager"
+  },
+  "excalidraw/excalidraw": {
+   "user_num": 225,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\excalidraw__excalidraw"
+  },
+  "tauri-apps/tauri": {
+   "user_num": 278,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tauri-apps__tauri"
+  },
+  "ghostfolio/ghostfolio": {
+   "user_num": 459,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ghostfolio__ghostfolio"
+  },
+  "QwikDev/qwik": {
+   "user_num": 185,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\QwikDev__qwik"
+  },
+  "stardist/stardist": {
+   "user_num": 596,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\stardist__stardist"
+  },
+  "elysiajs/elysia": {
+   "user_num": 207,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\elysiajs__elysia"
+  },
+  "django-cms/django-cms": {
+   "user_num": 302,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\django-cms__django-cms"
+  },
+  "eclipse-vertx/vert.x": {
+   "user_num": 286,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\eclipse-vertx__vert.x"
+  },
+  "valhalla/valhalla": {
+   "user_num": 574,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\valhalla__valhalla"
+  },
+  "Lightning-AI/pytorch-lightning": {
+   "user_num": 7,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Lightning-AI__pytorch-lightning"
+  },
+  "vectordotdev/vector": {
+   "user_num": 330,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\vectordotdev__vector"
+  },
+  "TanStack/query": {
+   "user_num": 212,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\TanStack__query"
+  },
+  "squidfunk/mkdocs-material": {
+   "user_num": 648,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\squidfunk__mkdocs-material"
+  },
+  "Aider-AI/aider": {
+   "user_num": 43,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Aider-AI__aider"
+  },
+  "ktorio/ktor": {
+   "user_num": 294,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ktorio__ktor"
+  },
+  "OpenFOAM/OpenFOAM-dev": {
+   "user_num": 583,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\OpenFOAM__OpenFOAM-dev"
+  },
+  "twilio/twilio-python": {
+   "user_num": 467,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\twilio__twilio-python"
+  },
+  "micronaut-projects/micronaut-core": {
+   "user_num": 285,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\micronaut-projects__micronaut-core"
+  },
+  "redpanda-data/redpanda": {
+   "user_num": 380,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\redpanda-data__redpanda"
+  },
+  "coqui-ai/TTS": {
+   "user_num": 483,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\coqui-ai__TTS"
+  },
+  "versatica/mediasoup": {
+   "user_num": 473,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\versatica__mediasoup"
+  },
+  "CelestiaProject/Celestia": {
+   "user_num": 607,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\CelestiaProject__Celestia"
+  },
+  "bevyengine/bevy": {
+   "user_num": 518,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\bevyengine__bevy"
+  },
+  "temporalio/temporal": {
+   "user_num": 239,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\temporalio__temporal"
+  },
+  "netbirdio/netbird": {
+   "user_num": 392,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\netbirdio__netbird"
+  },
+  "astropy/astropy": {
+   "user_num": 601,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\astropy__astropy"
+  },
+  "monicahq/monica": {
+   "user_num": 542,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\monicahq__monica"
+  },
+  "rhasspy/piper": {
+   "user_num": 485,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\rhasspy__piper"
+  },
+  "diesel-rs/diesel": {
+   "user_num": 275,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\diesel-rs__diesel"
+  },
+  "makeplane/plane": {
+   "user_num": 534,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\makeplane__plane"
+  },
+  "paperless-ngx/paperless-ngx": {
+   "user_num": 527,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\paperless-ngx__paperless-ngx"
+  },
+  "triggerdotdev/trigger.dev": {
+   "user_num": 235,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\triggerdotdev__trigger.dev"
+  },
+  "thanos-io/thanos": {
+   "user_num": 327,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\thanos-io__thanos"
+  },
+  "withastro/astro": {
+   "user_num": 190,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\withastro__astro"
+  },
+  "hatchet-dev/hatchet": {
+   "user_num": 237,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hatchet-dev__hatchet"
+  },
+  "deepspeedai/DeepSpeed": {
+   "user_num": 9,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\deepspeedai__DeepSpeed"
+  },
+  "Leantime/leantime": {
+   "user_num": 537,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Leantime__leantime"
+  },
+  "payloadcms/payload": {
+   "user_num": 305,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\payloadcms__payload"
+  },
+  "truera/trulens": {
+   "user_num": 89,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\truera__trulens"
+  },
+  "statelyai/xstate": {
+   "user_num": 214,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\statelyai__xstate"
+  },
+  "jOOQ/jOOQ": {
+   "user_num": 289,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\jOOQ__jOOQ"
+  },
+  "topoteretes/cognee": {
+   "user_num": 83,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\topoteretes__cognee"
+  },
+  "chatwoot/chatwoot": {
+   "user_num": 449,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\chatwoot__chatwoot"
+  },
+  "firefly-iii/firefly-iii": {
+   "user_num": 457,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\firefly-iii__firefly-iii"
+  },
+  "trinodb/trino": {
+   "user_num": 364,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\trinodb__trino"
+  },
+  "Sylius/Sylius": {
+   "user_num": 441,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Sylius__Sylius"
+  },
+  "grokability/snipe-it": {
+   "user_num": 540,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\grokability__snipe-it"
+  },
+  "symfony/symfony": {
+   "user_num": 300,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\symfony__symfony"
+  },
+  "hibernate/hibernate-orm": {
+   "user_num": 288,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\hibernate__hibernate-orm"
+  },
+  "OpenBMB/ChatDev": {
+   "user_num": 53,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\OpenBMB__ChatDev"
+  },
+  "jitsi/jitsi-meet": {
+   "user_num": 476,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\jitsi__jitsi-meet"
+  },
+  "vllm-project/vllm": {
+   "user_num": 65,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\vllm-project__vllm"
+  },
+  "projectcalico/calico": {
+   "user_num": 319,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\projectcalico__calico"
+  },
+  "thingsboard/thingsboard": {
+   "user_num": 496,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\thingsboard__thingsboard"
+  },
+  "directus/directus": {
+   "user_num": 304,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\directus__directus"
+  },
+  "toeverything/AFFiNE": {
+   "user_num": 532,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\toeverything__AFFiNE"
+  },
+  "logseq/logseq": {
+   "user_num": 531,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\logseq__logseq"
+  },
+  "tryton/tryton": {
+   "user_num": 436,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tryton__tryton"
+  },
+  "inngest/inngest": {
+   "user_num": 236,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\inngest__inngest"
+  },
+  "quarkusio/quarkus": {
+   "user_num": 284,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\quarkusio__quarkus"
+  },
+  "cilium/cilium": {
+   "user_num": 318,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cilium__cilium"
+  },
+  "windmill-labs/windmill": {
+   "user_num": 233,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\windmill-labs__windmill"
+  },
+  "cline/cline": {
+   "user_num": 45,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cline__cline"
+  },
+  "langchain-ai/langchain": {
+   "user_num": 33,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\langchain-ai__langchain"
+  },
+  "wekan/wekan": {
+   "user_num": 535,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\wekan__wekan"
+  },
+  "TryGhost/Ghost": {
+   "user_num": 306,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\TryGhost__Ghost"
+  },
+  "laurent22/joplin": {
+   "user_num": 530,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\laurent22__joplin"
+  },
+  "PipedreamHQ/pipedream": {
+   "user_num": 232,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\PipedreamHQ__pipedream"
+  },
+  "geoserver/geoserver": {
+   "user_num": 566,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\geoserver__geoserver"
+  },
+  "Significant-Gravitas/AutoGPT": {
+   "user_num": 54,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Significant-Gravitas__AutoGPT"
+  },
+  "Helicone/helicone": {
+   "user_num": 93,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Helicone__helicone"
+  },
+  "actualbudget/actual": {
+   "user_num": 458,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\actualbudget__actual"
+  },
+  "strapi/strapi": {
+   "user_num": 303,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\strapi__strapi"
+  },
+  "su2code/SU2": {
+   "user_num": 584,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\su2code__SU2"
+  },
+  "bigbluebutton/bigbluebutton": {
+   "user_num": 477,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\bigbluebutton__bigbluebutton"
+  },
+  "chroma-core/chroma": {
+   "user_num": 372,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\chroma-core__chroma"
+  },
+  "woocommerce/woocommerce": {
+   "user_num": 445,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\woocommerce__woocommerce"
+  },
+  "tabler/tabler-icons": {
+   "user_num": 221,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\tabler__tabler-icons"
+  },
+  "weaviate/weaviate": {
+   "user_num": 371,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\weaviate__weaviate"
+  },
+  "activepieces/activepieces": {
+   "user_num": 231,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\activepieces__activepieces"
+  },
+  "glpi-project/glpi": {
+   "user_num": 541,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\glpi-project__glpi"
+  },
+  "streamlit/streamlit": {
+   "user_num": 626,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\streamlit__streamlit"
+  },
+  "motiondivision/motion": {
+   "user_num": 215,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\motiondivision__motion"
+  },
+  "mrdoob/three.js": {
+   "user_num": 223,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\mrdoob__three.js"
+  },
+  "Dolibarr/dolibarr": {
+   "user_num": 435,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Dolibarr__dolibarr"
+  },
+  "godotengine/godot": {
+   "user_num": 517,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\godotengine__godot"
+  },
+  "cockroachdb/cockroach": {
+   "user_num": 356,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\cockroachdb__cockroach"
+  },
+  "fleetdm/fleet": {
+   "user_num": 415,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\fleetdm__fleet"
+  },
+  "vercel/next.js": {
+   "user_num": 187,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\vercel__next.js"
+  },
+  "twentyhq/twenty": {
+   "user_num": 446,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\twentyhq__twenty"
+  },
+  "KiCad/kicad-source-mirror": {
+   "user_num": 576,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\KiCad__kicad-source-mirror"
+  },
+  "Stellarium/stellarium": {
+   "user_num": 606,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\Stellarium__stellarium"
+  },
+  "nextcloud/server": {
+   "user_num": 528,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\nextcloud__server"
+  },
+  "organicmaps/organicmaps": {
+   "user_num": 572,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\organicmaps__organicmaps"
+  },
+  "ClickHouse/ClickHouse": {
+   "user_num": 362,
+   "status": "cloned",
+   "strategy": "treeless",
+   "dir": "D:\\OKTIMAS_REPOS_650J\\ClickHouse__ClickHouse"
+  }
+ }
+}

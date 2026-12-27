@@ -1,0 +1,2296 @@
+{
+ "generated_at": "2026-12-16T15:15:00+00:00",
+ "root": "D:\\OKTIMAS_REPOS_650E",
+ "repos": {
+  "odoo/pos-android-kiosk": {
+   "user_num": 516,
+   "status": "empty-upstream",
+   "strategy": null,
+   "dir": "D:/OKTIMAS_REPOS_650E/odoo__pos-android-kiosk",
+   "note": "GitHub repo has zero refs (empty repo); nothing to clone"
+  },
+  "triggerdotdev/jobs-showcase": {
+   "user_num": 581,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\triggerdotdev__jobs-showcase"
+  },
+  "sqlbot/sqlbot.github.io": {
+   "user_num": 68,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\sqlbot__sqlbot.github.io"
+  },
+  "cilium/star-wars-demo": {
+   "user_num": 360,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\cilium__star-wars-demo"
+  },
+  "Jigsaw-Code/outline-i18n": {
+   "user_num": 632,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Jigsaw-Code__outline-i18n"
+  },
+  "logto-io/demo": {
+   "user_num": 425,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\logto-io__demo"
+  },
+  "umbraco/.github": {
+   "user_num": 255,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\umbraco__.github"
+  },
+  "cockroachdb/movr": {
+   "user_num": 283,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\cockroachdb__movr"
+  },
+  "loops-so/loops-nextjs": {
+   "user_num": 576,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\loops-so__loops-nextjs"
+  },
+  "Vonage/verify-silent-auth-sdk-android": {
+   "user_num": 558,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Vonage__verify-silent-auth-sdk-android"
+  },
+  "webiny/Demo": {
+   "user_num": 179,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\webiny__Demo"
+  },
+  "Azure-Samples/storage-blob-dotnet-getting-started": {
+   "user_num": 606,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Azure-Samples__storage-blob-dotnet-getting-started"
+  },
+  "dagster-io/jaffle-dashboard": {
+   "user_num": 99,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\dagster-io__jaffle-dashboard"
+  },
+  "dbt-labs/jaffle-shop-classic": {
+   "user_num": 97,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\dbt-labs__jaffle-shop-classic"
+  },
+  "in-toto/demo": {
+   "user_num": 440,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\in-toto__demo"
+  },
+  "fastify/demo": {
+   "user_num": 168,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\fastify__demo"
+  },
+  "togethercomputer/OpenChatKit": {
+   "user_num": 117,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\togethercomputer__OpenChatKit"
+  },
+  "payloadcms/blog-rbac": {
+   "user_num": 174,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\payloadcms__blog-rbac"
+  },
+  "open-policy-agent/rego-style-guide": {
+   "user_num": 378,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\open-policy-agent__rego-style-guide"
+  },
+  "calcom/demo": {
+   "user_num": 532,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\calcom__demo"
+  },
+  "trinodb/tpch": {
+   "user_num": 331,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\trinodb__tpch"
+  },
+  "slsa-framework/provenance-architecture-demo": {
+   "user_num": 439,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\slsa-framework__provenance-architecture-demo"
+  },
+  "puppetlabs/control-repo": {
+   "user_num": 409,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\puppetlabs__control-repo"
+  },
+  "jekyll/themes-site": {
+   "user_num": 182,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\jekyll__themes-site"
+  },
+  "mistralai/mistral-inference": {
+   "user_num": 120,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\mistralai__mistral-inference"
+  },
+  "apache/datafusion-ballista-python": {
+   "user_num": 74,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\apache__datafusion-ballista-python"
+  },
+  "vitalops/openvibe": {
+   "user_num": 5,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\vitalops__openvibe"
+  },
+  "planetscale/database-js": {
+   "user_num": 286,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\planetscale__database-js"
+  },
+  "flet-dev/gallery": {
+   "user_num": 134,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\flet-dev__gallery"
+  },
+  "Dwolla/dwolla-v2-node": {
+   "user_num": 495,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Dwolla__dwolla-v2-node"
+  },
+  "shadowsocks/shadowsocks": {
+   "user_num": 635,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\shadowsocks__shadowsocks"
+  },
+  "Shuffle/workflows": {
+   "user_num": 474,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Shuffle__workflows"
+  },
+  "seanmonstar/warp": {
+   "user_num": 214,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\seanmonstar__warp"
+  },
+  "argoproj/rollouts-demo": {
+   "user_num": 362,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\argoproj__rollouts-demo"
+  },
+  "agi-inc/agent-protocol": {
+   "user_num": 2,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\agi-inc__agent-protocol"
+  },
+  "beancount/ledger2beancount": {
+   "user_num": 505,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\beancount__ledger2beancount"
+  },
+  "novuhq/inbox-playground": {
+   "user_num": 570,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\novuhq__inbox-playground"
+  },
+  "plivo/voicechat": {
+   "user_num": 559,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\plivo__voicechat"
+  },
+  "fyne-io/demo": {
+   "user_num": 275,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\fyne-io__demo"
+  },
+  "streamlit/llm-examples": {
+   "user_num": 127,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\streamlit__llm-examples"
+  },
+  "papercups-io/chat-widget": {
+   "user_num": 547,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\papercups-io__chat-widget"
+  },
+  "paypal/Checkout-PHP-SDK": {
+   "user_num": 486,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\paypal__Checkout-PHP-SDK"
+  },
+  "kserve/models-web-app": {
+   "user_num": 109,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\kserve__models-web-app"
+  },
+  "tensorflow/recommenders": {
+   "user_num": 35,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\tensorflow__recommenders"
+  },
+  "hpcaitech/ColossalAI-Examples": {
+   "user_num": 25,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hpcaitech__ColossalAI-Examples"
+  },
+  "pgvector/pgvector": {
+   "user_num": 318,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\pgvector__pgvector"
+  },
+  "yiisoft/demo": {
+   "user_num": 232,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\yiisoft__demo"
+  },
+  "netlify/functions": {
+   "user_num": 609,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\netlify__functions"
+  },
+  "revel/revel": {
+   "user_num": 207,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\revel__revel"
+  },
+  "minio/warp": {
+   "user_num": 345,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\minio__warp"
+  },
+  "nats-io/jetstream": {
+   "user_num": 296,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\nats-io__jetstream"
+  },
+  "plaid/pattern": {
+   "user_num": 492,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\plaid__pattern"
+  },
+  "projectdiscovery/katana": {
+   "user_num": 451,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\projectdiscovery__katana"
+  },
+  "Baroshem/nuxt-commerce": {
+   "user_num": 142,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Baroshem__nuxt-commerce"
+  },
+  "meilisearch/demo-movies": {
+   "user_num": 307,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\meilisearch__demo-movies"
+  },
+  "ray-project/serve_config_examples": {
+   "user_num": 112,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\ray-project__serve_config_examples"
+  },
+  "vercel/edge-runtime": {
+   "user_num": 608,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\vercel__edge-runtime"
+  },
+  "sqlalchemy/alembic": {
+   "user_num": 622,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\sqlalchemy__alembic"
+  },
+  "open-policy-agent/conftest": {
+   "user_num": 379,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\open-policy-agent__conftest"
+  },
+  "muellerberndt/mini-agi": {
+   "user_num": 6,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\muellerberndt__mini-agi"
+  },
+  "laminas/laminas-code": {
+   "user_num": 234,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\laminas__laminas-code"
+  },
+  "dbos-inc/dbos-transact-py": {
+   "user_num": 585,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\dbos-inc__dbos-transact-py"
+  },
+  "trailofbits/algo": {
+   "user_num": 631,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\trailofbits__algo"
+  },
+  "gitleaks/gitleaks": {
+   "user_num": 441,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\gitleaks__gitleaks"
+  },
+  "Lightning-Universe/lightning-bolts": {
+   "user_num": 39,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Lightning-Universe__lightning-bolts"
+  },
+  "anthropics/skills": {
+   "user_num": 122,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\anthropics__skills"
+  },
+  "PyCQA/bandit": {
+   "user_num": 445,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\PyCQA__bandit"
+  },
+  "stalwartlabs/jmap-server": {
+   "user_num": 544,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\stalwartlabs__jmap-server"
+  },
+  "E4S-Project/e4s": {
+   "user_num": 48,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\E4S-Project__e4s"
+  },
+  "kyverno/policies": {
+   "user_num": 376,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\kyverno__policies"
+  },
+  "javalin/javalin": {
+   "user_num": 226,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\javalin__javalin"
+  },
+  "projectdiscovery/naabu": {
+   "user_num": 450,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\projectdiscovery__naabu"
+  },
+  "memcached/memcached": {
+   "user_num": 295,
+   "status": "already-cloned",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\memcached__memcached"
+  },
+  "influxdata/iot-center-flutter": {
+   "user_num": 336,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\influxdata__iot-center-flutter"
+  },
+  "falcosecurity/rules": {
+   "user_num": 381,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\falcosecurity__rules"
+  },
+  "apache/casbin": {
+   "user_num": 428,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\apache__casbin"
+  },
+  "storybookjs/design-system": {
+   "user_num": 602,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\storybookjs__design-system"
+  },
+  "slimphp/Slim": {
+   "user_num": 233,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\slimphp__Slim"
+  },
+  "elixir-nx/bumblebee": {
+   "user_num": 262,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\elixir-nx__bumblebee"
+  },
+  "sinatra/sinatra": {
+   "user_num": 236,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\sinatra__sinatra"
+  },
+  "Kludex/starlette": {
+   "user_num": 243,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Kludex__starlette"
+  },
+  "nerves-project/nerves": {
+   "user_num": 259,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\nerves-project__nerves"
+  },
+  "ruby-grape/grape": {
+   "user_num": 238,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\ruby-grape__grape"
+  },
+  "go-kratos/kratos": {
+   "user_num": 208,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\go-kratos__kratos"
+  },
+  "mintlify/writer": {
+   "user_num": 187,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\mintlify__writer"
+  },
+  "quixio/quix-streams": {
+   "user_num": 344,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\quixio__quix-streams"
+  },
+  "transact-rs/sqlx": {
+   "user_num": 216,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\transact-rs__sqlx"
+  },
+  "projectdiscovery/subfinder": {
+   "user_num": 449,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\projectdiscovery__subfinder"
+  },
+  "gin-gonic/gin": {
+   "user_num": 202,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\gin-gonic__gin"
+  },
+  "honojs/hono": {
+   "user_num": 169,
+   "status": "already-cloned",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\honojs__hono"
+  },
+  "google-coral/coralnpu": {
+   "user_num": 32,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\google-coral__coralnpu"
+  },
+  "chef-boneyard/cookbooks": {
+   "user_num": 408,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\chef-boneyard__cookbooks"
+  },
+  "vercel/commerce": {
+   "user_num": 141,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\vercel__commerce"
+  },
+  "signalwire/signalwire-legacy-node": {
+   "user_num": 561,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\signalwire__signalwire-legacy-node"
+  },
+  "salesforce/CodeTF": {
+   "user_num": 54,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\salesforce__CodeTF"
+  },
+  "bluenviron/mediamtx": {
+   "user_num": 647,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\bluenviron__mediamtx"
+  },
+  "salesforce/CodeT5": {
+   "user_num": 55,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\salesforce__CodeT5"
+  },
+  "beego/beego": {
+   "user_num": 206,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\beego__beego"
+  },
+  "howdyai/botkit": {
+   "user_num": 551,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\howdyai__botkit"
+  },
+  "docker/awesome-compose": {
+   "user_num": 351,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\docker__awesome-compose"
+  },
+  "kubernetes-sigs/metrics-server": {
+   "user_num": 373,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\kubernetes-sigs__metrics-server"
+  },
+  "anchore/grype": {
+   "user_num": 454,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\anchore__grype"
+  },
+  "keras-team/keras-hub": {
+   "user_num": 37,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\keras-team__keras-hub"
+  },
+  "langchain-ai/open-agent-platform": {
+   "user_num": 1,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\langchain-ai__open-agent-platform"
+  },
+  "nsqio/nsq": {
+   "user_num": 301,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\nsqio__nsq"
+  },
+  "mesop-dev/mesop": {
+   "user_num": 135,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\mesop-dev__mesop"
+  },
+  "Lightning-AI/torchmetrics": {
+   "user_num": 40,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Lightning-AI__torchmetrics"
+  },
+  "anchore/sbom-action": {
+   "user_num": 453,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\anchore__sbom-action"
+  },
+  "zone-eu/wildduck": {
+   "user_num": 546,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\zone-eu__wildduck"
+  },
+  "ArroyoSystems/arroyo": {
+   "user_num": 341,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\ArroyoSystems__arroyo"
+  },
+  "vapor/vapor": {
+   "user_num": 267,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\vapor__vapor"
+  },
+  "TaskingAI/TaskingAI": {
+   "user_num": 3,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\TaskingAI__TaskingAI"
+  },
+  "stefanprodan/podinfo": {
+   "user_num": 364,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\stefanprodan__podinfo"
+  },
+  "Shopify/hydrogen-v1": {
+   "user_num": 150,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Shopify__hydrogen-v1"
+  },
+  "nccgroup/ScoutSuite": {
+   "user_num": 456,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\nccgroup__ScoutSuite"
+  },
+  "agentjido/jido": {
+   "user_num": 263,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\agentjido__jido"
+  },
+  "nestjs/graphql": {
+   "user_num": 167,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\nestjs__graphql"
+  },
+  "matomo-org/plugin-QueuedTracking": {
+   "user_num": 90,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\matomo-org__plugin-QueuedTracking"
+  },
+  "symfony/demo": {
+   "user_num": 229,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\symfony__demo"
+  },
+  "supabase/auth": {
+   "user_num": 610,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\supabase__auth"
+  },
+  "phoenixframework/phoenix": {
+   "user_num": 258,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\phoenixframework__phoenix"
+  },
+  "neondatabase/branching-demo": {
+   "user_num": 287,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\neondatabase__branching-demo"
+  },
+  "xlang-ai/OpenAgents": {
+   "user_num": 8,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\xlang-ai__OpenAgents"
+  },
+  "dotnet/eShop": {
+   "user_num": 251,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\dotnet__eShop"
+  },
+  "hanami/hanami": {
+   "user_num": 237,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hanami__hanami"
+  },
+  "redpanda-data/benthos": {
+   "user_num": 302,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\redpanda-data__benthos"
+  },
+  "headlamp-k8s/plugins": {
+   "user_num": 399,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\headlamp-k8s__plugins"
+  },
+  "Attendize/Attendize": {
+   "user_num": 538,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Attendize__Attendize"
+  },
+  "aleju/imgaug": {
+   "user_num": 44,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\aleju__imgaug"
+  },
+  "dbt-labs/jaffle-shop": {
+   "user_num": 96,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\dbt-labs__jaffle-shop"
+  },
+  "aserto-dev/topaz": {
+   "user_num": 431,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\aserto-dev__topaz"
+  },
+  "pulumi/pulumi-eks": {
+   "user_num": 405,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\pulumi__pulumi-eks"
+  },
+  "TryGhost/Themes": {
+   "user_num": 180,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\TryGhost__Themes"
+  },
+  "zeromicro/go-zero": {
+   "user_num": 209,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\zeromicro__go-zero"
+  },
+  "tensorflow/text": {
+   "user_num": 34,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\tensorflow__text"
+  },
+  "freescout-help-desk/freescout": {
+   "user_num": 529,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\freescout-help-desk__freescout"
+  },
+  "dragonflydb/dragonfly": {
+   "user_num": 293,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\dragonflydb__dragonfly"
+  },
+  "primer/css": {
+   "user_num": 199,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\primer__css"
+  },
+  "shuding/nextra": {
+   "user_num": 186,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\shuding__nextra"
+  },
+  "evidence-dev/template": {
+   "user_num": 84,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\evidence-dev__template"
+  },
+  "PiranhaCMS/piranha.core": {
+   "user_num": 256,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\PiranhaCMS__piranha.core"
+  },
+  "teamhanko/hanko": {
+   "user_num": 427,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\teamhanko__hanko"
+  },
+  "withastro/starlight": {
+   "user_num": 185,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\withastro__starlight"
+  },
+  "bitnami/sealed-secrets": {
+   "user_num": 368,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\bitnami__sealed-secrets"
+  },
+  "kubewarden/adm-controller": {
+   "user_num": 380,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\kubewarden__adm-controller"
+  },
+  "pritunl/pritunl": {
+   "user_num": 629,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\pritunl__pritunl"
+  },
+  "aio-libs/aiohttp": {
+   "user_num": 246,
+   "status": "already-cloned",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\aio-libs__aiohttp"
+  },
+  "aws/karpenter-provider-aws": {
+   "user_num": 370,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\aws__karpenter-provider-aws"
+  },
+  "Netflix/metaflow": {
+   "user_num": 103,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Netflix__metaflow"
+  },
+  "openziti/zrok": {
+   "user_num": 433,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\openziti__zrok"
+  },
+  "crossplane/crossplane": {
+   "user_num": 406,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\crossplane__crossplane"
+  },
+  "projectdiscovery/nuclei": {
+   "user_num": 447,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\projectdiscovery__nuclei"
+  },
+  "FairwindsOps/polaris": {
+   "user_num": 375,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\FairwindsOps__polaris"
+  },
+  "flutter-team-archive/gallery": {
+   "user_num": 279,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\flutter-team-archive__gallery"
+  },
+  "mailcow/mailcow-dockerized": {
+   "user_num": 543,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\mailcow__mailcow-dockerized"
+  },
+  "sinaptik-ai/pandas-ai": {
+   "user_num": 66,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\sinaptik-ai__pandas-ai"
+  },
+  "gofiber/fiber": {
+   "user_num": 201,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\gofiber__fiber"
+  },
+  "evershopcommerce/evershop": {
+   "user_num": 165,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\evershopcommerce__evershop"
+  },
+  "openfga/openfga": {
+   "user_num": 429,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\openfga__openfga"
+  },
+  "OtterMind/Chat2DB": {
+   "user_num": 67,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\OtterMind__Chat2DB"
+  },
+  "JanusGraph/janusgraph": {
+   "user_num": 324,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\JanusGraph__janusgraph"
+  },
+  "cohere-ai/cohere-toolkit": {
+   "user_num": 121,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\cohere-ai__cohere-toolkit"
+  },
+  "DataRecce/recce": {
+   "user_num": 95,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\DataRecce__recce"
+  },
+  "StarRocks/demo": {
+   "user_num": 77,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\StarRocks__demo"
+  },
+  "deepinsight/insightface": {
+   "user_num": 49,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\deepinsight__insightface"
+  },
+  "moov-io/ach": {
+   "user_num": 493,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\moov-io__ach"
+  },
+  "opensearch-project/dashboards-observability": {
+   "user_num": 306,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\opensearch-project__dashboards-observability"
+  },
+  "openvinotoolkit/nncf": {
+   "user_num": 27,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\openvinotoolkit__nncf"
+  },
+  "fluxcd/flagger": {
+   "user_num": 365,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\fluxcd__flagger"
+  },
+  "drizzle-team/drizzle-orm": {
+   "user_num": 618,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\drizzle-team__drizzle-orm"
+  },
+  "gatling/gatling": {
+   "user_num": 598,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\gatling__gatling"
+  },
+  "juanfont/headscale": {
+   "user_num": 627,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\juanfont__headscale"
+  },
+  "lancedb/lancedb": {
+   "user_num": 317,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\lancedb__lancedb"
+  },
+  "gobuffalo/docs": {
+   "user_num": 205,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\gobuffalo__docs"
+  },
+  "hashicorp/vagrant": {
+   "user_num": 412,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hashicorp__vagrant"
+  },
+  "kornia/kornia-examples": {
+   "user_num": 42,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\kornia__kornia-examples"
+  },
+  "pomerium/pomerium": {
+   "user_num": 432,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\pomerium__pomerium"
+  },
+  "grpc/grpc-rust": {
+   "user_num": 215,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\grpc__grpc-rust"
+  },
+  "aws-samples/bedrock-chat": {
+   "user_num": 64,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\aws-samples__bedrock-chat"
+  },
+  "superagent-ai/superagent": {
+   "user_num": 4,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\superagent-ai__superagent"
+  },
+  "hugapi/hug": {
+   "user_num": 250,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hugapi__hug"
+  },
+  "Increase/increase-python": {
+   "user_num": 494,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Increase__increase-python"
+  },
+  "Squidex/squidex": {
+   "user_num": 257,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Squidex__squidex"
+  },
+  "wppconnect-team/wppconnect": {
+   "user_num": 556,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\wppconnect-team__wppconnect"
+  },
+  "observablehq/plot": {
+   "user_num": 138,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\observablehq__plot"
+  },
+  "NLnetLabs/unbound": {
+   "user_num": 640,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\NLnetLabs__unbound"
+  },
+  "google-ai-edge/model-explorer": {
+   "user_num": 30,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\google-ai-edge__model-explorer"
+  },
+  "lavague-ai/LaVague": {
+   "user_num": 13,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\lavague-ai__LaVague"
+  },
+  "albumentations-team/albumentations": {
+   "user_num": 43,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\albumentations-team__albumentations"
+  },
+  "google-gemini/gemini-cli": {
+   "user_num": 124,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\google-gemini__gemini-cli"
+  },
+  "ory/kratos": {
+   "user_num": 423,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\ory__kratos"
+  },
+  "vega/vega": {
+   "user_num": 139,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\vega__vega"
+  },
+  "hashicorp/boundary": {
+   "user_num": 416,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hashicorp__boundary"
+  },
+  "manticoresoftware/manticoresearch": {
+   "user_num": 309,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\manticoresoftware__manticoresearch"
+  },
+  "reactioncommerce/reaction": {
+   "user_num": 164,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\reactioncommerce__reaction"
+  },
+  "kubernetes-sigs/descheduler": {
+   "user_num": 372,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\kubernetes-sigs__descheduler"
+  },
+  "tailwindlabs/tailwindcss": {
+   "user_num": 191,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\tailwindlabs__tailwindcss"
+  },
+  "playframework/playframework": {
+   "user_num": 265,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\playframework__playframework"
+  },
+  "dropwizard/dropwizard": {
+   "user_num": 225,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\dropwizard__dropwizard"
+  },
+  "e2b-dev/awesome-ai-agents": {
+   "user_num": 115,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\e2b-dev__awesome-ai-agents"
+  },
+  "vuestorefront/storefront-ui": {
+   "user_num": 149,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\vuestorefront__storefront-ui"
+  },
+  "PowerDNS/pdns": {
+   "user_num": 639,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\PowerDNS__pdns"
+  },
+  "apache/datafusion-comet": {
+   "user_num": 73,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\apache__datafusion-comet"
+  },
+  "vesoft-inc/nebula": {
+   "user_num": 325,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\vesoft-inc__nebula"
+  },
+  "hashicorp/packer": {
+   "user_num": 411,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hashicorp__packer"
+  },
+  "cakephp/cakephp": {
+   "user_num": 230,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\cakephp__cakephp"
+  },
+  "holoviz/panel": {
+   "user_num": 129,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\holoviz__panel"
+  },
+  "hledgerorg/hledger": {
+   "user_num": 506,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hledgerorg__hledger"
+  },
+  "solidusio/solidus": {
+   "user_num": 157,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\solidusio__solidus"
+  },
+  "milvus-io/bootcamp": {
+   "user_num": 314,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\milvus-io__bootcamp"
+  },
+  "graphile/crystal": {
+   "user_num": 616,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\graphile__crystal"
+  },
+  "SigNoz/signoz": {
+   "user_num": 393,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\SigNoz__signoz"
+  },
+  "blakeblackshear/frigate": {
+   "user_num": 51,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\blakeblackshear__frigate"
+  },
+  "OpenBMB/XAgent": {
+   "user_num": 7,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\OpenBMB__XAgent"
+  },
+  "elastic/logstash": {
+   "user_num": 305,
+   "status": "already-cloned",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\elastic__logstash"
+  },
+  "sharetribe/sharetribe": {
+   "user_num": 163,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\sharetribe__sharetribe"
+  },
+  "dremio/dremio-oss": {
+   "user_num": 76,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\dremio__dremio-oss"
+  },
+  "pocketbase/pocketbase": {
+   "user_num": 613,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\pocketbase__pocketbase"
+  },
+  "gradio-app/gradio": {
+   "user_num": 126,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\gradio-app__gradio"
+  },
+  "memgraph/memgraph": {
+   "user_num": 321,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\memgraph__memgraph"
+  },
+  "tensorflow/tflite-support": {
+   "user_num": 33,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\tensorflow__tflite-support"
+  },
+  "SuiteCRM/SuiteCRM": {
+   "user_num": 525,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\SuiteCRM__SuiteCRM"
+  },
+  "tensorflow/probability": {
+   "user_num": 36,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\tensorflow__probability"
+  },
+  "Avaiga/taipy": {
+   "user_num": 131,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Avaiga__taipy"
+  },
+  "backstage/demo": {
+   "user_num": 398,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\backstage__demo"
+  },
+  "mlrun/mlrun": {
+   "user_num": 106,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\mlrun__mlrun"
+  },
+  "helidon-io/helidon": {
+   "user_num": 223,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\helidon-io__helidon"
+  },
+  "cloudflare/workers-sdk": {
+   "user_num": 607,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\cloudflare__workers-sdk"
+  },
+  "zauberzeug/nicegui": {
+   "user_num": 133,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\zauberzeug__nicegui"
+  },
+  "google/grr": {
+   "user_num": 478,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\google__grr"
+  },
+  "resend/react-email": {
+   "user_num": 575,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\resend__react-email"
+  },
+  "pathwaycom/pathway": {
+   "user_num": 343,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\pathwaycom__pathway"
+  },
+  "FalkorDB/FalkorDB": {
+   "user_num": 323,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\FalkorDB__FalkorDB"
+  },
+  "google-ai-edge/mediapipe-samples": {
+   "user_num": 31,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\google-ai-edge__mediapipe-samples"
+  },
+  "deepfakes/faceswap": {
+   "user_num": 46,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\deepfakes__faceswap"
+  },
+  "OpenSIPS/opensips": {
+   "user_num": 565,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\OpenSIPS__opensips"
+  },
+  "intelligent-machine-learning/dlrover": {
+   "user_num": 24,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\intelligent-machine-learning__dlrover"
+  },
+  "open-policy-agent/gatekeeper": {
+   "user_num": 377,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\open-policy-agent__gatekeeper"
+  },
+  "neuralchen/SimSwap": {
+   "user_num": 47,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\neuralchen__SimSwap"
+  },
+  "litestar-org/litestar": {
+   "user_num": 242,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\litestar-org__litestar"
+  },
+  "docker-archive-public/docker.labs": {
+   "user_num": 352,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\docker-archive-public__docker.labs"
+  },
+  "opencart/opencart": {
+   "user_num": 162,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\opencart__opencart"
+  },
+  "grafana/tempo": {
+   "user_num": 388,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\grafana__tempo"
+  },
+  "AvaloniaUI/Avalonia": {
+   "user_num": 276,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\AvaloniaUI__Avalonia"
+  },
+  "plotly/dash": {
+   "user_num": 136,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\plotly__dash"
+  },
+  "external-secrets/external-secrets": {
+   "user_num": 367,
+   "status": "already-cloned",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\external-secrets__external-secrets"
+  },
+  "SeldonIO/seldon-core": {
+   "user_num": 107,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\SeldonIO__seldon-core"
+  },
+  "saleor/saleor": {
+   "user_num": 152,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\saleor__saleor"
+  },
+  "pola-rs/polars": {
+   "user_num": 71,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\pola-rs__polars"
+  },
+  "microsoft/aspire": {
+   "user_num": 252,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\microsoft__aspire"
+  },
+  "hashicorp/waypoint": {
+   "user_num": 417,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hashicorp__waypoint"
+  },
+  "apache/echarts": {
+   "user_num": 140,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\apache__echarts"
+  },
+  "kubernetes/autoscaler": {
+   "user_num": 371,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\kubernetes__autoscaler"
+  },
+  "marimo-team/marimo": {
+   "user_num": 128,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\marimo-team__marimo"
+  },
+  "feldera/feldera": {
+   "user_num": 340,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\feldera__feldera"
+  },
+  "ant-design/ant-design": {
+   "user_num": 195,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\ant-design__ant-design"
+  },
+  "seaweedfs/seaweedfs": {
+   "user_num": 623,
+   "status": "already-cloned",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\seaweedfs__seaweedfs"
+  },
+  "prestodb/presto": {
+   "user_num": 332,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\prestodb__presto"
+  },
+  "onnx/models": {
+   "user_num": 29,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\onnx__models"
+  },
+  "kuzudb/kuzu": {
+   "user_num": 322,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\kuzudb__kuzu"
+  },
+  "risingwavelabs/risingwave": {
+   "user_num": 338,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\risingwavelabs__risingwave"
+  },
+  "volatilityfoundation/profiles": {
+   "user_num": 467,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\volatilityfoundation__profiles"
+  },
+  "valkey-io/valkey": {
+   "user_num": 292,
+   "status": "already-cloned",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\valkey-io__valkey"
+  },
+  "kubeflow/kubeflow": {
+   "user_num": 105,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\kubeflow__kubeflow"
+  },
+  "growthbook/growthbook": {
+   "user_num": 86,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\growthbook__growthbook"
+  },
+  "tursodatabase/turso": {
+   "user_num": 289,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\tursodatabase__turso"
+  },
+  "spiceai/spiceai": {
+   "user_num": 75,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\spiceai__spiceai"
+  },
+  "hashicorp/vault": {
+   "user_num": 415,
+   "status": "already-cloned",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hashicorp__vault"
+  },
+  "OrchardCMS/OrchardCore": {
+   "user_num": 254,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\OrchardCMS__OrchardCore"
+  },
+  "apache/pinot": {
+   "user_num": 79,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\apache__pinot"
+  },
+  "spree/spree": {
+   "user_num": 156,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\spree__spree"
+  },
+  "flyteorg/flyte": {
+   "user_num": 104,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\flyteorg__flyte"
+  },
+  "johnolafenwa/DeepStack": {
+   "user_num": 53,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\johnolafenwa__DeepStack"
+  },
+  "codeigniter4/CodeIgniter4": {
+   "user_num": 231,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\codeigniter4__CodeIgniter4"
+  },
+  "bagisto/bagisto": {
+   "user_num": 154,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\bagisto__bagisto"
+  },
+  "cortexproject/cortex": {
+   "user_num": 385,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\cortexproject__cortex"
+  },
+  "apache/druid": {
+   "user_num": 80,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\apache__druid"
+  },
+  "torchgeo/torchgeo": {
+   "user_num": 41,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\torchgeo__torchgeo"
+  },
+  "hashicorp/consul": {
+   "user_num": 414,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hashicorp__consul"
+  },
+  "exadel-inc/CompreFace": {
+   "user_num": 50,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\exadel-inc__CompreFace"
+  },
+  "github/codeql": {
+   "user_num": 444,
+   "status": "already-cloned",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\github__codeql"
+  },
+  "grafana/loki": {
+   "user_num": 387,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\grafana__loki"
+  },
+  "shopware/shopware": {
+   "user_num": 158,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\shopware__shopware"
+  },
+  "duckdb/duckdb": {
+   "user_num": 72,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\duckdb__duckdb"
+  },
+  "razorpay/blade": {
+   "user_num": 491,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\razorpay__blade"
+  },
+  "hashicorp/nomad": {
+   "user_num": 413,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\hashicorp__nomad"
+  },
+  "dgraph-io/dgraph": {
+   "user_num": 326,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\dgraph-io__dgraph"
+  },
+  "grafana/mimir": {
+   "user_num": 386,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\grafana__mimir"
+  },
+  "Skyvern-AI/skyvern": {
+   "user_num": 12,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Skyvern-AI__skyvern"
+  },
+  "plausible/analytics": {
+   "user_num": 88,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\plausible__analytics"
+  },
+  "magento/magento2": {
+   "user_num": 160,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\magento__magento2"
+  },
+  "PrestaShop/PrestaShop": {
+   "user_num": 159,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\PrestaShop__PrestaShop"
+  },
+  "openai/codex": {
+   "user_num": 123,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\openai__codex"
+  },
+  "iperov/DeepFaceLab": {
+   "user_num": 45,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\iperov__DeepFaceLab"
+  },
+  "OpenCTI-Platform/connectors": {
+   "user_num": 461,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\OpenCTI-Platform__connectors"
+  },
+  "apache/airflow": {
+   "user_num": 101,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\apache__airflow"
+  },
+  "pingcap/tidb": {
+   "user_num": 285,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\pingcap__tidb"
+  },
+  "medusajs/medusa": {
+   "user_num": 151,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\medusajs__medusa"
+  },
+  "electron/apps": {
+   "user_num": 273,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\electron__apps"
+  },
+  "appwrite/appwrite": {
+   "user_num": 612,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\appwrite__appwrite"
+  },
+  "groq/groq-api-cookbook": {
+   "user_num": 119,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\groq__groq-api-cookbook"
+  },
+  "rstudio/cheatsheets": {
+   "user_num": 137,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\rstudio__cheatsheets"
+  },
+  "nhost/nhost": {
+   "user_num": 614,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\nhost__nhost"
+  },
+  "apache/doris": {
+   "user_num": 78,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\apache__doris"
+  },
+  "apache/superset": {
+   "user_num": 81,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\apache__superset"
+  },
+  "MariaDB/server": {
+   "user_num": 282,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\MariaDB__server"
+  },
+  "questdb/questdb": {
+   "user_num": 337,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\questdb__questdb"
+  },
+  "fern-api/fern": {
+   "user_num": 188,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\fern-api__fern"
+  },
+  "dotnet/maui": {
+   "user_num": 277,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\dotnet__maui"
+  },
+  "arangodb/arangodb": {
+   "user_num": 327,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\arangodb__arangodb"
+  },
+  "openvinotoolkit/openvino_notebooks": {
+   "user_num": 28,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\openvinotoolkit__openvino_notebooks"
+  },
+  "AdguardTeam/FiltersRegistry": {
+   "user_num": 637,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\AdguardTeam__FiltersRegistry"
+  },
+  "PostHog/posthog": {
+   "user_num": 87,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\PostHog__posthog"
+  },
+  "microsoft/PromptWizard": {
+   "user_num": 18,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\microsoft__PromptWizard"
+  },
+  "go-chi/chi": {
+   "user_num": 204,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\go-chi__chi"
+  },
+  "FairwindsOps/goldilocks": {
+   "user_num": 374,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\FairwindsOps__goldilocks"
+  },
+  "facebookresearch/fairscale": {
+   "user_num": 22,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\facebookresearch__fairscale"
+  },
+  "valeriansaliou/sonic": {
+   "user_num": 312,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\valeriansaliou__sonic"
+  },
+  "uptrace/uptrace": {
+   "user_num": 395,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\uptrace__uptrace"
+  },
+  "tokio-rs/axum": {
+   "user_num": 211,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\tokio-rs__axum"
+  },
+  "labstack/echo": {
+   "user_num": 203,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\labstack__echo"
+  },
+  "adonisjs/core": {
+   "user_num": 171,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\adonisjs__core"
+  },
+  "falconry/falcon": {
+   "user_num": 249,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\falconry__falcon"
+  },
+  "vanna-ai/vanna": {
+   "user_num": 69,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\vanna-ai__vanna"
+  },
+  "rwf2/Rocket": {
+   "user_num": 213,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\rwf2__Rocket"
+  },
+  "tornadoweb/tornado": {
+   "user_num": 245,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\tornadoweb__tornado"
+  },
+  "sanic-org/sanic": {
+   "user_num": 244,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\sanic-org__sanic"
+  },
+  "bytewax/bytewax": {
+   "user_num": 342,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\bytewax__bytewax"
+  },
+  "actix/actix": {
+   "user_num": 212,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\actix__actix"
+  },
+  "clojure/clojure": {
+   "user_num": 264,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\clojure__clojure"
+  },
+  "AlexxIT/go2rtc": {
+   "user_num": 646,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\AlexxIT__go2rtc"
+  },
+  "vuejs/vitepress": {
+   "user_num": 184,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\vuejs__vitepress"
+  },
+  "VirusTotal/yara": {
+   "user_num": 468,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\VirusTotal__yara"
+  },
+  "caronc/apprise": {
+   "user_num": 571,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\caronc__apprise"
+  },
+  "Snapchat/KeyDB": {
+   "user_num": 294,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Snapchat__KeyDB"
+  },
+  "umami-software/umami": {
+   "user_num": 89,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\umami-software__umami"
+  },
+  "smallstep/certificates": {
+   "user_num": 435,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\smallstep__certificates"
+  },
+  "widgetti/solara": {
+   "user_num": 130,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\widgetti__solara"
+  },
+  "cerbos/cerbos": {
+   "user_num": 430,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\cerbos__cerbos"
+  },
+  "weaviate/Verba": {
+   "user_num": 315,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\weaviate__Verba"
+  },
+  "letsencrypt/boulder": {
+   "user_num": 436,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\letsencrypt__boulder"
+  },
+  "Canner/WrenAI": {
+   "user_num": 70,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Canner__WrenAI"
+  },
+  "trufflesecurity/trufflehog": {
+   "user_num": 442,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\trufflesecurity__trufflehog"
+  },
+  "quickwit-oss/tantivy": {
+   "user_num": 310,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\quickwit-oss__tantivy"
+  },
+  "kysely-org/kysely": {
+   "user_num": 619,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\kysely-org__kysely"
+  },
+  "akaunting/akaunting": {
+   "user_num": 509,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\akaunting__akaunting"
+  },
+  "aiwaves-cn/agents": {
+   "user_num": 9,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\aiwaves-cn__agents"
+  },
+  "cert-manager/cert-manager": {
+   "user_num": 366,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\cert-manager__cert-manager"
+  },
+  "google/osv.dev": {
+   "user_num": 452,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\google__osv.dev"
+  },
+  "tauri-apps/tauri": {
+   "user_num": 272,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\tauri-apps__tauri"
+  },
+  "bridgecrewio/checkov": {
+   "user_num": 419,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\bridgecrewio__checkov"
+  },
+  "elysiajs/elysia": {
+   "user_num": 170,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\elysiajs__elysia"
+  },
+  "eclipse-vertx/vert.x": {
+   "user_num": 224,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\eclipse-vertx__vert.x"
+  },
+  "livebook-dev/livebook": {
+   "user_num": 260,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\livebook-dev__livebook"
+  },
+  "microsoft/Trace": {
+   "user_num": 19,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\microsoft__Trace"
+  },
+  "reflex-dev/reflex": {
+   "user_num": 132,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\reflex-dev__reflex"
+  },
+  "micronaut-projects/micronaut-core": {
+   "user_num": 221,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\micronaut-projects__micronaut-core"
+  },
+  "ktorio/ktor": {
+   "user_num": 266,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\ktorio__ktor"
+  },
+  "treeverse/lakeFS": {
+   "user_num": 348,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\treeverse__lakeFS"
+  },
+  "grafana/alloy": {
+   "user_num": 390,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\grafana__alloy"
+  },
+  "netbirdio/netbird": {
+   "user_num": 628,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\netbirdio__netbird"
+  },
+  "alibaba/spring-ai-alibaba": {
+   "user_num": 220,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\alibaba__spring-ai-alibaba"
+  },
+  "WhiskeySockets/Baileys": {
+   "user_num": 554,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\WhiskeySockets__Baileys"
+  },
+  "thanos-io/thanos": {
+   "user_num": 384,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\thanos-io__thanos"
+  },
+  "OpenBMB/AgentVerse": {
+   "user_num": 10,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\OpenBMB__AgentVerse"
+  },
+  "deepspeedai/DeepSpeed": {
+   "user_num": 20,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\deepspeedai__DeepSpeed"
+  },
+  "cilium/tetragon": {
+   "user_num": 382,
+   "status": "cloned",
+   "strategy": "shallow",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\cilium__tetragon"
+  },
+  "grafana/pyroscope": {
+   "user_num": 389,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\grafana__pyroscope"
+  },
+  "diesel-rs/diesel": {
+   "user_num": 218,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\diesel-rs__diesel"
+  },
+  "Sylius/Sylius": {
+   "user_num": 155,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Sylius__Sylius"
+  },
+  "liquibase/liquibase": {
+   "user_num": 621,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\liquibase__liquibase"
+  },
+  "idempiere/idempiere": {
+   "user_num": 522,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\idempiere__idempiere"
+  },
+  "projectcalico/calico": {
+   "user_num": 361,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\projectcalico__calico"
+  },
+  "tryton/tryton": {
+   "user_num": 519,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\tryton__tryton"
+  },
+  "wailsapp/wails": {
+   "user_num": 274,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\wailsapp__wails"
+  },
+  "zitadel/zitadel": {
+   "user_num": 424,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\zitadel__zitadel"
+  },
+  "chroma-core/chroma": {
+   "user_num": 316,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\chroma-core__chroma"
+  },
+  "supertokens/supertokens-core": {
+   "user_num": 426,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\supertokens__supertokens-core"
+  },
+  "woocommerce/woocommerce": {
+   "user_num": 161,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\woocommerce__woocommerce"
+  },
+  "Keyfactor/ejbca-ce": {
+   "user_num": 437,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\Keyfactor__ejbca-ce"
+  },
+  "gravitational/teleport": {
+   "user_num": 434,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:\\OKTIMAS_REPOS_650E\\gravitational__teleport"
+  },
+  "redpanda-data/redpanda": {
+   "user_num": null,
+   "status": "cloned",
+   "strategy": "metadata",
+   "dir": "D:/OKTIMAS_REPOS_650E/redpanda-data__redpanda"
+  },
+  "microsoft/magentic-ui": {
+   "user_num": null,
+   "status": "already-cloned",
+   "strategy": "shallow",
+   "dir": "D:/OKTIMAS_REPOS/microsoft__magentic-ui"
+  }
+ }
+}

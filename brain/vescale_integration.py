@@ -1,0 +1,83 @@
+"""veScale integration for OKTIMAS.
+
+veScale (license unverified) — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/volcengine/vescale
+
+License: unverified. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ('VESCALE_URL',)
+_VESCALE_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _VESCALE_ENDPOINT = _val
+        break
+_VESCALE_AVAILABLE = bool(_VESCALE_ENDPOINT)
+_VESCALE_IMPORT_ERROR = None if _VESCALE_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the veScale adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.vescale")
+
+
+def is_vescale_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _VESCALE_AVAILABLE
+
+
+def vescale_memory_add(text: str, namespace: str = "vescale") -> str:
+    """Store a note in the OKTIMAS memory layer under the veScale namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def vescale_memory_search(query: str, namespace: str = "vescale", k: int = 3) -> list:
+    """Search OKTIMAS memory for veScale notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def vescale_get_info() -> dict:
+    """Return veScale integration info for discovery/registry."""
+    return {
+        "name": "veScale",
+        "repo": "https://github.com/volcengine/vescale",
+        "license": "unverified",
+        "kind": "adapter",
+        "available": _VESCALE_AVAILABLE,
+        "load_error": _VESCALE_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_vescale_available",
+            "vescale_memory_add",
+            "vescale_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_vescale_available",
+    "vescale_memory_add",
+    "vescale_memory_search",
+    "vescale_get_info",
+]
+
+if _VESCALE_AVAILABLE:
+    _logger.info("veScale adapter configured")
+else:
+    _logger.debug("veScale adapter not configured")

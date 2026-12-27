@@ -1,0 +1,1754 @@
+{
+ "rank_map": {
+  "ok": true,
+  "slug": "open-mpi/ompi",
+  "op": "rank_map",
+  "ranks": 1024,
+  "dims": 3,
+  "grid": [
+   8,
+   8,
+   16
+  ],
+  "grid_label": "8x8x16",
+  "used_ranks": 1024,
+  "wasted_ranks": 0,
+  "efficiency": 1.0,
+  "balance_ratio": 2.0,
+  "rule": "product == ranks, then smallest longest/shortest side ratio",
+  "verdict": "1024 ranks -> 8x8x16 grid (balanced, ratio 2.00)"
+ },
+ "comm_plan": {
+  "ok": true,
+  "slug": "open-mpi/ompi",
+  "op": "comm_plan",
+  "ranks": 512,
+  "msg_mb": 8.0,
+  "latency_us": 2.0,
+  "bandwidth_gbs": 25.0,
+  "steps": 9,
+  "allreduce_ms": 2560.018,
+  "allgather_ms": 2555.018,
+  "broadcast_ms": 2560.018,
+  "latency_component_ms": 0.018,
+  "transfer_component_ms": 2560.0,
+  "bytes_moved": 8176000000,
+  "mb_moved": 8176.0,
+  "bottleneck": "bandwidth-bound",
+  "rule": "alpha*log2(p) + msg/bw per collective; allgather ring carries (p-1)/p of msg",
+  "verdict": "512 ranks, 8 MB: allreduce 2560.018 ms (bandwidth-bound)"
+ },
+ "scaling_model": {
+  "ok": true,
+  "slug": "open-mpi/ompi",
+  "op": "scaling_model",
+  "serial_frac": 0.05,
+  "ranks": [
+   1,
+   2,
+   4,
+   8
+  ],
+  "rows": [
+   {
+    "ranks": 1,
+    "speedup": 1.0,
+    "efficiency": 1.0,
+    "gustafson_speedup": 1.0,
+    "efficiency_loss": 0.0
+   },
+   {
+    "ranks": 2,
+    "speedup": 1.9048,
+    "efficiency": 0.9524,
+    "gustafson_speedup": 1.95,
+    "efficiency_loss": 0.0476
+   },
+   {
+    "ranks": 4,
+    "speedup": 3.4783,
+    "efficiency": 0.8696,
+    "gustafson_speedup": 3.85,
+    "efficiency_loss": 0.1304
+   },
+   {
+    "ranks": 8,
+    "speedup": 5.9259,
+    "efficiency": 0.7407,
+    "gustafson_speedup": 7.65,
+    "efficiency_loss": 0.2593
+   }
+  ],
+  "gustafson_speedup": 7.65,
+  "peak_speedup": 5.9259,
+  "half_efficiency_at": null,
+  "rule": "Amdahl 1/(s + (1-s)/p), efficiency = speedup/p, Gustafson p - s(p-1)",
+  "verdict": "serial fraction 5.0%: peak speedup 5.93x (8 ranks); efficiency drops below 50% at never in range ranks"
+ },
+ "build_matrix": {
+  "ok": true,
+  "slug": "open-mpi/ompi",
+  "op": "build_matrix",
+  "compilers": [
+   "gcc",
+   "clang"
+  ],
+  "mpi": [
+   "openmpi",
+   "mpich"
+  ],
+  "oses": [
+   "linux"
+  ],
+  "total_combinations": 4,
+  "listed": 4,
+  "truncated": false,
+  "combinations": [
+   {
+    "compiler": "gcc",
+    "mpi": "openmpi",
+    "os": "linux"
+   },
+   {
+    "compiler": "gcc",
+    "mpi": "mpich",
+    "os": "linux"
+   },
+   {
+    "compiler": "clang",
+    "mpi": "openmpi",
+    "os": "linux"
+   },
+   {
+    "compiler": "clang",
+    "mpi": "mpich",
+    "os": "linux"
+   }
+  ],
+  "coverage": {
+   "gcc": true,
+   "clang": true,
+   "intel": false,
+   "nvhpc": false
+  },
+  "missing_toolchains": [
+   "intel",
+   "nvhpc"
+  ],
+  "rule": "one CI job per compiler x MPI x OS cell; 20 rows listed",
+  "verdict": "4 combination(s) from 2 compiler(s) x 2 MPI x 1 OS; not covered: intel, nvhpc"
+ },
+ "profile_plan": {
+  "ok": true,
+  "slug": "HPCToolkit/hpctoolkit",
+  "op": "profile_plan",
+  "samples": 1000,
+  "sampling_hz": 100,
+  "threads": 4,
+  "wall_seconds": 10.0,
+  "estimated_overhead_pct": 2.5,
+  "thread_samples": 4000,
+  "verdict": "enough samples for hotspot ranking",
+  "rule": "100 Hz is the safe default; >1 kHz buys resolution, not truth"
+ },
+ "hotspot_report": {
+  "ok": true,
+  "slug": "HPCToolkit/hpctoolkit",
+  "op": "hotspot_report",
+  "total_samples": 600.0,
+  "frames": 2,
+  "top": [
+   {
+    "frame": "main.run",
+    "samples": 420.0,
+    "share_pct": 70.0
+   },
+   {
+    "frame": "io.read",
+    "samples": 180.0,
+    "share_pct": 30.0
+   }
+  ],
+  "head_share_pct": 70.0,
+  "verdict": "main.run owns 70.0% — optimise that first",
+  "rule": "fix the frame with the largest self-time, then re-measure"
+ },
+ "roofline_check": {
+  "ok": true,
+  "slug": "HPCToolkit/hpctoolkit",
+  "op": "roofline_check",
+  "arithmetic_intensity_flop_per_byte": 10.0,
+  "machine_balance": 1.1111,
+  "attainable_gflops": 1000.0,
+  "attainable_pct_of_peak": 100.0,
+  "bound": "compute-bound",
+  "verdict": "compute-bound: 10.0 vs balance 1.11 — cut FLOPs or raise vector width",
+  "rule": "below the ridge point every extra FLOP is free and every byte costs"
+ },
+ "trace_budget": {
+  "ok": true,
+  "slug": "HPCToolkit/hpctoolkit",
+  "op": "trace_budget",
+  "events_per_second": 8000.0,
+  "total_events": 480000.0,
+  "raw_mb": 30.72,
+  "compressed_mb": 10.752,
+  "fits_1gb_buffer": true,
+  "verdict": "trace fits a 1 GB buffer; keep full detail",
+  "rule": "trace size = events/s x threads x seconds x record size, then ~0.35 compression"
+ },
+ "solver_plan": {
+  "ok": true,
+  "slug": "petsc/petsc",
+  "op": "solver_plan",
+  "n": 1000,
+  "nnz": 7000,
+  "symmetric": true,
+  "density_pct": 0.7,
+  "requested_backend": "auto",
+  "method": "direct",
+  "backend": "SuperLU",
+  "reason": "small dense-enough system (1000 unknowns, 0.70% dense): one factorisation beats tuning a Krylov solve",
+  "direct_memory_bytes": 28000000,
+  "direct_memory_mb": 26.7029,
+  "iterative_memory_bytes": 96000,
+  "iterative_memory_mb": 0.0916,
+  "rule": "direct when n <= 5000 and density > 1%, else iterative Krylov",
+  "verdict": "direct solve (SuperLU) — direct 26.7 MB vs iterative 0.092 MB"
+ },
+ "precond_plan": {
+  "ok": true,
+  "slug": "petsc/petsc",
+  "op": "precond_plan",
+  "nnz": 1000,
+  "kind": "amg",
+  "requested": "amg",
+  "multiplier": 8.0,
+  "memory_bytes": 64000,
+  "memory_mb": 0.061,
+  "setup_cost": 8.0,
+  "kinds": [
+   {
+    "kind": "jacobi",
+    "multiplier": 2.0,
+    "memory_mb": 0.0153,
+    "setup_cost": 2.0
+   },
+   {
+    "kind": "ic",
+    "multiplier": 3.0,
+    "memory_mb": 0.0229,
+    "setup_cost": 3.0
+   },
+   {
+    "kind": "ilu",
+    "multiplier": 4.0,
+    "memory_mb": 0.0305,
+    "setup_cost": 4.0
+   },
+   {
+    "kind": "amg",
+    "multiplier": 8.0,
+    "memory_mb": 0.061,
+    "setup_cost": 8.0
+   }
+  ],
+  "recommended": "jacobi",
+  "recommended_reason": "tiny matrix: a scaling preconditioner already removes most of the error",
+  "rule": "memory and setup cost both scale by the same per-kind multiplier",
+  "verdict": "amg requested (0.1 MB, setup x8.0); house pick for 1000 nnz is jacobi — tiny matrix: a scaling preconditioner already removes most of the error"
+ },
+ "sparsity_check": {
+  "ok": true,
+  "slug": "petsc/petsc",
+  "op": "sparsity_check",
+  "n": 1000,
+  "nnz": 7000,
+  "density_pct": 0.7,
+  "nnz_per_row": 7.0,
+  "structural_class": "sparse",
+  "advisory": "CSR + a Krylov solver is the right shape",
+  "bytes_csr": 84000,
+  "rule": "class by density: <0.01/<1/<10/dense",
+  "verdict": "0.7000% density, 7.0 entries/row -> sparse; CSR + a Krylov solver is the right shape"
+ },
+ "fill_estimate": {
+  "ok": true,
+  "slug": "petsc/petsc",
+  "op": "fill_estimate",
+  "n": 1000,
+  "nnz": 7000,
+  "ordering": "amd",
+  "fill_factor": 1.5,
+  "nnz_filled": 10500,
+  "extra_bytes": 28000,
+  "extra_mb": 0.0267,
+  "table": [
+   {
+    "ordering": "metis",
+    "fill_factor": 1.2,
+    "nnz_filled": 8400,
+    "extra_bytes": 11200,
+    "extra_mb": 0.0107
+   },
+   {
+    "ordering": "amd",
+    "fill_factor": 1.5,
+    "nnz_filled": 10500,
+    "extra_bytes": 28000,
+    "extra_mb": 0.0267
+   },
+   {
+    "ordering": "rcm",
+    "fill_factor": 1.8,
+    "nnz_filled": 12600,
+    "extra_bytes": 44800,
+    "extra_mb": 0.0427
+   },
+   {
+    "ordering": "natural",
+    "fill_factor": 3.0,
+    "nnz_filled": 21000,
+    "extra_bytes": 112000,
+    "extra_mb": 0.1068
+   }
+  ],
+  "best_ordering": "metis",
+  "rule": "filled nnz = nnz x ordering factor (8 bytes per new entry)",
+  "verdict": "amd ordering: fill factor 1.5 -> 10500 nnz (0.03 MB extra); best is metis (factor 1.2)"
+ },
+ "partition_plan": {
+  "ok": true,
+  "slug": "KarypisLab/METIS",
+  "op": "partition_plan",
+  "n": 1000,
+  "edges": 4000,
+  "parts": 8,
+  "imbalance": 0.03,
+  "avg_degree": 8.0,
+  "vertices_per_part": 125.0,
+  "part_capacity": 128.75,
+  "cut_fraction": 0.3536,
+  "expected_cut_edges": 1414.2136,
+  "boundary_vertices": 1000.0,
+  "comm_bytes": 16000,
+  "comm_mb": 0.0153,
+  "rule": "good partitioners cut ~1/sqrt(p) of edges; boundary traffic = 2*cut*8 B",
+  "verdict": "1000 vertices / 8 parts ~ 125.0 each (cap 128.8 at 3.0% imbalance); expected cut 35.4% of 4000 edges"
+ },
+ "partition_quality": {
+  "ok": true,
+  "slug": "KarypisLab/METIS",
+  "op": "partition_quality",
+  "parts": 4,
+  "part_sizes": [
+   200,
+   198,
+   205,
+   190
+  ],
+  "min_part": 190,
+  "max_part": 205,
+  "avg_part": 198.25,
+  "imbalance": 0.034,
+  "load_balance_score": 96.6,
+  "cut_edges": null,
+  "total_edges": null,
+  "cut_ratio": null,
+  "grade": "good",
+  "rule": "imbalance = (max-avg)/avg; excellent if <=3% imbalance and <=15% cut",
+  "verdict": "4 parts, cut ratio unknown -> good partition"
+ },
+ "mesh_quality": {
+  "ok": true,
+  "slug": "OpenFOAM/OpenFOAM-dev",
+  "op": "mesh_quality",
+  "cells": 3,
+  "aspect_mean": 9.8667,
+  "aspect_max": 25.0,
+  "aspect_p95": 25.0,
+  "above_5": 1,
+  "above_20": 1,
+  "state": "requires repair",
+  "rule": "repair if max AR > 20 or skew > 0.95; marginal above AR 5 / skew 0.8",
+  "verdict": "mesh requires repair (aspect ratio 25.0, skewness 0.00)"
+ },
+ "cfd_budget": {
+  "ok": true,
+  "slug": "OpenFOAM/OpenFOAM-dev",
+  "op": "cfd_budget",
+  "cells": 1000000,
+  "dof": 1,
+  "steps": 1000,
+  "ranks": 4,
+  "flops": 200000000000.0,
+  "gflops": 200.0,
+  "per_rank_cells": 250000.0,
+  "memory_bytes": 1024000000,
+  "memory_mb": 976.5625,
+  "memory_per_rank_mb": 244.1406,
+  "wall_s": 25.0,
+  "wall_hours": 0.0069,
+  "per_step_ms": 25.0,
+  "rule": "200 FLOP per cell-dof-step at 2 GFLOP/s per core, 1 KB per cell-dof",
+  "verdict": "200 GFLOP over 1000000 cells x 1 dof x 1000 steps -> 25.0 s on 4 rank(s) (0.028 core-hours)"
+ },
+ "stability_check": {
+  "ok": true,
+  "slug": "OpenFOAM/OpenFOAM-dev",
+  "op": "stability_check",
+  "cfl_target": 0.5,
+  "vel": 1.0,
+  "dx": 0.01,
+  "dt": 0.001,
+  "nu": 0.0,
+  "courant": 0.1,
+  "diffusion_number": 0.0,
+  "adv_limit_s": 0.005,
+  "diff_limit_s": 1000000.0,
+  "stable_dt_s": 0.005,
+  "limiting_factor": "convection (Courant)",
+  "state": "stable",
+  "rule": "Co = u dt/dx <= 1 and nu dt/dx^2 <= 0.5",
+  "verdict": "Courant 0.100, diffusion 0.000 -> stable; stable dt <= 0.005 s, limited by convection (Courant)"
+ },
+ "bc_check": {
+  "ok": true,
+  "slug": "OpenFOAM/OpenFOAM-dev",
+  "op": "bc_check",
+  "count": 3,
+  "counts": {
+   "inlet": 1,
+   "outlet": 1,
+   "wall": 1,
+   "symmetry": 0,
+   "periodic": 0,
+   "other": 0
+  },
+  "boundaries": [
+   {
+    "raw": "inlet:1.2",
+    "kind": "inlet",
+    "spec": "1.2"
+   },
+   {
+    "raw": "outlet:pressure",
+    "kind": "outlet",
+    "spec": "pressure"
+   },
+   {
+    "raw": "wall:no-slip",
+    "kind": "wall",
+    "spec": "no-slip"
+   }
+  ],
+  "inlet_flow": 1.2,
+  "outlet_flow": 0.0,
+  "net_flow": 1.2,
+  "balance_ratio": null,
+  "balanced": false,
+  "numeric_bcs": 1,
+  "problems": [],
+  "rule": "mass in must equal mass out within 5%; inlet, outlet and wall required",
+  "verdict": "3 BC(s): 1 inlet / 1 outlet / 1 wall / 0 symmetry; consistent"
+ },
+ "grid_plan": {
+  "ok": true,
+  "slug": "FVCOM-GitHub/FVCOM",
+  "op": "grid_plan",
+  "domain_km": 50.0,
+  "res_m": 100.0,
+  "ranks": 4,
+  "cells_per_side": 500.0,
+  "cells": 250000.0,
+  "cells_per_rank": 62500.0,
+  "memory_bytes": 50000000,
+  "memory_mb": 47.6837,
+  "wave_speed_ms": 9.9045,
+  "timestep_s": 5.0482,
+  "steps_per_hour": 713.13,
+  "rule": "cells = (domain_km*1000/res_m)^2; dt = 0.5*dx/sqrt(g*10 m)",
+  "verdict": "500 x 500 = 2.5e+05 cells (6.25e+04 per rank); dt ~ 5.048 s from sqrt(g*h)=9.90 m/s"
+ },
+ "forcing_check": {
+  "ok": true,
+  "slug": "FVCOM-GitHub/FVCOM",
+  "op": "forcing_check",
+  "tide_amp": 1.0,
+  "storm_surge": 0.5,
+  "wind_ms": 15.0,
+  "still_water_level": 1.5,
+  "wave_setup": 0.3375,
+  "combined_level": 1.8375,
+  "category": "storm",
+  "wind_category": "moderate breeze",
+  "headroom_to_extreme_m": 1.1625,
+  "rule": "total = tide + surge + 0.0015*wind^2 (m); calm<0.5<moderate<1.5<storm<3<extreme",
+  "verdict": "tide 1.00 + surge 0.50 + setup 0.337 = 1.84 m -> storm (moderate breeze)"
+ },
+ "flood_scenario": {
+  "ok": true,
+  "slug": "FVCOM-GitHub/FVCOM",
+  "op": "flood_scenario",
+  "samples": 4,
+  "max_depth": 1.2,
+  "mean_depth": 0.45,
+  "min_depth": 0.0,
+  "exposed": 3,
+  "exposed_share": 0.75,
+  "dry_share": 0.25,
+  "above": [
+   {
+    "threshold_m": 0.1,
+    "count": 3,
+    "fraction": 0.75
+   },
+   {
+    "threshold_m": 0.5,
+    "count": 1,
+    "fraction": 0.25
+   },
+   {
+    "threshold_m": 1.0,
+    "count": 1,
+    "fraction": 0.25
+   }
+  ],
+  "thresholds": [
+   0.1,
+   0.5,
+   1.0
+  ],
+  "rule": "exposed = sample depth above the smallest threshold",
+  "verdict": "4 sample(s): max 1.20 m, mean 0.45 m; 75.0% exposed above 0.10 m"
+ },
+ "sediment_budget": {
+  "ok": true,
+  "slug": "FVCOM-GitHub/FVCOM",
+  "op": "sediment_budget",
+  "n_sources": 2,
+  "n_sinks": 1,
+  "source_total": 200.0,
+  "sink_total": 190.0,
+  "net": 10.0,
+  "closure_pct": 5.0,
+  "state": "closed",
+  "rule": "closure error = (sources - sinks)/sources; closed within +/-5%",
+  "verdict": "sources 200.0 vs sinks 190.0 -> +5.0% closure (closed)"
+ },
+ "obs_plan": {
+  "ok": true,
+  "slug": "brandon-rhodes/python-sgp4",
+  "op": "obs_plan",
+  "ra": 30.0,
+  "dec": 24.9,
+  "lat": 24.9,
+  "lst": 30.0,
+  "hour_angle_deg": 0.0,
+  "alt_deg": 90.0,
+  "zenith_deg": 0.0,
+  "airmass": 0.9997,
+  "visible": true,
+  "exposure_s": 300,
+  "exposure_min": 5.0,
+  "rule": "HA = lst - ra wrapped to [-180,180]; alt from spherical trig; visible when alt >= 15",
+  "verdict": "altitude 90.0 deg, HA 0.0 deg, airmass 1.000 -> well placed for observing"
+ },
+ "fov_plan": {
+  "ok": true,
+  "slug": "brandon-rhodes/python-sgp4",
+  "op": "fov_plan",
+  "pixel_scale": 1.0,
+  "pixels": 2048,
+  "field_arcsec": 2048.0,
+  "field_arcmin": 34.1333,
+  "field_deg": 0.5689,
+  "megapixels": 4.194,
+  "class": "medium-field",
+  "rule": "FOV = pixel_scale x pixels; wide-field >= 1 deg, high-resolution <= 10 arcmin",
+  "verdict": "1.0 arcsec/pixel x 2048 px = 34.1 arcmin (0.569 deg) -> medium-field"
+ },
+ "photometry_plan": {
+  "ok": true,
+  "slug": "brandon-rhodes/python-sgp4",
+  "op": "photometry_plan",
+  "mag": 18.0,
+  "zeropoint": 25.0,
+  "sky_mag": 21.0,
+  "aperture_px": 8.0,
+  "npix": 50.27,
+  "flux_ratio": 630.9573,
+  "sky_per_pixel": 39.8107,
+  "read_noise": 5.0,
+  "noise": 76.7451,
+  "snr": 8.22,
+  "quality": "marginal",
+  "rule": "flux = 10^(-0.4(mag-ZP)); noise = sqrt(src + npix(sky+rn^2) + npix*sky)",
+  "verdict": "source 631.0 e-, sky 39.811 e-/px over 50 px -> SNR 8.2 (marginal)"
+ },
+ "spectra_plan": {
+  "ok": true,
+  "slug": "brandon-rhodes/python-sgp4",
+  "op": "spectra_plan",
+  "wave_start": 400.0,
+  "wave_end": 700.0,
+  "wave_mid": 550.0,
+  "span": 300.0,
+  "resolution": 2000.0,
+  "delta_lambda": 0.275,
+  "channels": 1090,
+  "nyquist_channels": 2181,
+  "samples_per_element": 1.0,
+  "sampling_ok": false,
+  "rule": "dlambda = lambda_mid / R; Nyquist needs 2 samples per resolution element",
+  "verdict": "400-700 A, R=2000 -> dlambda 0.2750 A over 1090 channels; critically sampled: bin 2x (2181 channels) for Nyquist"
+ },
+ "signal_plan": {
+  "ok": true,
+  "slug": "gnss-sdr/gnss-sdr",
+  "op": "signal_plan",
+  "cn0": 45.0,
+  "integration_ms": 1.0,
+  "bandwidth_hz": 2000000.0,
+  "integration_s": 0.001,
+  "snr_db": 15.0,
+  "threshold_db": 14.0,
+  "margin_db": 1.0,
+  "detected": true,
+  "rule": "SNR_dB = C/N0 + 10log10(T) - 10log10(B); detect at >= 14 dB",
+  "verdict": "C/N0 45.0 dB-Hz over 1.000 ms at 2e+06 Hz -> SNR 15.0 dB, margin +1.0 dB (detectable)"
+ },
+ "position_budget": {
+  "ok": true,
+  "slug": "gnss-sdr/gnss-sdr",
+  "op": "position_budget",
+  "n_sats": 8,
+  "uere_m": 3.0,
+  "hdop": 1.2,
+  "vdop": 1.8,
+  "horizontal_m": 3.6,
+  "vertical_m": 5.4,
+  "radius_3d_m": 6.49,
+  "accuracy_class": "m-class",
+  "geometry": "strong",
+  "fix_possible": true,
+  "rule": "accuracy = UERE x DOP; cm<0.1 m, dm<1 m, m<15 m else 10 m class",
+  "verdict": "UERE 3.0 m, HDOP 1.20 / VDOP 1.80 -> 3.6 m horizontal, 5.4 m vertical: m-class"
+ },
+ "acq_plan": {
+  "ok": true,
+  "slug": "gnss-sdr/gnss-sdr",
+  "op": "acq_plan",
+  "search_bins": 20000,
+  "dwell_s": 0.001,
+  "channels": 12,
+  "satellites": 32,
+  "per_satellite_s": 20.0,
+  "serial_all_s": 640.0,
+  "parallel_all_s": 53.33,
+  "parallel_gain": 12.0,
+  "rule": "time = bins x dwell; 32 satellites multiplexed over 12 parallel channels",
+  "verdict": "20000 bins x 0.001 s = 20.0 s per satellite; 32 sats over 12 channels = 53.3 s"
+ },
+ "sim_plan": {
+  "ok": true,
+  "slug": "erincatto/box2d",
+  "op": "sim_plan",
+  "fps": 60.0,
+  "steps": 1000,
+  "bodies": 100,
+  "ms_per_frame": 3.9905,
+  "budget_ms": 16.6667,
+  "budget_use": 0.2394,
+  "real_time_feasible": true,
+  "total_s": 3.991,
+  "total_minutes": 0.067,
+  "rule": "ms/frame ~= 0.02 * bodies^1.15; feasible when under 1000/fps",
+  "verdict": "100 bodies -> 3.99 ms/frame vs 16.67 ms budget: real-time feasible (3.99 s for 1000 steps)"
+ },
+ "timestep_check": {
+  "ok": true,
+  "slug": "erincatto/box2d",
+  "op": "timestep_check",
+  "stiffness": 1000.0,
+  "mass": 1.0,
+  "dt": 0.016,
+  "omega": 31.6228,
+  "stable_dt_s": 0.012649,
+  "ratio": 1.2649,
+  "state": "marginal",
+  "substeps_needed": 2,
+  "rule": "omega = sqrt(k/m); explicit stable dt = 0.2 * 2/omega; ratio = dt/stable",
+  "verdict": "omega 31.62 rad/s -> stable dt 0.01265 s; using 0.0160 s (ratio 1.26): marginal"
+ },
+ "contact_budget": {
+  "ok": true,
+  "slug": "erincatto/box2d",
+  "op": "contact_budget",
+  "bodies": 100,
+  "pairs": 4950,
+  "iterations": 10,
+  "us_per_test": 2.0,
+  "narrow_phase_tests": 49500,
+  "cost_us": 99000.0,
+  "cost_ms": 99.0,
+  "budget_ms": 16.667,
+  "fits_60fps": false,
+  "broad_phase_savings": 0.0,
+  "rule": "cost = pairs x iterations x 2 us; compare with 16.7 ms per frame at 60 fps",
+  "verdict": "100 bodies / 4950 pairs x 10 iters = 99.00 ms/frame: over the 16.7 ms frame budget at 60 fps"
+ },
+ "mol_check": {
+  "ok": true,
+  "slug": "rdkit/rdkit",
+  "op": "mol_check",
+  "formula": "C6H6",
+  "mass": 78.11,
+  "logp": 2.1,
+  "hbd": 0,
+  "hba": 0,
+  "violations": [],
+  "violation_count": 0,
+  "passes_ro5": true,
+  "drug_like": true,
+  "rule": "Lipinski: mass<=500, logp<=5, hbd<=5, hba<=10",
+  "verdict": "C6H6: 0 violation(s) -> drug-like (passes Ro5)"
+ },
+ "smiles_stats": {
+  "ok": true,
+  "slug": "rdkit/rdkit",
+  "op": "smiles_stats",
+  "smiles": "c1ccccc1",
+  "heavy_atoms": 6,
+  "rings": 1,
+  "branches": 0,
+  "bonds": 6,
+  "aromatic": true,
+  "elements": {
+   "C": 6
+  },
+  "formula": "C6",
+  "ring_closures": 2,
+  "rule": "bonds = atoms - 1 + rings; ring closure digits are counted in pairs",
+  "verdict": "C6: 6 heavy atoms, 1 ring(s), 0 branch(es), ~6 bonds, aromatic"
+ },
+ "conformer_plan": {
+  "ok": true,
+  "slug": "rdkit/rdkit",
+  "op": "conformer_plan",
+  "rot_bonds": 3,
+  "samples": 50,
+  "combinations": 27,
+  "conformers": 1350,
+  "cpu_seconds": 675.0,
+  "cpu_hours": 0.1875,
+  "state": "interactive",
+  "rule": "conformers = min(3^rot, 100000) x samples at 0.5 s each",
+  "verdict": "3 rotatable bond(s) -> 27 combinations x 50 samples = 1350 conformers, 0.19 CPU hours (interactive)"
+ },
+ "descriptor_plan": {
+  "ok": true,
+  "slug": "rdkit/rdkit",
+  "op": "descriptor_plan",
+  "count": 4,
+  "descriptors": [
+   "mw",
+   "logp",
+   "tpsa",
+   "morgan"
+  ],
+  "classes": {
+   "topological": 3,
+   "geometric": 0,
+   "electronic": 0,
+   "fingerprint": 1
+  },
+  "assigned": [
+   {
+    "name": "mw",
+    "class": "topological"
+   },
+   {
+    "name": "logp",
+    "class": "topological"
+   },
+   {
+    "name": "tpsa",
+    "class": "topological"
+   },
+   {
+    "name": "morgan",
+    "class": "fingerprint"
+   }
+  ],
+  "heavy_descriptors": 0,
+  "seconds_per_molecule": 0.013,
+  "seconds_per_1000": 13.0,
+  "state": "instant (topological + fingerprints only)",
+  "rule": "class by name heuristic; cost 0.001/0.01/0.25/0.4 s per descriptor",
+  "verdict": "4 descriptor(s): 3 topological, 0 geometric, 0 electronic, 1 fingerprint -> 0.013 s/molecule (instant (topological + fingerprints only))"
+ },
+ "kernel_plan": {
+  "ok": true,
+  "slug": "mit-pdos/xv6-public",
+  "op": "kernel_plan",
+  "required": [
+   "sched",
+   "mm",
+   "ipc",
+   "vfs",
+   "net"
+  ],
+  "implemented": [
+   "sched",
+   "mm",
+   "ipc"
+  ],
+  "missing": [
+   "vfs",
+   "net"
+  ],
+  "extras": [],
+  "unknown": [],
+  "coverage_pct": 60.0,
+  "next_subsystem": "vfs",
+  "loc_remaining_estimate": 7500,
+  "dependency_order": [
+   "sched",
+   "mm",
+   "ipc",
+   "vfs",
+   "net"
+  ],
+  "verdict": "implement vfs first, then net",
+  "rule": "sched cannot be tested before mm, ipc needs sched, and vfs/net sit on ipc"
+ },
+ "iso_plan": {
+  "ok": true,
+  "slug": "mit-pdos/xv6-public",
+  "op": "iso_plan",
+  "compression": "xz",
+  "ratio": 0.35,
+  "source_mb": 64.0,
+  "final_mb": 22.4,
+  "saving_mb": 41.6,
+  "saving_pct": 65.0,
+  "decompress_ms": 248.8889,
+  "decompress_cpu": "multi-core grind",
+  "size_tier": "tiny",
+  "ranked": [
+   {
+    "compression": "xz",
+    "final_mb": 22.4
+   },
+   {
+    "compression": "zstd",
+    "final_mb": 25.6
+   },
+   {
+    "compression": "gzip",
+    "final_mb": 28.8
+   },
+   {
+    "compression": "lz4",
+    "final_mb": 38.4
+   },
+   {
+    "compression": "none",
+    "final_mb": 64.0
+   }
+  ],
+  "note": "smallest image, most expensive decompression",
+  "verdict": "xz lands at 22.4 MB with ~248.8889 ms of decompression",
+  "rule": "measure the decompress_ms against boot_budget: image time is boot time"
+ },
+ "syscall_plan": {
+  "ok": true,
+  "slug": "mit-pdos/xv6-public",
+  "op": "syscall_plan",
+  "n_syscalls": 200,
+  "table_bytes": 3200,
+  "table_kb": 3.125,
+  "entry_bytes": 16,
+  "dispatch_ns": 50.0,
+  "capacity_calls_s": 20000000.0,
+  "calls_per_s": 1000.0,
+  "utilisation_pct": 0.005,
+  "headroom_calls_s": 19999000.0,
+  "headroom_pct": 99.995,
+  "scheme": "flat table: one array index per syscall number, no search",
+  "verdict": "comfortable: 1000.0 calls/s uses 0.005% of the 20.0 M/s dispatch capacity",
+  "rule": "table memory is trivial; the cost that bites is the per-call indirection"
+ },
+ "boot_budget": {
+  "ok": true,
+  "slug": "mit-pdos/xv6-public",
+  "op": "boot_budget",
+  "budget_ms": 1000.0,
+  "stage_count": 4,
+  "stages": [
+   {
+    "stage": "firmware",
+    "requested": 10.0,
+    "share_pct": 10.0,
+    "raw_ms": 100.0,
+    "allocated_ms": 100.0,
+    "floor_applied": false,
+    "overrun": false
+   },
+   {
+    "stage": "init",
+    "requested": 20.0,
+    "share_pct": 20.0,
+    "raw_ms": 200.0,
+    "allocated_ms": 200.0,
+    "floor_applied": false,
+    "overrun": false
+   },
+   {
+    "stage": "kernel",
+    "requested": 40.0,
+    "share_pct": 40.0,
+    "raw_ms": 400.0,
+    "allocated_ms": 400.0,
+    "floor_applied": false,
+    "overrun": false
+   },
+   {
+    "stage": "services",
+    "requested": 30.0,
+    "share_pct": 30.0,
+    "raw_ms": 300.0,
+    "allocated_ms": 300.0,
+    "floor_applied": false,
+    "overrun": false
+   }
+  ],
+  "allocated_ms": 1000.0,
+  "slack_ms": 0.0,
+  "feasible": true,
+  "overruns": [],
+  "largest_stage": "kernel",
+  "verdict": "fits exactly: kernel takes the largest slice of 1000.0 ms",
+  "rule": "every stage keeps a 1 ms floor; the split is proportional to the requested share"
+ },
+ "desktop_plan": {
+  "ok": true,
+  "slug": "electron/electron",
+  "op": "desktop_plan",
+  "platforms": [
+   "windows",
+   "macos",
+   "linux"
+  ],
+  "channels": [
+   "stable",
+   "beta"
+  ],
+  "builds": 6,
+  "artefact_count": 20,
+  "matrix": [
+   {
+    "platform": "windows",
+    "channel": "stable",
+    "artefacts": [
+     "windows-stable.nsis",
+     "windows-stable.msi",
+     "windows-stable.msix"
+    ],
+    "artefact_count": 3,
+    "signing": "Authenticode (EV preferred)",
+    "store": "Microsoft Store optional; SmartScreen only trusts a signed installer",
+    "channel_note": "promote only from a build that passed the full matrix"
+   },
+   {
+    "platform": "windows",
+    "channel": "beta",
+    "artefacts": [
+     "windows-beta.nsis",
+     "windows-beta.msi",
+     "windows-beta.msix"
+    ],
+    "artefact_count": 3,
+    "signing": "Authenticode (EV preferred)",
+    "store": "Microsoft Store optional; SmartScreen only trusts a signed installer",
+    "channel_note": "separate app id or update channel, otherwise two icons appear"
+   },
+   {
+    "platform": "macos",
+    "channel": "stable",
+    "artefacts": [
+     "macos-stable.dmg",
+     "macos-stable.pkg",
+     "macos-stable.zip"
+    ],
+    "artefact_count": 3,
+    "signing": "Developer ID + notarization",
+    "store": "Mac App Store needs the sandbox entitlement and a separate build",
+    "channel_note": "promote only from a build that passed the full matrix"
+   },
+   {
+    "platform": "macos",
+    "channel": "beta",
+    "artefacts": [
+     "macos-beta.dmg",
+     "macos-beta.pkg",
+     "macos-beta.zip"
+    ],
+    "artefact_count": 3,
+    "signing": "Developer ID + notarization",
+    "store": "Mac App Store needs the sandbox entitlement and a separate build",
+    "channel_note": "separate app id or update channel, otherwise two icons appear"
+   },
+   {
+    "platform": "linux",
+    "channel": "stable",
+    "artefacts": [
+     "linux-stable.appimage",
+     "linux-stable.deb",
+     "linux-stable.rpm",
+     "linux-stable.tar.zst"
+    ],
+    "artefact_count": 4,
+    "signing": "detached GPG signature over the checksums",
+    "store": "Flathub / Snap Store ship their own sandbox rules",
+    "channel_note": "promote only from a build that passed the full matrix"
+   },
+   {
+    "platform": "linux",
+    "channel": "beta",
+    "artefacts": [
+     "linux-beta.appimage",
+     "linux-beta.deb",
+     "linux-beta.rpm",
+     "linux-beta.tar.zst"
+    ],
+    "artefact_count": 4,
+    "signing": "detached GPG signature over the checksums",
+    "store": "Flathub / Snap Store ship their own sandbox rules",
+    "channel_note": "separate app id or update channel, otherwise two icons appear"
+   }
+  ],
+  "platform_notes": {
+   "windows": {
+    "formats": [
+     "nsis",
+     "msi",
+     "msix"
+    ],
+    "signing": "Authenticode (EV preferred)",
+    "store": "Microsoft Store optional; SmartScreen only trusts a signed installer"
+   },
+   "macos": {
+    "formats": [
+     "dmg",
+     "pkg",
+     "zip"
+    ],
+    "signing": "Developer ID + notarization",
+    "store": "Mac App Store needs the sandbox entitlement and a separate build"
+   },
+   "linux": {
+    "formats": [
+     "appimage",
+     "deb",
+     "rpm",
+     "tar.zst"
+    ],
+    "signing": "detached GPG signature over the checksums",
+    "store": "Flathub / Snap Store ship their own sandbox rules"
+   }
+  },
+  "warnings": [],
+  "verdict": "6 build(s) produce 20 artefact(s); sign windows and macos or they will not install",
+  "rule": "one build per platform x channel, and never ship a channel that skipped signing"
+ },
+ "bundle_plan": {
+  "ok": true,
+  "slug": "electron/electron",
+  "op": "bundle_plan",
+  "source_mb": 100.0,
+  "assets_total": 3,
+  "assets_unique": 2,
+  "duplicates": [
+   "a"
+  ],
+  "duplicate_count": 1,
+  "dedupe_ratio": 0.6667,
+  "effective_mb": 66.67,
+  "dedupe_saving_mb": 33.33,
+  "targets": {
+   "windows": 76.6705,
+   "macos": 73.337,
+   "linux": 70.0035
+  },
+  "target_notes": {
+   "windows": "nsis/msi adds its own stub and installer data",
+   "macos": "dmg adds the disk-image overhead plus stapled notarization",
+   "linux": "appimage/deb are close to the raw payload"
+  },
+  "largest_target": "windows",
+  "verdict": "drop 1 duplicate asset(s): 33.33 MB saved before packing, windows is largest at 76.6705 MB",
+  "rule": "a duplicated asset name is assumed to ship twice, so size scales with the unique ratio"
+ },
+ "sign_plan": {
+  "ok": true,
+  "slug": "electron/electron",
+  "op": "sign_plan",
+  "platforms": [
+   "windows",
+   "macos"
+  ],
+  "key_store": "file",
+  "key_store_label": "key file on disk",
+  "key_store_level": 0,
+  "secure": false,
+  "key_store_detail": "exportable: one bad backup or commit leaks it permanently",
+  "steps": {
+   "windows": [
+    "keep the code-signing key in an HSM or token, never on disk",
+    "sign every .exe/.dll with Authenticode (EV if SmartScreen must trust you)",
+    "timestamp the signature so it outlives the certificate",
+    "verify with signtool verify /pa /all before publishing"
+   ],
+   "macos": [
+    "codesign with a Developer ID Application certificate",
+    "enable the hardened runtime, no exceptions without a reason",
+    "submit to notarytool and wait for Accepted",
+    "staple the ticket so the first offline launch works"
+   ]
+  },
+  "step_count": 8,
+  "blocked": [
+   "windows",
+   "macos"
+  ],
+  "allowed": [],
+  "warnings": [],
+  "verdict": "windows, macos cannot be signed from key file on disk: move the key to an HSM or cloud KMS",
+  "rule": "a signing key is only as strong as the store it lives in; file keys are burned keys"
+ },
+ "runtime_budget": {
+  "ok": true,
+  "slug": "electron/electron",
+  "op": "runtime_budget",
+  "binary_mb": 20.0,
+  "ram_mb": 60.0,
+  "cold_start_ms": 218.0,
+  "cold_start_s": 0.218,
+  "breakdown_ms": {
+   "base": 80.0,
+   "binary": 120.0,
+   "ram": 18.0
+  },
+  "dominant_term": "binary",
+  "tier": "light",
+  "per_mb_ms": {
+   "binary": 6.0,
+   "ram": 0.3
+  },
+  "verdict": "light: 218.0 ms cold start, binary dominates and it is cheap",
+  "rule": "cold start is 80 ms plus 6 ms per binary MB plus 0.3 ms per resident MB"
+ },
+ "browser_profile": {
+  "ok": true,
+  "slug": "qutebrowser/qutebrowser",
+  "op": "browser_profile",
+  "engine": "gecko",
+  "score": 85.0,
+  "base_score": 65,
+  "hardening": [
+   "js",
+   "dns-over-https"
+  ],
+  "not_applied": [
+   "telemetry",
+   "strict-fingerprint",
+   "extensions-disabled"
+  ],
+  "tradeoffs": [
+   "js: disabling JS breaks most sites; allow it per-site instead",
+   "dns-over-https: needs a trusted resolver; local DNS names stop resolving"
+  ],
+  "unknown": [],
+  "js_engine": "SpiderMonkey",
+  "engine_defaults": "content blocking and telemetry opt-out are config-only in Firefox",
+  "engine_strength": "the most configurable engine; qutebrowser and Nyxt sit on it",
+  "verdict": "hardened profile (85.0/100): expect breakage as the price",
+  "rule": "score = engine base + the hardening you actually enabled, capped at 100"
+ },
+ "browser_privacy_check": {
+  "ok": true,
+  "slug": "qutebrowser/qutebrowser",
+  "op": "browser_privacy_check",
+  "required": [
+   "no-telemetry",
+   "dns-encrypted",
+   "third-party-cookie-block",
+   "fingerprint-resistance",
+   "no-phone-home"
+  ],
+  "satisfied": [
+   "no-telemetry",
+   "dns-encrypted"
+  ],
+  "missing": [
+   "third-party-cookie-block",
+   "fingerprint-resistance",
+   "no-phone-home"
+  ],
+  "gaps": [
+   {
+    "feature": "third-party-cookie-block",
+    "weight": 20
+   },
+   {
+    "feature": "fingerprint-resistance",
+    "weight": 30
+   },
+   {
+    "feature": "no-phone-home",
+    "weight": 15
+   }
+  ],
+  "unknown_or_extra": [],
+  "coverage_pct": 40.0,
+  "score": 35.0,
+  "verdict": "3 of 5 gaps; close third-party-cookie-block first (worth 20 points)",
+  "rule": "fingerprint-resistance is the heaviest item: it is what links sessions"
+ },
+ "engine_budget": {
+  "ok": true,
+  "slug": "qutebrowser/qutebrowser",
+  "op": "engine_budget",
+  "tabs": 20,
+  "ram_mb": 8192.0,
+  "per_tab_mb": {
+   "gecko": 150.0,
+   "chromium": 120.0
+  },
+  "total_mb_gecko": 3000.0,
+  "total_mb_chromium": 2400.0,
+  "headroom_mb": 5192.0,
+  "headroom_pct": 63.3789,
+  "utilisation_pct": 36.6211,
+  "max_tabs_gecko": 46,
+  "max_tabs_chromium": 58,
+  "verdict": "comfortable: 3000.0 MB for 20 tabs is 36.6211% of 8192.0 MB",
+  "rule": "the worst case (gecko, 150 MB/tab) is the number that decides the tier"
+ },
+ "automation_plan": {
+  "ok": true,
+  "slug": "Skyvern-AI/skyvern",
+  "op": "automation_plan",
+  "steps": 12,
+  "selectors": 2,
+  "selector_kinds": {
+   "robust": 1,
+   "brittle": 1,
+   "unknown": 0,
+   "empty": 0
+  },
+  "brittle": 1,
+  "brittle_ratio": 0.5,
+  "retries_recommended": 3,
+  "estimated_success": 0.785,
+  "estimated_success_pct": 78.5,
+  "detail": [
+   {
+    "selector": "//div[3]/span",
+    "kind": "brittle",
+    "reason": "xpath: breaks on any structural change"
+   },
+   {
+    "selector": "role=button",
+    "kind": "robust",
+    "reason": "role/text/testid hook survives a redesign"
+   }
+  ],
+  "verdict": "1 of 2 selectors are brittle (xpath/positional): rewrite them as role= or data-testid= before trusting this flow",
+  "rule": "role/text/data-testid survive a redesign; xpath and nth-child do not"
+ },
+ "stealth_check": {
+  "ok": true,
+  "slug": "Skyvern-AI/skyvern",
+  "op": "stealth_check",
+  "flags": [
+   "webdriver",
+   "canvas"
+  ],
+  "unknown": [],
+  "surfaces_total": 8,
+  "surfaces_covered": 2,
+  "covered_pct": 25.0,
+  "exposed": [
+   {
+    "surface": "webgl",
+    "detail": "the WebGL renderer/vendor string names the GPU and driver"
+   },
+   {
+    "surface": "timezone",
+    "detail": "Intl timezone and locale contradict the claimed geography"
+   },
+   {
+    "surface": "navigator",
+    "detail": "plugins, mimeTypes and permissions reveal the headless profile"
+   },
+   {
+    "surface": "cdc",
+    "detail": "driver globals such as $cdc_asdjflasutopfhvcZLmcfl_ leak ChromeDriver"
+   },
+   {
+    "surface": "plugin",
+    "detail": "the empty plugin array is itself a headless fingerprint"
+   },
+   {
+    "surface": "ua",
+    "detail": "the user-agent string announces HeadlessChrome"
+   }
+  ],
+  "risk_score": 75.0,
+  "verdict": "high risk (75.0): 6 surfaces still identify the session",
+  "rule": "use only on infrastructure you own or are authorised to test; evading a site's bot policy is a terms-of-service decision, not a technical one"
+ },
+ "session_budget": {
+  "ok": true,
+  "slug": "Skyvern-AI/skyvern",
+  "op": "session_budget",
+  "sessions": 50,
+  "proxies": 2,
+  "sessions_per_proxy": 25.0,
+  "rotate_at": 10,
+  "rotation_required": true,
+  "proxies_required": 5,
+  "proxies_short": 3,
+  "concurrency_cap": 8,
+  "concurrency_per_proxy": 4,
+  "verdict": "25.0 session(s) per proxy is over the 10 cap: rotate, 3 proxies short",
+  "rule": "more than 10 sessions per egress is the point a single IP starts to look like a bot"
+ },
+ "device_map": {
+  "ok": true,
+  "slug": "ZoneMinder/zoneminder",
+  "op": "device_map",
+  "devices": 1,
+  "protocols": {
+   "zigbee": 1
+  },
+  "protocol_count": 1,
+  "by_protocol": {
+   "zigbee": [
+    "lamp"
+   ]
+  },
+  "rooms": {
+   "hall": [
+    "lamp"
+   ]
+  },
+  "room_count": 1,
+  "duplicates": [],
+  "duplicate_count": 0,
+  "no_protocol": [],
+  "no_room": [],
+  "protocol_notes": {
+   "zigbee": "needs a coordinator (Zigbee2MQTT / deCONZ) and a mesh that reaches the room"
+  },
+  "verdict": "1 device(s) across 1 protocol(s) and 1 room(s)",
+  "rule": "one canonical device name, one protocol per device, one room per device"
+ },
+ "home_scene_plan": {
+  "__error__": "no payload"
+ },
+ "event_budget": {
+  "ok": true,
+  "slug": "ZoneMinder/zoneminder",
+  "op": "event_budget",
+  "devices": 50,
+  "events_per_min": 4.0,
+  "per_device_msg_s": 0.0667,
+  "per_device_msg_hour": 240.12,
+  "messages_per_s": 3.335,
+  "messages_per_day": 288144.0,
+  "broker_capacity": 1000.0,
+  "headroom_msg_s": 996.665,
+  "headroom_pct": 99.6665,
+  "utilisation_pct": 0.3335,
+  "verdict": "comfortable: 3.335 msg/s of 1000.0, 0.3335% used",
+  "rule": "one retained-state message per state change; polling multiplies the rate by the poll interval"
+ },
+ "entity_plan": {
+  "ok": true,
+  "slug": "SanderMertens/flecs",
+  "op": "entity_plan",
+  "entities": 10000,
+  "components": [
+   "render",
+   "transform"
+  ],
+  "component_count": 2,
+  "bytes_per_component": 16,
+  "bytes_per_entity": 32,
+  "total_bytes": 320000,
+  "total_mb": 0.3052,
+  "chunk_entities": 2048,
+  "chunk_bytes": 65536,
+  "chunk_kb": 64.0,
+  "tier": "small",
+  "verdict": "0.3052 MB for 10000 entities: fits comfortably, chunk at 2048 entities",
+  "rule": "n x components is the dense upper bound; real cost is chunks x archetypes"
+ },
+ "archetype_plan": {
+  "ok": true,
+  "slug": "SanderMertens/flecs",
+  "op": "archetype_plan",
+  "component_sets": 2,
+  "archetypes": 2,
+  "unique_archetypes": 2,
+  "avg_components": 2.0,
+  "fragmentation_pct": 100.0,
+  "single_component_archetypes": 0,
+  "malformed": 0,
+  "archetype_rows": [
+   {
+    "components": [
+     "render",
+     "transform"
+    ],
+    "entities": 1
+   },
+   {
+    "components": [
+     "ai",
+     "transform"
+    ],
+    "entities": 1
+   }
+  ],
+  "verdict": "100% fragmentation: almost every entity is its own archetype, batch the component adds",
+  "rule": "fragmentation here is unique archetypes / supplied component sets (the entity proxy)"
+ },
+ "query_cost": {
+  "ok": true,
+  "slug": "SanderMertens/flecs",
+  "op": "query_cost",
+  "components": 2,
+  "counts": {
+   "ai": 100,
+   "render": 900
+  },
+  "rarest": "ai",
+  "rarest_count": 100,
+  "largest": "render",
+  "largest_count": 900,
+  "drive_order": [
+   "ai",
+   "render"
+  ],
+  "query_all_count": 100,
+  "query_any_upper": 900,
+  "naive_scan": 1000,
+  "saving_pct": 90.0,
+  "selectivity": 0.111111,
+  "selectivity_pct": 11.1111,
+  "zero_components": [],
+  "verdict": "drive from ai (100 entities, 11.1111% of the world) and filter the rest",
+  "rule": "an AND query costs the smallest list; an OR query is bounded by the world, not by the sum"
+ },
+ "topic_plan": {
+  "ok": true,
+  "slug": "MaartenGr/BERTopic",
+  "op": "topic_plan",
+  "n_docs": 1000,
+  "vocab": 5000,
+  "topics": 22,
+  "docs_per_topic": 45.4545,
+  "vocab_pressure": 5.0,
+  "pressure_band": "normal",
+  "min_topic_size": 15,
+  "model_mb": 0.8392,
+  "model_bytes": 880000,
+  "outlier_share": 0.2,
+  "expected_outliers": 200,
+  "rule": "topics = round(sqrt(n_docs/2)) clamped 2..200; memory = vocab x min(topics,64) x 8 bytes",
+  "advice": [
+   "raise min_topic_size before you raise the topic count",
+   "small topics (<10 docs) are noise, not themes",
+   "keep outliers in a -1 bucket and report their share"
+  ],
+  "verdict": "22 topics for 1000 docs (45.5 docs/topic, normal vocabulary pressure)"
+ },
+ "keyphrase_plan": {
+  "ok": true,
+  "slug": "MaartenGr/BERTopic",
+  "op": "keyphrase_plan",
+  "n_docs": 1000,
+  "top_k": 10,
+  "candidates": 10000,
+  "kept_after_dedupe": 6500,
+  "dedupe_saved": 3500,
+  "dedupe_factor": 0.35,
+  "doc_embeddings": 1000,
+  "mmr_operations": 100000,
+  "estimated_seconds": 21.5,
+  "cost_class": "low",
+  "rule": "candidates = n_docs x top_k; MMR re-ranking costs k^2 per document",
+  "advice": [
+   "extract once per document, dedupe globally, then score",
+   "keep phrases that appear in >=2 documents; one-off phrases are noise",
+   "YAKE needs no embedding pass, KeyBERT does: pick per budget"
+  ],
+  "verdict": "10000 candidates across 1000 docs (6500 after dedupe, low cost)"
+ },
+ "sentiment_plan": {
+  "ok": true,
+  "slug": "MaartenGr/BERTopic",
+  "op": "sentiment_plan",
+  "classes": 3,
+  "lexicon_size": 7500,
+  "terms_per_class": 2500.0,
+  "lexicon_coverage": 1.0,
+  "chance_agreement": 0.3333,
+  "expected_agreement": 0.85,
+  "kappa_estimate": 0.775,
+  "kappa_band": "substantial",
+  "compound_cut": 0.05,
+  "neutral_band": [
+   -0.05,
+   0.05
+  ],
+  "rule": "kappa = (observed - chance) / (1 - chance); chance = 1 / labels",
+  "advice": [
+   "report kappa, never raw accuracy on a balanced set",
+   "class imbalance drags chance agreement down: recheck the baseline",
+   "classes assumed balanced; imbalance pushes chance agreement down"
+  ],
+  "verdict": "3 classes at 2500 terms each -> expected kappa 0.775 (substantial)"
+ },
+ "dedup_plan": {
+  "ok": true,
+  "slug": "MaartenGr/BERTopic",
+  "op": "dedup_plan",
+  "records": 10000,
+  "threshold": 0.9,
+  "bands": 20,
+  "pairwise_comparisons": 49995000,
+  "blocked_comparisons": 200000,
+  "speedup_factor": 249.975,
+  "candidate_pairs": 5000,
+  "exact_seconds": 2.0,
+  "total_seconds": 2.2,
+  "naive_hours": 5.555,
+  "rule": "full pairwise = n(n-1)/2; blocking compares only inside a band (b=20), so ~n*b pairs",
+  "advice": [
+   "block first, compare second: 49995000 pairs become 200000",
+   "keep the threshold high (>=0.85) or near-duplicates flood the output",
+   "store a stable record id with every cluster so merges are reversible"
+  ],
+  "verdict": "10000 records: 49995000 pairwise -> 200000 blocked pairs (250x), about 2s of real work"
+ },
+ "spell_plan": {
+  "ok": true,
+  "slug": "MaartenGr/BERTopic",
+  "op": "spell_plan",
+  "vocab": 50000,
+  "text_len": 5000,
+  "avg_word_len": 5.4,
+  "words_per_document": 781,
+  "lookups": 1562,
+  "dictionary_mb": 2.594,
+  "delete_index_mb": 14.0076,
+  "edit_candidates_per_word": 1574.64,
+  "total_edit_candidates": 1229793,
+  "naive_seconds": 0.246,
+  "symspell_seconds": 0.0084,
+  "symspell_speedup": 29.2857,
+  "cost_class": "low",
+  "rule": "edit-distance-2 space = 54 x wordlen^2 candidates per word; SymSpell trades a delete index for that space",
+  "advice": [
+   "keep the dictionary plus the delete index in memory, not on disk",
+   "cap the word length at ~20 or the edit space explodes",
+   "never auto-correct proper nouns without a whitelist"
+  ],
+  "verdict": "50000 dictionary entries (2.6 MB + 14.0 MB delete index), low cost"
+ },
+ "language_check": {
+  "ok": true,
+  "slug": "MaartenGr/BERTopic",
+  "op": "language_check",
+  "characters": 36,
+  "words": 6,
+  "sentences": 2,
+  "script": "latin",
+  "content_terms_ascii": 5,
+  "avg_word_len": 4.8333,
+  "unique_word_ratio": 1.0,
+  "non_ascii_ratio": 0.0,
+  "digit_ratio": 0.0,
+  "words_per_sentence": 3.0,
+  "reading_seconds": 1.6364,
+  "reading_minutes": 0.0273,
+  "wpm": 220.0,
+  "issues": [],
+  "issue_count": 0,
+  "rule": "flag only what a human must look at: bad decoding, digit storms, repetition and run-on sentences",
+  "verdict": "clean"
+ },
+ "parse_plan": {
+  "ok": true,
+  "slug": "lukas-blecher/LaTeX-OCR",
+  "op": "parse_plan",
+  "pages": 100,
+  "tables": 20,
+  "forms": 5,
+  "extraction_units": 125,
+  "seconds": 187.5,
+  "minutes": 3.125,
+  "seconds_per_unit": 1.5,
+  "primary_engine": "pdfplumber",
+  "engines": [
+   {
+    "unit": "page text",
+    "units": 100,
+    "engine": "pypdf text layer"
+   },
+   {
+    "unit": "tables",
+    "units": 20,
+    "engine": "pdfplumber (lattice, stream fallback)"
+   },
+   {
+    "unit": "forms",
+    "units": 5,
+    "engine": "pdfplumber AcroForm reader"
+   }
+  ],
+  "ocr_assumed": false,
+  "fallbacks": [
+   "no text layer -> tesseract (plain text, fastest)",
+   "layout + reading order -> surya",
+   "math / LaTeX-heavy pages -> nougat",
+   "ruled tables Camelot cannot solve -> pdfplumber stream mode"
+  ],
+  "rule": "1.5 s per extraction unit (page, table, form); OCR is not assumed until a page proves it has no text layer",
+  "advice": [
+   "probe one page per document before the full run",
+   "keep page indices with every extracted unit for citations",
+   "a scanned page silently returns empty text: check the text layer"
+  ],
+  "verdict": "125 units ~= 3.1 min, start with pdfplumber"
+ },
+ "layout_plan": {
+  "ok": true,
+  "slug": "lukas-blecher/LaTeX-OCR",
+  "op": "layout_plan",
+  "page": [
+   1700,
+   2200
+  ],
+  "page_area_px": 3740000,
+  "boxes_total": 3,
+  "boxes_considered": 3,
+  "usable": 3,
+  "invalid": 0,
+  "degenerate": 0,
+  "duplicates": 1,
+  "out_of_bounds": 1,
+  "inside": 2,
+  "mean_box_area_px": 5400.0,
+  "union_area_px": 8100,
+  "coverage": 0.0022,
+  "summed_coverage": 0.0043,
+  "overlap_pairs_high": 1,
+  "overlap_pairs": [
+   {
+    "a": 0,
+    "b": 1,
+    "iou": 1.0
+   }
+  ],
+  "max_iou": 1.0,
+  "problems": [
+   "1 box(es) outside the page",
+   "1 duplicate box(es)",
+   "1 pair(s) with IoU > 0.8 (same region twice)"
+  ],
+  "rule": "IoU > 0.8 means the same region twice; clip to the page before counting coverage",
+  "advice": [
+   "dedupe overlapping boxes before reading fields from them",
+   "coverage is the union, summed_coverage is the double-count: a big gap between them means overlap",
+   "an out-of-bounds box is a crop bug, not a layout choice"
+  ],
+  "verdict": "needs review: 3 problem(s)"
+ },
+ "table_plan": {
+  "ok": true,
+  "slug": "lukas-blecher/LaTeX-OCR",
+  "op": "table_plan",
+  "rows": 20,
+  "cols": 5,
+  "cells": 100,
+  "header_rows": 1,
+  "body_cells": 95,
+  "complexity_score": 304.4522,
+  "seconds": 4.4,
+  "minutes": 0.0733,
+  "merged_cell_risk": "low",
+  "rule": "cells = rows x cols; complexity = cells x log(rows+1); budget 4 ms per cell plus 0.2 s per row",
+  "header_rule": "row 0 is a header when its value types differ from rows 1..n (text vs numbers); never assume it blindly",
+  "advice": [
+   "try pdfplumber lattice on ruled tables, stream on unruled",
+   "detect merged cells before typing columns",
+   "keep the cell bounding box: a value without a box cannot be cited"
+  ],
+  "verdict": "100 cells, complexity 304.45 (low merge risk), ~4.4s"
+ },
+ "ocr_budget": {
+  "ok": true,
+  "slug": "lukas-blecher/LaTeX-OCR",
+  "op": "ocr_budget",
+  "pages": 100,
+  "dpi": 300,
+  "engine": "tesseract",
+  "engine_note": "",
+  "pixels_per_page": 8415000,
+  "megapixels_per_page": 8.415,
+  "seconds_per_page": 1.2,
+  "total_seconds": 120.0,
+  "total_minutes": 2.0,
+  "pages_per_minute": 50.0,
+  "frame_mb": 24.0755,
+  "peak_mb": 80.2517,
+  "dpi_scale": 1.0,
+  "rule": "pixels = (8.5 x dpi) x (11 x dpi); seconds scale with (dpi/300)^2 at 300 dpi base rates",
+  "advice": [
+   "600 dpi is 4x the pixels of 300 dpi, not 2x",
+   "deskew and binarise once, then share the image across engines",
+   "cap the page count per batch: memory peaks per page, not per run"
+  ],
+  "verdict": "~2.0 min for 100 pages at 300 dpi (tesseract, 8.41 MP/page)"
+ },
+ "extract_plan": {
+  "ok": true,
+  "slug": "lukas-blecher/LaTeX-OCR",
+  "op": "extract_plan",
+  "fields": 20,
+  "documents": 100,
+  "grid_cells": 2000,
+  "rule_coverage": 0.6423,
+  "rule_fields": 13,
+  "residual_fields": 7,
+  "llm_calls_batched": 115,
+  "llm_calls_per_field": 700,
+  "retry_overhead": 15,
+  "llm_tokens_estimate": 138000,
+  "call_ratio": 6.087,
+  "rule": "schema-driven extraction batches every field into one call per document; per-field calls cost fields x more",
+  "advice": [
+   "send the JSON schema with the document, not one prompt per field",
+   "keep the deterministic rules for the easy 13 fields",
+   "log the raw model answer: a schema miss must stay auditable"
+  ],
+  "verdict": "2000 cells (20 fields x 100 docs): 13 rule-based, 115 LLM calls"
+ }
+}

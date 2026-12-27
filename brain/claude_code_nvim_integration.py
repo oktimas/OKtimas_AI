@@ -1,0 +1,83 @@
+"""claude-code.nvim integration for OKTIMAS.
+
+claude-code.nvim (license unverified) — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/greggh/claude-code.nvim
+
+License: unverified. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ('CLAUDE_CODE_NVIM_URL',)
+_CLAUDE_CODE_NVIM_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _CLAUDE_CODE_NVIM_ENDPOINT = _val
+        break
+_CLAUDE_CODE_NVIM_AVAILABLE = bool(_CLAUDE_CODE_NVIM_ENDPOINT)
+_CLAUDE_CODE_NVIM_IMPORT_ERROR = None if _CLAUDE_CODE_NVIM_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the claude-code.nvim adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.claude_code_nvim")
+
+
+def is_claude_code_nvim_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _CLAUDE_CODE_NVIM_AVAILABLE
+
+
+def claude_code_nvim_memory_add(text: str, namespace: str = "claude_code_nvim") -> str:
+    """Store a note in the OKTIMAS memory layer under the claude-code.nvim namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def claude_code_nvim_memory_search(query: str, namespace: str = "claude_code_nvim", k: int = 3) -> list:
+    """Search OKTIMAS memory for claude-code.nvim notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def claude_code_nvim_get_info() -> dict:
+    """Return claude-code.nvim integration info for discovery/registry."""
+    return {
+        "name": "claude-code.nvim",
+        "repo": "https://github.com/greggh/claude-code.nvim",
+        "license": "unverified",
+        "kind": "adapter",
+        "available": _CLAUDE_CODE_NVIM_AVAILABLE,
+        "load_error": _CLAUDE_CODE_NVIM_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_claude_code_nvim_available",
+            "claude_code_nvim_memory_add",
+            "claude_code_nvim_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_claude_code_nvim_available",
+    "claude_code_nvim_memory_add",
+    "claude_code_nvim_memory_search",
+    "claude_code_nvim_get_info",
+]
+
+if _CLAUDE_CODE_NVIM_AVAILABLE:
+    _logger.info("claude-code.nvim adapter configured")
+else:
+    _logger.debug("claude-code.nvim adapter not configured")

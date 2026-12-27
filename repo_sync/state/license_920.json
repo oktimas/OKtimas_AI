@@ -1,0 +1,5766 @@
+[
+ {
+  "num": 1,
+  "slug": "open-mpi/ompi",
+  "clone": "F:\\OKTIMAS_REPOS\\open-mpi__ompi",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 2,
+  "slug": "pmodels/mpich",
+  "clone": "D:\\OKTIMAS_REPOS\\pmodels__mpich",
+  "clone_status": "cloned",
+  "license_file": "COPYRIGHT",
+  "license": "unverified",
+  "license_detail": "COPYRIGHT: no known license signature matched",
+  "first_line": "",
+  "link_status": "ok"
+ },
+ {
+  "num": 3,
+  "slug": "MVAPICH/mvapich2",
+  "clone": "F:\\OKTIMAS_REPOS\\MVAPICH__mvapich2",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 4,
+  "slug": "petsc/petsc",
+  "clone": "F:\\OKTIMAS_REPOS\\petsc__petsc",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 5,
+  "slug": "slepc/slepc",
+  "clone": "F:\\OKTIMAS_REPOS\\slepc__slepc",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 6,
+  "slug": "petsc/tao",
+  "clone": "F:\\OKTIMAS_REPOS\\petsc__tao",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 7,
+  "slug": "kokkos/kokkos",
+  "clone": "D:\\OKTIMAS_REPOS\\kokkos__kokkos",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 8,
+  "slug": "LLNL/RAJA",
+  "clone": "D:\\OKTIMAS_REPOS\\LLNL__RAJA",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 9,
+  "slug": "LLNL/Umpire",
+  "clone": "F:\\OKTIMAS_REPOS\\LLNL__Umpire",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 10,
+  "slug": "LLNL/Caliper",
+  "clone": "F:\\OKTIMAS_REPOS\\LLNL__Caliper",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 11,
+  "slug": "HPCToolkit/hpctoolkit",
+  "clone": "F:\\OKTIMAS_REPOS\\HPCToolkit__hpctoolkit",
+  "clone_status": "cloned",
+  "license_file": "",
+  "license": "unverified",
+  "license_detail": "no license file: license file is empty",
+  "first_line": "",
+  "link_status": "ok"
+ },
+ {
+  "num": 12,
+  "slug": "ParaTools/tau2",
+  "clone": "F:\\OKTIMAS_REPOS\\ParaTools__tau2",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 13,
+  "slug": "Scalasca/scalasca",
+  "clone": "F:\\OKTIMAS_REPOS\\Scalasca__scalasca",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 14,
+  "slug": "Score-P/vampir",
+  "clone": "F:\\OKTIMAS_REPOS\\Score-P__vampir",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 15,
+  "slug": "RRZE-HPC/likwid",
+  "clone": "F:\\OKTIMAS_REPOS\\RRZE-HPC__likwid",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 16,
+  "slug": "xiaoyeli/superlu",
+  "clone": "F:\\OKTIMAS_REPOS\\xiaoyeli__superlu",
+  "clone_status": "cloned",
+  "license_file": "",
+  "license": "unverified",
+  "license_detail": "no license file: license file is empty",
+  "first_line": "",
+  "link_status": "ok"
+ },
+ {
+  "num": 17,
+  "slug": "ScilabConsortium/mumps",
+  "clone": "F:\\OKTIMAS_REPOS\\ScilabConsortium__mumps",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 18,
+  "slug": "KarypisLab/METIS",
+  "clone": "F:\\OKTIMAS_REPOS\\KarypisLab__METIS",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_detail": "matched signature phrases: apache license, version 2.0",
+  "first_line": "",
+  "link_status": "ok"
+ },
+ {
+  "num": 19,
+  "slug": "KarypisLab/ParMETIS",
+  "clone": "F:\\OKTIMAS_REPOS\\KarypisLab__ParMETIS",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 20,
+  "slug": "scotch/scotch",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 21,
+  "slug": "sandialabs/Zoltan",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 22,
+  "slug": "OpenFOAM/OpenFOAM-dev",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 23,
+  "slug": "su2code/SU2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 24,
+  "slug": "nektar/nektar",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 25,
+  "slug": "palabos/palabos",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 26,
+  "slug": "OpenLB/OpenLB",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 29,
+  "slug": "FVCOM-GitHub/FVCOM",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 30,
+  "slug": "SCHISM-DEV/SCHISM",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 31,
+  "slug": "Deltares/SFINCS",
+  "clone": "D:\\OKTIMAS_REPOS\\deltares__sfincs",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "GPL-3.0",
+  "license_detail": "matched signature phrases: gnu general public license, version 3",
+  "first_line": "                    GNU GENERAL PUBLIC LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 32,
+  "slug": "openearth/xbeach",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 34,
+  "slug": "Deltares/hydromt",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 35,
+  "slug": "kvos/CoastSat",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 37,
+  "slug": "DualSPHysics/DualSPHysics",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 38,
+  "slug": "espressomd/espresso",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 39,
+  "slug": "glotzerlab/hoomd-blue",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 40,
+  "slug": "CFDEMproject/LIGGGHTS-PUBLIC",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 41,
+  "slug": "wrf-model/WRF",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 42,
+  "slug": "MPAS-Dev/MPAS-Model",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 43,
+  "slug": "ESCOMP/CESM",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 44,
+  "slug": "CICE-Consortium/CICE",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 45,
+  "slug": "geoschem/GCClassic",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 47,
+  "slug": "FESOM/FESOM2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 49,
+  "slug": "ufs-community/ufs-weather-model",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 50,
+  "slug": "JCSDA/jedi",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 51,
+  "slug": "NCAR/DART",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 52,
+  "slug": "pytroll/satpy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 53,
+  "slug": "pytroll/pyresample",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 54,
+  "slug": "brandon-rhodes/python-sgp4",
+  "clone": "D:\\OKTIMAS_REPOS\\brandon-rhodes__python-sgp4",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 55,
+  "slug": "poliastro/pyorbital",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 56,
+  "slug": "sunpy/sunpy",
+  "clone": "D:\\OKTIMAS_REPOS\\sunpy__sunpy",
+  "clone_status": "cloned",
+  "license_file": "LICENSE.rst",
+  "license": "BSD-2-Clause",
+  "license_detail": "matched signature phrases: redistribution and use in source and binary forms, this list of conditions",
+  "first_line": "Copyright (c) 2013-2026 The SunPy developers",
+  "link_status": "ok"
+ },
+ {
+  "num": 57,
+  "slug": "lightkurve/lightkurve",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 58,
+  "slug": "astropy/astroplan",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 59,
+  "slug": "astropy/astroquery",
+  "clone": "D:\\OKTIMAS_REPOS\\astropy__astroquery",
+  "clone_status": "cloned",
+  "license_file": "LICENSE.rst",
+  "license": "BSD-3-Clause",
+  "license_detail": "matched signature phrases: redistribution and use in source and binary forms, neither the name",
+  "first_line": "Copyright (c) 2011-2024 Astroquery Developers",
+  "link_status": "ok"
+ },
+ {
+  "num": 60,
+  "slug": "astropy/specutils",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 61,
+  "slug": "astropy/photutils",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 62,
+  "slug": "astropy/reproject",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 63,
+  "slug": "aplpy/aplpy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 64,
+  "slug": "glue-viz/glue",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 65,
+  "slug": "ejeschke/ginga",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 66,
+  "slug": "dstndstn/astrometry.net",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 67,
+  "slug": "gnss-sdr/gnss-sdr",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 68,
+  "slug": "qiime2/qiime2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 69,
+  "slug": "mothur/mothur",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 70,
+  "slug": "torognes/vsearch",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 71,
+  "slug": "benjjneb/dada2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 72,
+  "slug": "marcelm/cutadapt",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 73,
+  "slug": "OpenGene/fastp",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 74,
+  "slug": "alexdobin/STAR",
+  "clone": "D:\\OKTIMAS_REPOS\\alexdobin__star",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_detail": "matched signature phrases: permission is hereby granted, free of charge, without restriction",
+  "first_line": "MIT License",
+  "link_status": "ok"
+ },
+ {
+  "num": 75,
+  "slug": "DaehwanKimLab/hisat2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 76,
+  "slug": "COMBINE-lab/salmon",
+  "clone": "F:\\OKTIMAS_REPOS\\combine-lab__salmon",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "BSD-3-Clause",
+  "license_detail": "matched signature phrases: redistribution and use in source and binary forms, neither the name",
+  "first_line": "BSD 3-Clause License",
+  "link_status": "ok"
+ },
+ {
+  "num": 77,
+  "slug": "pachterlab/kallisto",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 78,
+  "slug": "BenLangmead/bowtie2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 79,
+  "slug": "lh3/bwa",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 80,
+  "slug": "bwa-mem2/bwa-mem2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 81,
+  "slug": "lh3/minimap2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 82,
+  "slug": "samtools/bcftools",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 83,
+  "slug": "freebayes/freebayes",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 84,
+  "slug": "google/deepvariant",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 85,
+  "slug": "HKU-BAL/Clair3",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 86,
+  "slug": "MonashBioinformaticsPlatform/RSeQC",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 87,
+  "slug": "broadinstitute/picard",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 89,
+  "slug": "brentp/mosdepth",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 90,
+  "slug": "samtools/htslib",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 91,
+  "slug": "brentp/cyvcf2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 92,
+  "slug": "cggh/scikit-allel",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 93,
+  "slug": "tskit-dev/tskit",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 94,
+  "slug": "tskit-dev/msprime",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 95,
+  "slug": "popsim-consortium/stdpopsim",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 96,
+  "slug": "MyersResearchGroup/relate",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 97,
+  "slug": "biocore/biom-format",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 98,
+  "slug": "etetoolkit/ete",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 99,
+  "slug": "jeetsukumaran/DendroPy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 100,
+  "slug": "eaton-lab/toytree",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 101,
+  "slug": "biobakery/phylophlan",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 102,
+  "slug": "iqtree/iqtree2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 103,
+  "slug": "amkozlov/raxml-ng",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 104,
+  "slug": "morgannprice/fasttree",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 105,
+  "slug": "ddarriba/modeltest",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 106,
+  "slug": "brettc/partitionfinder",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 107,
+  "slug": "revbayes/revbayes",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 108,
+  "slug": "abacus-gene/paml",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 109,
+  "slug": "veg/hyphy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 110,
+  "slug": "snakemake/snakemake",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 111,
+  "slug": "common-workflow-language/cwltool",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 112,
+  "slug": "galaxyproject/galaxy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 113,
+  "slug": "DataBiosphere/toil",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 114,
+  "slug": "broadinstitute/cromwell",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 116,
+  "slug": "biojava/biojava",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 117,
+  "slug": "rdkit/rdkit",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 118,
+  "slug": "pybel/pybel",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 119,
+  "slug": "cinfony/cinfony",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 120,
+  "slug": "cclib/cclib",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 121,
+  "slug": "OpenChemistry/avogadrolibs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 123,
+  "slug": "openforcefield/openff-toolkit",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 124,
+  "slug": "mdtraj/mdtraj",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 125,
+  "slug": "markovmodel/PyEMMA",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 126,
+  "slug": "msmbuilder/msmbuilder",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 127,
+  "slug": "openpathsampling/openpathsampling",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 128,
+  "slug": "westpa/westpa",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 129,
+  "slug": "choderalab/yank",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 130,
+  "slug": "deGrootLab/pmx",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 131,
+  "slug": "gromacs/gromacs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 132,
+  "slug": "UIUC-PPL/namd",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 134,
+  "slug": "siesta-project/siesta",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 135,
+  "slug": "dftbplus/dftbplus",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 136,
+  "slug": "octopus-code/octopus",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 137,
+  "slug": "gpaw/gpaw",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 138,
+  "slug": "BerkeleyGW/BerkeleyGW",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 139,
+  "slug": "yambo-code/yambo",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 140,
+  "slug": "libxc/libxc",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 141,
+  "slug": "evaleev/libint",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 143,
+  "slug": "daltonproject/dalton",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 144,
+  "slug": "OpenMolcas/OpenMolcas",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 145,
+  "slug": "phonopy/phonopy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 146,
+  "slug": "ttadano/alamode",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 149,
+  "slug": "wannier-berri/wannier-berri",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 150,
+  "slug": "erincatto/box2d",
+  "clone": "D:\\OKTIMAS_REPOS\\erincatto__box2d",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 151,
+  "slug": "slembcke/Chipmunk2D",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 153,
+  "slug": "google/liquidfun",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 157,
+  "slug": "dartsim/dart",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 158,
+  "slug": "google/brax",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 159,
+  "slug": "taichi-dev/taichi",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 161,
+  "slug": "Genesis-EmbodiedAI/Genesis",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 162,
+  "slug": "google-deepmind/mujoco_mjx",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 163,
+  "slug": "SanderMertens/flecs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 164,
+  "slug": "skypjack/entt",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 165,
+  "slug": "DLR-RM/stable-baselines3",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 166,
+  "slug": "Stable-Baselines-Team/sb3-contrib",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 167,
+  "slug": "vwxyzjn/cleanrl",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 168,
+  "slug": "thu-ml/tianshou",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 169,
+  "slug": "google-deepmind/acme",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 170,
+  "slug": "google/dopamine",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 171,
+  "slug": "rlworkgroup/garage",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 172,
+  "slug": "takuseno/d3rlpy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 173,
+  "slug": "tinkoff-ai/CORL",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 174,
+  "slug": "HumanCompatibleAI/imitation",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 175,
+  "slug": "Farama-Foundation/PettingZoo",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 176,
+  "slug": "Farama-Foundation/MAgent2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 177,
+  "slug": "proroklab/VMAS",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 178,
+  "slug": "FLAIROx/JaxMARL",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 179,
+  "slug": "google-deepmind/open_spiel",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 180,
+  "slug": "eleurent/highway-env",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 182,
+  "slug": "cityflow-project/CityFlow",
+  "clone": "D:\\OKTIMAS_REPOS\\cityflow-project__CityFlow",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 183,
+  "slug": "huawei-noah/SMARTS",
+  "clone": "D:\\OKTIMAS_REPOS\\huawei-noah__SMARTS",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 184,
+  "slug": "ompl/ompl",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 186,
+  "slug": "python-control/python-control",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 187,
+  "slug": "python-constraint/python-constraint",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 188,
+  "slug": "Z3Prover/z3",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 189,
+  "slug": "cvc5/cvc5",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 190,
+  "slug": "awslabs/gluonts",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 191,
+  "slug": "linkedin/greykite",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 192,
+  "slug": "facebookresearch/Kats",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 193,
+  "slug": "uber/orbit",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 194,
+  "slug": "khundman/telemanom",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 195,
+  "slug": "zillow/luminaire",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 196,
+  "slug": "scikit-learn-contrib/hdbscan",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 197,
+  "slug": "lmcinnes/umap",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 198,
+  "slug": "pavlin-policar/openTSNE",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 199,
+  "slug": "YingfanWang/PaCMAP",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 200,
+  "slug": "FlagOpen/FlagEmbedding",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 201,
+  "slug": "MinishLab/model2vec",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 202,
+  "slug": "jxnl/instructor",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 203,
+  "slug": "MaartenGr/BERTopic",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 204,
+  "slug": "ddangelov/Top2Vec",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 205,
+  "slug": "LIAAD/yake",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 206,
+  "slug": "MaartenGr/KeyBERT",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 207,
+  "slug": "csurfer/rake-nltk",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 208,
+  "slug": "boudinfl/pke",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 209,
+  "slug": "rapidfuzz/RapidFuzz",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 210,
+  "slug": "life4/textdistance",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 211,
+  "slug": "ekzhu/datasketch",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 212,
+  "slug": "dedupeio/dedupe",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 213,
+  "slug": "ChenghaoMou/text-dedup",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 214,
+  "slug": "microsoft/presidio",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 215,
+  "slug": "leondz/scrubadub",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 216,
+  "slug": "cjhutto/vaderSentiment",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 217,
+  "slug": "sloria/TextBlob",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 218,
+  "slug": "unitaryai/detoxify",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 219,
+  "slug": "unitaryai/toxic-bert",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 220,
+  "slug": "languagetool-org/languagetool",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 221,
+  "slug": "barrust/pyspellchecker",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 223,
+  "slug": "filyp/autocorrect",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 224,
+  "slug": "lukas-blecher/LaTeX-OCR",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 225,
+  "slug": "sml2h3/ddddocr",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 226,
+  "slug": "VikParuchuri/surya",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 227,
+  "slug": "facebookresearch/nougat",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 228,
+  "slug": "allenai/olmocr",
+  "clone": "D:\\OKTIMAS_REPOS\\allenai__olmocr",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_detail": "matched signature phrases: apache license, version 2.0",
+  "first_line": "                                 Apache License",
+  "link_status": "ok"
+ },
+ {
+  "num": 229,
+  "slug": "RapidAI/RapidOCR",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 230,
+  "slug": "faustomorales/keras-ocr",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 231,
+  "slug": "sirfz/tesserocr",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 232,
+  "slug": "madmaze/pytesseract",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 233,
+  "slug": "Unstructured-IO/unstructured",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 234,
+  "slug": "run-llama/llama_parse",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 236,
+  "slug": "camelot-dev/camelot",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 237,
+  "slug": "chezou/tabula-py",
+  "clone": "D:\\OKTIMAS_REPOS\\chezou__tabula-py",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_detail": "matched signature phrases: permission is hereby granted, free of charge, without restriction",
+  "first_line": "The MIT License (MIT)",
+  "link_status": "ok"
+ },
+ {
+  "num": 238,
+  "slug": "microsoft/unilm",
+  "clone": "D:\\OKTIMAS_REPOS\\microsoft__unilm",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 241,
+  "slug": "clovaai/donut",
+  "clone": "D:\\OKTIMAS_REPOS\\clovaai__donut",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 242,
+  "slug": "microsoft/Florence-2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 243,
+  "slug": "run-llama/llama_index",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 244,
+  "slug": "infiniflow/ragflow",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 245,
+  "slug": "langgenius/dify",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 246,
+  "slug": "Mintplex-Labs/anything-llm",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 247,
+  "slug": "weaviate/Verba",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 248,
+  "slug": "danswer-ai/danswer",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 249,
+  "slug": "neuml/txtai",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 250,
+  "slug": "deepset-ai/haystack",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 251,
+  "slug": "jina-ai/jina",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 252,
+  "slug": "open-webui/open-webui",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 253,
+  "slug": "danny-avila/LibreChat",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 254,
+  "slug": "huggingface/chat-ui",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 255,
+  "slug": "crewAIInc/crewAI",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 256,
+  "slug": "microsoft/autogen",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 257,
+  "slug": "geekan/MetaGPT",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 258,
+  "slug": "camel-ai/camel",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 259,
+  "slug": "OpenBMB/AgentVerse",
+  "clone": "D:\\OKTIMAS_REPOS\\OpenBMB__AgentVerse",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_detail": "matched signature phrases: apache license, version 2.0",
+  "first_line": "                                 Apache License",
+  "link_status": "ok"
+ },
+ {
+  "num": 261,
+  "slug": "Skyvern-AI/skyvern",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 262,
+  "slug": "steel-dev/steel-browser",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 265,
+  "slug": "browser-use/browser-use",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 266,
+  "slug": "ultrafunkamsterdam/undetected-chromedriver",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 267,
+  "slug": "daijro/camoufox",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 268,
+  "slug": "ultrafunkamsterdam/nodriver",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 269,
+  "slug": "scrapy/scrapy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 270,
+  "slug": "apify/crawlee-python",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 271,
+  "slug": "gocolly/colly",
+  "clone": "D:\\OKTIMAS_REPOS\\gocolly__colly",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 272,
+  "slug": "MontFerret/ferret",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 273,
+  "slug": "projectdiscovery/katana",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 274,
+  "slug": "jaeles-project/gospider",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 275,
+  "slug": "hakluke/hakrawler",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 276,
+  "slug": "tomnomnom/waybackurls",
+  "clone": "D:\\OKTIMAS_REPOS\\tomnomnom__waybackurls",
+  "clone_status": "cloned",
+  "license_file": "",
+  "license": "unverified",
+  "license_detail": "no license file: license file is empty",
+  "first_line": "",
+  "link_status": "ok"
+ },
+ {
+  "num": 277,
+  "slug": "lc/gau",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 278,
+  "slug": "tomnomnom/unfurl",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 279,
+  "slug": "xnl-h4ck3r/xnLinkFinder",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 280,
+  "slug": "GerbenJavado/LinkFinder",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 281,
+  "slug": "m4ll0k/SecretFinder",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 282,
+  "slug": "Yelp/detect-secrets",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 283,
+  "slug": "HumanSignal/label-studio",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 284,
+  "slug": "cvat-ai/cvat",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 285,
+  "slug": "tzutalin/labelImg",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 286,
+  "slug": "doccano/doccano",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 287,
+  "slug": "inception-project/inception",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 288,
+  "slug": "UniversalDataTool/universal-data-tool",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 289,
+  "slug": "SkalskiP/make-sense",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 290,
+  "slug": "diffgram/diffgram",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 291,
+  "slug": "sdv-dev/SDV",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 292,
+  "slug": "gretelai/gretel-synthetics",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 293,
+  "slug": "lk-geimfari/mimesis",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 294,
+  "slug": "weaviate/weaviate",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 295,
+  "slug": "qdrant/qdrant",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 296,
+  "slug": "milvus-io/milvus",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 297,
+  "slug": "chroma-core/chroma",
+  "clone": "D:\\OKTIMAS_REPOS\\chroma-core__chroma",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_detail": "matched signature phrases: apache license, version 2.0",
+  "first_line": "                                 Apache License",
+  "link_status": "ok"
+ },
+ {
+  "num": 298,
+  "slug": "lancedb/lancedb",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 299,
+  "slug": "pgvector/pgvector",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 300,
+  "slug": "facebookresearch/faiss",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 301,
+  "slug": "google-research/google-research",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 302,
+  "slug": "spotify/annoy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 303,
+  "slug": "vesoft-inc/nebula",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 304,
+  "slug": "dgraph-io/dgraph",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 305,
+  "slug": "JanusGraph/janusgraph",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 306,
+  "slug": "memgraph/memgraph",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 307,
+  "slug": "apache/age",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 308,
+  "slug": "ArcadeData/arcadedb",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 309,
+  "slug": "surrealdb/surrealdb",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 310,
+  "slug": "VictoriaMetrics/VictoriaMetrics",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 311,
+  "slug": "m3db/m3",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 312,
+  "slug": "taosdata/TDengine",
+  "clone": "D:\\OKTIMAS_REPOS\\taosdata__TDengine",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 313,
+  "slug": "griddb/griddb",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 314,
+  "slug": "apache/iotdb",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 315,
+  "slug": "nsqio/nsq",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 316,
+  "slug": "beanstalkd/beanstalkd",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 317,
+  "slug": "eclipse/paho.mqtt.python",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 318,
+  "slug": "sbtinlake/aiomqtt",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 319,
+  "slug": "vernemq/vernemq",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 320,
+  "slug": "python-snap7/python-snap7",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 321,
+  "slug": "XKNX/xknx",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 322,
+  "slug": "hbldh/bleak",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 323,
+  "slug": "chrysn/aiocoap",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 324,
+  "slug": "kpcyrd/sn0int",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 325,
+  "slug": "j3ssie/osmedeus",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 326,
+  "slug": "i3visio/osrframework",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 327,
+  "slug": "opsdisk/metagoofil",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 328,
+  "slug": "mitmproxy/mitmproxy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 329,
+  "slug": "maurosoria/dirsearch",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 330,
+  "slug": "epi052/feroxbuster",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 331,
+  "slug": "assetnote/kiterunner",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 332,
+  "slug": "kubescape/kubescape",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 333,
+  "slug": "Shopify/kubeaudit",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 334,
+  "slug": "open-policy-agent/conftest",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 335,
+  "slug": "open-policy-agent/opa",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 336,
+  "slug": "kyverno/kyverno",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 337,
+  "slug": "aquasecurity/tracee",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 338,
+  "slug": "cilium/tetragon",
+  "clone": "D:\\OKTIMAS_REPOS\\cilium__tetragon",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_detail": "matched signature phrases: apache license, version 2.0",
+  "first_line": "                                 Apache License",
+  "link_status": "ok"
+ },
+ {
+  "num": 339,
+  "slug": "hadolint/hadolint",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 340,
+  "slug": "securego/gosec",
+  "clone": "D:\\OKTIMAS_REPOS\\securego__gosec",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 341,
+  "slug": "presidentbeef/brakeman",
+  "clone": "D:\\OKTIMAS_REPOS\\presidentbeef__brakeman",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 342,
+  "slug": "Cisco-Talos/clamav-devel",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 343,
+  "slug": "ossec/ossec-hids",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 344,
+  "slug": "arkime/arkime",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 345,
+  "slug": "cisagov/Malcolm",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 346,
+  "slug": "google/stenographer",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 347,
+  "slug": "504ensicsLabs/LiME",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 348,
+  "slug": "hasherezade/pe-sieve",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 349,
+  "slug": "letsencrypt/boulder",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 350,
+  "slug": "smallstep/certificates",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 351,
+  "slug": "sigstore/cosign",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 352,
+  "slug": "sigstore/sigstore-python",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 353,
+  "slug": "theupdateframework/tuf",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 354,
+  "slug": "in-toto/in-toto",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 355,
+  "slug": "notaryproject/notary",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 356,
+  "slug": "strongswan/strongswan",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 357,
+  "slug": "libreswan/libreswan",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 359,
+  "slug": "OpenVPN/openvpn",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 360,
+  "slug": "shadowsocks/shadowsocks-libev",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 361,
+  "slug": "XTLS/Xray-core",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 362,
+  "slug": "SagerNet/sing-box",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 363,
+  "slug": "Dreamacro/clash",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 364,
+  "slug": "MetaCubeX/mihomo",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 365,
+  "slug": "sshuttle/sshuttle",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 366,
+  "slug": "netbirdio/netbird",
+  "clone": "D:\\OKTIMAS_REPOS\\netbirdio__netbird",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "AGPL-3.0",
+  "license_detail": "matched signature phrases: gnu affero general public license, version 3",
+  "first_line": "This BSD-3-Clause license applies to all parts of the repository except for the directories management/, signal/, relay/",
+  "link_status": "ok"
+ },
+ {
+  "num": 367,
+  "slug": "pritunl/pritunl",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 368,
+  "slug": "trailofbits/algo",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 369,
+  "slug": "StreisandEffect/streisand",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 371,
+  "slug": "TechnitiumSoftware/DNSServer",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 372,
+  "slug": "isc-projects/kea",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 375,
+  "slug": "samba-team/samba",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 376,
+  "slug": "pyotp/pyotp",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 377,
+  "slug": "duo-labs/py_webauthn",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 378,
+  "slug": "privacyidea/privacyidea",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 379,
+  "slug": "dexidp/dex",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 380,
+  "slug": "authelia/authelia",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 381,
+  "slug": "pomerium/pomerium",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 382,
+  "slug": "hashicorp/boundary",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 383,
+  "slug": "keepassxreboot/keepassxc",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 384,
+  "slug": "passbolt/passbolt_api",
+  "clone": "D:\\OKTIMAS_REPOS\\passbolt__passbolt_api",
+  "clone_status": "cloned",
+  "license_file": "LICENSE.txt",
+  "license": "AGPL-3.0",
+  "license_detail": "matched signature phrases: gnu affero general public license, version 3",
+  "first_line": "                    GNU AFFERO GENERAL PUBLIC LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 385,
+  "slug": "psono/psono-server",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 386,
+  "slug": "lesspass/lesspass",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 387,
+  "slug": "cloudflare/cfssl",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 388,
+  "slug": "seL4/seL4",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 389,
+  "slug": "mit-pdos/xv6-public",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 390,
+  "slug": "redox-os/redox",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 391,
+  "slug": "apache/nuttx",
+  "clone": "D:\\OKTIMAS_REPOS\\apache__nuttx",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 392,
+  "slug": "RIOT-OS/RIOT",
+  "clone": "D:\\OKTIMAS_REPOS\\RIOT-OS__RIOT",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 393,
+  "slug": "contiki-ng/contiki-ng",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 394,
+  "slug": "mirage/mirage",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 395,
+  "slug": "unikraft/unikraft",
+  "clone": "D:\\OKTIMAS_REPOS\\unikraft__unikraft",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 396,
+  "slug": "cloudius-systems/osv",
+  "clone": "D:\\OKTIMAS_REPOS\\cloudius-systems__osv",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 397,
+  "slug": "freebsd/freebsd",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 398,
+  "slug": "NetBSD/src",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 399,
+  "slug": "openbsd/src",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 400,
+  "slug": "DragonFlyBSD/DragonFlyBSD",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 401,
+  "slug": "illumos/illumos-gate",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 403,
+  "slug": "gluster/glusterfs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 404,
+  "slug": "BeeGFS/beegfs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 405,
+  "slug": "tahoe-lafs/tahoe-lafs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 407,
+  "slug": "asdf-vm/asdf",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 408,
+  "slug": "chocolatey/choco",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 409,
+  "slug": "moonrepo/proto",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 410,
+  "slug": "volta-cli/volta",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 411,
+  "slug": "Schniz/fnm",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 412,
+  "slug": "nvm-sh/nvm",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 413,
+  "slug": "pyenv/pyenv",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 414,
+  "slug": "pypa/pipx",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 415,
+  "slug": "mamba-org/mamba",
+  "clone": "D:\\OKTIMAS_REPOS\\mamba-org__mamba",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "BSD-3-Clause",
+  "license_detail": "matched signature phrases: redistribution and use in source and binary forms, neither the name",
+  "first_line": "Copyright 2019 QuantStack and the Mamba contributors.",
+  "link_status": "ok"
+ },
+ {
+  "num": 416,
+  "slug": "composer/composer",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 417,
+  "slug": "rubygems/rubygems",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 418,
+  "slug": "apache/maven",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 419,
+  "slug": "gradle/gradle",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 420,
+  "slug": "drogonframework/drogon",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 421,
+  "slug": "CrowCpp/Crow",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 422,
+  "slug": "pistacheio/pistache",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 423,
+  "slug": "yhirose/cpp-httplib",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 424,
+  "slug": "jorisvink/kore",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 425,
+  "slug": "helidon-io/helidon",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 426,
+  "slug": "adonisjs/core",
+  "clone": "D:\\OKTIMAS_REPOS\\adonisjs__core",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 427,
+  "slug": "balderdashy/sails",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 428,
+  "slug": "meteor/meteor",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 429,
+  "slug": "feathersjs/feathers",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 430,
+  "slug": "revel/revel",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 431,
+  "slug": "beego/beego",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 432,
+  "slug": "kataras/iris",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 433,
+  "slug": "bigskysoftware/htmx",
+  "clone": "D:\\OKTIMAS_REPOS\\bigskysoftware__htmx",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 434,
+  "slug": "alpinejs/alpine",
+  "clone": "D:\\OKTIMAS_REPOS\\alpinejs__alpine",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 435,
+  "slug": "lit/lit",
+  "clone": "D:\\OKTIMAS_REPOS\\lit__lit",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 436,
+  "slug": "ionic-team/stencil",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 437,
+  "slug": "preactjs/preact",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 438,
+  "slug": "MithrilJS/mithril.js",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 439,
+  "slug": "emberjs/ember.js",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 440,
+  "slug": "jquery/jquery",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 441,
+  "slug": "lodash/lodash",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 442,
+  "slug": "ramda/ramda",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 443,
+  "slug": "ReactiveX/rxjs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 444,
+  "slug": "immerjs/immer",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 445,
+  "slug": "pmndrs/zustand",
+  "clone": "D:\\OKTIMAS_REPOS\\pmndrs__zustand",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 446,
+  "slug": "reduxjs/redux",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 447,
+  "slug": "mobxjs/mobx",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 448,
+  "slug": "pmndrs/jotai",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 449,
+  "slug": "pmndrs/valtio",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 450,
+  "slug": "statelyai/xstate",
+  "clone": "D:\\OKTIMAS_REPOS\\statelyai__xstate",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 451,
+  "slug": "TanStack/query",
+  "clone": "D:\\OKTIMAS_REPOS\\TanStack__query",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 452,
+  "slug": "vercel/swr",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 453,
+  "slug": "axios/axios",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 454,
+  "slug": "sindresorhus/ky",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 455,
+  "slug": "ai/nanoid",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 456,
+  "slug": "uuidjs/uuid",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 457,
+  "slug": "validatorjs/validator.js",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 458,
+  "slug": "auth0/node-jsonwebtoken",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 459,
+  "slug": "panva/jose",
+  "clone": "D:\\OKTIMAS_REPOS\\panva__jose",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 460,
+  "slug": "jaredhanson/passport",
+  "clone": "D:\\OKTIMAS_REPOS\\jaredhanson__passport",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 461,
+  "slug": "pure-css/pure",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 462,
+  "slug": "milligram/milligram",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 463,
+  "slug": "electron/electron",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 464,
+  "slug": "tauri-apps/tauri",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 465,
+  "slug": "neutralinojs/neutralinojs",
+  "clone": "D:\\OKTIMAS_REPOS\\neutralinojs__neutralinojs",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 466,
+  "slug": "wailsapp/wails",
+  "clone": "D:\\OKTIMAS_REPOS\\wailsapp__wails",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 467,
+  "slug": "wxWidgets/wxWidgets",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 468,
+  "slug": "hoffstadt/DearPyGui",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 469,
+  "slug": "kivy/kivy",
+  "clone": "D:\\OKTIMAS_REPOS\\kivy__kivy",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 470,
+  "slug": "beeware/toga",
+  "clone": "D:\\OKTIMAS_REPOS\\beeware__toga",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 471,
+  "slug": "beeware/briefcase",
+  "clone": "D:\\OKTIMAS_REPOS\\beeware__briefcase",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 472,
+  "slug": "Nuitka/Nuitka",
+  "clone": "D:\\OKTIMAS_REPOS\\Nuitka__Nuitka",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 473,
+  "slug": "pyinstaller/pyinstaller",
+  "clone": "D:\\OKTIMAS_REPOS\\pyinstaller__pyinstaller",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 474,
+  "slug": "renpy/renpy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 475,
+  "slug": "inkle/ink",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 476,
+  "slug": "klembot/twinejs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 477,
+  "slug": "aseprite/aseprite",
+  "clone": "D:\\OKTIMAS_REPOS\\aseprite__aseprite",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 478,
+  "slug": "mapeditor/tiled",
+  "clone": "D:\\OKTIMAS_REPOS\\mapeditor__tiled",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 479,
+  "slug": "deepnight/ldtk",
+  "clone": "D:\\OKTIMAS_REPOS\\deepnight__ldtk",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 480,
+  "slug": "4ian/GDevelop",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 481,
+  "slug": "HaxeFlixel/flixel",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 482,
+  "slug": "libgdx/libgdx",
+  "clone": "D:\\OKTIMAS_REPOS\\libgdx__libgdx",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 483,
+  "slug": "python-arcade/arcade",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 484,
+  "slug": "minetest/minetest",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 485,
+  "slug": "0ad/0ad",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 486,
+  "slug": "Warzone2100/warzone2100",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 487,
+  "slug": "widelands/widelands",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 488,
+  "slug": "freeciv/freeciv",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 489,
+  "slug": "yairm210/Unciv",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 490,
+  "slug": "wesnoth/wesnoth",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 491,
+  "slug": "simutrans/simutrans",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 492,
+  "slug": "OpenLoco/OpenLoco",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 493,
+  "slug": "tModLoader/tModLoader",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 494,
+  "slug": "spring/spring",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 495,
+  "slug": "OpenRLHF/OpenRLHF",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 496,
+  "slug": "volcengine/verl",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 497,
+  "slug": "hiyouga/LLaMA-Factory",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 498,
+  "slug": "axolotl-ai-cloud/axolotl",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 499,
+  "slug": "unslothai/unsloth",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 500,
+  "slug": "pytorch/torchtune",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 501,
+  "slug": "huggingface/nanotron",
+  "clone": "D:\\OKTIMAS_REPOS\\huggingface__nanotron",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_detail": "matched signature phrases: apache license, version 2.0",
+  "first_line": "                                 Apache License",
+  "link_status": "ok"
+ },
+ {
+  "num": 502,
+  "slug": "microsoft/nni",
+  "clone": "D:\\OKTIMAS_REPOS\\microsoft__nni",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 503,
+  "slug": "Dao-AILab/flash-attention",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 504,
+  "slug": "state-spaces/mamba",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 505,
+  "slug": "apache/tvm",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 506,
+  "slug": "Tencent/ncnn",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 507,
+  "slug": "alibaba/MNN",
+  "clone": "D:\\OKTIMAS_REPOS\\alibaba__mnn",
+  "clone_status": "cloned",
+  "license_file": "LICENSE.txt",
+  "license": "Apache-2.0",
+  "license_detail": "matched signature phrases: apache license, version 2.0",
+  "first_line": "                                 Apache License",
+  "link_status": "ok"
+ },
+ {
+  "num": 508,
+  "slug": "ModelTC/lightllm",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 509,
+  "slug": "NVIDIA/FasterTransformer",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 510,
+  "slug": "triton-inference-server/server",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 511,
+  "slug": "pytorch/serve",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 512,
+  "slug": "SeldonIO/MLServer",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 513,
+  "slug": "bentoml/OpenLLM",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 514,
+  "slug": "PygmalionAI/aphrodite-engine",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 515,
+  "slug": "logicalclocks/hopsworks",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 516,
+  "slug": "Netflix/metaflow",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 517,
+  "slug": "flyteorg/flyte",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 518,
+  "slug": "zenml-io/zenml",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 519,
+  "slug": "allegroai/clearml",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 520,
+  "slug": "aimhubio/aim",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 521,
+  "slug": "spotify/luigi",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 522,
+  "slug": "GoogleContainerTools/skaffold",
+  "clone": "D:\\OKTIMAS_REPOS\\GoogleContainerTools__skaffold",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 523,
+  "slug": "tilt-dev/tilt",
+  "clone": "D:\\OKTIMAS_REPOS\\tilt-dev__tilt",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 524,
+  "slug": "telepresenceio/telepresence",
+  "clone": "D:\\OKTIMAS_REPOS\\telepresenceio__telepresence",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 525,
+  "slug": "garden-io/garden",
+  "clone": "D:\\OKTIMAS_REPOS\\garden-io__garden",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 526,
+  "slug": "earthly/earthly",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 527,
+  "slug": "ko-build/ko",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 528,
+  "slug": "GoogleContainerTools/jib",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 529,
+  "slug": "GoogleContainerTools/kaniko",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 530,
+  "slug": "moby/moby",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 531,
+  "slug": "cri-o/cri-o",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 532,
+  "slug": "containerd/nerdctl",
+  "clone": "D:\\OKTIMAS_REPOS\\containerd__nerdctl",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 533,
+  "slug": "abiosoft/colima",
+  "clone": "D:\\OKTIMAS_REPOS\\abiosoft__colima",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_detail": "matched signature phrases: permission is hereby granted, free of charge, without restriction",
+  "first_line": "MIT License",
+  "link_status": "ok"
+ },
+ {
+  "num": 535,
+  "slug": "backstage/backstage",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 536,
+  "slug": "rudderlabs/rudder-server",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 538,
+  "slug": "microsoft/clarity",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 539,
+  "slug": "airbytehq/airbyte",
+  "clone": "D:\\OKTIMAS_REPOS\\airbytehq__airbyte",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "unverified",
+  "license_detail": "LICENSE: no known license signature matched",
+  "first_line": "Elastic License 2.0 (ELv2)",
+  "link_status": "ok"
+ },
+ {
+  "num": 540,
+  "slug": "meltano/meltano",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 541,
+  "slug": "apache/nifi",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 543,
+  "slug": "awslabs/deequ",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 544,
+  "slug": "prometheus/alertmanager",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 545,
+  "slug": "prymitive/karma",
+  "clone": "D:\\OKTIMAS_REPOS\\prymitive__karma",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 546,
+  "slug": "grafana/oncall",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 547,
+  "slug": "TwinProduction/gatus",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 548,
+  "slug": "Graylog2/graylog2-server",
+  "clone": "D:\\OKTIMAS_REPOS\\Graylog2__graylog2-server",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 549,
+  "slug": "grafana/loki",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 550,
+  "slug": "google/cadvisor",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 551,
+  "slug": "kubernetes/kube-state-metrics",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 552,
+  "slug": "kubernetes-sigs/metrics-server",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 553,
+  "slug": "benfred/py-spy",
+  "clone": "D:\\OKTIMAS_REPOS\\benfred__py-spy",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 554,
+  "slug": "bloomberg/memray",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 555,
+  "slug": "plasma-umass/scalene",
+  "clone": "D:\\OKTIMAS_REPOS\\plasma-umass__scalene",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 556,
+  "slug": "P403n1x87/austin",
+  "clone": "D:\\OKTIMAS_REPOS\\P403n1x87__austin",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 558,
+  "slug": "psf/pyperf",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 559,
+  "slug": "asv-runner/asv",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 560,
+  "slug": "processone/tsung",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 561,
+  "slug": "artilleryio/artillery",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 562,
+  "slug": "codesenberg/bombardier",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 563,
+  "slug": "fcsonline/drill",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 564,
+  "slug": "gotcha/ipdb",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 565,
+  "slug": "inducer/pudb",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 566,
+  "slug": "microsoft/debugpy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 567,
+  "slug": "bpython/bpython",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 568,
+  "slug": "prompt-toolkit/ptpython",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 569,
+  "slug": "jonas/tig",
+  "clone": "D:\\OKTIMAS_REPOS\\jonas__tig",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 570,
+  "slug": "Wilfred/difftastic",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 571,
+  "slug": "commitizen/cz-cli",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 572,
+  "slug": "ahmetb/kubectx",
+  "clone": "D:\\OKTIMAS_REPOS\\ahmetb__kubectx",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 573,
+  "slug": "stern/stern",
+  "clone": "D:\\OKTIMAS_REPOS\\stern__stern",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 574,
+  "slug": "johanhaleby/kubetail",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 575,
+  "slug": "Eugeny/tabby",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 576,
+  "slug": "Remmina/Remmina",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 579,
+  "slug": "lite-xl/lite-xl",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 580,
+  "slug": "qutebrowser/qutebrowser",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 581,
+  "slug": "atlas-engineer/nyxt",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 582,
+  "slug": "Jelmerro/Vieb",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 583,
+  "slug": "KDE/falkon",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 584,
+  "slug": "BrowserWorks/waterfox",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 586,
+  "slug": "asciinema/asciinema",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 587,
+  "slug": "charmbracelet/vhs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 588,
+  "slug": "Genivia/ugrep",
+  "clone": "D:\\OKTIMAS_REPOS\\Genivia__ugrep",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 589,
+  "slug": "ggreer/the_silver_searcher",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 590,
+  "slug": "beyondgrep/ack3",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 591,
+  "slug": "dvorka/hstr",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 592,
+  "slug": "cantino/mcfly",
+  "clone": "D:\\OKTIMAS_REPOS\\cantino__mcfly",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_detail": "matched signature phrases: permission is hereby granted, free of charge, without restriction",
+  "first_line": "The MIT License",
+  "link_status": "ok"
+ },
+ {
+  "num": 593,
+  "slug": "peco/peco",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 594,
+  "slug": "ccxt/ccxt",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 595,
+  "slug": "jesse-ai/jesse",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 597,
+  "slug": "dhis2/dhis2-core",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 600,
+  "slug": "medic/cht-core",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 603,
+  "slug": "microsoft/electionguard-python",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 604,
+  "slug": "jupyter/nbgrader",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 605,
+  "slug": "ucbds-infra/otter-grader",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 606,
+  "slug": "PrairieLearn/PrairieLearn",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 607,
+  "slug": "openwebwork/webwork2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 608,
+  "slug": "orangehrm/orangehrm",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 609,
+  "slug": "ladybirdweb/faveo-helpdesk",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 610,
+  "slug": "helpyio/helpy",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 611,
+  "slug": "erxes/erxes",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 612,
+  "slug": "thelia/thelia",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 614,
+  "slug": "MediaBrowser/Emby",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 616,
+  "slug": "airsonic/airsonic",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 617,
+  "slug": "funkwhale/funkwhale",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 618,
+  "slug": "AzuraCast/AzuraCast",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 619,
+  "slug": "LibreTime/libretime",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 620,
+  "slug": "ampache/ampache",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 621,
+  "slug": "xiph/icecast-server",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 622,
+  "slug": "savonet/liquidsoap",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 623,
+  "slug": "ZoneMinder/zoneminder",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 624,
+  "slug": "koush/scrypted",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 625,
+  "slug": "homebridge/homebridge",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 626,
+  "slug": "GladysAssistant/Gladys",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 627,
+  "slug": "domoticz/domoticz",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 628,
+  "slug": "ioBroker/ioBroker",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 629,
+  "slug": "ethereum/go-ethereum",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 630,
+  "slug": "NethermindEth/nethermind",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 631,
+  "slug": "erigontech/erigon",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 632,
+  "slug": "hyperledger/besu",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 633,
+  "slug": "paradigmxyz/reth",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 634,
+  "slug": "sigp/lighthouse",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 635,
+  "slug": "OffchainLabs/prysm",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 636,
+  "slug": "Consensys/teku",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 637,
+  "slug": "status-im/nimbus-eth1",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 638,
+  "slug": "ChainSafe/lodestar",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 639,
+  "slug": "solana-labs/solana",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 640,
+  "slug": "aptos-labs/aptos-core",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 641,
+  "slug": "MystenLabs/sui",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 642,
+  "slug": "celestiaorg/celestia-node",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 643,
+  "slug": "ava-labs/avalanchego",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 644,
+  "slug": "near/nearcore",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 645,
+  "slug": "ethereum-optimism/optimism",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 646,
+  "slug": "OffchainLabs/nitro",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 649,
+  "slug": "appium/WebDriverAgent",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 650,
+  "slug": "robolectric/robolectric",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 654,
+  "slug": "expo/expo",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 655,
+  "slug": "nock/nock",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 656,
+  "slug": "ladjs/supertest",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 657,
+  "slug": "pact-foundation/pact-js",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 658,
+  "slug": "testcontainers/testcontainers-node",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 659,
+  "slug": "npm/node-semver",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 660,
+  "slug": "tj/commander.js",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 661,
+  "slug": "SBoudrias/Inquirer.js",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 662,
+  "slug": "chalk/chalk",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 663,
+  "slug": "sindresorhus/ora",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 665,
+  "slug": "sindresorhus/boxen",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 666,
+  "slug": "sindresorhus/log-symbols",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 667,
+  "slug": "enquirer/enquirer",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 668,
+  "slug": "yargs/yargs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 669,
+  "slug": "minimistjs/minimist",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 670,
+  "slug": "vercel/arg",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 671,
+  "slug": "TypeStrong/ts-node",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 672,
+  "slug": "privatenumber/tsx",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 673,
+  "slug": "remy/nodemon",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 674,
+  "slug": "Unitech/pm2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 676,
+  "slug": "Supervisor/supervisor",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 677,
+  "slug": "benoitc/gunicorn",
+  "clone": "D:\\OKTIMAS_REPOS\\benoitc__gunicorn",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 678,
+  "slug": "unbit/uwsgi",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 679,
+  "slug": "Pylons/waitress",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 680,
+  "slug": "django/daphne",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 681,
+  "slug": "pgjones/hypercorn",
+  "clone": "D:\\OKTIMAS_REPOS\\pgjones__hypercorn",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 683,
+  "slug": "gevent/gevent",
+  "clone": "D:\\OKTIMAS_REPOS\\gevent__gevent",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_detail": "matched signature phrases: permission is hereby granted, free of charge, without restriction",
+  "first_line": "MIT License",
+  "link_status": "ok"
+ },
+ {
+  "num": 684,
+  "slug": "eventlet/eventlet",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 691,
+  "slug": "ng-bootstrap/ng-bootstrap",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 692,
+  "slug": "angular/components",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 693,
+  "slug": "NG-ZORRO/ng-zorro-antd",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 694,
+  "slug": "valor-software/ngx-bootstrap",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 695,
+  "slug": "scttcper/ngx-toastr",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 696,
+  "slug": "ngx-formly/ngx-formly",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 697,
+  "slug": "ngrx/platform",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 699,
+  "slug": "ngx-translate/core",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 700,
+  "slug": "angular/angularfire",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 702,
+  "slug": "kamilkisiela/apollo-angular",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 705,
+  "slug": "dotansimha/graphql-code-generator",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 713,
+  "slug": "aws-amplify/amplify-js",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 714,
+  "slug": "aws/aws-sdk-js-v3",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 715,
+  "slug": "Azure/azure-sdk-for-js",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 716,
+  "slug": "googleapis/google-cloud-node",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 720,
+  "slug": "nodemailer/nodemailer",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 721,
+  "slug": "mjmlio/mjml",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 722,
+  "slug": "handlebars-lang/handlebars.js",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 723,
+  "slug": "mde/ejs",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 724,
+  "slug": "pugjs/pug",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 725,
+  "slug": "janl/mustache.js",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 726,
+  "slug": "mozilla/nunjucks",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 727,
+  "slug": "olado/doT",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 728,
+  "slug": "marko-js/marko",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 730,
+  "slug": "Shopify/liquid",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 743,
+  "slug": "garris/BackstopJS",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 745,
+  "slug": "SeleniumHQ/docker-selenium",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 746,
+  "slug": "aerokube/selenoid",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 747,
+  "slug": "aerokube/moon",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 750,
+  "slug": "huginn/huginn",
+  "clone": "D:\\OKTIMAS_REPOS\\huginn__huginn",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "MIT",
+  "license_detail": "matched signature phrases: permission is hereby granted, free of charge, without restriction",
+  "first_line": "The MIT License",
+  "link_status": "ok"
+ },
+ {
+  "num": 751,
+  "slug": "automatisch-io/automatisch",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 752,
+  "slug": "kestra-io/kestra",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 753,
+  "slug": "windmill-labs/windmill",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 754,
+  "slug": "triggerdotdev/trigger.dev",
+  "clone": "D:\\OKTIMAS_REPOS\\triggerdotdev__trigger.dev",
+  "clone_status": "cloned",
+  "license_file": "LICENSE",
+  "license": "Apache-2.0",
+  "license_detail": "matched signature phrases: apache license, version 2.0",
+  "first_line": "                                 Apache License",
+  "link_status": "ok"
+ },
+ {
+  "num": 755,
+  "slug": "n8n-io/n8n",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 757,
+  "slug": "open-rpa/openrpa",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 763,
+  "slug": "blechschmidt/massdns",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 764,
+  "slug": "achillean/shodan-python",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 766,
+  "slug": "achillean/shodan",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 770,
+  "slug": "projectdiscovery/naabu",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 771,
+  "slug": "projectdiscovery/dnsx",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 772,
+  "slug": "projectdiscovery/shuffledns",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 773,
+  "slug": "projectdiscovery/alterx",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 774,
+  "slug": "projectdiscovery/httpx",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 776,
+  "slug": "Netflix/chaosmonkey",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 786,
+  "slug": "valeriansaliou/vigil",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 791,
+  "slug": "bosun-monitor/bosun",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 792,
+  "slug": "arachnys/cabot",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 793,
+  "slug": "alerta/alerta",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 794,
+  "slug": "keephq/keep",
+  "clone": "D:\\OKTIMAS_REPOS\\keephq__keep",
+  "clone_status": "metadata-only",
+  "license": "unverified",
+  "license_detail": "metadata-only clone: working tree empty, run `git -C <path> sparse-checkout set .` to read LICENSE",
+  "link_status": "ok"
+ },
+ {
+  "num": 810,
+  "slug": "prometheus/node_exporter",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 813,
+  "slug": "prometheus/mysqld_exporter",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 814,
+  "slug": "prometheus-community/postgres_exporter",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 815,
+  "slug": "oliver006/redis_exporter",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 816,
+  "slug": "danielqsj/kafka_exporter",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 818,
+  "slug": "ncabatoff/process-exporter",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 819,
+  "slug": "prometheus-community/windows_exporter",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 820,
+  "slug": "NVIDIA/dcgm-exporter",
+  "clone": "D:\\OKTIMAS_REPOS\\NVIDIA__dcgm-exporter",
+  "clone_status": "cloned",
+  "license_file": "Copyright.txt",
+  "license": "GPL-3.0",
+  "license_detail": "matched signature phrases: gnu general public license, version 3",
+  "first_line": "# Third-Party Licenses",
+  "link_status": "ok"
+ },
+ {
+  "num": 823,
+  "slug": "prometheus-community/bind_exporter",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 831,
+  "slug": "hashicorp/nomad",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 832,
+  "slug": "hashicorp/packer",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 834,
+  "slug": "hashicorp/terraform",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 839,
+  "slug": "hashicorp/waypoint",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 849,
+  "slug": "goharbor/harbor",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 850,
+  "slug": "quay/quay",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 853,
+  "slug": "distribution/distribution",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 854,
+  "slug": "dragonflyoss/Dragonfly2",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 856,
+  "slug": "solo-io/gloo",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 857,
+  "slug": "emissary-ingress/emissary",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 899,
+  "slug": "FusionAuth/fusionauth",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 911,
+  "slug": "parse-community/parse-server",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 913,
+  "slug": "kuzzleio/kuzzle",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ },
+ {
+  "num": 914,
+  "slug": "amplication/amplication",
+  "clone": "",
+  "clone_status": "missing",
+  "license": "unverified",
+  "license_detail": "no clone on disk yet"
+ }
+]

@@ -1,0 +1,571 @@
+{
+ "updated": "2026-12-23T11:44:37+00:00",
+ "dest": "F:\\OKTIMAS_REPOS",
+ "repos": {
+  "autonoML/auton-survival": {
+   "n": "327",
+   "slug": "autonoML/auton-survival",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\autonoML__auton-survival.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "scikit-learn/scikit-learn": {
+   "n": "328",
+   "slug": "scikit-learn/scikit-learn",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\scikit-learn__scikit-learn.tar.gz",
+   "status": "present"
+  },
+  "arviz-devs/preliz": {
+   "n": "326",
+   "slug": "arviz-devs/preliz",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\arviz-devs__preliz.tar.gz",
+   "status": "present"
+  },
+  "dmlc/xgboost": {
+   "n": "329",
+   "slug": "dmlc/xgboost",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\dmlc__xgboost.tar.gz",
+   "status": "present"
+  },
+  "microsoft/LightGBM": {
+   "n": "330",
+   "slug": "microsoft/LightGBM",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\microsoft__LightGBM.tar.gz",
+   "status": "present"
+  },
+  "dreamquark-ai/tabnet": {
+   "n": "332",
+   "slug": "dreamquark-ai/tabnet",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\dreamquark-ai__tabnet.tar.gz",
+   "status": "present"
+  },
+  "manujosephv/pytorch_tabular": {
+   "n": "333",
+   "slug": "manujosephv/pytorch_tabular",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\manujosephv__pytorch_tabular.tar.gz",
+   "status": "present"
+  },
+  "Epistasislab/tpot": {
+   "n": "334",
+   "slug": "Epistasislab/tpot",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Epistasislab__tpot.tar.gz",
+   "status": "present"
+  },
+  "catboost/catboost": {
+   "n": "331",
+   "slug": "catboost/catboost",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\catboost__catboost.tar.gz",
+   "status": "failed",
+   "note": "over cap (100663296 bytes)",
+   "url": "https://codeload.github.com/catboost/catboost/tar.gz/refs/heads/master"
+  },
+  "h2oai/h2o-3": {
+   "n": "335",
+   "slug": "h2oai/h2o-3",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\h2oai__h2o-3.tar.gz",
+   "status": "failed",
+   "note": "over cap (100663296 bytes)",
+   "url": "https://codeload.github.com/h2oai/h2o-3/tar.gz/refs/heads/master"
+  },
+  "h2oai/h2o4gpu": {
+   "n": "336",
+   "slug": "h2oai/h2o4gpu",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\h2oai__h2o4gpu.tar.gz",
+   "status": "present"
+  },
+  "alteryx/featuretools": {
+   "n": "337",
+   "slug": "alteryx/featuretools",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\alteryx__featuretools.tar.gz",
+   "status": "present"
+  },
+  "feature-engine/feature_engine": {
+   "n": "338",
+   "slug": "feature-engine/feature_engine",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\feature-engine__feature_engine.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 8.59,
+   "url": "https://codeload.github.com/feature-engine/feature_engine/tar.gz/refs/heads/main",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE.md"
+  },
+  "scikit-learn-contrib/imbalanced-learn": {
+   "n": "340",
+   "slug": "scikit-learn-contrib/imbalanced-learn",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\scikit-learn-contrib__imbalanced-learn.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.53,
+   "url": "https://codeload.github.com/scikit-learn-contrib/imbalanced-learn/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "scikit-learn-contrib/category_encoders": {
+   "n": "339",
+   "slug": "scikit-learn-contrib/category_encoders",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\scikit-learn-contrib__category_encoders.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 38.58,
+   "url": "https://codeload.github.com/scikit-learn-contrib/category_encoders/tar.gz/refs/heads/master",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE.md"
+  },
+  "microsoft/lightgbm-transform": {
+   "n": "341",
+   "slug": "microsoft/lightgbm-transform",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\microsoft__lightgbm-transform.tar.gz",
+   "status": "present"
+  },
+  "scikit-learn-contrib/skope-rules": {
+   "n": "343",
+   "slug": "scikit-learn-contrib/skope-rules",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\scikit-learn-contrib__skope-rules.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 2.24,
+   "url": "https://codeload.github.com/scikit-learn-contrib/skope-rules/tar.gz/refs/heads/master",
+   "license": "BSD-3-Clause",
+   "license_file": "COPYING"
+  },
+  "scikit-learn-contrib/MAPIE": {
+   "n": "342",
+   "slug": "scikit-learn-contrib/MAPIE",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\scikit-learn-contrib__MAPIE.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 27.44,
+   "url": "https://codeload.github.com/scikit-learn-contrib/MAPIE/tar.gz/refs/heads/master",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE"
+  },
+  "ydataai/ydata-profiling-extra": {
+   "n": "345",
+   "slug": "ydataai/ydata-profiling-extra",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\ydataai__ydata-profiling-extra.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "fbdesignpro/sweetviz-extra": {
+   "n": "346",
+   "slug": "fbdesignpro/sweetviz-extra",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\fbdesignpro__sweetviz-extra.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "lux-org/lux-extra": {
+   "n": "347",
+   "slug": "lux-org/lux-extra",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\lux-org__lux-extra.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "man-group/dtale-extra": {
+   "n": "348",
+   "slug": "man-group/dtale-extra",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\man-group__dtale-extra.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "unionai-oss/pandera-extra": {
+   "n": "349",
+   "slug": "unionai-oss/pandera-extra",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\unionai-oss__pandera-extra.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "sodadata/soda-extra": {
+   "n": "350",
+   "slug": "sodadata/soda-extra",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\sodadata__soda-extra.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "scikit-learn-contrib/forest-confidence-interval": {
+   "n": "344",
+   "slug": "scikit-learn-contrib/forest-confidence-interval",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\scikit-learn-contrib__forest-confidence-interval.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.54,
+   "url": "https://codeload.github.com/scikit-learn-contrib/forest-confidence-interval/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "citusdata/citus": {
+   "n": "351",
+   "slug": "citusdata/citus",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\citusdata__citus.tar.gz",
+   "status": "present"
+  },
+  "pgpartman/pg_partman": {
+   "n": "353",
+   "slug": "pgpartman/pg_partman",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\pgpartman__pg_partman.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "citusdata/pg_cron": {
+   "n": "352",
+   "slug": "citusdata/pg_cron",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\citusdata__pg_cron.tar.gz",
+   "status": "present"
+  },
+  "pgbouncer/pgbouncer": {
+   "n": "354",
+   "slug": "pgbouncer/pgbouncer",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\pgbouncer__pgbouncer.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.84,
+   "url": "https://codeload.github.com/pgbouncer/pgbouncer/tar.gz/refs/heads/master",
+   "license": "unverified",
+   "license_file": ""
+  },
+  "pgpool/pgpool2": {
+   "n": "355",
+   "slug": "pgpool/pgpool2",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\pgpool__pgpool2.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 3.83,
+   "url": "https://codeload.github.com/pgpool/pgpool2/tar.gz/refs/heads/master",
+   "license": "unverified",
+   "license_file": "COPYING"
+  },
+  "sorintlab/stolon": {
+   "n": "357",
+   "slug": "sorintlab/stolon",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\sorintlab__stolon.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.67,
+   "url": "https://codeload.github.com/sorintlab/stolon/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "patroni/patroni": {
+   "n": "356",
+   "slug": "patroni/patroni",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\patroni__patroni.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 1.41,
+   "url": "https://codeload.github.com/patroni/patroni/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "pgbackrest/pgbackrest": {
+   "n": "358",
+   "slug": "pgbackrest/pgbackrest",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\pgbackrest__pgbackrest.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 2.23,
+   "url": "https://codeload.github.com/pgbackrest/pgbackrest/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "percona/percona-server": {
+   "n": "360",
+   "slug": "percona/percona-server",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\percona__percona-server.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "EnterpriseDB/barman": {
+   "n": "359",
+   "slug": "EnterpriseDB/barman",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\EnterpriseDB__barman.tar.gz",
+   "status": "present"
+  },
+  "mariadb-corporation/mariadb-connector-python": {
+   "n": "361",
+   "slug": "mariadb-corporation/mariadb-connector-python",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\mariadb-corporation__mariadb-connector-python.tar.gz",
+   "status": "present"
+  },
+  "cockroachdb/pebble": {
+   "n": "363",
+   "slug": "cockroachdb/pebble",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\cockroachdb__pebble.tar.gz",
+   "status": "present"
+  },
+  "pingcap/tiflow": {
+   "n": "362",
+   "slug": "pingcap/tiflow",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\pingcap__tiflow.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 12.49,
+   "url": "https://codeload.github.com/pingcap/tiflow/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "redis/node-redis": {
+   "n": "365",
+   "slug": "redis/node-redis",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\redis__node-redis.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 1.22,
+   "url": "https://codeload.github.com/redis/node-redis/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "redis/redis-om-python": {
+   "n": "366",
+   "slug": "redis/redis-om-python",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\redis__redis-om-python.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.3,
+   "url": "https://codeload.github.com/redis/redis-om-python/tar.gz/refs/heads/main",
+   "license": "unverified",
+   "license_file": "LICENSE"
+  },
+  "RedisBloom/RedisBloom": {
+   "n": "367",
+   "slug": "RedisBloom/RedisBloom",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\RedisBloom__RedisBloom.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.33,
+   "url": "https://codeload.github.com/RedisBloom/RedisBloom/tar.gz/refs/heads/master",
+   "license": "AGPL-3.0",
+   "license_file": "LICENSE.txt"
+  },
+  "redis/redis-stack": {
+   "n": "368",
+   "slug": "redis/redis-stack",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\redis__redis-stack.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "memcached/memcached": {
+   "n": "369",
+   "slug": "memcached/memcached",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\memcached__memcached.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.72,
+   "url": "https://codeload.github.com/memcached/memcached/tar.gz/refs/heads/master",
+   "license": "BSD-3-Clause",
+   "license_file": "COPYING"
+  },
+  "nats-io/prometheus-nats-exporter": {
+   "n": "370",
+   "slug": "nats-io/prometheus-nats-exporter",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nats-io__prometheus-nats-exporter.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.34,
+   "url": "https://codeload.github.com/nats-io/prometheus-nats-exporter/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "rabbitmq/rabbitmq-dotnet-client": {
+   "n": "371",
+   "slug": "rabbitmq/rabbitmq-dotnet-client",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\rabbitmq__rabbitmq-dotnet-client.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 7.83,
+   "url": "https://codeload.github.com/rabbitmq/rabbitmq-dotnet-client/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "linkedin/Burrow": {
+   "n": "372",
+   "slug": "linkedin/Burrow",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\linkedin__Burrow.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.14,
+   "url": "https://codeload.github.com/linkedin/Burrow/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "apache/pulsar-manager": {
+   "n": "373",
+   "slug": "apache/pulsar-manager",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\apache__pulsar-manager.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 11.8,
+   "url": "https://codeload.github.com/apache/pulsar-manager/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "apache/rocketmq-spring": {
+   "n": "374",
+   "slug": "apache/rocketmq-spring",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\apache__rocketmq-spring.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.1,
+   "url": "https://codeload.github.com/apache/rocketmq-spring/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "license-checker.yaml"
+  },
+  "apache/activemq": {
+   "n": "375",
+   "slug": "apache/activemq",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\apache__activemq.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 7.38,
+   "url": "https://codeload.github.com/apache/activemq/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "nsqio/go-nsq": {
+   "n": "376",
+   "slug": "nsqio/go-nsq",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nsqio__go-nsq.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.05,
+   "url": "https://codeload.github.com/nsqio/go-nsq/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "emqx/emqx": {
+   "n": "377",
+   "slug": "emqx/emqx",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\emqx__emqx.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 15.36,
+   "url": "https://codeload.github.com/emqx/emqx/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "hivemq/hivemq-community-edition": {
+   "n": "378",
+   "slug": "hivemq/hivemq-community-edition",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\hivemq__hivemq-community-edition.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.96,
+   "url": "https://codeload.github.com/hivemq/hivemq-community-edition/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "meilisearch/meilisearch-js": {
+   "n": "379",
+   "slug": "meilisearch/meilisearch-js",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\meilisearch__meilisearch-js.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.37,
+   "url": "https://codeload.github.com/meilisearch/meilisearch-js/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "typesense/typesense-js": {
+   "n": "380",
+   "slug": "typesense/typesense-js",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\typesense__typesense-js.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.65,
+   "url": "https://codeload.github.com/typesense/typesense-js/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "manticoresoftware/columnar": {
+   "n": "381",
+   "slug": "manticoresoftware/columnar",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\manticoresoftware__columnar.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 5.83,
+   "url": "https://codeload.github.com/manticoresoftware/columnar/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "qdrant/qdrant-js": {
+   "n": "382",
+   "slug": "qdrant/qdrant-js",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\qdrant__qdrant-js.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.27,
+   "url": "https://codeload.github.com/qdrant/qdrant-js/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "milvus-io/milvus-sdk-go": {
+   "n": "383",
+   "slug": "milvus-io/milvus-sdk-go",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\milvus-io__milvus-sdk-go.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.74,
+   "url": "https://codeload.github.com/milvus-io/milvus-sdk-go/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "weaviate/weaviate-ts-client": {
+   "n": "384",
+   "slug": "weaviate/weaviate-ts-client",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\weaviate__weaviate-ts-client.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "yugabyte/yb-voyager": {
+   "n": "364",
+   "slug": "yugabyte/yb-voyager",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\yugabyte__yb-voyager.tar.gz",
+   "status": "failed",
+   "note": "over cap (100663296 bytes)",
+   "url": "https://codeload.github.com/yugabyte/yb-voyager/tar.gz/refs/heads/main"
+  },
+  "pgvector/pgvector-python": {
+   "n": "386",
+   "slug": "pgvector/pgvector-python",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\pgvector__pgvector-python.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.04,
+   "url": "https://codeload.github.com/pgvector/pgvector-python/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE.txt"
+  },
+  "vespa-engine/pyvespa": {
+   "n": "385",
+   "slug": "vespa-engine/pyvespa",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\vespa-engine__pyvespa.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 24.02,
+   "url": "https://codeload.github.com/vespa-engine/pyvespa/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "elastic/elasticsearch-js": {
+   "n": "388",
+   "slug": "elastic/elasticsearch-js",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\elastic__elasticsearch-js.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 4.61,
+   "url": "https://codeload.github.com/elastic/elasticsearch-js/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "opensearch-project/opensearch-js": {
+   "n": "389",
+   "slug": "opensearch-project/opensearch-js",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\opensearch-project__opensearch-js.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 3.49,
+   "url": "https://codeload.github.com/opensearch-project/opensearch-js/tar.gz/refs/heads/main",
+   "license": "unverified",
+   "license_file": "license-mc.txt"
+  }
+ }
+}

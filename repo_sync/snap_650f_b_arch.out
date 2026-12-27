@@ -1,0 +1,213 @@
+wave rows: 325 | to snapshot: 325
+[1/325] present   arviz-devs/preliz                              
+[2/325] present   scikit-learn/scikit-learn                      
+[3/325] missing   autonoML/auton-survival                        404 on main and master
+[4/325] snapshot  dmlc/xgboost                                  2.46 
+[5/325] snapshot  microsoft/LightGBM                            6.42 
+[6/325] snapshot  dreamquark-ai/tabnet                          11.12 
+[7/325] snapshot  manujosephv/pytorch_tabular                   2.76 
+[8/325] snapshot  Epistasislab/tpot                             1.69 
+[9/325] failed    catboost/catboost                              over cap (100663296 bytes)
+[10/325] failed    h2oai/h2o-3                                    over cap (100663296 bytes)
+[11/325] snapshot  h2oai/h2o4gpu                                 9.91 
+[12/325] snapshot  alteryx/featuretools                          1.4 
+[13/325] snapshot  feature-engine/feature_engine                 8.59 
+[14/325] snapshot  scikit-learn-contrib/imbalanced-learn         0.53 
+[15/325] snapshot  scikit-learn-contrib/category_encoders        38.57 
+[16/325] snapshot  microsoft/lightgbm-transform                  3.82 
+[17/325] snapshot  scikit-learn-contrib/skope-rules              2.24 
+[18/325] snapshot  scikit-learn-contrib/MAPIE                    27.44 
+[19/325] missing   ydataai/ydata-profiling-extra                  404 on main and master
+[20/325] missing   fbdesignpro/sweetviz-extra                     404 on main and master
+[21/325] missing   lux-org/lux-extra                              404 on main and master
+[22/325] missing   man-group/dtale-extra                          404 on main and master
+[23/325] missing   unionai-oss/pandera-extra                      404 on main and master
+[24/325] missing   sodadata/soda-extra                            404 on main and master
+[25/325] snapshot  scikit-learn-contrib/forest-confidence-interval 0.54 
+[26/325] snapshot  citusdata/citus                               8.43 
+[27/325] missing   pgpartman/pg_partman                           404 on main and master
+wave rows: 325 | to snapshot: 325
+[1/325] present   dmlc/xgboost                                   
+[2/325] present   scikit-learn/scikit-learn                      
+[3/325] present   arviz-devs/preliz                              
+[4/325] present   microsoft/LightGBM                             
+[5/325] missing   autonoML/auton-survival                        404 on main and master
+[6/325] present   dreamquark-ai/tabnet                           
+[7/325] present   manujosephv/pytorch_tabular                    
+[8/325] present   Epistasislab/tpot                              
+[9/325] failed    h2oai/h2o-3                                    
+[10/325] present   h2oai/h2o4gpu                                  
+[11/325] present   alteryx/featuretools                           
+[12/325] present   feature-engine/feature_engine                  
+[13/325] present   scikit-learn-contrib/category_encoders         
+[14/325] present   scikit-learn-contrib/imbalanced-learn          
+[15/325] present   microsoft/lightgbm-transform                   
+[16/325] present   scikit-learn-contrib/MAPIE                     
+[17/325] present   scikit-learn-contrib/skope-rules               
+[18/325] present   scikit-learn-contrib/forest-confidence-interval  
+[19/325] failed    catboost/catboost                              
+[20/325] missing   ydataai/ydata-profiling-extra                  404 on main and master
+[21/325] missing   fbdesignpro/sweetviz-extra                     404 on main and master
+[22/325] missing   lux-org/lux-extra                              404 on main and master
+[23/325] missing   man-group/dtale-extra                          404 on main and master
+[24/325] missing   unionai-oss/pandera-extra                      404 on main and master
+[25/325] present   citusdata/citus                                
+[26/325] present   citusdata/pg_cron                              
+[27/325] missing   sodadata/soda-extra                            404 on main and master
+[28/325] missing   pgpartman/pg_partman                           404 on main and master
+wave rows: 325 | to snapshot: 325
+[1/325] present   arviz-devs/preliz                              
+[2/325] present   microsoft/LightGBM                             
+[3/325] present   scikit-learn/scikit-learn                      
+[4/325] present   dmlc/xgboost                                   
+[5/325] missing   autonoML/auton-survival                        404 on main and master
+[6/325] present   dreamquark-ai/tabnet                           
+[7/325] present   manujosephv/pytorch_tabular                    
+[8/325] present   Epistasislab/tpot                              
+[9/325] failed    catboost/catboost                              
+[10/325] present   h2oai/h2o4gpu                                  
+[11/325] present   alteryx/featuretools                           
+[12/325] present   feature-engine/feature_engine                  
+[13/325] present   scikit-learn-contrib/category_encoders         
+[14/325] present   scikit-learn-contrib/imbalanced-learn          
+[15/325] present   microsoft/lightgbm-transform                   
+[16/325] present   scikit-learn-contrib/MAPIE                     
+[17/325] present   scikit-learn-contrib/skope-rules               
+[18/325] present   scikit-learn-contrib/forest-confidence-interval  
+[19/325] missing   ydataai/ydata-profiling-extra                  404 on main and master
+[20/325] missing   fbdesignpro/sweetviz-extra                     404 on main and master
+[21/325] missing   lux-org/lux-extra                              404 on main and master
+[22/325] missing   man-group/dtale-extra                          404 on main and master
+[23/325] missing   unionai-oss/pandera-extra                      404 on main and master
+[24/325] missing   sodadata/soda-extra                            404 on main and master
+[25/325] present   citusdata/citus                                
+[26/325] present   citusdata/pg_cron                              
+[27/325] missing   pgpartman/pg_partman                           404 on main and master
+[28/325] snapshot  pgbouncer/pgbouncer                           0.84 
+[29/325] failed    h2oai/h2o-3                                    
+[30/325] snapshot  pgpool/pgpool2                                3.83 
+[31/325] snapshot  sorintlab/stolon                              0.67 
+[32/325] snapshot  patroni/patroni                               1.41 
+[33/325] snapshot  pgbackrest/pgbackrest                         2.22 
+[34/325] missing   percona/percona-server                         404 on main and master
+[35/325] snapshot  EnterpriseDB/barman                           2.22 
+[36/325] snapshot  mariadb-corporation/mariadb-connector-python  0.3 
+[37/325] snapshot  cockroachdb/pebble                            5.91 
+wave rows: 325 | to snapshot: 325
+[1/325] present   arviz-devs/preliz                              
+[2/325] missing   autonoML/auton-survival                        404 on main and master
+[3/325] failed    scikit-learn/scikit-learn                      disk write: [WinError 2] The system cannot find the file specified: 'T:\\OKTIMAS_REPOS\\_archives\\scikit-learn__scikit-learn.tar.gz.tmp' -> 'T:\\OKTIMAS_REPOS\
+[4/325] present   microsoft/LightGBM                             
+[5/325] snapshot  dmlc/xgboost                                  2.46 
+[6/325] failed    dreamquark-ai/tabnet                           disk write: [WinError 2] The system cannot find the file specified: 'T:\\OKTIMAS_REPOS\\_archives\\dreamquark-ai__tabnet.tar.gz.tmp' -> 'T:\\OKTIMAS_REPOS\\_arc
+[7/325] present   manujosephv/pytorch_tabular                    
+[8/325] failed    catboost/catboost                              over cap (100663296 bytes)
+wave rows: 325 | to snapshot: 325
+[space] free 0.00 GB below floor — stopping cleanly
+[1/289] present   dreamquark-ai/tabnet                           
+[2/289] present   dmlc/xgboost                                   
+[3/289] snapshot  scikit-learn/scikit-learn                     7.94 
+[4/289] present   microsoft/LightGBM                             
+[5/289] failed    catboost/catboost                              over cap (100663296 bytes)
+[6/289] present   arviz-devs/preliz                              
+[7/289] missing   autonoML/auton-survival                        404 on main and master
+[8/289] present   manujosephv/pytorch_tabular                    
+[9/289] failed    Epistasislab/tpot                              disk write: [WinError 995] The I/O operation has been aborted because of either a thread exit or an application request: 'T:\\OKTIMAS_REPOS\\_archives\\Epistasi
+[10/289] failed    h2oai/h2o4gpu                                  disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[11/289] failed    alteryx/featuretools                           disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[12/289] failed    feature-engine/feature_engine                  disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+wave rows: 325 | to snapshot: 325
+[space] free 0.00 GB below floor — stopping cleanly
+summary: {}
+state: C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\repo_sync\state\snap_650f_b_arch.json
+
+=== attempt 1 (294 remaining) ===
+wave rows: 325 | to snapshot: 325
+[1/325] present   manujosephv/pytorch_tabular                    
+[2/325] present   microsoft/LightGBM                             
+[3/325] present   Epistasislab/tpot                              
+[4/325] present   dreamquark-ai/tabnet                           
+[5/325] present   dmlc/xgboost                                   
+[6/325] present   scikit-learn/scikit-learn                      
+[7/325] present   arviz-devs/preliz                              
+[8/325] missing   autonoML/auton-survival                        404 on main and master
+[9/325] failed    catboost/catboost                              over cap (100663296 bytes)
+[10/325] present   h2oai/h2o4gpu                                  
+[11/325] present   alteryx/featuretools                           
+[12/325] present   feature-engine/feature_engine                  
+
+=== attempt 2 (290 remaining) ===
+
+=== attempt 1 (300 remaining) ===
+
+=== attempt 2 (300 remaining) ===
+wave rows: 325 | to snapshot: 325
+
+=== attempt 3 (316 remaining) ===
+wave rows: 325 | to snapshot: 325
+
+=== attempt 4 (316 remaining) ===
+wave rows: 325 | to snapshot: 325
+[1/325] present   microsoft/LightGBM                             
+[2/325] present   manujosephv/pytorch_tabular                    
+[3/325] present   dreamquark-ai/tabnet                           
+[4/325] present   dmlc/xgboost                                   
+[5/325] present   scikit-learn/scikit-learn                      
+[6/325] present   Epistasislab/tpot                              
+[7/325] present   arviz-devs/preliz                              
+[8/325] missing   autonoML/auton-survival                        404 on main and master
+[9/325] failed    h2oai/h2o-3                                    over cap (100663296 bytes)
+[10/325] present   h2oai/h2o4gpu                                  
+[11/325] present   alteryx/featuretools                           
+[12/325] failed    catboost/catboost                              over cap (100663296 bytes)
+[13/325] snapshot  feature-engine/feature_engine                 8.59 
+[14/325] snapshot  scikit-learn-contrib/imbalanced-learn         0.53 
+[15/325] present   microsoft/lightgbm-transform                   
+[16/325] snapshot  scikit-learn-contrib/category_encoders        38.58 
+[17/325] snapshot  scikit-learn-contrib/skope-rules              2.24 
+[18/325] snapshot  scikit-learn-contrib/forest-confidence-interval 0.54 
+[19/325] snapshot  scikit-learn-contrib/MAPIE                    27.44 
+[20/325] missing   ydataai/ydata-profiling-extra                  404 on main and master
+[21/325] missing   fbdesignpro/sweetviz-extra                     404 on main and master
+[22/325] missing   lux-org/lux-extra                              404 on main and master
+[23/325] missing   man-group/dtale-extra                          404 on main and master
+[24/325] missing   unionai-oss/pandera-extra                      404 on main and master
+[25/325] present   citusdata/citus                                
+[26/325] present   citusdata/pg_cron                              
+[27/325] missing   sodadata/soda-extra                            404 on main and master
+[28/325] missing   pgpartman/pg_partman                           404 on main and master
+[29/325] snapshot  pgbouncer/pgbouncer                           0.84 
+[30/325] snapshot  pgpool/pgpool2                                3.83 
+[31/325] snapshot  patroni/patroni                               1.41 
+[32/325] snapshot  sorintlab/stolon                              0.67 
+[33/325] present   EnterpriseDB/barman                            
+[34/325] missing   percona/percona-server                         404 on main and master
+[35/325] present   mariadb-corporation/mariadb-connector-python   
+[36/325] snapshot  pgbackrest/pgbackrest                         2.23 
+[37/325] present   cockroachdb/pebble                             
+[38/325] snapshot  pingcap/tiflow                                12.49 
+[39/325] snapshot  redis/node-redis                              1.22 
+[40/325] snapshot  redis/redis-om-python                         0.3 
+[41/325] snapshot  RedisBloom/RedisBloom                         0.33 
+[42/325] missing   redis/redis-stack                              404 on main and master
+[43/325] snapshot  memcached/memcached                           0.72 
+[44/325] snapshot  nats-io/prometheus-nats-exporter              0.34 
+[45/325] snapshot  rabbitmq/rabbitmq-dotnet-client               7.83 
+[46/325] snapshot  linkedin/Burrow                               0.14 
+[47/325] snapshot  apache/pulsar-manager                         11.8 
+[48/325] snapshot  apache/rocketmq-spring                        0.1 
+[49/325] snapshot  apache/activemq                               7.38 
+[50/325] snapshot  nsqio/go-nsq                                  0.05 
+[51/325] snapshot  emqx/emqx                                     15.36 
+[52/325] snapshot  hivemq/hivemq-community-edition               0.96 
+[53/325] snapshot  meilisearch/meilisearch-js                    0.37 
+[54/325] snapshot  typesense/typesense-js                        0.65 
+[55/325] snapshot  manticoresoftware/columnar                    5.83 
+[56/325] snapshot  qdrant/qdrant-js                              0.27 
+[57/325] snapshot  milvus-io/milvus-sdk-go                       0.74 
+[58/325] missing   weaviate/weaviate-ts-client                    404 on main and master
+[59/325] failed    yugabyte/yb-voyager                            over cap (100663296 bytes)
+[60/325] snapshot  pgvector/pgvector-python                      0.04 
+[61/325] snapshot  vespa-engine/pyvespa                          24.02 
+[62/325] snapshot  elastic/elasticsearch-js                      4.61 
+[63/325] snapshot  opensearch-project/opensearch-js              3.49 

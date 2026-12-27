@@ -1,0 +1,4210 @@
+[
+ {
+  "num": 3,
+  "repo": "almarklein/timetagger",
+  "root": "D:\\OKTIMAS_REPOS\\almarklein__timetagger",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 4,
+  "repo": "ActivityWatch/activitywatch",
+  "root": "D:\\OKTIMAS_REPOS\\activitywatch__activitywatch",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 5,
+  "repo": "ActivityWatch/aw-webui",
+  "root": "D:\\OKTIMAS_REPOS\\activitywatch__aw-webui",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 6,
+  "repo": "ActivityWatch/aw-server",
+  "root": "D:\\OKTIMAS_REPOS\\activitywatch__aw-server",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 7,
+  "repo": "wakatime/wakatime-cli",
+  "root": "D:\\OKTIMAS_REPOS\\wakatime__wakatime-cli",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 8,
+  "repo": "johannesjo/super-productivity",
+  "root": "D:\\OKTIMAS_REPOS\\johannesjo__super-productivity",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 13,
+  "repo": "GothenburgBitFactory/timewarrior",
+  "root": "D:\\OKTIMAS_REPOS\\gothenburgbitfactory__timewarrior",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 22,
+  "repo": "athul/waka-readme",
+  "root": "D:\\OKTIMAS_REPOS\\athul__waka-readme",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 25,
+  "repo": "amitmerchant1990/pomolectron",
+  "root": "D:\\OKTIMAS_REPOS\\amitmerchant1990__pomolectron",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 27,
+  "repo": "ActivityWatch/docs",
+  "root": "D:\\OKTIMAS_REPOS\\activitywatch__docs",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 31,
+  "repo": "horilla-opensource/horilla",
+  "root": "D:\\OKTIMAS_REPOS\\horilla-opensource__horilla",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 33,
+  "repo": "bbalet/jorani",
+  "root": "D:\\OKTIMAS_REPOS\\bbalet__jorani",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 37,
+  "repo": "Admidio/admidio",
+  "root": "D:\\OKTIMAS_REPOS\\admidio__admidio",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 38,
+  "repo": "civicrm/civicrm-core",
+  "root": "D:\\OKTIMAS_REPOS\\civicrm__civicrm-core",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 39,
+  "repo": "civicrm/civicrm-wordpress",
+  "root": "D:\\OKTIMAS_REPOS\\civicrm__civicrm-wordpress",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 40,
+  "repo": "civicrm/civicrm-drupal",
+  "root": "D:\\OKTIMAS_REPOS\\civicrm__civicrm-drupal",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 47,
+  "repo": "allegro/ralph",
+  "root": "D:\\OKTIMAS_REPOS\\allegro__ralph",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 55,
+  "repo": "civicrm/org.civicrm.volunteer",
+  "root": "D:\\OKTIMAS_REPOS\\civicrm__org.civicrm.volunteer",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 62,
+  "repo": "LibreSign/libresign",
+  "root": "D:\\OKTIMAS_REPOS\\libresign__libresign",
+  "specs": [
+   {
+    "file": "openapi-administration.json",
+    "title": "libresign-administration",
+    "api_version": "3.0.3",
+    "endpoints": 29,
+    "sample": [
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/admin/certificate/cfssl",
+      "summary": "Generate certificate using CFSSL engine",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/admin/certificate/openssl",
+      "summary": "Generate certificate using OpenSSL engine",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/admin/certificate/engine",
+      "summary": "Set certificate engine",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/admin/certificate",
+      "summary": "Load certificate data",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/admin/configure-check",
+      "summary": "Check the configuration of LibreSign",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/admin/signature-background",
+      "summary": "Add custom background image",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/admin/signature-background",
+      "summary": "Get custom background image",
+      "write": false
+     },
+     {
+      "method": "DELETE",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/admin/signature-background",
+      "summary": "Delete background image",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/admin/certificate-policy",
+      "summary": "Upload new certificate policy PDF for this instance",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/admin/certificate-policy",
+      "summary": "Delete certificate policy of this instance",
+      "write": true
+     }
+    ]
+   },
+   {
+    "file": "openapi-full.json",
+    "title": "libresign-full",
+    "api_version": "3.0.3",
+    "endpoints": 100,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/index.php/apps/libresign/certificate-policy.pdf",
+      "summary": "Certificate policy of this instance",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/index.php/apps/libresign/crl/libresign_{instanceId}_{generation}_{engineType}.crl",
+      "summary": "Get Certificate Revocation List in DER format (RFC 5280 compliant)",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/index.php/apps/libresign/crl/check/{serialNumber}",
+      "summary": "Check certificate revocation status",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/create/{uuid}",
+      "summary": "Create account to sign a document",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/signature",
+      "summary": "Create PFX file using self-signed certificate",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/me",
+      "summary": "Who am I",
+      "write": false
+     },
+     {
+      "method": "PATCH",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/settings",
+      "summary": "Update the account phone number",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/pfx",
+      "summary": "Delete PFX file",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/pfx",
+      "summary": "Upload PFX file",
+      "write": true
+     },
+     {
+      "method": "PATCH",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/pfx",
+      "summary": "Update PFX file",
+      "write": true
+     }
+    ]
+   },
+   {
+    "file": "openapi.json",
+    "title": "libresign",
+    "api_version": "3.0.3",
+    "endpoints": 71,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/index.php/apps/libresign/certificate-policy.pdf",
+      "summary": "Certificate policy of this instance",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/index.php/apps/libresign/crl/libresign_{instanceId}_{generation}_{engineType}.crl",
+      "summary": "Get Certificate Revocation List in DER format (RFC 5280 compliant)",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/index.php/apps/libresign/crl/check/{serialNumber}",
+      "summary": "Check certificate revocation status",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/create/{uuid}",
+      "summary": "Create account to sign a document",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/signature",
+      "summary": "Create PFX file using self-signed certificate",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/me",
+      "summary": "Who am I",
+      "write": false
+     },
+     {
+      "method": "PATCH",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/settings",
+      "summary": "Update the account phone number",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/pfx",
+      "summary": "Delete PFX file",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/pfx",
+      "summary": "Upload PFX file",
+      "write": true
+     },
+     {
+      "method": "PATCH",
+      "path": "/ocs/v2.php/apps/libresign/api/{apiVersion}/account/pfx",
+      "summary": "Update PFX file",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 200
+ },
+ {
+  "num": 76,
+  "repo": "axelor/axelor-open-suite",
+  "root": "D:\\OKTIMAS_REPOS\\axelor__axelor-open-suite",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 81,
+  "repo": "strapi/strapi",
+  "root": "D:\\OKTIMAS_REPOS\\strapi__strapi",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 84,
+  "repo": "apostrophecms/apostrophe",
+  "root": "D:\\OKTIMAS_REPOS\\apostrophecms__apostrophe",
+  "specs": [
+   {
+    "file": "packages/apostrophecms-openapi/apostrophecms-openapi.yaml",
+    "title": "ApostropheCMS REST API",
+    "api_version": "3.1.0",
+    "endpoints": 199,
+    "sample": [
+     {
+      "method": "POST",
+      "path": "/@apostrophecms/login/login",
+      "summary": "Login to get authentication token",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/@apostrophecms/login/logout",
+      "summary": "Logout and invalidate session",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/@apostrophecms/login/reset-request",
+      "summary": "Request password reset",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/@apostrophecms/login/reset",
+      "summary": "Complete password reset",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/@apostrophecms/login/whoami",
+      "summary": "Get current user information",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/@apostrophecms/login/whoami",
+      "summary": "Get current user information",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/@apostrophecms/login/context",
+      "summary": "Get login context information",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/@apostrophecms/login/context",
+      "summary": "Get login context information",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/@apostrophecms/page",
+      "summary": "Get page tree",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/@apostrophecms/page",
+      "summary": "Create new page",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 199
+ },
+ {
+  "num": 86,
+  "repo": "decaporg/decap-cms",
+  "root": "D:\\OKTIMAS_REPOS\\decaporg__decap-cms",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 90,
+  "repo": "django-cms/django-cms",
+  "root": "D:\\OKTIMAS_REPOS\\django-cms__django-cms",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 105,
+  "repo": "11ty/eleventy",
+  "root": "D:\\OKTIMAS_REPOS\\11ty__eleventy",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 112,
+  "repo": "cobalt-org/cobalt.rs",
+  "root": "D:\\OKTIMAS_REPOS\\cobalt-org__cobalt.rs",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 117,
+  "repo": "ClassicPress/ClassicPress",
+  "root": "D:\\OKTIMAS_REPOS\\classicpress__classicpress",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 118,
+  "repo": "flatpressblog/flatpress",
+  "root": "D:\\OKTIMAS_REPOS\\flatpressblog__flatpress",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 119,
+  "repo": "bludit/bludit",
+  "root": "D:\\OKTIMAS_REPOS\\bludit__bludit",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 122,
+  "repo": "M66B/FairEmail",
+  "root": "D:\\OKTIMAS_REPOS\\m66b__fairemail",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 130,
+  "repo": "deltachat/deltachat-core-rust",
+  "root": "D:\\OKTIMAS_REPOS\\deltachat__deltachat-core-rust",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 131,
+  "repo": "deltachat/deltachat-desktop",
+  "root": "D:\\OKTIMAS_REPOS\\deltachat__deltachat-desktop",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 132,
+  "repo": "deltachat/deltachat-android",
+  "root": "D:\\OKTIMAS_REPOS\\deltachat__deltachat-android",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 133,
+  "repo": "deltachat/deltachat-ios",
+  "root": "D:\\OKTIMAS_REPOS\\deltachat__deltachat-ios",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 136,
+  "repo": "cypht-org/cypht",
+  "root": "D:\\OKTIMAS_REPOS\\cypht-org__cypht",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 141,
+  "repo": "Etar-Group/Etar-Calendar",
+  "root": "D:\\OKTIMAS_REPOS\\etar-group__etar-calendar",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 142,
+  "repo": "bitfireAT/davx5-ose",
+  "root": "D:\\OKTIMAS_REPOS\\bitfireat__davx5-ose",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 143,
+  "repo": "bitfireAT/icsx5",
+  "root": "D:\\OKTIMAS_REPOS\\bitfireat__icsx5",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 155,
+  "repo": "agendav/agendav",
+  "root": "D:\\OKTIMAS_REPOS\\agendav__agendav",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 163,
+  "repo": "dmfs/opentasks",
+  "root": "D:\\OKTIMAS_REPOS\\dmfs__opentasks",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 164,
+  "repo": "wekan/wekan",
+  "root": "F:\\OKTIMAS_REPOS\\wekan__wekan",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 167,
+  "repo": "taigaio/taiga-back",
+  "root": "D:\\OKTIMAS_REPOS\\taigaio__taiga-back",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 170,
+  "repo": "kanboard/kanboard",
+  "root": "D:\\OKTIMAS_REPOS\\kanboard__kanboard",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 171,
+  "repo": "plankanban/planka",
+  "root": "D:\\OKTIMAS_REPOS\\plankanban__planka",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 173,
+  "repo": "chiliproject/chiliproject",
+  "root": "D:\\OKTIMAS_REPOS\\chiliproject__chiliproject",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 175,
+  "repo": "LibrePlan/LibrePlan",
+  "root": "D:\\OKTIMAS_REPOS\\libreplan__libreplan",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 177,
+  "repo": "bardsoftware/ganttproject",
+  "root": "D:\\OKTIMAS_REPOS\\bardsoftware__ganttproject",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 183,
+  "repo": "Agilefant/agilefant",
+  "root": "D:\\OKTIMAS_REPOS\\agilefant__agilefant",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 184,
+  "repo": "aliasaria/scrumblr",
+  "root": "D:\\OKTIMAS_REPOS\\aliasaria__scrumblr",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 190,
+  "repo": "b310-digital/teammapper",
+  "root": "D:\\OKTIMAS_REPOS\\b310-digital__teammapper",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 191,
+  "repo": "Requarks/wiki",
+  "root": "D:\\OKTIMAS_REPOS\\requarks__wiki",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 197,
+  "repo": "anyproto/anytype-ts",
+  "root": "D:\\OKTIMAS_REPOS\\anyproto__anytype-ts",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 198,
+  "repo": "athensresearch/athens",
+  "root": "D:\\OKTIMAS_REPOS\\athensresearch__athens",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 199,
+  "repo": "standardnotes/app",
+  "root": "D:\\OKTIMAS_REPOS\\standardnotes__app",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 203,
+  "repo": "hedgedoc/hedgedoc",
+  "root": "D:\\OKTIMAS_REPOS\\hedgedoc__hedgedoc",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 204,
+  "repo": "ether/etherpad-lite",
+  "root": "D:\\OKTIMAS_REPOS\\ether__etherpad-lite",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 205,
+  "repo": "cryptpad/cryptpad",
+  "root": "D:\\OKTIMAS_REPOS\\cryptpad__cryptpad",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 206,
+  "repo": "firebase/firepad",
+  "root": "D:\\OKTIMAS_REPOS\\firebase__firepad",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 212,
+  "repo": "dendronhq/dendron",
+  "root": "D:\\OKTIMAS_REPOS\\dendronhq__dendron",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 215,
+  "repo": "denolehov/obsidian-git",
+  "root": "D:\\OKTIMAS_REPOS\\denolehov__obsidian-git",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 218,
+  "repo": "Automattic/simplenote-electron",
+  "root": "D:\\OKTIMAS_REPOS\\automattic__simplenote-electron",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 219,
+  "repo": "Automattic/simplenote-ios",
+  "root": "D:\\OKTIMAS_REPOS\\automattic__simplenote-ios",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 220,
+  "repo": "Automattic/simplenote-android",
+  "root": "D:\\OKTIMAS_REPOS\\automattic__simplenote-android",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 224,
+  "repo": "eprints/eprints",
+  "root": "D:\\OKTIMAS_REPOS\\eprints__eprints",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 225,
+  "repo": "fcrepo/fcrepo",
+  "root": "D:\\OKTIMAS_REPOS\\fcrepo__fcrepo",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 227,
+  "repo": "DSpace/DSpace-angular",
+  "root": "D:\\OKTIMAS_REPOS\\dspace__dspace-angular",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 231,
+  "repo": "citation-style-language/styles",
+  "root": "D:\\OKTIMAS_REPOS\\citation-style-language__styles",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 236,
+  "repo": "allenai/s2and",
+  "root": "D:\\OKTIMAS_REPOS\\allenai__s2and",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 241,
+  "repo": "datacite/lupo",
+  "root": "D:\\OKTIMAS_REPOS\\datacite__lupo",
+  "specs": [
+   {
+    "file": "openapi.yaml",
+    "title": "REST API",
+    "api_version": "3.0.0",
+    "endpoints": 34,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/activities",
+      "summary": "Get a JSON API result of activities.",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/activities/{id}",
+      "summary": "Get a JSON API result of a specific activity.",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/client-prefixes",
+      "summary": "Return a list of client-prefixes.",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/clients",
+      "summary": "Return a list of clients (repositories).",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/clients/totals",
+      "summary": "Return clients DOI production statistics.",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/clients/{id}",
+      "summary": "Return a client.",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/clients/{id}/activities",
+      "summary": "Return activities for a specific client.",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/repositories",
+      "summary": "Add a new repository.",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/repositories/{id}",
+      "summary": "Update a repository.",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/repositories/{id}",
+      "summary": "Delete a repository (only possible if no DOIs are in the repository)",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 34
+ },
+ {
+  "num": 246,
+  "repo": "DSpace/RestContract",
+  "root": "D:\\OKTIMAS_REPOS\\dspace__restcontract",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 247,
+  "repo": "fcrepo/fcrepo-specification",
+  "root": "D:\\OKTIMAS_REPOS\\fcrepo__fcrepo-specification",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 259,
+  "repo": "CornellLabofOrnithology/auk",
+  "root": "D:\\OKTIMAS_REPOS\\cornelllabofornithology__auk",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 288,
+  "repo": "Boavizta/boaviztapi",
+  "root": "D:\\OKTIMAS_REPOS\\boavizta__boaviztapi",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 289,
+  "repo": "Boavizta/cloud-scanner",
+  "root": "D:\\OKTIMAS_REPOS\\boavizta__cloud-scanner",
+  "specs": [
+   {
+    "file": "docs/src/reference/openapi.json",
+    "title": "cloud-scanner-cli",
+    "api_version": "3.0.0",
+    "endpoints": 4,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/metrics",
+      "summary": "Returns Prometheus metrics.",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/inventory",
+      "summary": "Returns current inventory.",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/impacts",
+      "summary": "Returns the impacts of current inventory.",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/impacts-from-arbitrary-inventory",
+      "summary": "Retrieve the impacts of arbitrary inventory.",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 4
+ },
+ {
+  "num": 294,
+  "repo": "e2nIEE/pandapipes",
+  "root": "D:\\OKTIMAS_REPOS\\e2niee__pandapipes",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 295,
+  "repo": "dss-extensions/dss-extensions",
+  "root": "D:\\OKTIMAS_REPOS\\dss-extensions__dss-extensions",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 297,
+  "repo": "bassmaster187/TeslaLogger",
+  "root": "D:\\OKTIMAS_REPOS\\bassmaster187__teslalogger",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 303,
+  "repo": "energywebfoundation/origin",
+  "root": "D:\\OKTIMAS_REPOS\\energywebfoundation__origin",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 307,
+  "repo": "c-h-david/rapid",
+  "root": "D:\\OKTIMAS_REPOS\\c-h-david__rapid",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 313,
+  "repo": "firemodels/fds",
+  "root": "D:\\OKTIMAS_REPOS\\firemodels__fds",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 319,
+  "repo": "Deltares/SFINCS",
+  "root": "D:\\OKTIMAS_REPOS\\deltares__sfincs",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 330,
+  "repo": "coopcycle/coopcycle-app",
+  "root": "D:\\OKTIMAS_REPOS\\coopcycle__coopcycle-app",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 339,
+  "repo": "Freegle/iznik-nuxt",
+  "root": "D:\\OKTIMAS_REPOS\\freegle__iznik-nuxt",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 340,
+  "repo": "Freegle/iznik-server",
+  "root": "D:\\OKTIMAS_REPOS\\freegle__iznik-server",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 341,
+  "repo": "ARM-DOE/pyart",
+  "root": "D:\\OKTIMAS_REPOS\\arm-doe__pyart",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 342,
+  "repo": "baltrad/baltrad-db",
+  "root": "D:\\OKTIMAS_REPOS\\baltrad__baltrad-db",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 346,
+  "repo": "ecmwf/magics",
+  "root": "D:\\OKTIMAS_REPOS\\ecmwf__magics",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 347,
+  "repo": "ecmwf/eccodes",
+  "root": "D:\\OKTIMAS_REPOS\\ecmwf__eccodes",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 348,
+  "repo": "ecmwf/earthkit-data",
+  "root": "D:\\OKTIMAS_REPOS\\ecmwf__earthkit-data",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 352,
+  "repo": "ec-jrc/lisflood-code",
+  "root": "D:\\OKTIMAS_REPOS\\ec-jrc__lisflood-code",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 371,
+  "repo": "dhis2/dhis2-android-capture-app",
+  "root": "D:\\OKTIMAS_REPOS\\dhis2__dhis2-android-capture-app",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 372,
+  "repo": "dhis2/dhis2-android-sdk",
+  "root": "D:\\OKTIMAS_REPOS\\dhis2__dhis2-android-sdk",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 376,
+  "repo": "openimis/openimis-be_py",
+  "root": "D:\\OKTIMAS_REPOS\\openimis__openimis-be_py",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 382,
+  "repo": "Bahmni/bahmni-docker",
+  "root": "D:\\OKTIMAS_REPOS\\bahmni__bahmni-docker",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 402,
+  "repo": "bonsai-rx/bonsai",
+  "root": "D:\\OKTIMAS_REPOS\\bonsai-rx__bonsai",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 406,
+  "repo": "stardist/stardist",
+  "root": "D:\\OKTIMAS_REPOS\\stardist__stardist",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 412,
+  "repo": "ChildMindInstitute/mindlogger-app",
+  "root": "D:\\OKTIMAS_REPOS\\childmindinstitute__mindlogger-app",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 415,
+  "repo": "cboard-org/cboard",
+  "root": "D:\\OKTIMAS_REPOS\\cboard-org__cboard",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 417,
+  "repo": "liblouis/liblouis",
+  "root": "D:\\OKTIMAS_REPOS\\liblouis__liblouis",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 418,
+  "repo": "brltty/brltty",
+  "root": "D:\\OKTIMAS_REPOS\\brltty__brltty",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 419,
+  "repo": "chrys87/fenrir",
+  "root": "D:\\OKTIMAS_REPOS\\chrys87__fenrir",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 422,
+  "repo": "dasher-project/dasher",
+  "root": "D:\\OKTIMAS_REPOS\\dasher-project__dasher",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 423,
+  "repo": "cmauri/eviacam",
+  "root": "D:\\OKTIMAS_REPOS\\cmauri__eviacam",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 425,
+  "repo": "Flaque/quirk",
+  "root": "D:\\OKTIMAS_REPOS\\flaque__quirk",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 433,
+  "repo": "emilianavt/OpenSeeFace",
+  "root": "D:\\OKTIMAS_REPOS\\emilianavt__openseeface",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 435,
+  "repo": "daisy/pipeline",
+  "root": "D:\\OKTIMAS_REPOS\\daisy__pipeline",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 438,
+  "repo": "rhasspy/piper",
+  "root": "D:\\OKTIMAS_REPOS\\rhasspy__piper",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 440,
+  "repo": "festvox/festival",
+  "root": "D:\\OKTIMAS_REPOS\\festvox__festival",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 443,
+  "repo": "tabulapdf/tabula",
+  "root": "D:\\OKTIMAS_REPOS\\tabulapdf__tabula",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 449,
+  "repo": "datawrapper/datawrapper",
+  "root": "D:\\OKTIMAS_REPOS\\datawrapper__datawrapper",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 450,
+  "repo": "bellingcat/auto-archiver",
+  "root": "D:\\OKTIMAS_REPOS\\bellingcat__auto-archiver",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 451,
+  "repo": "bellingcat/telegram-phone-number-checker",
+  "root": "D:\\OKTIMAS_REPOS\\bellingcat__telegram-phone-number-checker",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 453,
+  "repo": "FakeNewsChallenge/fnc-1",
+  "root": "D:\\OKTIMAS_REPOS\\fakenewschallenge__fnc-1",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 462,
+  "repo": "facebook/fbctf",
+  "root": "D:\\OKTIMAS_REPOS\\facebook__fbctf",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 469,
+  "repo": "Security-Onion-Solutions/securityonion",
+  "root": "D:\\OKTIMAS_REPOS\\security-onion-solutions__securityonion",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 487,
+  "repo": "Cisco-Talos/clamav",
+  "root": "D:\\OKTIMAS_REPOS\\cisco-talos__clamav",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 496,
+  "repo": "clong/DetectionLab",
+  "root": "D:\\OKTIMAS_REPOS\\clong__detectionlab",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 500,
+  "repo": "fleetdm/fleet",
+  "root": "D:\\OKTIMAS_REPOS\\fleetdm__fleet",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 509,
+  "repo": "beefproject/beef",
+  "root": "D:\\OKTIMAS_REPOS\\beefproject__beef",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 514,
+  "repo": "exeldro/obs-move-transition",
+  "root": "D:\\OKTIMAS_REPOS\\exeldro__obs-move-transition",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 515,
+  "repo": "exeldro/obs-source-record",
+  "root": "D:\\OKTIMAS_REPOS\\exeldro__obs-source-record",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 517,
+  "repo": "dev47apps/droidcam-obs-plugin",
+  "root": "D:\\OKTIMAS_REPOS\\dev47apps__droidcam-obs-plugin",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 525,
+  "repo": "EmulatorJS/EmulatorJS",
+  "root": "D:\\OKTIMAS_REPOS\\emulatorjs__emulatorjs",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 529,
+  "repo": "ChimeraOS/chimeraos",
+  "root": "D:\\OKTIMAS_REPOS\\chimeraos__chimeraos",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 531,
+  "repo": "KDE/digikam",
+  "root": "D:\\OKTIMAS_REPOS\\KDE__digikam",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 533,
+  "repo": "damonlynch/rapid-photo-downloader",
+  "root": "D:\\OKTIMAS_REPOS\\damonlynch__rapid-photo-downloader",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 535,
+  "repo": "LuminanceHDR/LuminanceHDR",
+  "root": "D:\\OKTIMAS_REPOS\\luminancehdr__luminancehdr",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 537,
+  "repo": "Exiv2/exiv2",
+  "root": "D:\\OKTIMAS_REPOS\\exiv2__exiv2",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 538,
+  "repo": "exiftool/exiftool",
+  "root": "D:\\OKTIMAS_REPOS\\exiftool__exiftool",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 539,
+  "repo": "LibRaw/LibRaw",
+  "root": "D:\\OKTIMAS_REPOS\\libraw__libraw",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 540,
+  "repo": "darktable-org/rawspeed",
+  "root": "D:\\OKTIMAS_REPOS\\darktable-org__rawspeed",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 541,
+  "repo": "darktable-org/darktable",
+  "root": "D:\\OKTIMAS_REPOS\\darktable-org__darktable",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 542,
+  "repo": "KDE/kdenlive",
+  "root": "D:\\OKTIMAS_REPOS\\KDE__kdenlive",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 543,
+  "repo": "OpenShot/openshot-qt",
+  "root": "D:\\OKTIMAS_REPOS\\OpenShot__openshot-qt",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 550,
+  "repo": "chaiNNer-org/chaiNNer",
+  "root": "D:\\OKTIMAS_REPOS\\chainner-org__chainner",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 559,
+  "repo": "Adyen/adyen-python-api-library",
+  "root": "D:\\OKTIMAS_REPOS\\adyen__adyen-python-api-library",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 560,
+  "repo": "braintree/braintree_python",
+  "root": "D:\\OKTIMAS_REPOS\\braintree__braintree_python",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 563,
+  "repo": "coinbase/coinbase-commerce-python",
+  "root": "D:\\OKTIMAS_REPOS\\coinbase__coinbase-commerce-python",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 565,
+  "repo": "lnbits/lnbits",
+  "root": "D:\\OKTIMAS_REPOS\\lnbits__lnbits",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 567,
+  "repo": "BlueWallet/BlueWallet",
+  "root": "D:\\OKTIMAS_REPOS\\bluewallet__bluewallet",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 570,
+  "repo": "apotdevin/thunderhub",
+  "root": "D:\\OKTIMAS_REPOS\\apotdevin__thunderhub",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 571,
+  "repo": "diaspora/diaspora",
+  "root": "D:\\OKTIMAS_REPOS\\diaspora__diaspora",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 573,
+  "repo": "Alovoa/alovoa",
+  "root": "D:\\OKTIMAS_REPOS\\alovoa__alovoa",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 582,
+  "repo": "bookwyrm-social/bookwyrm",
+  "root": "D:\\OKTIMAS_REPOS\\bookwyrm-social__bookwyrm",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 585,
+  "repo": "mastodon/mastodon-android",
+  "root": "D:\\OKTIMAS_REPOS\\mastodon__mastodon-android",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 591,
+  "repo": "SafeExamBrowser/seb-server",
+  "root": "D:\\OKTIMAS_REPOS\\SafeExamBrowser__seb-server",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 593,
+  "repo": "openedx/frontend-app-learning",
+  "root": "D:\\OKTIMAS_REPOS\\openedx__frontend-app-learning",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 596,
+  "repo": "dodona-edu/dolos",
+  "root": "D:\\OKTIMAS_REPOS\\dodona-edu__dolos",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 599,
+  "repo": "ls1intum/Artemis",
+  "root": "D:\\OKTIMAS_REPOS\\ls1intum__artemis",
+  "specs": [
+   {
+    "file": "config/openapi/openapi.yaml",
+    "title": "Artemis Application Server API",
+    "api_version": "3.1.0",
+    "endpoints": 247,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/api/tutorialgroup/courses/{courseId}/tutorial-groups/{tutorialGroupId}",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "PUT",
+      "path": "/api/tutorialgroup/courses/{courseId}/tutorial-groups/{tutorialGroupId}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/api/tutorialgroup/courses/{courseId}/tutorial-groups/{tutorialGroupId}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/api/tutorialgroup/courses/{courseId}/tutorial-groups/{tutorialGroupId}/sessions/{sessionId}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/api/tutorialgroup/courses/{courseId}/tutorial-groups/{tutorialGroupId}/sessions/{sessionId}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/tutorialgroup/courses/{courseId}/tutorial-groups-configurations/{tutorialGroupsConfigurationId}/tutorial-free-periods/{tutorialFreePeriodId}",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "PUT",
+      "path": "/api/tutorialgroup/courses/{courseId}/tutorial-groups-configurations/{tutorialGroupsConfigurationId}/tutorial-free-periods/{tutorialFreePeriodId}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/api/tutorialgroup/courses/{courseId}/tutorial-groups-configurations/{tutorialGroupsConfigurationId}/tutorial-free-periods/{tutorialFreePeriodId}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/api/tutorialgroup/courses/{courseId}/tutorial-groups-configurations/{tutorialGroupsConfigurationId}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/api/quiz/quiz-exercises/{quizExerciseId}/{action}",
+      "summary": "",
+      "write": true
+     }
+    ]
+   },
+   {
+    "file": "documentation/static/agent/openapi.yaml",
+    "title": "Artemis API for coding agents",
+    "api_version": "3.1.0",
+    "endpoints": 33,
+    "sample": [
+     {
+      "method": "PUT",
+      "path": "/api/text/text-exercises",
+      "summary": "Update a text exercise",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/api/text/text-exercises",
+      "summary": "Create a text exercise",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/api/programming/programming-exercises",
+      "summary": "Update a programming exercise",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/api/programming/programming-exercises/timeline",
+      "summary": "Change the dates of a programming exercise",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/api/modeling/modeling-exercises",
+      "summary": "Update a modeling exercise",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/api/modeling/modeling-exercises",
+      "summary": "Create a modeling exercise",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/atlas/courses/{courseId}/competencies",
+      "summary": "List the competencies of a course",
+      "write": false
+     },
+     {
+      "method": "PUT",
+      "path": "/api/atlas/courses/{courseId}/competencies",
+      "summary": "Update a competency",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/api/atlas/courses/{courseId}/competencies",
+      "summary": "Create a competency",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/api/programming/programming-exercises/setup",
+      "summary": "Create a programming exercise",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 280
+ },
+ {
+  "num": 1,
+  "repo": "kimai/kimai",
+  "root": "F:\\OKTIMAS_REPOS\\kimai__kimai",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 2,
+  "repo": "solidtime-io/solidtime",
+  "root": "F:\\OKTIMAS_REPOS\\solidtime-io__solidtime",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 9,
+  "repo": "hovancik/stretchly",
+  "root": "D:\\OKTIMAS_REPOS\\hovancik__stretchly",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 10,
+  "repo": "rcaelers/workrave",
+  "root": "D:\\OKTIMAS_REPOS\\rcaelers__workrave",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 11,
+  "repo": "slgobinath/SafeEyes",
+  "root": "D:\\OKTIMAS_REPOS\\slgobinath__safeeyes",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 12,
+  "repo": "GothenburgBitFactory/taskwarrior",
+  "root": "D:\\OKTIMAS_REPOS\\gothenburgbitfactory__taskwarrior",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 14,
+  "repo": "GothenburgBitFactory/taskchampion",
+  "root": "D:\\OKTIMAS_REPOS\\gothenburgbitfactory__taskchampion",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 15,
+  "repo": "todotxt/todo.txt-cli",
+  "root": "D:\\OKTIMAS_REPOS\\todotxt__todo.txt-cli",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 16,
+  "repo": "ransome1/sleek",
+  "root": "D:\\OKTIMAS_REPOS\\ransome1__sleek",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 17,
+  "repo": "TailorDev/Watson",
+  "root": "D:\\OKTIMAS_REPOS\\tailordev__watson",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 18,
+  "repo": "projecthamster/hamster",
+  "root": "D:\\OKTIMAS_REPOS\\projecthamster__hamster",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 19,
+  "repo": "KDE/ktimetracker",
+  "root": "D:\\OKTIMAS_REPOS\\kde__ktimetracker",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 20,
+  "repo": "toggl-open-source/toggldesktop",
+  "root": "D:\\OKTIMAS_REPOS\\toggl-open-source__toggldesktop",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 21,
+  "repo": "toggl/toggl-button",
+  "root": "D:\\OKTIMAS_REPOS\\toggl__toggl-button",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 32,
+  "repo": "orangehrm/orangehrm",
+  "root": "F:\\OKTIMAS_REPOS\\orangehrm__orangehrm",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 34,
+  "repo": "sentrifugo/Sentrifugo",
+  "root": "D:\\OKTIMAS_REPOS\\sentrifugo__sentrifugo",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 35,
+  "repo": "TimeTrex/TimeTrex",
+  "root": "D:\\OKTIMAS_REPOS\\timetrex__timetrex",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 36,
+  "repo": "opencats/OpenCATS",
+  "root": "F:\\OKTIMAS_REPOS\\opencats__OpenCATS",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 41,
+  "repo": "PalisadoesFoundation/talawa-api",
+  "root": "D:\\OKTIMAS_REPOS\\palisadoesfoundation__talawa-api",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 42,
+  "repo": "PalisadoesFoundation/talawa-admin",
+  "root": "D:\\OKTIMAS_REPOS\\palisadoesfoundation__talawa-admin",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 43,
+  "repo": "PalisadoesFoundation/talawa",
+  "root": "F:\\OKTIMAS_REPOS\\palisadoesfoundation__talawa",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 44,
+  "repo": "grokability/snipe-it",
+  "root": "F:\\OKTIMAS_REPOS\\grokability__snipe-it",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 45,
+  "repo": "glpi-project/glpi",
+  "root": "F:\\OKTIMAS_REPOS\\glpi-project__glpi",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 46,
+  "repo": "glpi-project/glpi-agent",
+  "root": "F:\\OKTIMAS_REPOS\\glpi-project__glpi-agent",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 48,
+  "repo": "krayin/laravel-crm",
+  "root": "F:\\OKTIMAS_REPOS\\krayin__laravel-crm",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 49,
+  "repo": "monicahq/monica",
+  "root": "F:\\OKTIMAS_REPOS\\monicahq__monica",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 53,
+  "repo": "Staffjoy/suite",
+  "root": "D:\\OKTIMAS_REPOS\\staffjoy__suite",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 56,
+  "repo": "Leantime/leantime",
+  "root": "D:\\OKTIMAS_REPOS\\leantime__leantime",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 57,
+  "repo": "TracksApp/tracks",
+  "root": "D:\\OKTIMAS_REPOS\\TracksApp__tracks",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 58,
+  "repo": "MyCollab/mycollab",
+  "root": "D:\\OKTIMAS_REPOS\\MyCollab__mycollab",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 59,
+  "repo": "redmine/redmine",
+  "root": "F:\\OKTIMAS_REPOS\\redmine__redmine",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 61,
+  "repo": "docusealco/docuseal",
+  "root": "D:\\OKTIMAS_REPOS\\docusealco__docuseal",
+  "specs": [
+   {
+    "file": "docs/openapi.json",
+    "title": "DocuSeal API",
+    "api_version": "3.1.0",
+    "endpoints": 23,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/templates",
+      "summary": "List all templates",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/templates/{id}",
+      "summary": "Get a template",
+      "write": false
+     },
+     {
+      "method": "DELETE",
+      "path": "/templates/{id}",
+      "summary": "Archive a template",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/templates/{id}",
+      "summary": "Update a template",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/submissions",
+      "summary": "List all submissions",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/submissions",
+      "summary": "Create a submission",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/submissions/{id}",
+      "summary": "Get a submission",
+      "write": false
+     },
+     {
+      "method": "DELETE",
+      "path": "/submissions/{id}",
+      "summary": "Archive a submission",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/submissions/{id}",
+      "summary": "Update a submission",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/submissions/{id}/documents",
+      "summary": "Get submission documents",
+      "write": false
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 23
+ },
+ {
+  "num": 63,
+  "repo": "OpenSignLabs/OpenSign",
+  "root": "D:\\OKTIMAS_REPOS\\OpenSignLabs__OpenSign",
+  "specs": [
+   {
+    "file": "apps/OpenSignServer/public/openapi.json",
+    "title": "OpenSign API v1",
+    "api_version": "3.0.3",
+    "endpoints": 13,
+    "sample": [
+     {
+      "method": "PUT",
+      "path": "/getuser",
+      "summary": "Update an existing pet",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/getuser",
+      "summary": "Add a new pet to the store",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/documentlist",
+      "summary": "Finds Pets by status",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/document/",
+      "summary": "Finds Pets by tags",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/contact/{contact_id}",
+      "summary": "Find pet by ID",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/contact/{contact_id}",
+      "summary": "Updates a pet in the store with form data",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/contact/{contact_id}",
+      "summary": "Deletes a pet",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/contactlist",
+      "summary": "uploads an image",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/createdocument",
+      "summary": "Returns pet inventories by status",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/createtemplate",
+      "summary": "Place an order for a pet",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 13
+ },
+ {
+  "num": 64,
+  "repo": "Keyfactor/signserver-ce",
+  "root": "D:\\OKTIMAS_REPOS\\Keyfactor__signserver-ce",
+  "specs": [
+   {
+    "file": "signserver/doc/openapi.json",
+    "title": "SignServer REST Interface",
+    "api_version": "3.1.0",
+    "endpoints": 9,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/signserver/rest/v1/workers",
+      "summary": "Request to get list of workers",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers",
+      "summary": "Submit data for adding a new worker from multiple properties",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers/reload",
+      "summary": "Reload workers",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers/{idOrName}/process",
+      "summary": "Submit data for processing",
+      "write": true
+     },
+     {
+      "method": "PATCH",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Submit data for update and delete worker properties",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Submit data for replace worker properties with the new properties",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Removing worker",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Request to get worker configuration",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Submit data for adding a new worker from multiple properties",
+      "write": true
+     }
+    ]
+   },
+   {
+    "file": "signserver/doc/openapi.yaml",
+    "title": "SignServer REST Interface",
+    "api_version": "3.1.0",
+    "endpoints": 9,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/signserver/rest/v1/workers",
+      "summary": "Request to get list of workers",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers",
+      "summary": "Submit data for adding a new worker from multiple properties",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers/reload",
+      "summary": "Reload workers",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers/{idOrName}/process",
+      "summary": "Submit data for processing",
+      "write": true
+     },
+     {
+      "method": "PATCH",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Submit data for update and delete worker properties",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Submit data for replace worker properties with the new properties",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Removing worker",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Request to get worker configuration",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Submit data for adding a new worker from multiple properties",
+      "write": true
+     }
+    ]
+   },
+   {
+    "file": "signserver/doc/htdocs/_scroll_external/attachments/1bc355ccc5d8/openapi.json",
+    "title": "SignServer REST Interface",
+    "api_version": "3.1.0",
+    "endpoints": 9,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/signserver/rest/v1/workers",
+      "summary": "Request to get list of workers",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers",
+      "summary": "Submit data for adding a new worker from multiple properties",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers/reload",
+      "summary": "Reload workers",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers/{idOrName}/process",
+      "summary": "Submit data for processing",
+      "write": true
+     },
+     {
+      "method": "PATCH",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Submit data for update and delete worker properties",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Submit data for replace worker properties with the new properties",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Removing worker",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Request to get worker configuration",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/signserver/rest/v1/workers/{id}",
+      "summary": "Submit data for adding a new worker from multiple properties",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 27
+ },
+ {
+  "num": 65,
+  "repo": "Keyfactor/ejbca-ce",
+  "root": "D:\\OKTIMAS_REPOS\\Keyfactor__ejbca-ce",
+  "specs": [
+   {
+    "file": "modules/ejbca-rest-api/resources/openapi.json",
+    "title": "EJBCA REST Interface",
+    "api_version": "3.0.1",
+    "endpoints": 88,
+    "sample": [
+     {
+      "method": "POST",
+      "path": "/etsi/v1/certificate/{ecacertificateid}/validate",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/etsi/v1/certificate/{ecacertificateid}/enroll",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/etsi/v1/certificate/status",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "DELETE",
+      "path": "/etsi/v1/endentity/{its_name}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/etsi/v1/endentity/{its_name}/edit",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/etsi/v1/endentity/register-its",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/etsi/v1/endentity/{its_name}/revoke",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/etsi/v1/endentity/status",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/etsi/v1/endentity/{its_canonicalId}",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/acct/{accountId}/authz/{authorizationId}",
+      "summary": "",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 88
+ },
+ {
+  "num": 66,
+  "repo": "openxpki/openxpki",
+  "root": "D:\\OKTIMAS_REPOS\\openxpki__openxpki",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 67,
+  "repo": "smallstep/certificates",
+  "root": "D:\\OKTIMAS_REPOS\\smallstep__certificates",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 68,
+  "repo": "smallstep/cli",
+  "root": "D:\\OKTIMAS_REPOS\\smallstep__cli",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 69,
+  "repo": "letsencrypt/boulder",
+  "root": "D:\\OKTIMAS_REPOS\\letsencrypt__boulder",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 70,
+  "repo": "letsencrypt/pebble",
+  "root": "D:\\OKTIMAS_REPOS\\letsencrypt__pebble",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 72,
+  "repo": "shelf-nu/shelf.nu",
+  "root": "D:\\OKTIMAS_REPOS\\shelf-nu__shelf.nu",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 73,
+  "repo": "sysadminsmedia/homebox",
+  "root": "D:\\OKTIMAS_REPOS\\sysadminsmedia__homebox",
+  "specs": [
+   {
+    "file": "backend/app/api/static/docs/openapi-3.json",
+    "title": "Homebox API",
+    "api_version": "3.0.0",
+    "endpoints": 111,
+    "sample": [
+     {
+      "method": "POST",
+      "path": "/v1/actions/create-missing-thumbnails",
+      "summary": "Create Missing Thumbnails",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/ensure-asset-ids",
+      "summary": "Ensure Asset IDs",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/ensure-import-refs",
+      "summary": "Ensures Import Refs",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/set-primary-photos",
+      "summary": "Set Primary Photos",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/wipe-inventory",
+      "summary": "Wipe Inventory",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/zero-item-time-fields",
+      "summary": "Zero Out Time Fields",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/v1/assets/{id}",
+      "summary": "Get Item by Asset ID",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/currencies",
+      "summary": "Currency",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/entities",
+      "summary": "Query All Entities",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/v1/entities",
+      "summary": "Create Entity",
+      "write": true
+     }
+    ]
+   },
+   {
+    "file": "backend/app/api/static/docs/openapi-3.yaml",
+    "title": "Homebox API",
+    "api_version": "3.0.0",
+    "endpoints": 111,
+    "sample": [
+     {
+      "method": "POST",
+      "path": "/v1/actions/create-missing-thumbnails",
+      "summary": "Create Missing Thumbnails",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/ensure-asset-ids",
+      "summary": "Ensure Asset IDs",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/ensure-import-refs",
+      "summary": "Ensures Import Refs",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/set-primary-photos",
+      "summary": "Set Primary Photos",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/wipe-inventory",
+      "summary": "Wipe Inventory",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/zero-item-time-fields",
+      "summary": "Zero Out Time Fields",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/v1/assets/{id}",
+      "summary": "Get Item by Asset ID",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/currencies",
+      "summary": "Currency",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/entities",
+      "summary": "Query All Entities",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/v1/entities",
+      "summary": "Create Entity",
+      "write": true
+     }
+    ]
+   },
+   {
+    "file": "backend/app/api/static/docs/swagger.json",
+    "title": "Homebox API",
+    "api_version": "2.0",
+    "endpoints": 111,
+    "sample": [
+     {
+      "method": "POST",
+      "path": "/v1/actions/create-missing-thumbnails",
+      "summary": "Create Missing Thumbnails",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/ensure-asset-ids",
+      "summary": "Ensure Asset IDs",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/ensure-import-refs",
+      "summary": "Ensures Import Refs",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/set-primary-photos",
+      "summary": "Set Primary Photos",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/wipe-inventory",
+      "summary": "Wipe Inventory",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/v1/actions/zero-item-time-fields",
+      "summary": "Zero Out Time Fields",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/v1/assets/{id}",
+      "summary": "Get Item by Asset ID",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/currencies",
+      "summary": "Currency",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/entities",
+      "summary": "Query All Entities",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/v1/entities",
+      "summary": "Create Entity",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 333
+ },
+ {
+  "num": 74,
+  "repo": "Dolibarr/dolibarr",
+  "root": "D:\\OKTIMAS_REPOS\\Dolibarr__dolibarr",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 75,
+  "repo": "tryton/tryton",
+  "root": "D:\\OKTIMAS_REPOS\\tryton__tryton",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 77,
+  "repo": "metasfresh/metasfresh",
+  "root": "D:\\OKTIMAS_REPOS\\metasfresh__metasfresh",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 78,
+  "repo": "idempiere/idempiere",
+  "root": "D:\\OKTIMAS_REPOS\\idempiere__idempiere",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 79,
+  "repo": "ledgersmb/LedgerSMB",
+  "root": "D:\\OKTIMAS_REPOS\\ledgersmb__LedgerSMB",
+  "specs": [
+   {
+    "file": "doc/openapi/openapi.json",
+    "title": "LedgerSMB API",
+    "api_version": "3.0.3",
+    "endpoints": 57,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/contacts/business-types",
+      "summary": "Get business types",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/contacts/business-types",
+      "summary": "Create a business type",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/contacts/business-types/{id}",
+      "summary": "Delete a single business type",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/contacts/business-types/{id}",
+      "summary": "Get a single business type",
+      "write": false
+     },
+     {
+      "method": "PATCH",
+      "path": "/contacts/business-types/{id}",
+      "summary": "Update a single business type",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/contacts/business-types/{id}",
+      "summary": "Update a single business type",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/contacts/sic",
+      "summary": "Get a list of SICs",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/contacts/sic",
+      "summary": "Add SIC entry",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/contacts/sic/{id}",
+      "summary": "Delete a single SIC",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/contacts/sic/{id}",
+      "summary": "Get a single SIC",
+      "write": false
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 57
+ },
+ {
+  "num": 80,
+  "repo": "FrontAccountingERP/FA",
+  "root": "D:\\OKTIMAS_REPOS\\FrontAccountingERP__FA",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 82,
+  "repo": "directus/directus",
+  "root": "D:\\OKTIMAS_REPOS\\directus__directus",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 83,
+  "repo": "keystonejs/keystone",
+  "root": "D:\\OKTIMAS_REPOS\\keystonejs__keystone",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 85,
+  "repo": "tinacms/tinacms",
+  "root": "D:\\OKTIMAS_REPOS\\tinacms__tinacms",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 87,
+  "repo": "sveltia/sveltia-cms",
+  "root": "D:\\OKTIMAS_REPOS\\sveltia__sveltia-cms",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 88,
+  "repo": "StaticJsCMS/static-cms",
+  "root": "D:\\OKTIMAS_REPOS\\StaticJsCMS__static-cms",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 89,
+  "repo": "webiny/webiny",
+  "root": "D:\\OKTIMAS_REPOS\\webiny__webiny",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 91,
+  "repo": "stephenmcd/mezzanine",
+  "root": "D:\\OKTIMAS_REPOS\\stephenmcd__mezzanine",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 92,
+  "repo": "hexojs/hexo",
+  "root": "D:\\OKTIMAS_REPOS\\hexojs__hexo",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 93,
+  "repo": "gatsbyjs/gatsby",
+  "root": "D:\\OKTIMAS_REPOS\\gatsbyjs__gatsby",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 94,
+  "repo": "writefreely/writefreely",
+  "root": "D:\\OKTIMAS_REPOS\\writefreely__writefreely",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 95,
+  "repo": "Plume-org/Plume",
+  "root": "D:\\OKTIMAS_REPOS\\Plume-org__Plume",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 96,
+  "repo": "phpList/phplist3",
+  "root": "D:\\OKTIMAS_REPOS\\phpList__phplist3",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 97,
+  "repo": "pentacent/keila",
+  "root": "D:\\OKTIMAS_REPOS\\pentacent__keila",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 98,
+  "repo": "Mailtrain-org/mailtrain",
+  "root": "D:\\OKTIMAS_REPOS\\Mailtrain-org__mailtrain",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 99,
+  "repo": "justingit/dada-mail",
+  "root": "D:\\OKTIMAS_REPOS\\justingit__dada-mail",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 101,
+  "repo": "harlan-zw/unlighthouse",
+  "root": "D:\\OKTIMAS_REPOS\\harlan-zw__unlighthouse",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 102,
+  "repo": "GoogleChrome/lighthouse-ci",
+  "root": "D:\\OKTIMAS_REPOS\\GoogleChrome__lighthouse-ci",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 103,
+  "repo": "gmetais/YellowLabTools",
+  "root": "D:\\OKTIMAS_REPOS\\gmetais__YellowLabTools",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 106,
+  "repo": "getzola/zola",
+  "root": "D:\\OKTIMAS_REPOS\\getzola__zola",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 107,
+  "repo": "getpelican/pelican",
+  "root": "D:\\OKTIMAS_REPOS\\getpelican__pelican",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 108,
+  "repo": "getnikola/nikola",
+  "root": "D:\\OKTIMAS_REPOS\\getnikola__nikola",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 109,
+  "repo": "lektor/lektor",
+  "root": "D:\\OKTIMAS_REPOS\\lektor__lektor",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 110,
+  "repo": "nuxt/content",
+  "root": "D:\\OKTIMAS_REPOS\\nuxt__content",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 111,
+  "repo": "GetPublii/Publii",
+  "root": "D:\\OKTIMAS_REPOS\\GetPublii__Publii",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 113,
+  "repo": "jekyll/jekyll-admin",
+  "root": "D:\\OKTIMAS_REPOS\\jekyll__jekyll-admin",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 114,
+  "repo": "netlify/netlify-cms",
+  "root": "D:\\OKTIMAS_REPOS\\netlify__netlify-cms",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 115,
+  "repo": "WordPress/gutenberg",
+  "root": "D:\\OKTIMAS_REPOS\\WordPress__gutenberg",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 116,
+  "repo": "WordPress/playground",
+  "root": "D:\\OKTIMAS_REPOS\\WordPress__playground",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 120,
+  "repo": "getgrav/grav",
+  "root": "D:\\OKTIMAS_REPOS\\getgrav__grav",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 121,
+  "repo": "thunderbird/thunderbird-android",
+  "root": "D:\\OKTIMAS_REPOS\\thunderbird__thunderbird-android",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 123,
+  "repo": "KDE/kmail",
+  "root": "D:\\OKTIMAS_REPOS\\KDE__kmail",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 124,
+  "repo": "GNOME/geary",
+  "root": "D:\\OKTIMAS_REPOS\\GNOME__geary",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 125,
+  "repo": "GNOME/evolution",
+  "root": "D:\\OKTIMAS_REPOS\\GNOME__evolution",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 126,
+  "repo": "neomutt/neomutt",
+  "root": "D:\\OKTIMAS_REPOS\\neomutt__neomutt",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 128,
+  "repo": "rjarry/aerc",
+  "root": "D:\\OKTIMAS_REPOS\\rjarry__aerc",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 129,
+  "repo": "soywod/himalaya",
+  "root": "D:\\OKTIMAS_REPOS\\soywod__himalaya",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 134,
+  "repo": "roundcube/roundcubemail",
+  "root": "D:\\OKTIMAS_REPOS\\roundcube__roundcubemail",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 135,
+  "repo": "the-djmaze/snappymail",
+  "root": "D:\\OKTIMAS_REPOS\\the-djmaze__snappymail",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 137,
+  "repo": "RainLoop/rainloop-webmail",
+  "root": "D:\\OKTIMAS_REPOS\\RainLoop__rainloop-webmail",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 144,
+  "repo": "nextcloud/calendar",
+  "root": "D:\\OKTIMAS_REPOS\\nextcloud__calendar",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 145,
+  "repo": "nextcloud/contacts",
+  "root": "D:\\OKTIMAS_REPOS\\nextcloud__contacts",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 193,
+  "repo": "TriliumNext/Notes",
+  "root": "D:\\OKTIMAS_REPOS\\triliumnext__notes",
+  "specs": [
+   {
+    "file": "apps/server/src/assets/etapi.openapi.yaml",
+    "title": "ETAPI",
+    "api_version": "3.0.3",
+    "endpoints": 34,
+    "sample": [
+     {
+      "method": "POST",
+      "path": "/create-note",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/notes",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/notes/{noteId}",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "PATCH",
+      "path": "/notes/{noteId}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/notes/{noteId}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/notes/{noteId}/content",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "PUT",
+      "path": "/notes/{noteId}/content",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/notes/{noteId}/export",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/notes/{noteId}/import",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/notes/{noteId}/revision",
+      "summary": "",
+      "write": true
+     }
+    ]
+   },
+   {
+    "file": "apps/server/src/assets/openapi.json",
+    "title": "Trilium Notes - Sync server API",
+    "api_version": "3.1.1",
+    "endpoints": 42,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/api/setup/sync-seed",
+      "summary": "Sync documentSecret value",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/api/anthropic/models",
+      "summary": "List available models from Anthropic",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/app-info",
+      "summary": "Get installation info",
+      "write": false
+     },
+     {
+      "method": "DELETE",
+      "path": "/api/branches/{branchId}",
+      "summary": "Delete branch (note clone)",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/llm/embeddings/similar/{noteId}",
+      "summary": "Find similar notes based on a given note ID",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/api/llm/embeddings/search",
+      "summary": "Search for notes similar to provided text",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/llm/embeddings/providers",
+      "summary": "Get available embedding providers",
+      "write": false
+     },
+     {
+      "method": "PATCH",
+      "path": "/api/llm/embeddings/providers/{providerId}",
+      "summary": "Update embedding provider configuration",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/api/llm/embeddings/reprocess",
+      "summary": "Reprocess embeddings for all notes",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/llm/embeddings/queue-status",
+      "summary": "Get status of the embedding processing queue",
+      "write": false
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 76
+ },
+ {
+  "num": 343,
+  "repo": "Unidata/MetPy",
+  "root": "D:\\OKTIMAS_REPOS\\unidata__metpy",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 467,
+  "repo": "wazuh/wazuh",
+  "root": "D:\\OKTIMAS_REPOS\\wazuh__wazuh",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 470,
+  "repo": "TheHive-Project/TheHive",
+  "root": "D:\\OKTIMAS_REPOS\\thehive-project__thehive",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 485,
+  "repo": "VirusTotal/yara",
+  "root": "D:\\OKTIMAS_REPOS\\virustotal__yara",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 498,
+  "repo": "Velocidex/velociraptor",
+  "root": "D:\\OKTIMAS_REPOS\\velocidex__velociraptor",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 146,
+  "repo": "nextcloud/deck",
+  "root": "D:\\OKTIMAS_REPOS\\nextcloud__deck",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 147,
+  "repo": "nextcloud/tasks",
+  "root": "D:\\OKTIMAS_REPOS\\nextcloud__tasks",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 148,
+  "repo": "Kozea/Radicale",
+  "root": "D:\\OKTIMAS_REPOS\\Kozea__Radicale",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 149,
+  "repo": "sabre-io/Baikal",
+  "root": "D:\\OKTIMAS_REPOS\\sabre-io__Baikal",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 150,
+  "repo": "sabre-io/dav",
+  "root": "D:\\OKTIMAS_REPOS\\sabre-io__dav",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 153,
+  "repo": "GNOME/gnome-calendar",
+  "root": "D:\\OKTIMAS_REPOS\\GNOME__gnome-calendar",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 154,
+  "repo": "KDE/merkuro",
+  "root": "D:\\OKTIMAS_REPOS\\KDE__merkuro",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 158,
+  "repo": "mailvelope/mailvelope",
+  "root": "D:\\OKTIMAS_REPOS\\mailvelope__mailvelope",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 159,
+  "repo": "openpgpjs/openpgpjs",
+  "root": "D:\\OKTIMAS_REPOS\\openpgpjs__openpgpjs",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 160,
+  "repo": "Mailu/Mailu",
+  "root": "D:\\OKTIMAS_REPOS\\Mailu__Mailu",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 161,
+  "repo": "go-vikunja/vikunja",
+  "root": "D:\\OKTIMAS_REPOS\\go-vikunja__vikunja",
+  "specs": [
+   {
+    "file": "pkg/swagger/swagger.json",
+    "title": "Vikunja API",
+    "api_version": "2.0",
+    "endpoints": 172,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/admin/overview",
+      "summary": "Admin overview",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/admin/projects",
+      "summary": "List projects (admin)",
+      "write": false
+     },
+     {
+      "method": "PATCH",
+      "path": "/admin/projects/{id}/owner",
+      "summary": "Reassign project owner (admin)",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/admin/users",
+      "summary": "List users (admin)",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/admin/users",
+      "summary": "Create a user (admin)",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/admin/users/{id}",
+      "summary": "Delete a user (admin)",
+      "write": true
+     },
+     {
+      "method": "PATCH",
+      "path": "/admin/users/{id}/admin",
+      "summary": "Promote or demote a user (admin)",
+      "write": true
+     },
+     {
+      "method": "PATCH",
+      "path": "/admin/users/{id}/status",
+      "summary": "Set a user's status (admin)",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/auth/openid/{provider}/callback",
+      "summary": "Authenticate a user with OpenID Connect",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/backgrounds/unsplash/image/{image}",
+      "summary": "Get an unsplash image",
+      "write": false
+     }
+    ]
+   },
+   {
+    "file": "pkg/swagger/swagger.yaml",
+    "title": "Vikunja API",
+    "api_version": "2.0",
+    "endpoints": 172,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/{kind}/{id}/reactions",
+      "summary": "Get all reactions for an entity",
+      "write": false
+     },
+     {
+      "method": "PUT",
+      "path": "/{kind}/{id}/reactions",
+      "summary": "Add a reaction to an entity",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/{kind}/{id}/reactions/delete",
+      "summary": "Removes the user's reaction",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/{username}/avatar",
+      "summary": "User Avatar",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/admin/overview",
+      "summary": "Admin overview",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/admin/projects",
+      "summary": "List projects (admin)",
+      "write": false
+     },
+     {
+      "method": "PATCH",
+      "path": "/admin/projects/{id}/owner",
+      "summary": "Reassign project owner (admin)",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/admin/users",
+      "summary": "List users (admin)",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/admin/users",
+      "summary": "Create a user (admin)",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/admin/users/{id}",
+      "summary": "Delete a user (admin)",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 344
+ },
+ {
+  "num": 162,
+  "repo": "tasks/tasks",
+  "root": "D:\\OKTIMAS_REPOS\\tasks__tasks",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 165,
+  "repo": "RestyaPlatform/board",
+  "root": "D:\\OKTIMAS_REPOS\\RestyaPlatform__board",
+  "specs": [
+   {
+    "file": "api_explorer/swagger.json",
+    "title": "RestyaBoard",
+    "api_version": "2.0",
+    "endpoints": 157,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/v1/oauth.json",
+      "summary": "Get Oauth token",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/users/me.json",
+      "summary": "Fetch user",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/users.json",
+      "summary": "users",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/v1/users.json",
+      "summary": "Creates User",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/v1/users/logout.json",
+      "summary": "Logs out current logged in user session",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/users/{userId}/activities.json",
+      "summary": "Activities",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/users/search.json",
+      "summary": "Get User by Name",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/v1/users/{userId}.json",
+      "summary": "users",
+      "write": false
+     },
+     {
+      "method": "PUT",
+      "path": "/v1/users/{userId}.json",
+      "summary": "Edit user",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/v1/users/{userId}.json",
+      "summary": "Deletes the user",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 157
+ },
+ {
+  "num": 166,
+  "repo": "mattermost/focalboard",
+  "root": "D:\\OKTIMAS_REPOS\\mattermost__focalboard",
+  "specs": [
+   {
+    "file": "server/swagger/swagger.yml",
+    "title": "Focalboard Server",
+    "api_version": "2.0",
+    "endpoints": 72,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/api/v2/teams/{teamID}/notifyadminupgrade",
+      "summary": "Notifies admins for upgrade request.",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/boards",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/boards-and-blocks",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "PATCH",
+      "path": "/boards-and-blocks",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/boards-and-blocks",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/boards/{boardID}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/boards/{boardID}",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "PATCH",
+      "path": "/boards/{boardID}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/boards/{boardID}/archive/export",
+      "summary": "Exports an archive of all blocks for one boards.",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/boards/{boardID}/blocks",
+      "summary": "",
+      "write": false
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 72
+ },
+ {
+  "num": 168,
+  "repo": "taigaio/taiga-front",
+  "root": "D:\\OKTIMAS_REPOS\\taigaio__taiga-front",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 169,
+  "repo": "taigaio/taiga-docker",
+  "root": "D:\\OKTIMAS_REPOS\\taigaio__taiga-docker",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 174,
+  "repo": "phacility/phabricator",
+  "root": "D:\\OKTIMAS_REPOS\\phacility__phabricator",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 180,
+  "repo": "taskjuggler/TaskJuggler",
+  "root": "D:\\OKTIMAS_REPOS\\taskjuggler__TaskJuggler",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 189,
+  "repo": "frappe/gantt",
+  "root": "D:\\OKTIMAS_REPOS\\frappe__gantt",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 192,
+  "repo": "Jermolene/TiddlyWiki5",
+  "root": "D:\\OKTIMAS_REPOS\\Jermolene__TiddlyWiki5",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 194,
+  "repo": "splitbrain/dokuwiki",
+  "root": "D:\\OKTIMAS_REPOS\\splitbrain__dokuwiki",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 195,
+  "repo": "xwiki/xwiki-platform",
+  "root": "D:\\OKTIMAS_REPOS\\xwiki__xwiki-platform",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 196,
+  "repo": "gollum/gollum",
+  "root": "D:\\OKTIMAS_REPOS\\gollum__gollum",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 200,
+  "repo": "streetwriters/notesnook",
+  "root": "D:\\OKTIMAS_REPOS\\streetwriters__notesnook",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 201,
+  "repo": "Laverna/laverna",
+  "root": "D:\\OKTIMAS_REPOS\\Laverna__laverna",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 202,
+  "repo": "turtl/server",
+  "root": "D:\\OKTIMAS_REPOS\\turtl__server",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 208,
+  "repo": "giuspen/cherrytree",
+  "root": "D:\\OKTIMAS_REPOS\\giuspen__cherrytree",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 209,
+  "repo": "pbek/QOwnNotes",
+  "root": "D:\\OKTIMAS_REPOS\\pbek__QOwnNotes",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 210,
+  "repo": "Zettlr/Zettlr",
+  "root": "D:\\OKTIMAS_REPOS\\Zettlr__Zettlr",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 211,
+  "repo": "foambubble/foam",
+  "root": "D:\\OKTIMAS_REPOS\\foambubble__foam",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 213,
+  "repo": "turtl/desktop",
+  "root": "D:\\OKTIMAS_REPOS\\turtl__desktop",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 214,
+  "repo": "standardnotes/server",
+  "root": "D:\\OKTIMAS_REPOS\\standardnotes__server",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 216,
+  "repo": "SemanticMediaWiki/SemanticMediaWiki",
+  "root": "D:\\OKTIMAS_REPOS\\SemanticMediaWiki__SemanticMediaWiki",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 217,
+  "repo": "notable/notable",
+  "root": "D:\\OKTIMAS_REPOS\\notable__notable",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 221,
+  "repo": "inveniosoftware/invenio-app-rdm",
+  "root": "D:\\OKTIMAS_REPOS\\inveniosoftware__invenio-app-rdm",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 222,
+  "repo": "inveniosoftware/invenio-rdm-records",
+  "root": "D:\\OKTIMAS_REPOS\\inveniosoftware__invenio-rdm-records",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 223,
+  "repo": "IQSS/dataverse",
+  "root": "D:\\OKTIMAS_REPOS\\IQSS__dataverse",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 226,
+  "repo": "samvera/hyrax",
+  "root": "D:\\OKTIMAS_REPOS\\samvera__hyrax",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 228,
+  "repo": "JabRef/jabref",
+  "root": "D:\\OKTIMAS_REPOS\\JabRef__jabref",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 229,
+  "repo": "zotero/translators",
+  "root": "D:\\OKTIMAS_REPOS\\zotero__translators",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 230,
+  "repo": "retorquere/zotero-better-bibtex",
+  "root": "D:\\OKTIMAS_REPOS\\retorquere__zotero-better-bibtex",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 232,
+  "repo": "manubot/manubot",
+  "root": "D:\\OKTIMAS_REPOS\\manubot__manubot",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 235,
+  "repo": "inukshuk/anystyle-parser",
+  "root": "D:\\OKTIMAS_REPOS\\inukshuk__anystyle-parser",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 237,
+  "repo": "ropensci/rcrossref",
+  "root": "D:\\OKTIMAS_REPOS\\ropensci__rcrossref",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 238,
+  "repo": "ropensci/rorcid",
+  "root": "D:\\OKTIMAS_REPOS\\ropensci__rorcid",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 239,
+  "repo": "ORCID/ORCID-Source",
+  "root": "D:\\OKTIMAS_REPOS\\ORCID__ORCID-Source",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 240,
+  "repo": "ror-community/ror-api",
+  "root": "D:\\OKTIMAS_REPOS\\ror-community__ror-api",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 242,
+  "repo": "inveniosoftware/invenio-files-rest",
+  "root": "D:\\OKTIMAS_REPOS\\inveniosoftware__invenio-files-rest",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 243,
+  "repo": "inveniosoftware/invenio-search",
+  "root": "D:\\OKTIMAS_REPOS\\inveniosoftware__invenio-search",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 244,
+  "repo": "inveniosoftware/invenio-search-ui",
+  "root": "D:\\OKTIMAS_REPOS\\inveniosoftware__invenio-search-ui",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 245,
+  "repo": "IQSS/dataverse-uploader",
+  "root": "D:\\OKTIMAS_REPOS\\IQSS__dataverse-uploader",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 248,
+  "repo": "samvera/hyku",
+  "root": "D:\\OKTIMAS_REPOS\\samvera__hyku",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 249,
+  "repo": "inveniosoftware/invenio-oaiserver",
+  "root": "D:\\OKTIMAS_REPOS\\inveniosoftware__invenio-oaiserver",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 250,
+  "repo": "inveniosoftware/invenio-previewer",
+  "root": "D:\\OKTIMAS_REPOS\\inveniosoftware__invenio-previewer",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 251,
+  "repo": "zooniverse/Panoptes",
+  "root": "D:\\OKTIMAS_REPOS\\zooniverse__Panoptes",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 252,
+  "repo": "zooniverse/Panoptes-Front-End",
+  "root": "D:\\OKTIMAS_REPOS\\zooniverse__Panoptes-Front-End",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 253,
+  "repo": "zooniverse/caesar",
+  "root": "D:\\OKTIMAS_REPOS\\zooniverse__caesar",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 254,
+  "repo": "inaturalist/inaturalist",
+  "root": "D:\\OKTIMAS_REPOS\\inaturalist__inaturalist",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 255,
+  "repo": "inaturalist/iNaturalistAndroid",
+  "root": "D:\\OKTIMAS_REPOS\\inaturalist__iNaturalistAndroid",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 256,
+  "repo": "inaturalist/iNaturalistIOS",
+  "root": "D:\\OKTIMAS_REPOS\\inaturalist__iNaturalistIOS",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 257,
+  "repo": "gbif/gbif-api",
+  "root": "D:\\OKTIMAS_REPOS\\gbif__gbif-api",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 260,
+  "repo": "movebank/movebank-api",
+  "root": "D:\\OKTIMAS_REPOS\\movebank__movebank-api",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 261,
+  "repo": "WildMeOrg/Wildbook",
+  "root": "D:\\OKTIMAS_REPOS\\WildMeOrg__Wildbook",
+  "specs": [
+   {
+    "file": "docs/design/submissions/openapi.yaml",
+    "title": "Wildbook Submissions API (draft, not deployed)",
+    "api_version": "3.0.3",
+    "endpoints": 11,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/api/v3/submissions/capabilities",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/api/v3/submissions",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/v3/submissions/{id}",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "DELETE",
+      "path": "/api/v3/submissions/{id}",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/api/v3/submissions/{id}/rows",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/v3/submissions/{id}/rows",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/api/v3/submissions/{id}/files",
+      "summary": "",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/api/v3/submissions/{id}/files",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/api/v3/submissions/{id}/validate",
+      "summary": "",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/api/v3/submissions/{id}/commit",
+      "summary": "",
+      "write": true
+     }
+    ]
+   },
+   {
+    "file": "src/main/resources/openapi.yaml",
+    "title": "Wildbook v3 API",
+    "api_version": "3.0.3",
+    "endpoints": 41,
+    "sample": [
+     {
+      "method": "POST",
+      "path": "/api/v3/login",
+      "summary": "User login",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/v3/login",
+      "summary": "Process login (alternate method)",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/api/v3/logout",
+      "summary": "User logout",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/v3/logout",
+      "summary": "User logout (alternate method)",
+      "write": false
+     },
+     {
+      "method": "HEAD",
+      "path": "/api/v3/user",
+      "summary": "Poll session status",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/v3/user",
+      "summary": "Get current user info",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/api/v3/user/{uuid}",
+      "summary": "Get specific user info",
+      "write": false
+     },
+     {
+      "method": "GET",
+      "path": "/api/v3/home",
+      "summary": "Get user dashboard data",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/api/v3/encounters",
+      "summary": "Create new encounter",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/v3/encounters/{encounterId}",
+      "summary": "Get encounter details",
+      "write": false
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 52
+ },
+ {
+  "num": 262,
+  "repo": "OpenTreeOfLife/opentree",
+  "root": "D:\\OKTIMAS_REPOS\\OpenTreeOfLife__opentree",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 263,
+  "repo": "publiclab/plots2",
+  "root": "D:\\OKTIMAS_REPOS\\publiclab__plots2",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 264,
+  "repo": "publiclab/mapknitter",
+  "root": "D:\\OKTIMAS_REPOS\\publiclab__mapknitter",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 265,
+  "repo": "publiclab/spectral-workbench",
+  "root": "D:\\OKTIMAS_REPOS\\publiclab__spectral-workbench",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 266,
+  "repo": "Safecast/safecastapi",
+  "root": "D:\\OKTIMAS_REPOS\\Safecast__safecastapi",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 267,
+  "repo": "Safecast/safecast-air",
+  "root": "D:\\OKTIMAS_REPOS\\Safecast__safecast-air",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 271,
+  "repo": "microsoft/CameraTraps",
+  "root": "D:\\OKTIMAS_REPOS\\microsoft__CameraTraps",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 274,
+  "repo": "inaturalist/SeekReactNative",
+  "root": "D:\\OKTIMAS_REPOS\\inaturalist__SeekReactNative",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 275,
+  "repo": "zooniverse/mobile",
+  "root": "D:\\OKTIMAS_REPOS\\zooniverse__mobile",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 276,
+  "repo": "OpenTreeOfLife/otcetera",
+  "root": "D:\\OKTIMAS_REPOS\\OpenTreeOfLife__otcetera",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 280,
+  "repo": "publiclab/PublicLab.Editor",
+  "root": "D:\\OKTIMAS_REPOS\\publiclab__PublicLab.Editor",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 281,
+  "repo": "cloud-carbon-footprint/cloud-carbon-footprint",
+  "root": "D:\\OKTIMAS_REPOS\\cloud-carbon-footprint__cloud-carbon-footprint",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 282,
+  "repo": "thegreenwebfoundation/co2.js",
+  "root": "D:\\OKTIMAS_REPOS\\thegreenwebfoundation__co2.js",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 283,
+  "repo": "electricitymaps/electricitymaps-contrib",
+  "root": "D:\\OKTIMAS_REPOS\\electricitymaps__electricitymaps-contrib",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 284,
+  "repo": "Green-Software-Foundation/carbon-aware-sdk",
+  "root": "D:\\OKTIMAS_REPOS\\Green-Software-Foundation__carbon-aware-sdk",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 285,
+  "repo": "Green-Software-Foundation/if",
+  "root": "D:\\OKTIMAS_REPOS\\Green-Software-Foundation__if",
+  "specs": [
+   {
+    "file": "openapi.yaml",
+    "title": "Impact Framework Web API",
+    "api_version": "3.0.3",
+    "endpoints": 1,
+    "sample": [
+     {
+      "method": "POST",
+      "path": "/v1/run",
+      "summary": "Execute `if-run` with given manifest.",
+      "write": true
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 1
+ },
+ {
+  "num": 286,
+  "repo": "sustainable-computing-io/kepler",
+  "root": "D:\\OKTIMAS_REPOS\\sustainable-computing-io__kepler",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 287,
+  "repo": "hubblo-org/scaphandre",
+  "root": "D:\\OKTIMAS_REPOS\\hubblo-org__scaphandre",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 290,
+  "repo": "mlco2/codecarbon",
+  "root": "D:\\OKTIMAS_REPOS\\mlco2__codecarbon",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 291,
+  "repo": "OpenEMS/openems",
+  "root": "D:\\OKTIMAS_REPOS\\OpenEMS__openems",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 293,
+  "repo": "PowerGridModel/power-grid-model",
+  "root": "D:\\OKTIMAS_REPOS\\PowerGridModel__power-grid-model",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 296,
+  "repo": "teslamate-org/teslamate",
+  "root": "D:\\OKTIMAS_REPOS\\teslamate-org__teslamate",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 298,
+  "repo": "OpenEVSE/open_evse",
+  "root": "D:\\OKTIMAS_REPOS\\OpenEVSE__open_evse",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 299,
+  "repo": "openchargemap/ocm-system",
+  "root": "D:\\OKTIMAS_REPOS\\openchargemap__ocm-system",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 301,
+  "repo": "OpenSTEF/openstef",
+  "root": "D:\\OKTIMAS_REPOS\\OpenSTEF__openstef",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 304,
+  "repo": "OpenLEADR/openleadr-python",
+  "root": "D:\\OKTIMAS_REPOS\\OpenLEADR__openleadr-python",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 305,
+  "repo": "sunspec/models",
+  "root": "D:\\OKTIMAS_REPOS\\sunspec__models",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 306,
+  "repo": "GreenButtonAlliance/OpenESPI-GreenButton-Java",
+  "root": "D:\\OKTIMAS_REPOS\\GreenButtonAlliance__OpenESPI-GreenButton-Java",
+  "specs": [
+   {
+    "file": "openespi-authserver/docs/openapi.yaml",
+    "title": "OpenESPI Authorization Server API",
+    "api_version": "3.0.3",
+    "endpoints": 18,
+    "sample": [
+     {
+      "method": "GET",
+      "path": "/admin/oauth2/clients",
+      "summary": "List OAuth2 clients",
+      "write": false
+     },
+     {
+      "method": "POST",
+      "path": "/admin/oauth2/clients",
+      "summary": "Create new OAuth2 client",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/admin/oauth2/clients/{clientId}",
+      "summary": "Get client by ID",
+      "write": false
+     },
+     {
+      "method": "PUT",
+      "path": "/admin/oauth2/clients/{clientId}",
+      "summary": "Update client",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/admin/oauth2/clients/{clientId}",
+      "summary": "Delete client",
+      "write": true
+     },
+     {
+      "method": "PUT",
+      "path": "/admin/oauth2/clients/{clientId}/status",
+      "summary": "Suspend, revoke or reactivate a client",
+      "write": true
+     },
+     {
+      "method": "DELETE",
+      "path": "/admin/oauth2/clients/{clientId}/tokens",
+      "summary": "Revoke all of a client's tokens",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/admin/oauth2/tokens/revoke",
+      "summary": "Revoke one access token",
+      "write": true
+     },
+     {
+      "method": "POST",
+      "path": "/api/v1/datacustodian/verify-user",
+      "summary": "Verify user credentials",
+      "write": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/v1/datacustodian/customers/{customerId}",
+      "summary": "Get retail customer info",
+      "write": false
+     }
+    ]
+   }
+  ],
+  "endpoint_total": 18
+ },
+ {
+  "num": 309,
+  "repo": "NCAR/summa",
+  "root": "D:\\OKTIMAS_REPOS\\NCAR__summa",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 310,
+  "repo": "UW-Hydro/VIC",
+  "root": "D:\\OKTIMAS_REPOS\\UW-Hydro__VIC",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 311,
+  "repo": "nhm-usgs/prms",
+  "root": "D:\\OKTIMAS_REPOS\\nhm-usgs__prms",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 312,
+  "repo": "TopoToolbox/topotoolbox",
+  "root": "D:\\OKTIMAS_REPOS\\TopoToolbox__topotoolbox",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 314,
+  "repo": "openwfm/wrfxpy",
+  "root": "D:\\OKTIMAS_REPOS\\openwfm__wrfxpy",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 316,
+  "repo": "usgs/pager",
+  "root": "D:\\OKTIMAS_REPOS\\usgs__pager",
+  "specs": [],
+  "endpoint_total": 0
+ },
+ {
+  "num": 326,
+  "repo": "openlittermap/openlittermap-web",
+  "root": "D:\\OKTIMAS_REPOS\\openlittermap__openlittermap-web",
+  "specs": [],
+  "endpoint_total": 0
+ }
+]

@@ -1,0 +1,3 @@
+@echo off
+C:\Windows\System32\robocopy.exe "C:\OKTIMAS_REPOS_650GK_SRC" "D:\OKTIMAS_REPOS_650GK_SRC_FROMC" /E /MOVE /R:1 /W:1 /NP /NDL
+echo EXITCODE=%ERRORLEVEL%

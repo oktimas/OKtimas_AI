@@ -1,0 +1,421 @@
+# OKTIMAS — Upstream Ledger (948 list, not-yet-cloned repos)
+
+GitHub API se verified: canonical slug, licence, size, default branch,
+HEAD commit. Clone baad me isi ledger se replay ho sakta hai.
+
+- Recorded: **407** | verified ok: **380** | problems: **27**
+- Upstream size (sum, KB): **111768815** (~106.59 GB)
+- Updated: `2026-12-10T13:38:26+00:00`
+
+| # | repo | licence | size (MB) | HEAD | pushed |
+|---|---|---|---|---|---|
+| 142 | `webmproject/libvpx` | BSD-3-Clause | 75.3 | `ae5ba64a70` | 2026-12-07 |
+| 143 | `xiph/opus` | NOASSERTION | 25.0 | `2afd661618` | 2026-12-08 |
+| 144 | `xiph/vorbis` | BSD-3-Clause | 17.5 | `1b75110b5a` | 2026-08-04 |
+| 145 | `xiph/flac` | GFDL-1.3 | 9.8 | `59fa3402cb` | 2026-10-28 |
+| 146 | `xiph/theora` | NOASSERTION | 19.5 | `28fd5ec77f` | 2026-05-11 |
+| 147 | `xiph/speex` | NOASSERTION | 5.9 | `09b569d1b4` | 2026-11-01 |
+| 148 | `xiph/ogg` | BSD-3-Clause | 2.0 | `06a5e0262c` | 2026-03-03 |
+| 150 | `Qiskit/qiskit` | Apache-2.0 | 185.3 | `62f025150f` | 2026-12-10 |
+| 151 | `Qiskit/qiskit-aer` | Apache-2.0 | 47.6 | `cb25c0586c` | 2026-11-24 |
+| 152 | `Qiskit/qiskit-ibm-runtime` | Apache-2.0 | 65.2 | `38f0653890` | 2026-12-09 |
+| 153 | `qiskit-community/qiskit-nature` | Apache-2.0 | 30.3 | `5944cdb3b4` | 2026-08-13 |
+| 154 | `qiskit-community/qiskit-finance` | Apache-2.0 | 13.9 | `45dc4e39ea` | 2026-10-29 |
+| 155 | `qiskit-community/qiskit-optimization` | Apache-2.0 | 19.9 | `bf415b50d0` | 2026-12-10 |
+| 156 | `stfc/qiskit-machine-learning` | Apache-2.0 | 86.8 | `684a86e316` | 2026-12-02 |
+| 157 | `quantumlib/Cirq` | Apache-2.0 | 48.3 | `e53305fa86` | 2026-12-10 |
+| 158 | `PennyLaneAI/pennylane` | Apache-2.0 | 237.5 | `5cf3657633` | 2026-12-10 |
+| 159 | `PennyLaneAI/pennylane-lightning` | Apache-2.0 | 14.8 | `570d6e18e9` | 2026-12-10 |
+| 160 | `XanaduAI/strawberryfields` | Apache-2.0 | 21.3 | `162125d8ad` | 2026-01-16 |
+| 162 | `amazon-braket/amazon-braket-sdk-python` | Apache-2.0 | 5.3 | `772c43404e` | 2026-12-07 |
+| 163 | `microsoft/azure-quantum-python` | MIT | 9.9 | `ae150927ac` | 2026-12-08 |
+| 164 | `dwavesystems/dwave-system` | Apache-2.0 | 2.4 | `a22f5c9460` | 2026-11-13 |
+| 165 | `dwavesystems/dwave-ocean-sdk` | Apache-2.0 | 68.5 | `fea3b049c4` | 2026-12-04 |
+| 166 | `dwavesystems/dwave-neal` | Apache-2.0 | 0.4 | `0457d05e32` | 2022-11-25 |
+| 167 | `dwavesystems/dimod` | Apache-2.0 | 6.1 | `03d094ce44` | 2026-12-08 |
+| 168 | `rigetti/pyquil` | Apache-2.0 | 83.7 | `053d0c89be` | 2026-12-10 |
+| 170 | `rigetti/quilc` | Apache-2.0 | 3.1 | `3d83b665b3` | 2026-08-11 |
+| 171 | `quil-lang/qvm` | NOASSERTION | 1.1 | `94d3cb79b4` | 2026-12-10 |
+| 172 | `quantumlib/OpenFermion` | Apache-2.0 | 49.9 | `34adf3196c` | 2026-12-07 |
+| 179 | `weinbe58/QuSpin` | BSD-3-Clause | 47.5 | `c19e0c507b` | 2022-12-22 |
+| 181 | `ALPSCore/ALPSCore` | MIT | 11.8 | `7146b9e1f0` | 2026-12-02 |
+| 183 | `block-hczhai/block2-preview` | GPL-3.0 | 67.8 | `f38caa156e` | 2026-12-03 |
+| 185 | `ITensor/ITensor` | Apache-2.0 | 12.8 | `ea88f512d2` | 2024-04-30 |
+| 186 | `issp-center-dev/HPhi` | GPL-3.0 | 450.5 | `ec3238856f` | 2026-12-10 |
+| 187 | `TRIQS/triqs` | GPL-3.0 | 20.5 | `1bf7660fb1` | 2026-12-09 |
+| 188 | `w2dynamics/w2dynamics` | GPL-3.0 | 0.8 | `dba6d96868` | 2026-01-21 |
+| 191 | `TREX-CoE/qmckl` | BSD-3-Clause | 23.7 | `5889ab939f` | 2026-12-03 |
+| 192 | `QMCPACK/qmcpack` | NOASSERTION | 465.6 | `285ecc1ea9` | 2026-12-10 |
+| 197 | `Molcas/OpenMolcas` | LGPL-2.1 | 147.0 | `817cfdee80` | 2026-12-10 |
+| 198 | `DIRACGrid/DIRAC` | GPL-3.0 | 92.1 | `a12e7eca94` | 2026-12-09 |
+| 202 | `octopus-code/octopus` | NOASSERTION | 0.0 | `` | 2016-01-06 |
+| 205 | `dftbplus/dftbplus` | NOASSERTION | 32.7 | `46681d7742` | 2026-12-09 |
+| 206 | `exciting/exciting` | NOASSERTION | 649.2 | `49b8d08dcc` | 2026-07-22 |
+| 208 | `yambo-code/yambo` | GPL-2.0 | 62.8 | `31362fd393` | 2026-12-05 |
+| 209 | `wannier-developers/wannier90` | LGPL-2.1 | 1137.1 | `96e8ac7ff0` | 2026-12-07 |
+| 211 | `quanshengwu/wannier_tools` | GPL-3.0 | 268.8 | `362171ce35` | 2025-06-09 |
+| 213 | `hackingmaterials/amset` | NOASSERTION | 36.7 | `a92333be13` | 2026-11-23 |
+| 214 | `materialsproject/pymatgen` | NOASSERTION | 959.5 | `349ab92fdd` | 2026-12-06 |
+| 216 | `materialsproject/custodian` | MIT | 103.4 | `1920f0f983` | 2026-12-08 |
+| 217 | `materialsproject/fireworks` | NOASSERTION | 22.3 | `eb655c8ce9` | 2026-08-28 |
+| 220 | `materialsproject/matbench` | MIT | 569.4 | `7e8cb8848c` | 2026-12-09 |
+| 221 | `openkim/kim-api` | LGPL-2.1 | 20.8 | `30a0ceab4c` | 2026-03-06 |
+| 227 | `TinkerTools/tinker` | NOASSERTION | 180.2 | `87050685ef` | 2026-12-06 |
+| 232 | `ccp5UK/dl-poly` | LGPL-3.0 | 53.6 | `0babd7ea62` | 2026-08-21 |
+| 236 | `sagemath/sage` | NOASSERTION | 475.5 | `8c9249af83` | 2026-12-07 |
+| 237 | `sympy/sympy` | NOASSERTION | 194.1 | `0252c8e487` | 2026-12-10 |
+| 238 | `mpmath/mpmath` | BSD-3-Clause | 19.2 | `fa057e620d` | 2026-12-08 |
+| 239 | `gmpy2/gmpy2` | LGPL-3.0 | 12.3 | `2f1bda0278` | 2026-11-29 |
+| 240 | `flintlib/python-flint` | MIT | 3.4 | `d097b685be` | 2026-12-09 |
+| 241 | `flintlib/arb` | LGPL-2.1 | 10.2 | `af15c0070a` | 2024-03-16 |
+| 246 | `Singular/Singular` | NOASSERTION | 182.8 | `a3baf0312f` | 2026-12-09 |
+| 247 | `Macaulay2/M2` | NOASSERTION | 105.1 | `79ddd0bd62` | 2026-12-10 |
+| 249 | `polymake/polymake` | NOASSERTION | 117.9 | `cd20bd56aa` | 2025-09-30 |
+| 250 | `gap-system/gap` | GPL-2.0 | 440.5 | `4468202ee3` | 2026-12-10 |
+| 252 | `jupyter/jupyter` | BSD-3-Clause | 7.9 | `9b003dddd7` | 2026-11-20 |
+| 253 | `jupyterlab/jupyterlab` | BSD-3-Clause | 314.9 | `3d1e671f4a` | 2026-12-10 |
+| 255 | `jupyter/notebook` | BSD-3-Clause | 49.0 | `36ba494220` | 2026-12-09 |
+| 257 | `jupyter/nbformat` | BSD-3-Clause | 1.1 | `cfb73afdd2` | 2026-12-07 |
+| 258 | `ipython/ipykernel` | BSD-3-Clause | 3.3 | `8767fb999e` | 2026-12-10 |
+| 263 | `nteract/nteract` | BSD-3-Clause | 75.8 | `81094eccd0` | 2026-12-10 |
+| 264 | `nteract/hydrogen` | MIT | 3.1 | `9f353f1033` | 2026-07-19 |
+| 265 | `elyra-ai/elyra` | Apache-2.0 | 120.0 | `3679524f93` | 2026-12-07 |
+| 266 | `jupyterlab/jupyter-ai` | BSD-3-Clause | 52.3 | `97f503f4b2` | 2026-12-10 |
+| 267 | `statsmodels/statsmodels` | BSD-3-Clause | 77.6 | `4046a6d6b0` | 2026-12-10 |
+| 268 | `raphaelvallat/pingouin` | GPL-3.0 | 14.8 | `45728debea` | 2026-12-09 |
+| 269 | `maximtrp/scikit-posthocs` | MIT | 5.7 | `d1f2f7779c` | 2026-12-09 |
+| 271 | `dswah/pyGAM` | Apache-2.0 | 15.9 | `b6a48ab5d1` | 2026-04-21 |
+| 272 | `meta/prophet` | MIT | 67.0 | `bc14ac2f7a` | 2026-12-07 |
+| 273 | `ourownstory/neural_prophet` | MIT | 219.6 | `5968491079` | 2026-11-19 |
+| 274 | `unit8co/darts` | Apache-2.0 | 272.8 | `bcfa7e5726` | 2026-12-04 |
+| 275 | `sktime/sktime` | BSD-3-Clause | 97.8 | `2ba15077f0` | 2026-12-10 |
+| 276 | `blue-yonder/tsfresh` | MIT | 8.2 | `655cddf015` | 2026-11-30 |
+| 277 | `tslearn-team/tslearn` | BSD-2-Clause | 23.5 | `6243c175a1` | 2026-12-09 |
+| 278 | `DynamicsAndNeuralSystems/catch22` | GPL-3.0 | 204.3 | `08b4b3b40b` | 2026-12-09 |
+| 279 | `hmmlearn/hmmlearn` | BSD-3-Clause | 2.3 | `e01a10e99d` | 2024-10-31 |
+| 280 | `jmschrei/pomegranate` | MIT | 54.1 | `e9162731f4` | 2025-03-06 |
+| 281 | `pgmpy/pgmpy` | MIT | 18.0 | `31123e8392` | 2026-12-08 |
+| 282 | `erdogant/bnlearn` | NOASSERTION | 103.2 | `d91ad87cd1` | 2026-12-09 |
+| 283 | `uber/causalml` | NOASSERTION | 155.5 | `0840243e1d` | 2026-12-08 |
+| 284 | `py-why/EconML` | NOASSERTION | 56.8 | `0a42032ece` | 2026-11-23 |
+| 285 | `py-why/dowhy` | MIT | 1329.6 | `d682629000` | 2026-12-07 |
+| 286 | `pymc-devs/pymc` | NOASSERTION | 533.2 | `2175bce566` | 2026-12-06 |
+| 287 | `stan-dev/pystan` | ISC | 0.2 | `40f43987fb` | 2026-09-11 |
+| 294 | `coin-or/pulp` | NOASSERTION | 100.4 | `15ceb811e9` | 2026-12-06 |
+| 295 | `google/or-tools` | Apache-2.0 | 1291.6 | `270d1659bf` | 2026-12-10 |
+| 296 | `cvxpy/cvxpy` | Apache-2.0 | 224.3 | `4d653247b2` | 2026-12-07 |
+| 297 | `Pyomo/pyomo` | NOASSERTION | 98.7 | `f5a9400141` | 2026-12-07 |
+| 299 | `ERGO-Code/HiGHS` | MIT | 202.1 | `ae2dc9ee98` | 2026-12-10 |
+| 300 | `coin-or/Cbc` | NOASSERTION | 197.7 | `94ac1d38d5` | 2026-12-10 |
+| 302 | `scipopt/scip` | Apache-2.0 | 239.1 | `23223671e3` | 2026-12-10 |
+| 304 | `coin-or/Ipopt` | EPL-2.0 | 103.9 | `cc33071364` | 2026-10-10 |
+| 305 | `casadi/casadi` | LGPL-3.0 | 158.9 | `c9efda4c14` | 2026-12-10 |
+| 307 | `do-mpc/do-mpc` | LGPL-3.0 | 91.9 | `9d5a8df0e4` | 2026-09-22 |
+| 315 | `mesa/mesa` | Apache-2.0 | 17.1 | `f7a369632a` | 2026-12-10 |
+| 316 | `mesa/mesa-frames` | Apache-2.0 | 5.4 | `8abb26f51d` | 2026-12-07 |
+| 327 | `GENIVI/CANdevStudio` | MPL-2.0 | 167.5 | `daa31cb99c` | 2026-12-01 |
+| 330 | `pylessard/python-udsoncan` | MIT | 0.9 | `07d7be1fcf` | 2026-10-26 |
+| 333 | `ebroecker/canmatrix` | BSD-2-Clause | 7.6 | `cf459c0c3f` | 2026-12-08 |
+| 334 | `pylessard/python-can-isotp` | MIT | 0.5 | `6ee0355039` | 2026-11-29 |
+| 337 | `canopen-python/canopen` | MIT | 0.8 | `14b3336bc9` | 2026-06-28 |
+| 339 | `COVESA/vsomeip` | MPL-2.0 | 24.1 | `f1518b369f` | 2026-11-13 |
+| 351 | `ihedvall/mdflib` | MIT | 10.6 | `8ef796c815` | 2026-12-10 |
+| 353 | `linux-can/can-utils` | NOASSERTION | 1.4 | `8425c5389c` | 2026-12-08 |
+| 373 | `dynawo/dynawo` | MPL-2.0 | 1496.6 | `41c03e42ab` | 2026-12-10 |
+| 376 | `CURENT/andes` | NOASSERTION | 64.3 | `9341e6270c` | 2026-12-09 |
+| 378 | `OpenIPSL/OpenIPSL` | BSD-3-Clause | 59.7 | `982f5ea6b0` | 2026-12-09 |
+| 379 | `modelica/ModelicaStandardLibrary` | BSD-3-Clause | 629.4 | `7ac7a113d1` | 2026-11-26 |
+| 382 | `dnp3/opendnp3` | Apache-2.0 | 25.5 | `c1dc7165a7` | 2022-05-18 |
+| 385 | `mz-automation/lib60870` | GPL-3.0 | 1.8 | `7a388e3e13` | 2026-08-31 |
+| 388 | `mz-automation/libiec61850` | GPL-3.0 | 7.9 | `6e265c54af` | 2026-10-21 |
+| 391 | `bacnet-stack/bacnet-stack` | NOASSERTION | 60.6 | `a476b1ba19` | 2026-12-09 |
+| 392 | `JoelBender/bacpypes` | MIT | 2.1 | `e59ea3cc14` | 2026-01-23 |
+| 393 | `JoelBender/BACpypes3` | NOASSERTION | 1.5 | `487d2b9580` | 2026-12-08 |
+| 395 | `stephane/libmodbus` | LGPL-2.1 | 2.0 | `a9b025d122` | 2026-07-02 |
+| 396 | `pymodbus-dev/pymodbus` | NOASSERTION | 38.9 | `89936398bf` | 2026-12-10 |
+| 398 | `frangoteam/FUXA` | MIT | 675.7 | `fbbf68796e` | 2026-12-10 |
+| 399 | `RapidScada/scada` | Apache-2.0 | 33.0 | `f5a9f96beb` | 2024-09-11 |
+| 400 | `ScadaBR/ScadaBR` | NOASSERTION | 106.8 | `6791aeae59` | 2023-02-04 |
+| 405 | `BrickSchema/py-brickschema` | NOASSERTION | 30.8 | `3026f5029c` | 2026-12-06 |
+| 406 | `Project-Haystack/haystack-defs` | AFL-3.0 | 0.7 | `d042781e70` | 2025-07-07 |
+| 412 | `prebid/Prebid.js` | Apache-2.0 | 177.6 | `e8100076ef` | 2026-12-10 |
+| 413 | `prebid/prebid-server` | Apache-2.0 | 32.6 | `4b3fd2ac66` | 2026-12-10 |
+| 414 | `prebid/prebid-mobile-ios` | Apache-2.0 | 340.6 | `79a6c8228f` | 2026-12-10 |
+| 415 | `InteractiveAdvertisingBureau/openrtb` | NOASSERTION | 1.0 | `f3fb64bb9e` | 2026-11-11 |
+| 416 | `InteractiveAdvertisingBureau/openrtb2.x` | NOASSERTION | 15.8 | `21109db551` | 2026-11-19 |
+| 444 | `IABTechLab/uid2docs` | Apache-2.0 | 89.8 | `2d3cae2a93` | 2026-12-10 |
+| 447 | `InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework` | NOASSERTION | 1.7 | `703fc2964b` | 2026-12-08 |
+| 449 | `varnishcache/varnish-cache` | NOASSERTION | 36.7 | `0038dd1980` | 2026-02-16 |
+| 451 | `openresty/openresty` | NOASSERTION | 3.3 | `162a35ed23` | 2026-12-10 |
+| 453 | `apache/trafficserver` | Apache-2.0 | 195.7 | `8c57e60426` | 2026-12-10 |
+| 454 | `squid-cache/squid` | GPL-2.0 | 178.9 | `76d8131692` | 2026-12-09 |
+| 455 | `apache/httpd` | Apache-2.0 | 394.0 | `175b2a4537` | 2026-12-10 |
+| 456 | `caddyserver/caddy` | Apache-2.0 | 21.4 | `23ef0d17ec` | 2026-12-02 |
+| 468 | `isc-projects/bind9` | MPL-2.0 | 440.1 | `dcc448c32f` | 2026-12-10 |
+| 469 | `NLnetLabs/unbound` | BSD-3-Clause | 100.3 | `788d71a374` | 2026-12-09 |
+| 470 | `PowerDNS/pdns` | GPL-2.0 | 116.3 | `777bfb0592` | 2026-12-10 |
+| 471 | `CZ-NIC/knot` | NOASSERTION | 64.1 | `3ff0748392` | 2026-12-10 |
+| 472 | `NLnetLabs/nsd` | BSD-3-Clause | 200.6 | `7aa0fa79b2` | 2026-12-01 |
+| 474 | `coredns/coredns` | Apache-2.0 | 103.6 | `31f8341ce9` | 2026-12-10 |
+| 477 | `CZ-NIC/knot-resolver` | NOASSERTION | 45.5 | `bc8fe57462` | 2026-12-10 |
+| 479 | `NLnetLabs/ldns` | BSD-3-Clause | 9.1 | `dfa7850c0b` | 2026-12-10 |
+| 480 | `rthalley/dnspython` | NOASSERTION | 4.2 | `8b9dc46a0e` | 2026-12-07 |
+| 481 | `getdnsapi/getdns` | NOASSERTION | 11.3 | `f8c95b4f15` | 2023-11-30 |
+| 482 | `curl/curl` | NOASSERTION | 150.7 | `47fbf87591` | 2026-12-10 |
+| 483 | `DNSCrypt/dnscrypt-proxy` | ISC | 33.2 | `f427f2f279` | 2026-12-10 |
+| 486 | `AdguardTeam/AdGuardHome` | GPL-3.0 | 51.2 | `ad6ad7eb60` | 2026-12-10 |
+| 493 | `Exim/exim` | NOASSERTION | 84.6 | `13835a3c1e` | 2025-12-29 |
+| 494 | `haraka/Haraka` | MIT | 10.3 | `d10a6d52ee` | 2026-12-10 |
+| 496 | `greenmail-mail-test/greenmail` | Apache-2.0 | 8.9 | `4768de298a` | 2026-12-09 |
+| 497 | `apache/james-project` | Apache-2.0 | 160.2 | `16da670d4c` | 2026-12-10 |
+| 498 | `dovecot/core` | NOASSERTION | 184.0 | `af86855cbe` | 2026-12-10 |
+| 500 | `cyrusimap/cyrus-imapd` | NOASSERTION | 121.4 | `fb8c569b41` | 2026-12-08 |
+| 501 | `rspamd/rspamd` | NOASSERTION | 87.0 | `b4cff20818` | 2026-12-09 |
+| 502 | `apache/spamassassin` | Apache-2.0 | 87.0 | `33624d91f6` | 2026-12-10 |
+| 504 | `trusteddomainproject/OpenDKIM` | NOASSERTION | 6.2 | `5c53958756` | 2026-07-23 |
+| 505 | `trusteddomainproject/OpenDMARC` | NOASSERTION | 2.6 | `bf37d53dac` | 2026-08-22 |
+| 511 | `aio-libs/aiosmtpd` | Apache-2.0 | 1.2 | `f8ac7f31ff` | 2026-12-06 |
+| 513 | `mjs/imapclient` | NOASSERTION | 4.0 | `8ef261b756` | 2026-11-28 |
+| 514 | `kootenpv/yagmail` | MIT | 0.3 | `4b61297e6e` | 2026-10-21 |
+| 515 | `ecederstrand/exchangelib` | BSD-2-Clause | 9.9 | `6a25a73aaf` | 2026-11-27 |
+| 517 | `quickfix/quickfix` | NOASSERTION | 49.4 | `386ce46e91` | 2026-05-20 |
+| 518 | `quickfix-j/quickfixj` | NOASSERTION | 49.0 | `6f20b7ed1f` | 2026-12-07 |
+| 519 | `quickfixgo/quickfix` | NOASSERTION | 25.2 | `7f9f2a18b0` | 2026-12-08 |
+| 520 | `connamara/quickfixn` | NOASSERTION | 56.1 | `87a13bb25a` | 2026-11-30 |
+| 521 | `artiofix/artio` | Apache-2.0 | 18.3 | `9c7c58e003` | 2026-12-02 |
+| 522 | `aeron-io/aeron` | Apache-2.0 | 77.4 | `c177abdb13` | 2026-12-09 |
+| 523 | `aeron-io/simple-binary-encoding` | Apache-2.0 | 58.9 | `fdfa7e2833` | 2026-12-07 |
+| 524 | `OpenHFT/Chronicle-Queue` | Apache-2.0 | 33.5 | `27e3f89171` | 2026-12-10 |
+| 525 | `OpenHFT/Chronicle-Wire` | Apache-2.0 | 21.3 | `5a3985f01b` | 2026-12-09 |
+| 526 | `OpenHFT/Chronicle-Map` | Apache-2.0 | 56.0 | `eb1f7fccec` | 2026-12-09 |
+| 527 | `LMAX-Exchange/disruptor` | Apache-2.0 | 9.9 | `c871ca4982` | 2025-04-02 |
+| 533 | `KxSystems/kdb` | Apache-2.0 | 48.9 | `1daebf7334` | 2026-10-11 |
+| 535 | `man-group/ArcticDB` | NOASSERTION | 277.1 | `0a57c2a8d1` | 2026-12-10 |
+| 543 | `PyPortfolio/PyPortfolioOpt` | MIT | 14.8 | `a6638d2e06` | 2026-07-07 |
+| 544 | `dcajasn/Riskfolio-Lib` | BSD-3-Clause | 267.1 | `344b899eb7` | 2026-11-04 |
+| 545 | `cvxgrp/cvxportfolio` | GPL-3.0 | 318.3 | `351c782b9b` | 2026-04-27 |
+| 546 | `AI4Finance-Foundation/FinRL` | MIT | 82.6 | `d08e638dc7` | 2026-12-08 |
+| 547 | `AI4Finance-Foundation/FinRL-Meta` | MIT | 167.0 | `fabd0077c1` | 2026-12-08 |
+| 548 | `AI4Finance-Foundation/ElegantRL` | NOASSERTION | 115.4 | `2422830486` | 2026-02-20 |
+| 549 | `ranaroussi/quantstats` | Apache-2.0 | 5.9 | `d1a214fb90` | 2026-11-02 |
+| 550 | `quantopian/pyfolio` | Apache-2.0 | 85.8 | `4b901f6d73` | 2023-12-23 |
+| 552 | `quantopian/empyrical` | Apache-2.0 | 1.2 | `40f61b4f22` | 2024-07-26 |
+| 553 | `quantopian/alphalens` | Apache-2.0 | 88.5 | `77084f1e4c` | 2024-02-12 |
+| 555 | `pmorissette/bt` | MIT | 23.1 | `8accbbf59d` | 2026-12-10 |
+| 577 | `instructure/canvas-lms` | AGPL-3.0 | 2210.1 | `1c9f0bb801` | 2026-11-10 |
+| 579 | `sakaiproject/sakai` | ECL-2.0 | 566.0 | `f0e3a4b117` | 2026-12-10 |
+| 581 | `ILIAS-eLearning/ILIAS` | GPL-3.0 | 3441.0 | `e6dd16350c` | 2026-12-10 |
+| 589 | `Khan/khan-exercises` | NOASSERTION | 23.4 | `9cd98eefcc` | 2020-10-21 |
+| 591 | `RaspberryPiFoundation/blockly` | Apache-2.0 | 196.0 | `163cffed6f` | 2026-12-10 |
+| 593 | `mit-cml/appinventor-sources` | Apache-2.0 | 1545.4 | `15e2531685` | 2026-12-08 |
+| 595 | `LexPredict/lexpredict-lexnlp` | AGPL-3.0 | 143.8 | `330b4e113c` | 2024-05-27 |
+| 596 | `LexPredict/lexpredict-legal-dictionary` | CC-BY-SA-4.0 | 277.7 | `ee6473abf2` | 2022-08-31 |
+| 605 | `jhpyle/docassemble` | MIT | 374.9 | `fd03680106` | 2026-12-07 |
+| 637 | `DevExpress/testcafe` | MIT | 132.9 | `7a10d5c16b` | 2026-12-08 |
+| 638 | `microsoft/playwright` | Apache-2.0 | 243.7 | `2bd93655b4` | 2026-12-10 |
+| 643 | `nightwatchjs/nightwatch` | MIT | 53.5 | `765afc3566` | 2026-05-25 |
+| 644 | `codeceptjs/CodeceptJS` | MIT | 62.9 | `838151a084` | 2026-12-10 |
+| 646 | `behave/behave` | NOASSERTION | 5.2 | `06ba856a93` | 2026-12-10 |
+| 647 | `pytest-dev/pytest` | MIT | 42.0 | `29fb1dbcbb` | 2026-12-09 |
+| 648 | `ionelmc/pytest-benchmark` | BSD-2-Clause | 1.8 | `97c52d8e0d` | 2026-11-01 |
+| 649 | `HypothesisWorks/hypothesis` | NOASSERTION | 45.0 | `45fea12c89` | 2026-12-10 |
+| 650 | `tox-dev/tox` | MIT | 18.7 | `6054f9d4f1` | 2026-12-10 |
+| 651 | `wntrblm/nox` | Apache-2.0 | 5.8 | `d58311a440` | 2026-12-09 |
+| 652 | `coveragepy/coveragepy` | Apache-2.0 | 20.6 | `5805676d28` | 2026-12-06 |
+| 653 | `boxed/mutmut` | BSD-3-Clause | 1.9 | `7b16732c00` | 2026-12-06 |
+| 654 | `PyCQA/bandit` | Apache-2.0 | 5.9 | `cc4f8e86a5` | 2026-12-08 |
+| 657 | `semgrep/semgrep` | LGPL-2.1 | 163.8 | `cab3591b58` | 2026-12-10 |
+| 658 | `github/codeql` | MIT | 533.7 | `2072a0b780` | 2026-12-10 |
+| 659 | `SonarSource/sonarqube` | LGPL-3.0 | 950.0 | `6caf36906c` | 2026-12-09 |
+| 670 | `readthedocs/readthedocs.org` | MIT | 140.5 | `070b9422d0` | 2026-12-10 |
+| 681 | `unicode-org/icu` | NOASSERTION | 5566.2 | `31dbdce3f5` | 2026-12-09 |
+| 692 | `translate/pootle` | GPL-3.0 | 123.5 | `5a35cc958e` | 2024-08-26 |
+| 694 | `translate/virtaal` | GPL-2.0 | 27.0 | `3dc618ce3d` | 2026-12-10 |
+| 698 | `projectfluent/fluent` | Apache-2.0 | 2.7 | `3dbb402ed5` | 2026-03-21 |
+| 699 | `projectfluent/fluent.js` | Apache-2.0 | 10.3 | `9a925d2a38` | 2026-05-22 |
+| 700 | `projectfluent/python-fluent` | NOASSERTION | 1.4 | `724a6cf0cb` | 2026-06-01 |
+| 702 | `izimobil/polib` | MIT | 0.7 | `ee20308aa6` | 2026-12-08 |
+| 704 | `stub42/pytz` | MIT | 10.7 | `e3c6fe223a` | 2026-10-29 |
+| 707 | `python-pendulum/pendulum` | MIT | 2.8 | `74e7b19cba` | 2026-12-04 |
+| 708 | `dateutil/dateutil` | NOASSERTION | 5.8 | `261e291396` | 2026-12-01 |
+| 709 | `kennethreitz/maya` | MIT | 0.3 | `5493124f46` | 2026-11-16 |
+| 710 | `myusuf3/delorean` | MIT | 0.8 | `55a3f9deae` | 2026-10-28 |
+| 711 | `moment/moment` | MIT | 22.7 | `c2a703a4d8` | 2026-10-08 |
+| 712 | `iamkun/dayjs` | MIT | 5.7 | `86949ca09f` | 2026-12-10 |
+| 713 | `moment/luxon` | MIT | 98.3 | `f427515a38` | 2026-08-09 |
+| 714 | `date-fns/date-fns` | NOASSERTION | 26.5 | `a9739fb3e5` | 2026-10-26 |
+| 715 | `tc39/proposal-temporal` | NOASSERTION | 260.2 | `b038883fe9` | 2026-11-11 |
+| 717 | `PyCalendar/icalendar` | BSD-2-Clause | 7.0 | `452c298ac7` | 2026-12-10 |
+| 718 | `PyCalendar/recurring-ical-events` | LGPL-3.0 | 1.5 | `122bb84734` | 2026-12-10 |
+| 720 | `pallets-eco/croniter` | MIT | 0.9 | `d409aa546f` | 2026-12-04 |
+| 721 | `dbader/schedule` | MIT | 0.4 | `82a43db1b9` | 2024-05-25 |
+| 722 | `agronholm/apscheduler` | MIT | 5.9 | `a37e6c9704` | 2026-11-21 |
+| 724 | `coleifer/huey` | MIT | 5.0 | `7ea73730b9` | 2026-11-05 |
+| 725 | `Bogdanp/dramatiq` | LGPL-3.0 | 3.0 | `f9fa7da726` | 2026-11-10 |
+| 726 | `rq/rq` | NOASSERTION | 4.8 | `b157f6d24f` | 2026-12-10 |
+| 734 | `argoproj/argo-workflows` | Apache-2.0 | 193.0 | `f072da8027` | 2026-12-10 |
+| 735 | `argoproj/argo-cd` | Apache-2.0 | 235.9 | `c6c16e5236` | 2026-12-10 |
+| 736 | `fluxcd/flux2` | Apache-2.0 | 12.5 | `6aedc27d4c` | 2026-12-10 |
+| 739 | `rancher/rancher` | Apache-2.0 | 186.0 | `dd9c6f797a` | 2026-12-10 |
+| 740 | `k3s-io/k3s` | Apache-2.0 | 579.2 | `729a5fc107` | 2026-12-10 |
+| 741 | `canonical/microk8s` | Apache-2.0 | 12.3 | `a3030cd06a` | 2026-12-10 |
+| 744 | `kubernetes/kubeadm` | Apache-2.0 | 6.5 | `91140353da` | 2026-12-07 |
+| 745 | `kubernetes-sigs/kubespray` | Apache-2.0 | 29.8 | `a0c1a7bcd8` | 2026-12-10 |
+| 746 | `openshift/origin` | Apache-2.0 | 1375.9 | `91c8ad22ac` | 2026-12-10 |
+| 747 | `okd-project/okd` | Apache-2.0 | 0.8 | `389a9fb6dc` | 2026-12-08 |
+| 748 | `gardener/gardener` | Apache-2.0 | 270.2 | `8439e81211` | 2026-12-10 |
+| 750 | `kserve/kserve` | Apache-2.0 | 550.4 | `c4d7bf083d` | 2026-12-10 |
+| 751 | `SeldonIO/seldon-core` | NOASSERTION | 246.0 | `402619eb90` | 2026-03-23 |
+| 752 | `bentoml/BentoML` | Apache-2.0 | 101.5 | `adb91c7c81` | 2026-12-10 |
+| 753 | `kubeflow/katib` | Apache-2.0 | 94.3 | `40be3eeff1` | 2026-12-10 |
+| 754 | `volcano-sh/volcano` | Apache-2.0 | 104.8 | `790960fd21` | 2026-12-09 |
+| 755 | `karmada-io/karmada` | Apache-2.0 | 89.5 | `9e07ca472e` | 2026-12-10 |
+| 756 | `openkruise/kruise` | NOASSERTION | 72.9 | `4a40f56a7a` | 2026-11-30 |
+| 757 | `kedacore/keda` | Apache-2.0 | 104.0 | `859c2195e5` | 2026-12-10 |
+| 759 | `knative/serving` | Apache-2.0 | 112.1 | `418a2f78ac` | 2026-12-08 |
+| 763 | `hashicorp/vault` | NOASSERTION | 359.2 | `1dbd3f21bc` | 2026-12-08 |
+| 764 | `bitnami/sealed-secrets` | Apache-2.0 | 42.1 | `53625dfe02` | 2026-12-08 |
+| 765 | `external-secrets/external-secrets` | Apache-2.0 | 240.1 | `70e1d9d72a` | 2026-12-10 |
+| 767 | `kubernetes/ingress-nginx` | Apache-2.0 | 147.8 | `dbb11b92dd` | 2026-03-23 |
+| 768 | `projectcontour/contour` | Apache-2.0 | 38.3 | `33ed744ca8` | 2026-12-10 |
+| 769 | `ceph/ceph` | NOASSERTION | 1009.9 | `18ec2864cb` | 2026-12-10 |
+| 770 | `minio/minio` | AGPL-3.0 | 122.3 | `7aac2a2c5b` | 2026-04-24 |
+| 771 | `seaweedfs/seaweedfs` | Apache-2.0 | 278.6 | `66f36635dc` | 2026-12-10 |
+| 772 | `juicedata/juicefs` | Apache-2.0 | 72.8 | `f249f157b6` | 2026-12-10 |
+| 773 | `longhorn/longhorn` | Apache-2.0 | 18.9 | `54de4397eb` | 2026-12-10 |
+| 774 | `rook/rook` | Apache-2.0 | 82.2 | `c75ea9a867` | 2026-12-09 |
+| 776 | `openzfs/zfs` | NOASSERTION | 162.5 | `03a489c79c` | 2026-12-09 |
+| 779 | `oVirt/ovirt-engine` | NOASSERTION | 330.7 | `574fb93069` | 2026-12-01 |
+| 780 | `OpenNebula/one` | Apache-2.0 | 139.6 | `095a6c7ec0` | 2026-11-30 |
+| 783 | `ganeti/ganeti` | BSD-2-Clause | 26.6 | `aa61eef217` | 2026-12-09 |
+| 784 | `kimchi-project/kimchi` | NOASSERTION | 88.1 | `36ed74be5d` | 2023-01-04 |
+| 785 | `virt-manager/virt-manager` | GPL-2.0 | 97.7 | `bac5379d08` | 2026-09-04 |
+| 786 | `open-telemetry/opentelemetry-collector` | Apache-2.0 | 120.8 | `28189710bd` | 2026-12-10 |
+| 787 | `jaegertracing/jaeger` | Apache-2.0 | 45.8 | `38abd1064c` | 2026-12-09 |
+| 789 | `SigNoz/signoz` | NOASSERTION | 132.2 | `9a3653e19e` | 2026-12-10 |
+| 790 | `getsentry/sentry` | NOASSERTION | 1015.9 | `114306124a` | 2026-12-10 |
+| 796 | `sustainable-computing-io/kepler` | Apache-2.0 | 31.1 | `843a21617e` | 2026-12-09 |
+| 797 | `opencost/opencost` | Apache-2.0 | 82.6 | `cd3bd115dc` | 2026-12-09 |
+| 806 | `grafana/beyla` | Apache-2.0 | 432.1 | `3553335889` | 2026-12-10 |
+| 808 | `vectordotdev/vector` | MPL-2.0 | 144.4 | `98144c51fb` | 2026-12-10 |
+| 809 | `fluent/fluent-bit` | Apache-2.0 | 166.6 | `93df95faa8` | 2026-12-10 |
+| 811 | `elastic/logstash` | NOASSERTION | 136.0 | `5c82d63546` | 2026-12-09 |
+| 812 | `elastic/elasticsearch` | NOASSERTION | 1870.5 | `ab9d4cbdfe` | 2026-12-10 |
+| 813 | `opensearch-project/OpenSearch` | Apache-2.0 | 616.0 | `353974dcb5` | 2026-12-10 |
+| 814 | `elastic/kibana` | NOASSERTION | 19145.0 | `c79c4c15d7` | 2026-12-10 |
+| 815 | `opensearch-project/OpenSearch-Dashboards` | Apache-2.0 | 3213.8 | `5189ae7ce3` | 2026-12-09 |
+| 821 | `apache/spark` | Apache-2.0 | 658.2 | `5c9ddef15b` | 2026-12-10 |
+| 822 | `apache/flink` | Apache-2.0 | 552.8 | `42e4d4116c` | 2026-12-10 |
+| 823 | `apache/beam` | Apache-2.0 | 1125.5 | `62c2beb512` | 2026-12-10 |
+| 828 | `redis/redis` | NOASSERTION | 218.8 | `525b19200a` | 2026-12-10 |
+| 829 | `valkey-io/valkey` | BSD-3-Clause | 311.0 | `e0f56bca20` | 2026-12-10 |
+| 830 | `memcached/memcached` | BSD-3-Clause | 6.3 | `9169bcaacb` | 2026-12-03 |
+| 831 | `mongodb/mongo` | NOASSERTION | 1438.1 | `300fa5b9dd` | 2026-12-10 |
+| 832 | `apache/cassandra` | Apache-2.0 | 490.3 | `e30baf268c` | 2026-12-09 |
+| 833 | `scylladb/scylladb` | NOASSERTION | 304.2 | `f1b9c9e80f` | 2026-12-10 |
+| 834 | `neo4j/neo4j` | GPL-3.0 | 707.9 | `60ecacb536` | 2026-12-10 |
+| 835 | `arangodb/arangodb` | NOASSERTION | 2929.4 | `8d7f20591c` | 2026-12-10 |
+| 836 | `orientechnologies/orientdb` | Apache-2.0 | 293.0 | `b2ed08ca35` | 2026-12-10 |
+| 837 | `apache/couchdb` | Apache-2.0 | 50.4 | `b7306cce32` | 2026-12-10 |
+| 839 | `rethinkdb/rethinkdb` | NOASSERTION | 277.3 | `d94cbeade2` | 2026-12-01 |
+| 843 | `meilisearch/meilisearch` | NOASSERTION | 92.1 | `3b5e95ef2d` | 2026-12-10 |
+| 844 | `typesense/typesense` | GPL-3.0 | 14.8 | `dd7c62bbf5` | 2026-11-27 |
+| 845 | `blevesearch/bleve` | Apache-2.0 | 17.4 | `243598d778` | 2026-12-07 |
+| 847 | `quickwit-oss/quickwit` | Apache-2.0 | 90.6 | `b2a33e3301` | 2026-12-10 |
+| 848 | `zincsearch/zincsearch` | NOASSERTION | 11.9 | `c72e6ee642` | 2026-09-16 |
+| 849 | `postgres/postgres` | NOASSERTION | 820.6 | `a5dafd064a` | 2026-12-10 |
+| 850 | `mysql/mysql-server` | NOASSERTION | 4889.3 | `4573da3722` | 2026-12-10 |
+| 851 | `MariaDB/server` | GPL-2.0 | 2005.6 | `6044b9c2d1` | 2026-12-10 |
+| 861 | `graphql/graphql-js` | MIT | 36.9 | `a4bf9ebf52` | 2026-12-04 |
+| 864 | `mirumee/ariadne` | BSD-3-Clause | 4.3 | `6e12ba928b` | 2026-12-07 |
+| 865 | `tartiflette/tartiflette` | MIT | 6.7 | `421c1e937f` | 2023-09-11 |
+| 866 | `graphql-python/gql` | MIT | 0.9 | `061629fc97` | 2026-12-05 |
+| 867 | `graphql-python/graphene-django` | MIT | 1.3 | `0e6ef22a87` | 2026-06-24 |
+| 868 | `strawberry-graphql/strawberry-django` | MIT | 3.6 | `13ebbae3c2` | 2026-12-07 |
+| 872 | `meta/relay` | MIT | 7302.4 | `e9bd48febd` | 2026-12-09 |
+| 873 | `urql-graphql/urql` | MIT | 24.9 | `69532715fd` | 2026-12-05 |
+| 874 | `apollographql/apollo-client` | MIT | 101.7 | `0790690a5d` | 2026-12-09 |
+| 876 | `grpc/grpc-web` | Apache-2.0 | 1.6 | `306eb6e575` | 2026-10-18 |
+| 877 | `connectrpc/connect-es` | Apache-2.0 | 9.8 | `acc7368160` | 2026-12-09 |
+| 878 | `trpc/trpc` | MIT | 130.3 | `bde65728fd` | 2026-12-09 |
+| 880 | `fastapi/fastapi` | MIT | 58.4 | `91a970723a` | 2026-12-09 |
+| 882 | `flask-restful/flask-restful` | BSD-3-Clause | 1.1 | `88cce53a8c` | 2024-07-19 |
+| 885 | `Kludex/starlette` | BSD-3-Clause | 8.2 | `3b1f01ec1e` | 2026-12-02 |
+| 886 | `django/django` | BSD-3-Clause | 278.7 | `8eda4c0463` | 2026-12-10 |
+| 887 | `pallets/flask` | BSD-3-Clause | 11.9 | `49943b5a94` | 2026-10-30 |
+| 889 | `aio-libs/aiohttp` | Apache-2.0 | 47.2 | `719cbefb37` | 2026-12-10 |
+| 890 | `bottlepy/bottle` | MIT | 6.5 | `4bf4816ab2` | 2026-11-28 |
+| 891 | `cherrypy/cherrypy` | BSD-3-Clause | 28.0 | `265dad8723` | 2026-11-30 |
+| 892 | `webpy/webpy` | NOASSERTION | 1.7 | `470d1f512f` | 2026-09-09 |
+| 893 | `Pylons/pyramid` | NOASSERTION | 25.2 | `dfede972d9` | 2026-12-10 |
+| 894 | `TurboGears/tg2` | NOASSERTION | 5.8 | `3475d0d055` | 2026-12-09 |
+| 895 | `zopefoundation/Zope` | NOASSERTION | 160.6 | `091c2f2ec8` | 2026-12-01 |
+| 896 | `plone/Plone` | NOASSERTION | 3.1 | `fdae4712ee` | 2026-11-10 |
+| 898 | `expressjs/express` | MIT | 9.8 | `43fca52d28` | 2026-12-01 |
+| 899 | `nestjs/nest` | MIT | 485.1 | `41d2d064e1` | 2026-12-10 |
+| 901 | `hapijs/hapi` | NOASSERTION | 16.8 | `8496713006` | 2026-11-25 |
+| 902 | `fastify/fastify` | MIT | 11.0 | `ac21a4c86d` | 2026-12-10 |
+| 903 | `honojs/hono` | MIT | 10.4 | `4768f6665e` | 2026-12-10 |
+| 905 | `remix-run/remix` | MIT | 735.5 | `d0a8767aa0` | 2026-12-10 |
+| 906 | `vercel/next.js` | MIT | 2600.1 | `f5914ad61a` | 2026-12-10 |
+| 907 | `nuxt/nuxt` | MIT | 163.2 | `6d8fdc5a2d` | 2026-12-10 |
+| 908 | `sveltejs/kit` | MIT | 46.6 | `e87580147c` | 2026-12-10 |
+| 910 | `vitejs/vite` | MIT | 76.9 | `38cc8c9783` | 2026-12-10 |
+| 911 | `webpack/webpack` | MIT | 438.0 | `0983856e13` | 2026-12-10 |
+| 912 | `rollup/rollup` | NOASSERTION | 37.4 | `992939dc21` | 2026-12-09 |
+| 913 | `evanw/esbuild` | MIT | 20.4 | `f6058f8364` | 2026-08-09 |
+| 914 | `swc-project/swc` | Apache-2.0 | 464.3 | `55b46566fe` | 2026-12-09 |
+| 915 | `babel/babel` | MIT | 152.1 | `8a69905c19` | 2026-12-10 |
+| 917 | `parcel-bundler/parcel` | MIT | 69.1 | `8965c1fd22` | 2026-12-09 |
+| 919 | `web-infra-dev/rsbuild` | MIT | 47.8 | `60b8656dce` | 2026-12-10 |
+| 920 | `web-infra-dev/rslib` | MIT | 11.5 | `1a85b025e3` | 2026-12-10 |
+| 921 | `storybookjs/storybook` | MIT | 1143.7 | `6c5772317f` | 2026-12-10 |
+| 922 | `vitest-dev/vitest` | MIT | 76.5 | `f0852171ed` | 2026-12-10 |
+| 923 | `jestjs/jest` | MIT | 316.9 | `a47fa649a8` | 2026-12-10 |
+| 924 | `mochajs/mocha` | MIT | 32.3 | `2bf2b2c2a3` | 2026-12-09 |
+| 925 | `jasmine/jasmine` | MIT | 10.3 | `69d3743e64` | 2026-11-07 |
+| 926 | `karma-runner/karma` | MIT | 10.3 | `84f85e7016` | 2026-06-10 |
+| 927 | `avajs/ava` | MIT | 14.6 | `9ea5e5e18d` | 2026-11-29 |
+| 928 | `tape-testing/tape` | MIT | 1.6 | `2848128095` | 2026-11-18 |
+| 930 | `chaijs/chai` | MIT | 5.8 | `3e74f885ed` | 2026-12-07 |
+| 931 | `sinonjs/sinon` | NOASSERTION | 44.7 | `c7b9529e6b` | 2026-12-06 |
+| 932 | `mswjs/msw` | MIT | 13.8 | `26cdf01f17` | 2026-12-08 |
+| 939 | `w3c/webdriver` | NOASSERTION | 12.1 | `af8e2d9b57` | 2026-12-09 |
+| 940 | `json-schema-org/json-schema-spec` | NOASSERTION | 4.0 | `4fba701f73` | 2026-12-10 |
+| 941 | `ajv-validator/ajv` | MIT | 38.1 | `f177fe3234` | 2026-09-06 |
+| 942 | `colinhacks/zod` | MIT | 26.7 | `9758cb66f4` | 2026-12-02 |
+| 943 | `jquense/yup` | MIT | 4.2 | `ff31eee8a2` | 2026-12-09 |
+| 945 | `typestack/class-validator` | MIT | 4.9 | `2e1a5c27db` | 2026-03-25 |
+| 946 | `pydantic/pydantic` | MIT | 464.2 | `af63680dc6` | 2026-12-10 |
+| 947 | `marshmallow-code/marshmallow` | MIT | 7.1 | `567dfde176` | 2026-12-08 |
+| 948 | `python-attrs/attrs` | MIT | 5.5 | `024bf01402` | 2026-12-04 |
+
+## Problems
+
+- `c4dm/vamp-plugins` — not_found
+- `karolpiczak/keyword-spotting` — not_found
+- `xiph/riff` — not_found
+- `XanaduAI/xanadu-cloud` — not_found
+- `rigetti/forest-benchmarks` — not_found
+- `ALPSProject/ALPS` — not_found
+- `syten/syten` — not_found
+- `Minglement/block3` — not_found
+- `ALF-Project/ALF` — not_found
+- `simonpintarelli/nexus` — not_found
+- `siesta-project/siesta` — not_found
+- `BerkeleyGW/BerkeleyGW` — not_found
+- `QEF/EPW` — not_found
+- `UIUC-PPL/namd` — not_found
+- `Amber-MD/amber` — not_found
+- `CCP5/DL_MONTE` — not_found
+- `pari/pari` — not_found
+- `MaximaProject/maxima` — not_found
+- `reduce-algebra/reduce` — not_found
+- `cocoa-project/CoCoA` — not_found
+- `simpy/simpy` — not_found
+- `BenChung/SimJulia` — not_found
+- `openxc/openxc-core` — not_found
+- `OpenADRAlliance/OpenADR2-Specification` — not_found
+- `dss-extensions/electricdss-tcl` — not_found
+- `oscada/oscada` — not_found
+- `pypolicyd-spf/pypolicyd-spf` — not_found

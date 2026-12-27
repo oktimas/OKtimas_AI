@@ -1,0 +1,48 @@
+{
+ "generated_at": "2026-12-19T02:28:42",
+ "ok": true,
+ "fast": false,
+ "temp_dir": "C:\\oktimas_ci_temp",
+ "python": "C:\\Python315\\python.exe",
+ "steps": [
+  {
+   "ok": true,
+   "returncode": 0,
+   "seconds": 19.2,
+   "tail": ".py:16: UserWarning: garak not installed. Install with: pip install garak\n  warnings.warn(\nC:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\brain\\keycloak_integration.py:16: UserWarning: keycloak not installed. Install with: pip install keycloak\n  warnings.warn(\nC:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\brain\\opa_integration.py:16: UserWarning: opa not installed. Install with: pip install opa\n  warnings.warn(\nC:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\brain\\open_webui_integration.py:16: UserWarning: open-webui not installed. Install with: pip install open-webui\n  warnings.warn(\nC:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\brain\\openai_cookbook_integration.py:16: UserWarning: openai cookbook not installed. Install with: pip install openai-cookbook\n  warnings.warn(\nC:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\brain\\postgresql_integration.py:20: UserWarning: psycopg2 not installed. Install with: pip install psycopg2-binary\n  warnings.warn(\nC:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\brain\\react_integration.py:16: UserWarning: react not installed. Install with: pip install react\n  warnings.warn(\nC:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\brain\\statsforecast_integration.py:19: UserWarning: StatsForecast integration unavailable (ModuleNotFoundError: No module named 'statsforecast'); install with: pip install \".[statsforecast]\"\n  warnings.warn(\nC:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\brain\\temporal_integration.py:16: UserWarning: temporal not installed. Install with: pip install temporal\n  warnings.warn(\n",
+   "step": "tool_health_ci.py",
+   "command": [
+    "C:\\Python315\\python.exe",
+    "C:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\scripts\\tool_health_ci.py"
+   ]
+  },
+  {
+   "ok": true,
+   "returncode": 0,
+   "seconds": 29.2,
+   "tail": "[OKT] 12 enhanced cursor tools registered\n\n==============================================================\nRan 76 tests in 21.5s\nfailures=0 errors=0 skipped=0\nTEMP used: C:\\oktimas_ci_temp\\oktimas_runs\\run_11532_1797629244\n==============================================================\n",
+   "step": "run_tests.py",
+   "command": [
+    "C:\\Python315\\python.exe",
+    "C:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\scripts\\run_tests.py",
+    "tests.test_agent_skills_core",
+    "tests.test_core_resilience",
+    "tests.test_empire_batch_650v11",
+    "tests.test_memory",
+    "tests.test_tool_safety"
+   ]
+  },
+  {
+   "ok": true,
+   "returncode": 0,
+   "seconds": 49.4,
+   "tail": "[OKT] 12 enhanced cursor tools registered\n================================================================\nOKTIMAS VERIFY\n================================================================\n[PASS] doctor             all critical checks pass\n[PASS] registry           26350 tools, 4.1s, 0 unavailable\n[PASS] tool_specs         26350 tools, 0 spec problem(s)\n[PASS] resilience_tests   20/20 passed\n[PASS] empire             9373 rows, 1167 ops (1167 invariants, 0 failing), anchor prefix ok, gate GREEN\n[PASS] ledger             200 recorded failures (append-only history)\n----------------------------------------------------------------\nVERDICT: GREEN ✔\n",
+   "step": "verify.py",
+   "command": [
+    "C:\\Python315\\python.exe",
+    "C:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\scripts\\verify.py",
+    "--allow-onedrive"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+# Missing repo modules — 32 of 744
+
+- n8n Workflow Collection | `n8n Workflow Collection`
+- Postiz | `Postiz`
+- Awesome Cursor Rules | `Awesome Cursor Rules`
+- Guardrails AI | `Guardrails AI`
+- MITRE ATLAS Data | `MITRE ATLAS Data`
+- Wan 2.1 | `Wan 2.1`
+- RVC | `RVC`
+- ACE-Step | `ACE-Step`
+- GEO Research Code | `GEO Research Code`
+- Schema.org | `Schema.org`
+- Stanford STORM | `Stanford STORM`
+- Next.js SaaS Starter | `Next.js SaaS Starter`
+- Letta (MemGPT) | `Letta (MemGPT)`
+- LangMem | `**LangMem**`
+- LangChain Memory Agent | `**LangChain Memory Agent**`
+- A-MEM | `**A-MEM**`
+- Redis Agent Memory Server | `**Redis Agent Memory Server**`
+- Microsoft GraphRAG | `Microsoft GraphRAG`
+- Neo4j GraphRAG (Python) | `Neo4j GraphRAG (Python)`
+- FlagEmbedding (BGE) | `FlagEmbedding (BGE)`
+- brain/*.py` poora file escape ho kar ek line ban gaya (`\"...\"}`) — `SyntaxError | `brain/*.py` poora file escape ho kar ek line ban gaya (`\"...\"}`) — `SyntaxError`
+- _get_info()` discovery helper gayab (registry inhe import karta hai) | `*_get_info()` discovery helper gayab (registry inhe import karta hai)`
+- brain/temporal_integration.py` + `brain/react_integration.py` truncated | `brain/temporal_integration.py` + `brain/react_integration.py` truncated`
+- chatdev_layer.py` — unterminated f-strings + `project_list`/`pipeline_list` bodies gayab | `chatdev_layer.py` — unterminated f-strings + `project_list`/`pipeline_list` bodies gayab`
+- open-interpreter_integration.py` — hyphenated `def` names | `open-interpreter_integration.py` — hyphenated `def` names`
+- mteb_integration.py` — `import mt eb | `mteb_integration.py` — `import mt eb`
+- creative_design_suite_integration.py` — tail placeholder `[191 characters omitted] | `creative_design_suite_integration.py` — tail placeholder `[191 characters omitted]`
+- tool_registry.py` — mem0 import block ka `)` displaced | `tool_registry.py` — mem0 import block ka `)` displaced`
+- mvdboom/text2image? no → tesseract? | `mvdboom/text2image? no → tesseract?`
+- Peter Yang's no-ai-slop | `Peter Yang's no-ai-slop`
+- trycompai open-source CRM | `trycompai open-source CRM`
+- 12-factor-agents | `humanlayer/12-factor-agents`

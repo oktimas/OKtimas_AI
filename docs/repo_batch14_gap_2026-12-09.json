@@ -1,0 +1,205 @@
+{
+ "ts": "2026-12-09T18:25:51.357670+00:00",
+ "tag": "batch14_gap_2026-12-09",
+ "verified": [
+  {
+   "order": 67,
+   "repo": "smallstep/certificates",
+   "key": "smallstep/certificates",
+   "name": "certificates",
+   "desc": "🛡️ A private certificate authority (X.509 & SSH) & ACME server for secure automated certificate management, so you can use TLS everywhere & SSO for SSH.",
+   "stars": 9143,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "archived": false
+  },
+  {
+   "order": 189,
+   "repo": "frappe/gantt",
+   "key": "frappe/gantt",
+   "name": "gantt",
+   "desc": "Open Source Javascript Gantt",
+   "stars": 6169,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "archived": false
+  },
+  {
+   "order": 281,
+   "repo": "cloud-carbon-footprint/cloud-carbon-footprint",
+   "key": "cloud-carbon-footprint/cloud-carbon-footprint",
+   "name": "cloud-carbon-footprint",
+   "desc": "Cloud Carbon Footprint is a tool to estimate energy use (kilowatt-hours) and carbon emissions (metric tons CO2e) from public cloud usage",
+   "stars": 1055,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "archived": false
+  },
+  {
+   "order": 286,
+   "repo": "sustainable-computing-io/kepler",
+   "key": "sustainable-computing-io/kepler",
+   "name": "kepler",
+   "desc": "Kepler lets you monitor the energy use of Kubernetes workloads. Kepler is a CNCF Sandbox project. Let's make every watt matter. ⚡",
+   "stars": 1616,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "archived": false
+  },
+  {
+   "order": 287,
+   "repo": "hubblo-org/scaphandre",
+   "key": "hubblo-org/scaphandre",
+   "name": "scaphandre",
+   "desc": "⚡ Energy consumption metrology agent. Let \"scaph\" dive and bring back the metrics that will help you make your systems and applications more sustainable !",
+   "stars": 2022,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "archived": false
+  },
+  {
+   "order": 290,
+   "repo": "mlco2/codecarbon",
+   "key": "mlco2/codecarbon",
+   "name": "codecarbon",
+   "desc": "Track emissions from Compute and recommend ways to reduce their impact on the environment.",
+   "stars": 1963,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "archived": false
+  },
+  {
+   "order": 344,
+   "repo": "SciTools/iris",
+   "key": "scitools/iris",
+   "name": "iris",
+   "desc": "A powerful, format-agnostic, and community-driven Python package for analysing and visualising Earth science data",
+   "stars": 730,
+   "license": "BSD-3-Clause",
+   "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+   "archived": false
+  },
+  {
+   "order": 397,
+   "repo": "OpenBCI/OpenBCI_GUI",
+   "key": "openbci/openbci_gui",
+   "name": "OpenBCI_GUI",
+   "desc": "A cross platform application for the OpenBCI Cyton and Ganglion. Tested on Mac, Windows and Ubuntu/Mint Linux.",
+   "stars": 991,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "archived": false
+  },
+  {
+   "order": 398,
+   "repo": "brainflow-dev/brainflow",
+   "key": "brainflow-dev/brainflow",
+   "name": "brainflow",
+   "desc": "BrainFlow is a library intended to obtain, parse and analyze EEG, EMG, ECG and other kinds of data from biosensors",
+   "stars": 1812,
+   "license": null,
+   "license_name": "Other",
+   "archived": false
+  },
+  {
+   "order": 429,
+   "repo": "OpenVoiceOS/ovos-core",
+   "key": "openvoiceos/ovos-core",
+   "name": "ovos-core",
+   "desc": "OpenVoiceOS Core, the FOSS Artificial Intelligence platform.",
+   "stars": 304,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "archived": false
+  },
+  {
+   "order": 461,
+   "repo": "CTFd/CTFd",
+   "key": "ctfd/ctfd",
+   "name": "CTFd",
+   "desc": "CTFs as you need them",
+   "stars": 6944,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "archived": false
+  },
+  {
+   "order": 464,
+   "repo": "digininja/DVWA",
+   "key": "digininja/dvwa",
+   "name": "DVWA",
+   "desc": "Damn Vulnerable Web Application (DVWA)",
+   "stars": 14152,
+   "license": "GPL-3.0",
+   "license_name": "GNU General Public License v3.0",
+   "archived": false
+  },
+  {
+   "order": 481,
+   "repo": "kevoreilly/CAPEv2",
+   "key": "kevoreilly/capev2",
+   "name": "CAPEv2",
+   "desc": "Malware Configuration And Payload Extraction",
+   "stars": 3735,
+   "license": null,
+   "license_name": "Other",
+   "archived": false
+  },
+  {
+   "order": 484,
+   "repo": "volatilityfoundation/volatility3",
+   "key": "volatilityfoundation/volatility3",
+   "name": "volatility3",
+   "desc": "Volatility 3.0 development",
+   "stars": 4668,
+   "license": null,
+   "license_name": "Other",
+   "archived": false
+  },
+  {
+   "order": 493,
+   "repo": "mitre-attack/attack-navigator",
+   "key": "mitre-attack/attack-navigator",
+   "name": "attack-navigator",
+   "desc": "Web app that provides basic navigation and annotation of ATT&CK matrices",
+   "stars": 2528,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "archived": false
+  },
+  {
+   "order": 494,
+   "repo": "apache/caldera",
+   "key": "mitre/caldera",
+   "name": "caldera",
+   "desc": "Automated Adversary Emulation Platform",
+   "stars": 7620,
+   "license": "Apache-2.0",
+   "license_name": "Apache License 2.0",
+   "archived": false
+  },
+  {
+   "order": 495,
+   "repo": "redcanaryco/atomic-red-team",
+   "key": "redcanaryco/atomic-red-team",
+   "name": "atomic-red-team",
+   "desc": "Small and highly portable detection tests based on MITRE's ATT&CK.",
+   "stars": 12982,
+   "license": "MIT",
+   "license_name": "MIT License",
+   "archived": false
+  },
+  {
+   "order": 600,
+   "repo": "jupyter/nbgrader",
+   "key": "jupyter/nbgrader",
+   "name": "nbgrader",
+   "desc": "A system for assigning and grading notebooks",
+   "stars": 1372,
+   "license": "BSD-3-Clause",
+   "license_name": "BSD 3-Clause \"New\" or \"Revised\" License",
+   "archived": false
+  }
+ ],
+ "rejected": []
+}

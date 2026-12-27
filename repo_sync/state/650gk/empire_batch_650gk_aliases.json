@@ -1,0 +1,3913 @@
+{
+ "generated_at": "2026-12-15T20:40:11+00:00",
+ "batch": "650gk",
+ "note": "every alias re-checked against api.github.com; nothing guessed",
+ "counts": {
+  "direct": 147,
+  "renamed": 7,
+  "search": 110,
+  "none": 386
+ },
+ "rows": {
+  "1": {
+   "slug": "freeCodeCamp/freeCodeCamp",
+   "how": "direct",
+   "listed": "freeCodeCamp/freeCodeCamp",
+   "evidence": "url_check"
+  },
+  "2": {
+   "slug": "sindresorhus/awesome",
+   "how": "direct",
+   "listed": "sindresorhus/awesome",
+   "evidence": "url_check"
+  },
+  "3": {
+   "slug": "codecrafters-io/build-your-own-x",
+   "how": "direct",
+   "listed": "codecrafters-io/build-your-own-x",
+   "evidence": "url_check"
+  },
+  "4": {
+   "slug": "jwasham/coding-interview-university",
+   "how": "direct",
+   "listed": "jwasham/coding-interview-university",
+   "evidence": "url_check"
+  },
+  "5": {
+   "slug": "trekhleb/javascript-algorithms",
+   "how": "direct",
+   "listed": "trekhleb/javascript-algorithms",
+   "evidence": "url_check"
+  },
+  "6": {
+   "slug": "goldbergyoni/nodebestpractices",
+   "how": "direct",
+   "listed": "goldbergyoni/nodebestpractices",
+   "evidence": "url_check"
+  },
+  "7": {
+   "slug": "airbnb/javascript",
+   "how": "direct",
+   "listed": "airbnb/javascript",
+   "evidence": "url_check"
+  },
+  "8": {
+   "slug": "google/styleguide",
+   "how": "direct",
+   "listed": "google/styleguide",
+   "evidence": "url_check"
+  },
+  "9": {
+   "slug": "yangshun/tech-interview-handbook",
+   "how": "direct",
+   "listed": "yangshun/tech-interview-handbook",
+   "evidence": "url_check"
+  },
+  "10": {
+   "slug": "doocs/leetcode",
+   "how": "direct",
+   "listed": "doocs/leetcode",
+   "evidence": "url_check"
+  },
+  "11": {
+   "slug": "labuladong/fucking-algorithm",
+   "how": "direct",
+   "listed": "labuladong/fucking-algorithm",
+   "evidence": "url_check"
+  },
+  "12": {
+   "slug": "krahets/hello-algo",
+   "how": "direct",
+   "listed": "krahets/hello-algo",
+   "evidence": "url_check"
+  },
+  "13": {
+   "slug": "donnemartin/interactive-coding-challenges",
+   "how": "direct",
+   "listed": "donnemartin/interactive-coding-challenges",
+   "evidence": "url_check"
+  },
+  "14": {
+   "slug": "bregman-arie/devops-exercises",
+   "how": "direct",
+   "listed": "bregman-arie/devops-exercises",
+   "evidence": "url_check"
+  },
+  "15": {
+   "slug": "ossu/computer-science",
+   "how": "direct",
+   "listed": "ossu/computer-science",
+   "evidence": "url_check"
+  },
+  "16": {
+   "slug": "practical-tutorials/project-based-learning",
+   "how": "direct",
+   "listed": "practical-tutorials/project-based-learning",
+   "evidence": "url_check"
+  },
+  "17": {
+   "slug": "papers-we-love/papers-we-love",
+   "how": "direct",
+   "listed": "papers-we-love/papers-we-love",
+   "evidence": "url_check"
+  },
+  "18": {
+   "slug": "mtdvio/every-programmer-should-know",
+   "how": "direct",
+   "listed": "mtdvio/every-programmer-should-know",
+   "evidence": "url_check"
+  },
+  "19": {
+   "slug": "karan/Projects",
+   "how": "direct",
+   "listed": "karan/Projects",
+   "evidence": "url_check"
+  },
+  "20": {
+   "slug": "MunGell/awesome-for-beginners",
+   "how": "direct",
+   "listed": "MunGell/awesome-for-beginners",
+   "evidence": "url_check"
+  },
+  "21": {
+   "slug": "firstcontributions/first-contributions",
+   "how": "direct",
+   "listed": "firstcontributions/first-contributions",
+   "evidence": "url_check"
+  },
+  "22": {
+   "slug": "github/gitignore",
+   "how": "direct",
+   "listed": "github/gitignore",
+   "evidence": "url_check"
+  },
+  "23": {
+   "slug": "thedaviddias/Front-End-Checklist",
+   "how": "direct",
+   "listed": "thedaviddias/Front-End-Checklist",
+   "evidence": "url_check"
+  },
+  "24": {
+   "slug": "leonardomso/33-js-concepts",
+   "how": "direct",
+   "listed": "leonardomso/33-js-concepts",
+   "evidence": "url_check"
+  },
+  "25": {
+   "slug": "getify/You-Dont-Know-JS",
+   "how": "direct",
+   "listed": "getify/You-Dont-Know-JS",
+   "evidence": "url_check"
+  },
+  "26": {
+   "slug": "iluwatar/java-design-patterns",
+   "how": "direct",
+   "listed": "iluwatar/java-design-patterns",
+   "evidence": "url_check"
+  },
+  "27": {
+   "slug": "faif/python-patterns",
+   "how": "direct",
+   "listed": "faif/python-patterns",
+   "evidence": "url_check"
+  },
+  "28": {
+   "slug": "jackfrued/Python-100-Days",
+   "how": "direct",
+   "listed": "jackfrued/Python-100-Days",
+   "evidence": "url_check"
+  },
+  "29": {
+   "slug": "Asabeneh/30-Days-Of-Python",
+   "how": "direct",
+   "listed": "Asabeneh/30-Days-Of-Python",
+   "evidence": "url_check"
+  },
+  "30": {
+   "slug": "Asabeneh/30-Days-Of-JavaScript",
+   "how": "direct",
+   "listed": "Asabeneh/30-Days-Of-JavaScript",
+   "evidence": "url_check"
+  },
+  "31": {
+   "slug": "ryanmcdermott/clean-code-javascript",
+   "how": "direct",
+   "listed": "ryanmcdermott/clean-code-javascript",
+   "evidence": "url_check"
+  },
+  "32": {
+   "slug": "piotrplenik/clean-code-php",
+   "how": "renamed",
+   "listed": "jupeter/clean-code-php",
+   "evidence": "url_check"
+  },
+  "33": {
+   "slug": "CyC2018/CS-Notes",
+   "how": "direct",
+   "listed": "CyC2018/CS-Notes",
+   "evidence": "url_check"
+  },
+  "34": {
+   "slug": "Snailclimb/JavaGuide",
+   "how": "direct",
+   "listed": "Snailclimb/JavaGuide",
+   "evidence": "url_check"
+  },
+  "35": {
+   "slug": "doocs/advanced-java",
+   "how": "direct",
+   "listed": "doocs/advanced-java",
+   "evidence": "url_check"
+  },
+  "36": {
+   "slug": "ByteByteGoHq/system-design-101",
+   "how": "direct",
+   "listed": "ByteByteGoHq/system-design-101",
+   "evidence": "url_check"
+  },
+  "37": {
+   "slug": "checkcheckzz/system-design-interview",
+   "how": "direct",
+   "listed": "checkcheckzz/system-design-interview",
+   "evidence": "url_check"
+  },
+  "38": {
+   "slug": "shashank88/system_design",
+   "how": "direct",
+   "listed": "shashank88/system_design",
+   "evidence": "url_check"
+  },
+  "39": {
+   "slug": "tssovi/grokking-the-object-oriented-design-interview",
+   "how": "direct",
+   "listed": "tssovi/grokking-the-object-oriented-design-interview",
+   "evidence": "url_check"
+  },
+  "40": {
+   "slug": "danielmiessler/SecLists",
+   "how": "direct",
+   "listed": "danielmiessler/SecLists",
+   "evidence": "url_check"
+  },
+  "41": {
+   "slug": "AllenDowney/ThinkPython2",
+   "how": "direct",
+   "listed": "AllenDowney/ThinkPython2",
+   "evidence": "url_check"
+  },
+  "42": {
+   "slug": "AllenDowney/ThinkDSP",
+   "how": "direct",
+   "listed": "AllenDowney/ThinkDSP",
+   "evidence": "url_check"
+  },
+  "43": {
+   "slug": "trekhleb/learn-python",
+   "how": "direct",
+   "listed": "trekhleb/learn-python",
+   "evidence": "url_check"
+  },
+  "44": {
+   "slug": "microsoft/Web-Dev-For-Beginners",
+   "how": "direct",
+   "listed": "microsoft/Web-Dev-For-Beginners",
+   "evidence": "url_check"
+  },
+  "45": {
+   "slug": "microsoft/IoT-For-Beginners",
+   "how": "direct",
+   "listed": "microsoft/IoT-For-Beginners",
+   "evidence": "url_check"
+  },
+  "46": {
+   "slug": "google/WebFundamentals",
+   "how": "direct",
+   "listed": "google/WebFundamentals",
+   "evidence": "url_check"
+  },
+  "47": {
+   "slug": "airbnb/lottie-web",
+   "how": "direct",
+   "listed": "airbnb/lottie-web",
+   "evidence": "url_check"
+  },
+  "48": {
+   "slug": "grab/front-end-guide",
+   "how": "direct",
+   "listed": "grab/front-end-guide",
+   "evidence": "url_check"
+  },
+  "49": {
+   "slug": "lydiahallie/javascript-questions",
+   "how": "direct",
+   "listed": "lydiahallie/javascript-questions",
+   "evidence": "url_check"
+  },
+  "50": {
+   "slug": "labs42io/clean-code-typescript",
+   "how": "search",
+   "listed": "labs42/clean-code-typescript",
+   "evidence": "label search, stars=9852, tokens=1.00"
+  },
+  "51": {
+   "slug": "DopplerHQ/awesome-interview-questions",
+   "how": "direct",
+   "listed": "DopplerHQ/awesome-interview-questions",
+   "evidence": "url_check"
+  },
+  "52": {
+   "slug": "DovAmir/awesome-design-patterns",
+   "how": "direct",
+   "listed": "DovAmir/awesome-design-patterns",
+   "evidence": "url_check"
+  },
+  "53": {
+   "slug": "junnplus/awesome-python-books",
+   "how": "direct",
+   "listed": "Junnplus/awesome-python-books",
+   "evidence": "url_check"
+  },
+  "54": {
+   "slug": "heatroom/awesome-javascript-books",
+   "how": "search",
+   "listed": "sorrycc/awesome-javascript-books",
+   "evidence": "label search, stars=129, tokens=1.00"
+  },
+  "55": {
+   "slug": "marijnh/Eloquent-JavaScript",
+   "how": "direct",
+   "listed": "marijnh/Eloquent-JavaScript",
+   "evidence": "url_check"
+  },
+  "56": {
+   "slug": "javascript-tutorial/en.javascript.info",
+   "how": "direct",
+   "listed": "javascript-tutorial/en.javascript.info",
+   "evidence": "url_check"
+  },
+  "57": {
+   "slug": "nodeschool/discussions",
+   "how": "direct",
+   "listed": "nodeschool/discussions",
+   "evidence": "url_check"
+  },
+  "58": {
+   "slug": "rust-lang/rust-by-example",
+   "how": "direct",
+   "listed": "rust-lang/rust-by-example",
+   "evidence": "url_check"
+  },
+  "59": {
+   "slug": "wangkechun/go-by-example",
+   "how": "search",
+   "listed": "gobyexample/gobyexample",
+   "evidence": "label search, stars=750, tokens=1.00"
+  },
+  "60": {
+   "slug": "gregmalcolm/python_koans",
+   "how": "direct",
+   "listed": "gregmalcolm/python_koans",
+   "evidence": "url_check"
+  },
+  "61": {
+   "slug": "wesbos/JavaScript30",
+   "how": "direct",
+   "listed": "wesbos/JavaScript30",
+   "evidence": "url_check"
+  },
+  "62": {
+   "slug": "TheOdinProject/curriculum",
+   "how": "direct",
+   "listed": "TheOdinProject/curriculum",
+   "evidence": "url_check"
+  },
+  "63": {
+   "slug": "cs50/python-cs50",
+   "how": "search",
+   "listed": "cs50/python",
+   "evidence": "label search, stars=880, tokens=1.00"
+  },
+  "64": {
+   "slug": "nand2tetris/web-ide",
+   "how": "renamed",
+   "listed": "nand2tetris/nand2tetris",
+   "evidence": "url_check"
+  },
+  "65": {
+   "slug": "geekxh/hello-algorithm",
+   "how": "direct",
+   "listed": "geekxh/hello-algorithm",
+   "evidence": "url_check"
+  },
+  "66": {
+   "slug": "neetcode-gh/leetcode",
+   "how": "direct",
+   "listed": "neetcode-gh/leetcode",
+   "evidence": "url_check"
+  },
+  "67": {
+   "slug": "seanprashad/leetcode-patterns",
+   "how": "direct",
+   "listed": "seanprashad/leetcode-patterns",
+   "evidence": "url_check"
+  },
+  "68": {
+   "slug": "curtisbarnard/leetcode-grind75-javascript",
+   "how": "search",
+   "listed": "Grind75/grind75",
+   "evidence": "label search, stars=32, tokens=1.00"
+  },
+  "69": {
+   "slug": "Sugapriyan-P-K/blind75",
+   "how": "search",
+   "listed": "Christy-Zeng/Blind75",
+   "evidence": "label search, stars=50, tokens=1.00"
+  },
+  "70": {
+   "slug": "ashishps1/awesome-system-design-resources",
+   "how": "direct",
+   "listed": "ashishps1/awesome-system-design-resources",
+   "evidence": "url_check"
+  },
+  "71": {
+   "slug": "aws/aws-cdk",
+   "how": "direct",
+   "listed": "aws/aws-cdk",
+   "evidence": "url_check"
+  },
+  "72": {
+   "slug": "aws/aws-cli",
+   "how": "direct",
+   "listed": "aws/aws-cli",
+   "evidence": "url_check"
+  },
+  "73": {
+   "slug": "aws/aws-sam-cli",
+   "how": "direct",
+   "listed": "aws/aws-sam-cli",
+   "evidence": "url_check"
+  },
+  "74": {
+   "slug": "aws/aws-sdk-pandas",
+   "how": "direct",
+   "listed": "aws/aws-sdk-pandas",
+   "evidence": "url_check"
+  },
+  "75": {
+   "slug": "aws/amazon-sagemaker-examples",
+   "how": "direct",
+   "listed": "aws/amazon-sagemaker-examples",
+   "evidence": "url_check"
+  },
+  "76": {
+   "slug": "aws-samples/aws-cdk-examples",
+   "how": "direct",
+   "listed": "aws-samples/aws-cdk-examples",
+   "evidence": "url_check"
+  },
+  "77": {
+   "slug": "aws-samples/amazon-bedrock-samples",
+   "how": "direct",
+   "listed": "aws-samples/amazon-bedrock-samples",
+   "evidence": "url_check"
+  },
+  "78": {
+   "slug": "aws-samples/eks-workshop",
+   "how": "direct",
+   "listed": "aws-samples/eks-workshop",
+   "evidence": "url_check"
+  },
+  "79": {
+   "slug": "aws/eks-charts",
+   "how": "direct",
+   "listed": "aws/eks-charts",
+   "evidence": "url_check"
+  },
+  "80": {
+   "slug": "aws-powertools/powertools-lambda-python",
+   "how": "direct",
+   "listed": "aws-powertools/powertools-lambda-python",
+   "evidence": "url_check"
+  },
+  "81": {
+   "slug": "aws-powertools/powertools-lambda-typescript",
+   "how": "direct",
+   "listed": "aws-powertools/powertools-lambda-typescript",
+   "evidence": "url_check"
+  },
+  "82": {
+   "slug": "aws/aws-lc",
+   "how": "direct",
+   "listed": "aws/aws-lc",
+   "evidence": "url_check"
+  },
+  "83": {
+   "slug": "aws/s2n-tls",
+   "how": "direct",
+   "listed": "aws/s2n-tls",
+   "evidence": "url_check"
+  },
+  "84": {
+   "slug": "awsdocs/aws-doc-sdk-examples",
+   "how": "direct",
+   "listed": "awsdocs/aws-doc-sdk-examples",
+   "evidence": "url_check"
+  },
+  "85": {
+   "slug": "aws-samples/serverless-patterns",
+   "how": "direct",
+   "listed": "aws-samples/serverless-patterns",
+   "evidence": "url_check"
+  },
+  "86": {
+   "slug": "Azure-Samples/azure-search-openai-demo",
+   "how": "direct",
+   "listed": "Azure-Samples/azure-search-openai-demo",
+   "evidence": "url_check"
+  },
+  "87": {
+   "slug": "Azure-Samples/cognitive-services-speech-sdk",
+   "how": "direct",
+   "listed": "Azure-Samples/cognitive-services-speech-sdk",
+   "evidence": "url_check"
+  },
+  "88": {
+   "slug": "Azure-Samples/ms-identity-python",
+   "how": "direct",
+   "listed": "Azure-Samples/ms-identity-python",
+   "evidence": "url_check"
+  },
+  "89": {
+   "slug": "",
+   "how": "none",
+   "listed": "Azure-Samples/ms-identity-javascript",
+   "evidence": "404"
+  },
+  "90": {
+   "slug": "Azure-Samples/storage-blob-python-getting-started",
+   "how": "direct",
+   "listed": "Azure-Samples/storage-blob-python-getting-started",
+   "evidence": "url_check"
+  },
+  "91": {
+   "slug": "microsoft/playwright",
+   "how": "direct",
+   "listed": "microsoft/playwright",
+   "evidence": "url_check"
+  },
+  "92": {
+   "slug": "microsoft/terminal",
+   "how": "direct",
+   "listed": "microsoft/terminal",
+   "evidence": "url_check"
+  },
+  "93": {
+   "slug": "microsoft/PowerToys",
+   "how": "direct",
+   "listed": "microsoft/PowerToys",
+   "evidence": "url_check"
+  },
+  "94": {
+   "slug": "microsoft/TypeScript-Handbook",
+   "how": "direct",
+   "listed": "microsoft/TypeScript-Handbook",
+   "evidence": "url_check"
+  },
+  "95": {
+   "slug": "GoogleCloudPlatform/python-docs-samples",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/python-docs-samples",
+   "evidence": "url_check"
+  },
+  "96": {
+   "slug": "GoogleCloudPlatform/nodejs-docs-samples",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/nodejs-docs-samples",
+   "evidence": "url_check"
+  },
+  "97": {
+   "slug": "GoogleCloudPlatform/golang-samples",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/golang-samples",
+   "evidence": "url_check"
+  },
+  "98": {
+   "slug": "GoogleCloudPlatform/java-docs-samples",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/java-docs-samples",
+   "evidence": "url_check"
+  },
+  "99": {
+   "slug": "GoogleCloudPlatform/dotnet-docs-samples",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/dotnet-docs-samples",
+   "evidence": "url_check"
+  },
+  "100": {
+   "slug": "googleapis/google-cloud-python",
+   "how": "direct",
+   "listed": "googleapis/google-cloud-python",
+   "evidence": "url_check"
+  },
+  "101": {
+   "slug": "googleapis/java-genai",
+   "how": "direct",
+   "listed": "googleapis/java-genai",
+   "evidence": "url_check"
+  },
+  "102": {
+   "slug": "googleapis/js-genai",
+   "how": "direct",
+   "listed": "googleapis/js-genai",
+   "evidence": "url_check"
+  },
+  "103": {
+   "slug": "googleapis/go-genai",
+   "how": "direct",
+   "listed": "googleapis/go-genai",
+   "evidence": "url_check"
+  },
+  "104": {
+   "slug": "jgschmitz/Vertex-AI-Python",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/vertex-ai-python",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "105": {
+   "slug": "GoogleCloudPlatform/generative-ai",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/generative-ai",
+   "evidence": "url_check"
+  },
+  "106": {
+   "slug": "nicain/dialogflow-cx-samples",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/dialogflow-cx-samples",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "107": {
+   "slug": "GoogleCloudPlatform/contact-center-ai-samples",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/contact-center-ai-samples",
+   "evidence": "url_check"
+  },
+  "108": {
+   "slug": "GoogleCloudPlatform/document-ai-samples",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/document-ai-samples",
+   "evidence": "url_check"
+  },
+  "109": {
+   "slug": "Azure-Samples/cognitive-service-vision-model-customization-python-samples",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/vision-samples",
+   "evidence": "label search, stars=14, tokens=1.00"
+  },
+  "110": {
+   "slug": "",
+   "how": "none",
+   "listed": "GoogleCloudPlatform/bqml-samples",
+   "evidence": "404"
+  },
+  "111": {
+   "slug": "GoogleCloudPlatform/DataflowTemplates",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/DataflowTemplates",
+   "evidence": "url_check"
+  },
+  "112": {
+   "slug": "",
+   "how": "none",
+   "listed": "GoogleCloudPlatform/dataform-samples",
+   "evidence": "404"
+  },
+  "113": {
+   "slug": "Lakshmy/looker_samples",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/looker-samples",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "114": {
+   "slug": "GoogleCloudPlatform/apigee-samples",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/apigee-samples",
+   "evidence": "url_check"
+  },
+  "115": {
+   "slug": "GoogleCloudPlatform/cloud-run-samples",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/cloud-run-samples",
+   "evidence": "url_check"
+  },
+  "116": {
+   "slug": "Azure-Samples/functions-javascript-sap-cloud-sdk-quickstart",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/functions-samples",
+   "evidence": "label search, stars=4, tokens=1.00"
+  },
+  "117": {
+   "slug": "",
+   "how": "none",
+   "listed": "GoogleCloudPlatform/gke-gateway-samples",
+   "evidence": "404"
+  },
+  "118": {
+   "slug": "GoogleCloudPlatform/anthos-samples",
+   "how": "direct",
+   "listed": "GoogleCloudPlatform/anthos-samples",
+   "evidence": "url_check"
+  },
+  "119": {
+   "slug": "Azure-Samples/azure-finops-agent",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/finops-samples",
+   "evidence": "label search, stars=47, tokens=1.00"
+  },
+  "120": {
+   "slug": "spring-projects/spring-security-samples",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/security-samples",
+   "evidence": "label search, stars=1762, tokens=1.00"
+  },
+  "121": {
+   "slug": "TanAlex/cloud-armor-samples",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/cloud-armor-samples",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "122": {
+   "slug": "aws-samples/aws-kms-ethereum-accounts",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/kms-samples",
+   "evidence": "label search, stars=55, tokens=1.00"
+  },
+  "123": {
+   "slug": "aws-samples/aws-secrets-manager-hybrid-secret-replication-from-hashicorp-vault",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/secret-manager-samples",
+   "evidence": "label search, stars=17, tokens=1.00"
+  },
+  "124": {
+   "slug": "",
+   "how": "none",
+   "listed": "GoogleCloudPlatform/iap-samples",
+   "evidence": "404"
+  },
+  "125": {
+   "slug": "huaweicloud-samples/cloud-foundation-solution-cdn-download-acceleration",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/cloud-cdn-samples",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "126": {
+   "slug": "",
+   "how": "none",
+   "listed": "GoogleCloudPlatform/media-cdn-samples",
+   "evidence": "404"
+  },
+  "127": {
+   "slug": "Adobe-Marketing-Cloud/analytics-live-stream-api-samples",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/live-stream-samples",
+   "evidence": "label search, stars=7, tokens=1.00"
+  },
+  "128": {
+   "slug": "aws-samples/aws-sdk-js-sample-video-transcoder",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/transcoder-samples",
+   "evidence": "label search, stars=22, tokens=1.00"
+  },
+  "129": {
+   "slug": "Azure-Samples/cognitive-services-speech-sdk",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/speech-samples",
+   "evidence": "label search, stars=3461, tokens=1.00"
+  },
+  "130": {
+   "slug": "twilio-samples/live-translation-openai-realtime-api",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/translation-samples",
+   "evidence": "label search, stars=126, tokens=1.00"
+  },
+  "131": {
+   "slug": "aws-solutions-library-samples/guidance-for-natural-language-queries-of-relational-databases-on-aws",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/natural-language-samples",
+   "evidence": "label search, stars=71, tokens=1.00"
+  },
+  "132": {
+   "slug": "backblaze-b2-samples/yt-dlp-vod-archiver",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/dlp-samples",
+   "evidence": "label search, stars=2, tokens=1.00"
+  },
+  "133": {
+   "slug": "aws-samples/retail-demo-store",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/retail-samples",
+   "evidence": "label search, stars=761, tokens=1.00"
+  },
+  "134": {
+   "slug": "",
+   "how": "none",
+   "listed": "GoogleCloudPlatform/discovery-engine-samples",
+   "evidence": "404"
+  },
+  "135": {
+   "slug": "Azure-Samples/ai-multi-agent-presentation-builder",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/agent-builder-samples",
+   "evidence": "label search, stars=54, tokens=1.00"
+  },
+  "136": {
+   "slug": "GoogleCloudPlatform/alloydb-omni-samples",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/alloydb-samples",
+   "evidence": "label search, stars=11, tokens=1.00"
+  },
+  "137": {
+   "slug": "GoogleCloudPlatform/cloud-spanner-samples",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/spanner-samples",
+   "evidence": "label search, stars=37, tokens=1.00"
+  },
+  "138": {
+   "slug": "zkohi/firebase-export-firestore-to-bigquery-samples",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/firestore-samples",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "139": {
+   "slug": "",
+   "how": "none",
+   "listed": "GoogleCloudPlatform/bigtable-samples",
+   "evidence": "404"
+  },
+  "140": {
+   "slug": "GoogleCloudPlatform/cloud-pubsub-samples-python",
+   "how": "search",
+   "listed": "GoogleCloudPlatform/pubsub-samples",
+   "evidence": "label search, stars=72, tokens=1.00"
+  },
+  "141": {
+   "slug": "vercel/examples",
+   "how": "direct",
+   "listed": "vercel/examples",
+   "evidence": "url_check"
+  },
+  "142": {
+   "slug": "vercel/commerce",
+   "how": "direct",
+   "listed": "vercel/commerce",
+   "evidence": "url_check"
+  },
+  "143": {
+   "slug": "vercel/next-learn",
+   "how": "direct",
+   "listed": "vercel/next-learn",
+   "evidence": "url_check"
+  },
+  "144": {
+   "slug": "vercel/platforms",
+   "how": "direct",
+   "listed": "vercel/platforms",
+   "evidence": "url_check"
+  },
+  "145": {
+   "slug": "vercel/nextjs-subscription-payments",
+   "how": "direct",
+   "listed": "vercel/nextjs-subscription-payments",
+   "evidence": "url_check"
+  },
+  "146": {
+   "slug": "supabase/supabase",
+   "how": "direct",
+   "listed": "supabase/supabase",
+   "evidence": "url_check"
+  },
+  "147": {
+   "slug": "supabase/examples-archive",
+   "how": "renamed",
+   "listed": "supabase/examples",
+   "evidence": "url_check"
+  },
+  "148": {
+   "slug": "supabase/ui",
+   "how": "direct",
+   "listed": "supabase/ui",
+   "evidence": "url_check"
+  },
+  "149": {
+   "slug": "firebase/quickstart-js",
+   "how": "direct",
+   "listed": "firebase/quickstart-js",
+   "evidence": "url_check"
+  },
+  "150": {
+   "slug": "firebase/quickstart-android",
+   "how": "direct",
+   "listed": "firebase/quickstart-android",
+   "evidence": "url_check"
+  },
+  "151": {
+   "slug": "firebase/quickstart-ios",
+   "how": "direct",
+   "listed": "firebase/quickstart-ios",
+   "evidence": "url_check"
+  },
+  "152": {
+   "slug": "firebase/extensions",
+   "how": "direct",
+   "listed": "firebase/extensions",
+   "evidence": "url_check"
+  },
+  "153": {
+   "slug": "appwrite/appwrite",
+   "how": "direct",
+   "listed": "appwrite/appwrite",
+   "evidence": "url_check"
+  },
+  "154": {
+   "slug": "jakubsuchy/pocketbase-curl-examples",
+   "how": "search",
+   "listed": "pocketbase/examples",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "155": {
+   "slug": "nhost/examples",
+   "how": "direct",
+   "listed": "nhost/examples",
+   "evidence": "url_check"
+  },
+  "156": {
+   "slug": "hasura/learn-graphql",
+   "how": "direct",
+   "listed": "hasura/learn-graphql",
+   "evidence": "url_check"
+  },
+  "157": {
+   "slug": "cloudflare/workers-sdk",
+   "how": "direct",
+   "listed": "cloudflare/workers-sdk",
+   "evidence": "url_check"
+  },
+  "158": {
+   "slug": "",
+   "how": "none",
+   "listed": "cloudflare/pages-build-plugins",
+   "evidence": "404"
+  },
+  "159": {
+   "slug": "cloudflare/agents-starter",
+   "how": "direct",
+   "listed": "cloudflare/agents-starter",
+   "evidence": "url_check"
+  },
+  "160": {
+   "slug": "netlify/functions",
+   "how": "direct",
+   "listed": "netlify/functions",
+   "evidence": "url_check"
+  },
+  "161": {
+   "slug": "netlify/templates",
+   "how": "direct",
+   "listed": "netlify/templates",
+   "evidence": "url_check"
+  },
+  "162": {
+   "slug": "nuxt/examples",
+   "how": "direct",
+   "listed": "nuxt/examples",
+   "evidence": "url_check"
+  },
+  "163": {
+   "slug": "remix-run/indie-stack",
+   "how": "direct",
+   "listed": "remix-run/indie-stack",
+   "evidence": "url_check"
+  },
+  "164": {
+   "slug": "remix-run/blues-stack",
+   "how": "direct",
+   "listed": "remix-run/blues-stack",
+   "evidence": "url_check"
+  },
+  "165": {
+   "slug": "MicroWebStacks/astro-examples",
+   "how": "search",
+   "listed": "withastro/astro-examples",
+   "evidence": "label search, stars=232, tokens=1.00"
+  },
+  "166": {
+   "slug": "sveltejs/examples",
+   "how": "direct",
+   "listed": "sveltejs/examples",
+   "evidence": "url_check"
+  },
+  "167": {
+   "slug": "devbootstrap/SOLID-Principles-Examples-using-Typescript",
+   "how": "search",
+   "listed": "solidjs/solid-start-examples",
+   "evidence": "label search, stars=150, tokens=1.00"
+  },
+  "168": {
+   "slug": "",
+   "how": "none",
+   "listed": "QwikDev/qwik-city-starters",
+   "evidence": "404"
+  },
+  "169": {
+   "slug": "expo/examples",
+   "how": "direct",
+   "listed": "expo/examples",
+   "evidence": "url_check"
+  },
+  "170": {
+   "slug": "ionic-team/ionic-conference-app",
+   "how": "direct",
+   "listed": "ionic-team/ionic-conference-app",
+   "evidence": "url_check"
+  },
+  "171": {
+   "slug": "tauri-apps/awesome-tauri",
+   "how": "direct",
+   "listed": "tauri-apps/awesome-tauri",
+   "evidence": "url_check"
+  },
+  "172": {
+   "slug": "electron/fiddle",
+   "how": "direct",
+   "listed": "electron/fiddle",
+   "evidence": "url_check"
+  },
+  "173": {
+   "slug": "electron/minimal-repro",
+   "how": "renamed",
+   "listed": "electron/electron-quick-start",
+   "evidence": "url_check"
+  },
+  "174": {
+   "slug": "prisma/prisma-examples",
+   "how": "direct",
+   "listed": "prisma/prisma-examples",
+   "evidence": "url_check"
+  },
+  "175": {
+   "slug": "drizzle-team/drizzle-orm-docs",
+   "how": "direct",
+   "listed": "drizzle-team/drizzle-orm-docs",
+   "evidence": "url_check"
+  },
+  "176": {
+   "slug": "pulumi-labs/pulumi-example-stack-github-vercel-neon-previews",
+   "how": "search",
+   "listed": "neondatabase/vercel-example",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "177": {
+   "slug": "upstash/examples",
+   "how": "direct",
+   "listed": "upstash/examples",
+   "evidence": "url_check"
+  },
+  "178": {
+   "slug": "clerk/clerk-nextjs-starter",
+   "how": "search",
+   "listed": "clerk/javascript-starter",
+   "evidence": "label search, stars=113, tokens=1.00"
+  },
+  "179": {
+   "slug": "auth0-samples/auth0-nextjs-samples",
+   "how": "direct",
+   "listed": "auth0-samples/auth0-nextjs-samples",
+   "evidence": "url_check"
+  },
+  "180": {
+   "slug": "",
+   "how": "none",
+   "listed": "kinde-oss/kinde-starters",
+   "evidence": "404"
+  },
+  "181": {
+   "slug": "saleor/example-nextjs-stripe",
+   "how": "search",
+   "listed": "stripe-samples/nextjs-subscription-payments",
+   "evidence": "label search, stars=9, tokens=1.00"
+  },
+  "182": {
+   "slug": "ouastihamza/shopify-sanity-hydrogen-starter",
+   "how": "search",
+   "listed": "Shopify/hydrogen-starter",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "183": {
+   "slug": "medusajs/nextjs-starter-medusa",
+   "how": "direct",
+   "listed": "medusajs/nextjs-starter-medusa",
+   "evidence": "url_check"
+  },
+  "184": {
+   "slug": "",
+   "how": "none",
+   "listed": "saleor/storefront-example",
+   "evidence": "404"
+  },
+  "185": {
+   "slug": "sanity-io/nextjs-blog-cms-sanity-v3",
+   "how": "direct",
+   "listed": "sanity-io/nextjs-blog-cms-sanity-v3",
+   "evidence": "url_check"
+  },
+  "186": {
+   "slug": "Jimmydalecleveland/nextjs-contentful-site-example",
+   "how": "search",
+   "listed": "contentful/nextjs-contentful-starter",
+   "evidence": "label search, stars=4, tokens=1.00"
+  },
+  "187": {
+   "slug": "strapi/nextjs-corporate-starter",
+   "how": "direct",
+   "listed": "strapi/nextjs-corporate-starter",
+   "evidence": "url_check"
+  },
+  "188": {
+   "slug": "directus-labs/examples",
+   "how": "renamed",
+   "listed": "directus/examples",
+   "evidence": "url_check"
+  },
+  "189": {
+   "slug": "jhb-software/payload-astro-website-template",
+   "how": "search",
+   "listed": "payloadcms/website-template",
+   "evidence": "label search, stars=49, tokens=1.00"
+  },
+  "190": {
+   "slug": "netlify-templates/astro-sanity-starter",
+   "how": "search",
+   "listed": "sanity-io/templates",
+   "evidence": "label search, stars=92, tokens=1.00"
+  },
+  "191": {
+   "slug": "Lionizers/storyblok-nextjs-example",
+   "how": "search",
+   "listed": "storyblok/nextjs-example",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "192": {
+   "slug": "hygraph/hygraph-examples",
+   "how": "search",
+   "listed": "hygraph/examples",
+   "evidence": "label search, stars=615, tokens=1.00"
+  },
+  "193": {
+   "slug": "takeshape/takeshape-samples",
+   "how": "search",
+   "listed": "takeshape/samples",
+   "evidence": "label search, stars=24, tokens=1.00"
+  },
+  "194": {
+   "slug": "andrew-cochrane-songtradr/builder-io-examples",
+   "how": "search",
+   "listed": "BuilderIO/builder-examples",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "195": {
+   "slug": "",
+   "how": "none",
+   "listed": "plasmicapp/examples",
+   "evidence": "404"
+  },
+  "196": {
+   "slug": "trevorlasn/react-framer-motion-examples",
+   "how": "search",
+   "listed": "framer/motion-examples",
+   "evidence": "label search, stars=11, tokens=1.00"
+  },
+  "197": {
+   "slug": "satansdeer/react-hook-form-examples",
+   "how": "search",
+   "listed": "react-hook-form/examples",
+   "evidence": "label search, stars=5, tokens=1.00"
+  },
+  "198": {
+   "slug": "makeuseofcode/Next.js-13-Tanstack-Query-pagination-infinitescrolling-examples",
+   "how": "search",
+   "listed": "TanStack/query-examples",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "199": {
+   "slug": "qsor/zustand-examples-main",
+   "how": "search",
+   "listed": "pmndrs/zustand-examples",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "200": {
+   "slug": "Lulzphantom/jotai-examples",
+   "how": "search",
+   "listed": "pmndrs/jotai-examples",
+   "evidence": "label search, stars=2, tokens=1.00"
+  },
+  "201": {
+   "slug": "kuy/redux-saga-examples",
+   "how": "search",
+   "listed": "reduxjs/redux-examples",
+   "evidence": "label search, stars=401, tokens=1.00"
+  },
+  "202": {
+   "slug": "GeoffCox/recoil-examples",
+   "how": "search",
+   "listed": "facebookexperimental/Recoil-examples",
+   "evidence": "label search, stars=60, tokens=1.00"
+  },
+  "203": {
+   "slug": "DevanB/xstate-examples",
+   "how": "search",
+   "listed": "statelyai/xstate-examples",
+   "evidence": "label search, stars=146, tokens=1.00"
+  },
+  "204": {
+   "slug": "relliv/angular-reactflow-examples",
+   "how": "search",
+   "listed": "xyflow/react-flow-examples",
+   "evidence": "label search, stars=3, tokens=1.00"
+  },
+  "205": {
+   "slug": "sriramveeraghanta/react-recharts-examples",
+   "how": "search",
+   "listed": "recharts/recharts-examples",
+   "evidence": "label search, stars=4, tokens=1.00"
+  },
+  "206": {
+   "slug": "",
+   "how": "none",
+   "listed": "plouc/nivo-storybook",
+   "evidence": "404"
+  },
+  "207": {
+   "slug": "FormidableLabs/victory-docs",
+   "how": "direct",
+   "listed": "FormidableLabs/victory-docs",
+   "evidence": "url_check"
+  },
+  "208": {
+   "slug": "",
+   "how": "none",
+   "listed": "airbnb/visx-gallery",
+   "evidence": "404"
+  },
+  "209": {
+   "slug": "",
+   "how": "none",
+   "listed": "d3/d3-examples",
+   "evidence": "404"
+  },
+  "210": {
+   "slug": "endpointservices/observable-notebooks",
+   "how": "search",
+   "listed": "observablehq/notebooks",
+   "evidence": "label search, stars=5, tokens=1.00"
+  },
+  "211": {
+   "slug": "openai/openai-cookbook",
+   "how": "direct",
+   "listed": "openai/openai-cookbook",
+   "evidence": "url_check"
+  },
+  "212": {
+   "slug": "anthropics/claude-cookbooks",
+   "how": "renamed",
+   "listed": "anthropics/anthropic-cookbook",
+   "evidence": "url_check"
+  },
+  "213": {
+   "slug": "google-gemini/cookbook",
+   "how": "direct",
+   "listed": "google-gemini/cookbook",
+   "evidence": "url_check"
+  },
+  "214": {
+   "slug": "meta-llama/llama-cookbook",
+   "how": "renamed",
+   "listed": "meta-llama/llama-recipes",
+   "evidence": "url_check"
+  },
+  "215": {
+   "slug": "QwenLM/Qwen-Agent",
+   "how": "direct",
+   "listed": "QwenLM/Qwen-Agent",
+   "evidence": "url_check"
+  },
+  "216": {
+   "slug": "deepseek-ai/DeepSeek-VL2",
+   "how": "direct",
+   "listed": "deepseek-ai/DeepSeek-VL2",
+   "evidence": "url_check"
+  },
+  "217": {
+   "slug": "",
+   "how": "none",
+   "listed": "MoonshotAI/open-platform",
+   "evidence": "404"
+  },
+  "218": {
+   "slug": "MiniMax-AI/MiniMax-MCP-JS",
+   "how": "direct",
+   "listed": "MiniMax-AI/MiniMax-MCP-js",
+   "evidence": "url_check"
+  },
+  "219": {
+   "slug": "",
+   "how": "none",
+   "listed": "THUDM/zhipu-cookbook",
+   "evidence": "404"
+  },
+  "220": {
+   "slug": "Tencent-Hunyuan/Hunyuan-GameCraft-1.0",
+   "how": "search",
+   "listed": "Tencent-Hunyuan/GameCraft",
+   "evidence": "label search, stars=774, tokens=1.00"
+  },
+  "221": {
+   "slug": "",
+   "how": "none",
+   "listed": "OpenBMB/MiniCPM-V-tutorial",
+   "evidence": "404"
+  },
+  "222": {
+   "slug": "InternLM/lagent",
+   "how": "direct",
+   "listed": "InternLM/lagent",
+   "evidence": "url_check"
+  },
+  "223": {
+   "slug": "",
+   "how": "none",
+   "listed": "LLaVA-VL/LLaVA-NeXT-examples",
+   "evidence": "404"
+  },
+  "224": {
+   "slug": "",
+   "how": "none",
+   "listed": "allenai/molmo-cookbook",
+   "evidence": "404"
+  },
+  "225": {
+   "slug": "allenai/olmo-cookbook",
+   "how": "direct",
+   "listed": "allenai/olmo-cookbook",
+   "evidence": "url_check"
+  },
+  "226": {
+   "slug": "Mreeb/Finetune_PaliGemma",
+   "how": "search",
+   "listed": "google-research/big_vision-paligemma",
+   "evidence": "label search, stars=4, tokens=1.00"
+  },
+  "227": {
+   "slug": "bhattbhavesh91/google-gemma-finetuning-n2sql",
+   "how": "search",
+   "listed": "google/gemma-finetuning",
+   "evidence": "label search, stars=11, tokens=1.00"
+  },
+  "228": {
+   "slug": "",
+   "how": "none",
+   "listed": "microsoft/phi-microsoups",
+   "evidence": "404"
+  },
+  "229": {
+   "slug": "",
+   "how": "none",
+   "listed": "microsoft/agentinstruct",
+   "evidence": "404"
+  },
+  "230": {
+   "slug": "nlpxucan/evol-instruct",
+   "how": "direct",
+   "listed": "nlpxucan/evol-instruct",
+   "evidence": "url_check"
+  },
+  "231": {
+   "slug": "",
+   "how": "none",
+   "listed": "jzhang38/tinyllama-cheatsheet",
+   "evidence": "404"
+  },
+  "232": {
+   "slug": "",
+   "how": "none",
+   "listed": "Lightning-AI/litgpt-tutorials",
+   "evidence": "404"
+  },
+  "233": {
+   "slug": "qiuosier/axolotl_configs",
+   "how": "search",
+   "listed": "axolotl-ai-cloud/configs",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "234": {
+   "slug": "unslothai/notebooks",
+   "how": "direct",
+   "listed": "unslothai/notebooks",
+   "evidence": "url_check"
+  },
+  "235": {
+   "slug": "",
+   "how": "none",
+   "listed": "hiyouga/examples",
+   "evidence": "404"
+  },
+  "236": {
+   "slug": "",
+   "how": "none",
+   "listed": "arcee-ai/recipes",
+   "evidence": "404"
+  },
+  "237": {
+   "slug": "anthropics/prompt-eng-interactive-tutorial",
+   "how": "direct",
+   "listed": "anthropics/prompt-eng-interactive-tutorial",
+   "evidence": "url_check"
+  },
+  "238": {
+   "slug": "anthropics/claude-quickstarts",
+   "how": "direct",
+   "listed": "anthropics/claude-quickstarts",
+   "evidence": "url_check"
+  },
+  "239": {
+   "slug": "",
+   "how": "none",
+   "listed": "anthropics/claude-cookbook-advanced",
+   "evidence": "404"
+  },
+  "240": {
+   "slug": "openai/openai-realtime-twilio-demo",
+   "how": "direct",
+   "listed": "openai/openai-realtime-twilio-demo",
+   "evidence": "url_check"
+  },
+  "241": {
+   "slug": "",
+   "how": "none",
+   "listed": "openai/o1-examples",
+   "evidence": "404"
+  },
+  "242": {
+   "slug": "",
+   "how": "none",
+   "listed": "openai/evals-templates",
+   "evidence": "404"
+  },
+  "243": {
+   "slug": "",
+   "how": "none",
+   "listed": "google-gemini/function-calling-extras",
+   "evidence": "404"
+  },
+  "244": {
+   "slug": "",
+   "how": "none",
+   "listed": "GoogleCloudPlatform/agent-builder-extras",
+   "evidence": "404"
+  },
+  "245": {
+   "slug": "",
+   "how": "none",
+   "listed": "cohere-ai/cohere-rag-chat",
+   "evidence": "404"
+  },
+  "246": {
+   "slug": "",
+   "how": "none",
+   "listed": "mistralai/mistral-finetune-dry",
+   "evidence": "404"
+  },
+  "247": {
+   "slug": "",
+   "how": "none",
+   "listed": "togethercomputer/vision-demo",
+   "evidence": "404"
+  },
+  "248": {
+   "slug": "",
+   "how": "none",
+   "listed": "fw-ai/dreambooth-demo",
+   "evidence": "404"
+  },
+  "249": {
+   "slug": "wdpradip-dev/groq-chat-demo",
+   "how": "search",
+   "listed": "groq/chat-demo",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "250": {
+   "slug": "belalw70mobile/https-github.com-replicate-cog-examples",
+   "how": "search",
+   "listed": "replicate/cog-examples",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "251": {
+   "slug": "",
+   "how": "none",
+   "listed": "modal-labs/llm-examples",
+   "evidence": "404"
+  },
+  "252": {
+   "slug": "",
+   "how": "none",
+   "listed": "daytonaio/ai-examples",
+   "evidence": "404"
+  },
+  "253": {
+   "slug": "",
+   "how": "none",
+   "listed": "e2b-dev/cookbook-examples",
+   "evidence": "404"
+  },
+  "254": {
+   "slug": "",
+   "how": "none",
+   "listed": "langchain-ai/cookbook-plus",
+   "evidence": "404"
+  },
+  "255": {
+   "slug": "",
+   "how": "none",
+   "listed": "run-llama/starter-pack",
+   "evidence": "404"
+  },
+  "256": {
+   "slug": "",
+   "how": "none",
+   "listed": "deepset-ai/showcase",
+   "evidence": "404"
+  },
+  "257": {
+   "slug": "halfprice06/gepa-for-writing-dspy-programs",
+   "how": "search",
+   "listed": "stanfordnlp/programs",
+   "evidence": "label search, stars=4, tokens=1.00"
+  },
+  "258": {
+   "slug": "",
+   "how": "none",
+   "listed": "jxnl/recipes",
+   "evidence": "404"
+  },
+  "259": {
+   "slug": "ErikSarriegui/structured-outlines",
+   "how": "search",
+   "listed": "dottxt-ai/structured-demos",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "260": {
+   "slug": "",
+   "how": "none",
+   "listed": "guidance-ai/acceleration-demos",
+   "evidence": "404"
+  },
+  "261": {
+   "slug": "",
+   "how": "none",
+   "listed": "BoundaryML/rag-demo",
+   "evidence": "404"
+  },
+  "262": {
+   "slug": "",
+   "how": "none",
+   "listed": "Portkey-AI/fallbacks-demo",
+   "evidence": "404"
+  },
+  "263": {
+   "slug": "",
+   "how": "none",
+   "listed": "Helicone/prompt-demo",
+   "evidence": "404"
+  },
+  "264": {
+   "slug": "",
+   "how": "none",
+   "listed": "langchain-ai/prompt-hub",
+   "evidence": "404"
+  },
+  "265": {
+   "slug": "",
+   "how": "none",
+   "listed": "langfuse/prompt-lib",
+   "evidence": "404"
+  },
+  "266": {
+   "slug": "",
+   "how": "none",
+   "listed": "braintrustdata/fewshot-demo",
+   "evidence": "404"
+  },
+  "267": {
+   "slug": "",
+   "how": "none",
+   "listed": "wandb/trace-demo",
+   "evidence": "404"
+  },
+  "268": {
+   "slug": "ryanjrichards/pydantic-logfire-triage-demo",
+   "how": "search",
+   "listed": "pydantic/demo-logfire",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "269": {
+   "slug": "",
+   "how": "none",
+   "listed": "lmnr-ai/playground-demo",
+   "evidence": "404"
+  },
+  "270": {
+   "slug": "",
+   "how": "none",
+   "listed": "Scale3-Labs/traces-demo",
+   "evidence": "404"
+  },
+  "271": {
+   "slug": "",
+   "how": "none",
+   "listed": "traceloop/instrumentation-demo",
+   "evidence": "404"
+  },
+  "272": {
+   "slug": "",
+   "how": "none",
+   "listed": "AgentOps-AI/replays",
+   "evidence": "404"
+  },
+  "273": {
+   "slug": "",
+   "how": "none",
+   "listed": "agenta-ai/testsets-demo",
+   "evidence": "404"
+  },
+  "274": {
+   "slug": "codyficht/latitude-prompts-demo",
+   "how": "search",
+   "listed": "latitude-dev/prompts-demo",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "275": {
+   "slug": "",
+   "how": "none",
+   "listed": "MagnivOrg/history-demo",
+   "evidence": "404"
+  },
+  "276": {
+   "slug": "agilesh304/promptfoo-redteam-demo",
+   "how": "search",
+   "listed": "promptfoo/redteam-demo",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "277": {
+   "slug": "fixie-ai/ai-jsx-template-vercel-function",
+   "how": "search",
+   "listed": "vercel/ai-template",
+   "evidence": "label search, stars=5, tokens=1.00"
+  },
+  "278": {
+   "slug": "assistant-ui/assistant-ui-starter-langgraph",
+   "how": "search",
+   "listed": "assistant-ui/starter",
+   "evidence": "label search, stars=29, tokens=1.00"
+  },
+  "279": {
+   "slug": "",
+   "how": "none",
+   "listed": "CopilotKit/travel-demo",
+   "evidence": "404"
+  },
+  "280": {
+   "slug": "dilbagh/mastra-demo-weather-agent",
+   "how": "search",
+   "listed": "mastra-ai/weather-demo",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "281": {
+   "slug": "tranquoctrinh/huggingface-transformers-examples",
+   "how": "search",
+   "listed": "huggingface/transformers-examples",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "282": {
+   "slug": "pratap-gunda/huggingface-diffusers-examples-in-nuke",
+   "how": "search",
+   "listed": "huggingface/diffusers-examples",
+   "evidence": "label search, stars=2, tokens=1.00"
+  },
+  "283": {
+   "slug": "",
+   "how": "none",
+   "listed": "huggingface/datasets-examples",
+   "evidence": "404"
+  },
+  "284": {
+   "slug": "",
+   "how": "none",
+   "listed": "huggingface/peft-examples",
+   "evidence": "404"
+  },
+  "285": {
+   "slug": "",
+   "how": "none",
+   "listed": "huggingface/trl-examples",
+   "evidence": "404"
+  },
+  "286": {
+   "slug": "",
+   "how": "none",
+   "listed": "huggingface/accelerate-examples",
+   "evidence": "404"
+  },
+  "287": {
+   "slug": "",
+   "how": "none",
+   "listed": "HuggingFaceTB/smollm-recipes",
+   "evidence": "404"
+  },
+  "288": {
+   "slug": "",
+   "how": "none",
+   "listed": "HuggingFaceTB/smolvlm-demo",
+   "evidence": "404"
+  },
+  "289": {
+   "slug": "",
+   "how": "none",
+   "listed": "HuggingFaceFW/utils",
+   "evidence": "404"
+  },
+  "290": {
+   "slug": "",
+   "how": "none",
+   "listed": "EleutherAI/tasks",
+   "evidence": "404"
+  },
+  "291": {
+   "slug": "",
+   "how": "none",
+   "listed": "bigcode/utils",
+   "evidence": "404"
+  },
+  "292": {
+   "slug": "",
+   "how": "none",
+   "listed": "mosaicml/streaming-demo",
+   "evidence": "404"
+  },
+  "293": {
+   "slug": "",
+   "how": "none",
+   "listed": "Lightning-AI/flash-demo",
+   "evidence": "404"
+  },
+  "294": {
+   "slug": "",
+   "how": "none",
+   "listed": "pytorch/ignite-examples",
+   "evidence": "404"
+  },
+  "295": {
+   "slug": "",
+   "how": "none",
+   "listed": "keras-team/keras-hub-examples",
+   "evidence": "404"
+  },
+  "296": {
+   "slug": "",
+   "how": "none",
+   "listed": "tensorflow/models-garden",
+   "evidence": "404"
+  },
+  "297": {
+   "slug": "robert1003/jax-flax-examples",
+   "how": "search",
+   "listed": "google/flax-examples",
+   "evidence": "label search, stars=3, tokens=1.00"
+  },
+  "298": {
+   "slug": "",
+   "how": "none",
+   "listed": "scikit-learn/examples-hub",
+   "evidence": "404"
+  },
+  "299": {
+   "slug": "",
+   "how": "none",
+   "listed": "dmlc/demos-hub",
+   "evidence": "404"
+  },
+  "300": {
+   "slug": "",
+   "how": "none",
+   "listed": "microsoft/LightGBM-examples",
+   "evidence": "404"
+  },
+  "301": {
+   "slug": "",
+   "how": "none",
+   "listed": "catboost/tutorials-hub",
+   "evidence": "404"
+  },
+  "302": {
+   "slug": "",
+   "how": "none",
+   "listed": "facebook/prophet-hub",
+   "evidence": "404"
+  },
+  "303": {
+   "slug": "",
+   "how": "none",
+   "listed": "ourownstory/hub",
+   "evidence": "404"
+  },
+  "304": {
+   "slug": "",
+   "how": "none",
+   "listed": "unit8co/torch-hub",
+   "evidence": "404"
+  },
+  "305": {
+   "slug": "",
+   "how": "none",
+   "listed": "awslabs/zoo",
+   "evidence": "404"
+  },
+  "306": {
+   "slug": "",
+   "how": "none",
+   "listed": "sktime/estimators-hub",
+   "evidence": "404"
+  },
+  "307": {
+   "slug": "",
+   "how": "none",
+   "listed": "statsmodels/datasets-hub",
+   "evidence": "404"
+  },
+  "308": {
+   "slug": "",
+   "how": "none",
+   "listed": "shap/plots-hub",
+   "evidence": "404"
+  },
+  "309": {
+   "slug": "",
+   "how": "none",
+   "listed": "py-why/causal-hub",
+   "evidence": "404"
+  },
+  "310": {
+   "slug": "",
+   "how": "none",
+   "listed": "py-why/iv-hub",
+   "evidence": "404"
+  },
+  "311": {
+   "slug": "",
+   "how": "none",
+   "listed": "networkx/gallery-hub",
+   "evidence": "404"
+  },
+  "312": {
+   "slug": "",
+   "how": "none",
+   "listed": "projectmesa/models-hub",
+   "evidence": "404"
+  },
+  "313": {
+   "slug": "",
+   "how": "none",
+   "listed": "HumanSignal/ml-hub",
+   "evidence": "404"
+  },
+  "314": {
+   "slug": "",
+   "how": "none",
+   "listed": "opencv/auto-hub",
+   "evidence": "404"
+  },
+  "315": {
+   "slug": "",
+   "how": "none",
+   "listed": "argilla/feedback-hub",
+   "evidence": "404"
+  },
+  "316": {
+   "slug": "",
+   "how": "none",
+   "listed": "argilla/pipelines-hub",
+   "evidence": "404"
+  },
+  "317": {
+   "slug": "",
+   "how": "none",
+   "listed": "cleanlab/datalab-hub",
+   "evidence": "404"
+  },
+  "318": {
+   "slug": "",
+   "how": "none",
+   "listed": "snorkel-team/flow-hub",
+   "evidence": "404"
+  },
+  "319": {
+   "slug": "",
+   "how": "none",
+   "listed": "voxel51/zoo-hub",
+   "evidence": "404"
+  },
+  "320": {
+   "slug": "",
+   "how": "none",
+   "listed": "roboflow/universe-hub",
+   "evidence": "404"
+  },
+  "321": {
+   "slug": "",
+   "how": "none",
+   "listed": "lightly-ai/ssl-hub",
+   "evidence": "404"
+  },
+  "322": {
+   "slug": "",
+   "how": "none",
+   "listed": "encord-team/active-hub",
+   "evidence": "404"
+  },
+  "323": {
+   "slug": "",
+   "how": "none",
+   "listed": "kubeflow/katib-hub",
+   "evidence": "404"
+  },
+  "324": {
+   "slug": "",
+   "how": "none",
+   "listed": "optuna/hydra-hub",
+   "evidence": "404"
+  },
+  "325": {
+   "slug": "",
+   "how": "none",
+   "listed": "ray-project/tune-hub",
+   "evidence": "404"
+  },
+  "326": {
+   "slug": "",
+   "how": "none",
+   "listed": "mlflow/recipes-hub",
+   "evidence": "404"
+  },
+  "327": {
+   "slug": "",
+   "how": "none",
+   "listed": "flyteorg/snacks-hub",
+   "evidence": "404"
+  },
+  "328": {
+   "slug": "",
+   "how": "none",
+   "listed": "Netflix/tutorials-hub",
+   "evidence": "404"
+  },
+  "329": {
+   "slug": "",
+   "how": "none",
+   "listed": "kedro-org/starters-hub",
+   "evidence": "404"
+  },
+  "330": {
+   "slug": "",
+   "how": "none",
+   "listed": "DAGWorks-Inc/contributions-hub",
+   "evidence": "404"
+  },
+  "331": {
+   "slug": "",
+   "how": "none",
+   "listed": "great-expectations/expectations-hub",
+   "evidence": "404"
+  },
+  "332": {
+   "slug": "",
+   "how": "none",
+   "listed": "sodadata/checks-hub",
+   "evidence": "404"
+  },
+  "333": {
+   "slug": "",
+   "how": "none",
+   "listed": "monte-carlo-data/monitors-hub",
+   "evidence": "404"
+  },
+  "334": {
+   "slug": "",
+   "how": "none",
+   "listed": "elementary-data/alerts-hub",
+   "evidence": "404"
+  },
+  "335": {
+   "slug": "",
+   "how": "none",
+   "listed": "dbt-labs/packages-hub",
+   "evidence": "404"
+  },
+  "336": {
+   "slug": "",
+   "how": "none",
+   "listed": "TobikoData/models-hub",
+   "evidence": "404"
+  },
+  "337": {
+   "slug": "",
+   "how": "none",
+   "listed": "dagster-io/assets-hub",
+   "evidence": "404"
+  },
+  "338": {
+   "slug": "",
+   "how": "none",
+   "listed": "PrefectHQ/collections-hub",
+   "evidence": "404"
+  },
+  "339": {
+   "slug": "elifesciences/data-hub-core-airflow-dags",
+   "how": "search",
+   "listed": "apache/dags-hub",
+   "evidence": "label search, stars=3, tokens=1.00"
+  },
+  "340": {
+   "slug": "",
+   "how": "none",
+   "listed": "kestra-io/flows-hub",
+   "evidence": "404"
+  },
+  "341": {
+   "slug": "",
+   "how": "none",
+   "listed": "postgres/postgres-docs",
+   "evidence": "404"
+  },
+  "342": {
+   "slug": "",
+   "how": "none",
+   "listed": "mysql/workbench-extras",
+   "evidence": "404"
+  },
+  "343": {
+   "slug": "",
+   "how": "none",
+   "listed": "mariadb-corporation/connectors-hub",
+   "evidence": "404"
+  },
+  "344": {
+   "slug": "",
+   "how": "none",
+   "listed": "cockroachdb/examples-hub",
+   "evidence": "404"
+  },
+  "345": {
+   "slug": "",
+   "how": "none",
+   "listed": "yugabyte/samples-hub",
+   "evidence": "404"
+  },
+  "346": {
+   "slug": "",
+   "how": "none",
+   "listed": "pingcap/operator-hub",
+   "evidence": "404"
+  },
+  "347": {
+   "slug": "",
+   "how": "none",
+   "listed": "planetscale/vitess-hub",
+   "evidence": "404"
+  },
+  "348": {
+   "slug": "",
+   "how": "none",
+   "listed": "neondatabase/branching-hub",
+   "evidence": "404"
+  },
+  "349": {
+   "slug": "monkey9-Cyber-cat-Spidy/supabase-realtime-chat-hub",
+   "how": "search",
+   "listed": "supabase/realtime-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "350": {
+   "slug": "",
+   "how": "none",
+   "listed": "tursodatabase/sync-hub",
+   "evidence": "404"
+  },
+  "351": {
+   "slug": "",
+   "how": "none",
+   "listed": "surrealdb/surrealist-hub",
+   "evidence": "404"
+  },
+  "352": {
+   "slug": "kalviumcommunity/S75-0126-L-Square-Full-Stack-Next.js-PostgreSQL-Prisma-Redis-Docker--AWS-Azure-GitHub_Actions",
+   "how": "search",
+   "listed": "redis/stack-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "353": {
+   "slug": "",
+   "how": "none",
+   "listed": "valkey-io/glossary-hub",
+   "evidence": "404"
+  },
+  "354": {
+   "slug": "",
+   "how": "none",
+   "listed": "dragonflydb/cloud-hub",
+   "evidence": "404"
+  },
+  "355": {
+   "slug": "",
+   "how": "none",
+   "listed": "memcached/wiki-hub",
+   "evidence": "404"
+  },
+  "356": {
+   "slug": "",
+   "how": "none",
+   "listed": "nats-io/natscli-hub",
+   "evidence": "404"
+  },
+  "357": {
+   "slug": "",
+   "how": "none",
+   "listed": "rabbitmq/tutorials-hub",
+   "evidence": "404"
+  },
+  "358": {
+   "slug": "YannKande/kafka-hub-events-streams",
+   "how": "search",
+   "listed": "apache/streams-hub",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "359": {
+   "slug": "",
+   "how": "none",
+   "listed": "apache/functions-hub",
+   "evidence": "404"
+  },
+  "360": {
+   "slug": "",
+   "how": "none",
+   "listed": "redpanda-data/connect-hub",
+   "evidence": "404"
+  },
+  "361": {
+   "slug": "",
+   "how": "none",
+   "listed": "nsqio/apps-hub",
+   "evidence": "404"
+  },
+  "362": {
+   "slug": "",
+   "how": "none",
+   "listed": "redpanda-data/bloblang-hub",
+   "evidence": "404"
+  },
+  "363": {
+   "slug": "",
+   "how": "none",
+   "listed": "vectordotdev/remap-hub",
+   "evidence": "404"
+  },
+  "364": {
+   "slug": "",
+   "how": "none",
+   "listed": "fluent/lua-hub",
+   "evidence": "404"
+  },
+  "365": {
+   "slug": "",
+   "how": "none",
+   "listed": "elastic/grok-hub",
+   "evidence": "404"
+  },
+  "366": {
+   "slug": "",
+   "how": "none",
+   "listed": "opensearch-project/dashboards-hub",
+   "evidence": "404"
+  },
+  "367": {
+   "slug": "",
+   "how": "none",
+   "listed": "meilisearch/mini-hub",
+   "evidence": "404"
+  },
+  "368": {
+   "slug": "",
+   "how": "none",
+   "listed": "typesense/docsearch-hub",
+   "evidence": "404"
+  },
+  "369": {
+   "slug": "",
+   "how": "none",
+   "listed": "manticoresoftware/buddy-hub",
+   "evidence": "404"
+  },
+  "370": {
+   "slug": "",
+   "how": "none",
+   "listed": "quickwit-oss/chitchat-hub",
+   "evidence": "404"
+  },
+  "371": {
+   "slug": "",
+   "how": "none",
+   "listed": "quickwit-oss/columnar-hub",
+   "evidence": "404"
+  },
+  "372": {
+   "slug": "",
+   "how": "none",
+   "listed": "valeriansaliou/channels-hub",
+   "evidence": "404"
+  },
+  "373": {
+   "slug": "",
+   "how": "none",
+   "listed": "qdrant/demo-hub",
+   "evidence": "404"
+  },
+  "374": {
+   "slug": "",
+   "how": "none",
+   "listed": "milvus-io/lite-hub",
+   "evidence": "404"
+  },
+  "375": {
+   "slug": "dlt-hub/weaviate-verba-demo",
+   "how": "search",
+   "listed": "weaviate/verba-hub",
+   "evidence": "label search, stars=8, tokens=1.00"
+  },
+  "376": {
+   "slug": "",
+   "how": "none",
+   "listed": "chroma-core/js-hub",
+   "evidence": "404"
+  },
+  "377": {
+   "slug": "",
+   "how": "none",
+   "listed": "lancedb/lance-hub",
+   "evidence": "404"
+  },
+  "378": {
+   "slug": "",
+   "how": "none",
+   "listed": "pgvector/scale-hub",
+   "evidence": "404"
+  },
+  "379": {
+   "slug": "",
+   "how": "none",
+   "listed": "vespa-engine/album-hub",
+   "evidence": "404"
+  },
+  "380": {
+   "slug": "",
+   "how": "none",
+   "listed": "neo4j/graph-academy-hub",
+   "evidence": "404"
+  },
+  "381": {
+   "slug": "",
+   "how": "none",
+   "listed": "memgraph/mage-hub",
+   "evidence": "404"
+  },
+  "382": {
+   "slug": "wahattdes-hub/Ziyafet-kuzu-evirme",
+   "how": "search",
+   "listed": "kuzudb/kuzu-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "383": {
+   "slug": "",
+   "how": "none",
+   "listed": "FalkorDB/cloud-hub",
+   "evidence": "404"
+  },
+  "384": {
+   "slug": "",
+   "how": "none",
+   "listed": "JanusGraph/docker-hub",
+   "evidence": "404"
+  },
+  "385": {
+   "slug": "",
+   "how": "none",
+   "listed": "vesoft-inc/docs-hub",
+   "evidence": "404"
+  },
+  "386": {
+   "slug": "",
+   "how": "none",
+   "listed": "dgraph-io/tour-hub",
+   "evidence": "404"
+  },
+  "387": {
+   "slug": "",
+   "how": "none",
+   "listed": "arangodb/oasis-hub",
+   "evidence": "404"
+  },
+  "388": {
+   "slug": "",
+   "how": "none",
+   "listed": "ClickHouse/observers-hub",
+   "evidence": "404"
+  },
+  "389": {
+   "slug": "",
+   "how": "none",
+   "listed": "duckdb/extensions-hub",
+   "evidence": "404"
+  },
+  "390": {
+   "slug": "",
+   "how": "none",
+   "listed": "trinodb/gateway-hub",
+   "evidence": "404"
+  },
+  "391": {
+   "slug": "",
+   "how": "none",
+   "listed": "prestodb/gateway-hub",
+   "evidence": "404"
+  },
+  "392": {
+   "slug": "",
+   "how": "none",
+   "listed": "apache/lookups-hub",
+   "evidence": "404"
+  },
+  "393": {
+   "slug": "",
+   "how": "none",
+   "listed": "apache/thirdeye-hub",
+   "evidence": "404"
+  },
+  "394": {
+   "slug": "",
+   "how": "none",
+   "listed": "timescale/toolkit-hub",
+   "evidence": "404"
+  },
+  "395": {
+   "slug": "",
+   "how": "none",
+   "listed": "influxdata/telegraf-hub",
+   "evidence": "404"
+  },
+  "396": {
+   "slug": "",
+   "how": "none",
+   "listed": "questdb/connect-hub",
+   "evidence": "404"
+  },
+  "397": {
+   "slug": "",
+   "how": "none",
+   "listed": "risingwavelabs/rising-hub",
+   "evidence": "404"
+  },
+  "398": {
+   "slug": "",
+   "how": "none",
+   "listed": "MaterializeInc/demos-hub",
+   "evidence": "404"
+  },
+  "399": {
+   "slug": "",
+   "how": "none",
+   "listed": "feldera/pipeline-hub",
+   "evidence": "404"
+  },
+  "400": {
+   "slug": "",
+   "how": "none",
+   "listed": "bytewax/patterns-hub",
+   "evidence": "404"
+  },
+  "401": {
+   "slug": "getmoneynote/docker-compose-moneynote-hub",
+   "how": "search",
+   "listed": "docker/compose-hub",
+   "evidence": "label search, stars=108, tokens=1.00"
+  },
+  "402": {
+   "slug": "docker-practice/docker-hub-buildx",
+   "how": "search",
+   "listed": "docker/buildx-hub",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "403": {
+   "slug": "",
+   "how": "none",
+   "listed": "docker/init-hub",
+   "evidence": "404"
+  },
+  "404": {
+   "slug": "",
+   "how": "none",
+   "listed": "moby/frontend-hub",
+   "evidence": "404"
+  },
+  "405": {
+   "slug": "",
+   "how": "none",
+   "listed": "containerd/nerdctl-hub",
+   "evidence": "404"
+  },
+  "406": {
+   "slug": "hub-kubernetes/kubernetes-ingress",
+   "how": "search",
+   "listed": "kubernetes/ingress-hub",
+   "evidence": "label search, stars=5, tokens=1.00"
+  },
+  "407": {
+   "slug": "",
+   "how": "none",
+   "listed": "kubernetes/autoscaler-hub",
+   "evidence": "404"
+  },
+  "408": {
+   "slug": "DonaldChung-HK/Kubernetes-GPU-JupyterHub-Dashboard",
+   "how": "search",
+   "listed": "kubernetes/dashboard-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "409": {
+   "slug": "",
+   "how": "none",
+   "listed": "istio/ambient-hub",
+   "evidence": "404"
+  },
+  "410": {
+   "slug": "",
+   "how": "none",
+   "listed": "linkerd/viz-hub",
+   "evidence": "404"
+  },
+  "411": {
+   "slug": "Campbelldonna53782/cilium-tetragon-hubble-39429",
+   "how": "search",
+   "listed": "cilium/tetragon-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "412": {
+   "slug": "",
+   "how": "none",
+   "listed": "projectcalico/tigera-hub",
+   "evidence": "404"
+  },
+  "413": {
+   "slug": "",
+   "how": "none",
+   "listed": "argoproj/gitops-hub",
+   "evidence": "404"
+  },
+  "414": {
+   "slug": "",
+   "how": "none",
+   "listed": "fluxcd/kustomize-hub",
+   "evidence": "404"
+  },
+  "415": {
+   "slug": "",
+   "how": "none",
+   "listed": "cert-manager/csi-hub",
+   "evidence": "404"
+  },
+  "416": {
+   "slug": "",
+   "how": "none",
+   "listed": "external-secrets/vault-hub",
+   "evidence": "404"
+  },
+  "417": {
+   "slug": "",
+   "how": "none",
+   "listed": "bitnami-labs/kubeseal-hub",
+   "evidence": "404"
+  },
+  "418": {
+   "slug": "",
+   "how": "none",
+   "listed": "kedacore/http-hub",
+   "evidence": "404"
+  },
+  "419": {
+   "slug": "Vidushi0808-hub/karpenter",
+   "how": "search",
+   "listed": "aws/karpenter-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "420": {
+   "slug": "",
+   "how": "none",
+   "listed": "kyverno/json-hub",
+   "evidence": "404"
+  },
+  "421": {
+   "slug": "",
+   "how": "none",
+   "listed": "open-policy-agent/regal-hub",
+   "evidence": "404"
+  },
+  "422": {
+   "slug": "",
+   "how": "none",
+   "listed": "falcosecurity/plugins-hub",
+   "evidence": "404"
+  },
+  "423": {
+   "slug": "",
+   "how": "none",
+   "listed": "prometheus/alert-hub",
+   "evidence": "404"
+  },
+  "424": {
+   "slug": "",
+   "how": "none",
+   "listed": "thanos-io/receive-hub",
+   "evidence": "404"
+  },
+  "425": {
+   "slug": "",
+   "how": "none",
+   "listed": "cortexproject/blocks-hub",
+   "evidence": "404"
+  },
+  "426": {
+   "slug": "",
+   "how": "none",
+   "listed": "grafana/jsonnet-hub",
+   "evidence": "404"
+  },
+  "427": {
+   "slug": "",
+   "how": "none",
+   "listed": "grafana/logcli-hub",
+   "evidence": "404"
+  },
+  "428": {
+   "slug": "",
+   "how": "none",
+   "listed": "grafana/trace-hub",
+   "evidence": "404"
+  },
+  "429": {
+   "slug": "",
+   "how": "none",
+   "listed": "grafana/profiles-hub",
+   "evidence": "404"
+  },
+  "430": {
+   "slug": "",
+   "how": "none",
+   "listed": "grafana/modules-hub",
+   "evidence": "404"
+  },
+  "431": {
+   "slug": "",
+   "how": "none",
+   "listed": "jaegertracing/hotrod-hub",
+   "evidence": "404"
+  },
+  "432": {
+   "slug": "",
+   "how": "none",
+   "listed": "open-telemetry/collector-hub",
+   "evidence": "404"
+  },
+  "433": {
+   "slug": "",
+   "how": "none",
+   "listed": "backstage/scaffolder-hub",
+   "evidence": "404"
+  },
+  "434": {
+   "slug": "",
+   "how": "none",
+   "listed": "headlamp-k8s/plugins-catalog",
+   "evidence": "404"
+  },
+  "435": {
+   "slug": "aws-samples/aws-network-hub-for-terraform",
+   "how": "search",
+   "listed": "terraform-aws-modules/hub",
+   "evidence": "label search, stars=107, tokens=1.00"
+  },
+  "436": {
+   "slug": "",
+   "how": "none",
+   "listed": "gruntwork-io/atlatl-hub",
+   "evidence": "404"
+  },
+  "437": {
+   "slug": "",
+   "how": "none",
+   "listed": "pulumi/registry-hub",
+   "evidence": "404"
+  },
+  "438": {
+   "slug": "",
+   "how": "none",
+   "listed": "ansible/galaxy-hub",
+   "evidence": "404"
+  },
+  "439": {
+   "slug": "",
+   "how": "none",
+   "listed": "hashicorp/plugin-hub",
+   "evidence": "404"
+  },
+  "440": {
+   "slug": "",
+   "how": "none",
+   "listed": "hashicorp/cloud-hub",
+   "evidence": "404"
+  },
+  "441": {
+   "slug": "",
+   "how": "none",
+   "listed": "hashicorp/pack-hub",
+   "evidence": "404"
+  },
+  "442": {
+   "slug": "",
+   "how": "none",
+   "listed": "hashicorp/template-hub",
+   "evidence": "404"
+  },
+  "443": {
+   "slug": "ahmedessammdev-hub/secrets-vault",
+   "how": "search",
+   "listed": "hashicorp/secrets-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "444": {
+   "slug": "",
+   "how": "none",
+   "listed": "hashicorp/reference-hub",
+   "evidence": "404"
+  },
+  "445": {
+   "slug": "",
+   "how": "none",
+   "listed": "infracost/breakdown-hub",
+   "evidence": "404"
+  },
+  "446": {
+   "slug": "",
+   "how": "none",
+   "listed": "bridgecrewio/bridgecrew-hub",
+   "evidence": "404"
+  },
+  "447": {
+   "slug": "",
+   "how": "none",
+   "listed": "aquasecurity/db-hub",
+   "evidence": "404"
+  },
+  "448": {
+   "slug": "",
+   "how": "none",
+   "listed": "prowler-cloud/cis-hub",
+   "evidence": "404"
+  },
+  "449": {
+   "slug": "",
+   "how": "none",
+   "listed": "nccgroup/rules-hub",
+   "evidence": "404"
+  },
+  "450": {
+   "slug": "",
+   "how": "none",
+   "listed": "wazuh/kibana-hub",
+   "evidence": "404"
+  },
+  "451": {
+   "slug": "",
+   "how": "none",
+   "listed": "TheHive-Project/cortex-hub",
+   "evidence": "404"
+  },
+  "452": {
+   "slug": "",
+   "how": "none",
+   "listed": "MISP/warninglists-hub",
+   "evidence": "404"
+  },
+  "453": {
+   "slug": "",
+   "how": "none",
+   "listed": "OpenCTI-Platform/feeds-hub",
+   "evidence": "404"
+  },
+  "454": {
+   "slug": "",
+   "how": "none",
+   "listed": "intelowlproject/playbooks-hub",
+   "evidence": "404"
+  },
+  "455": {
+   "slug": "",
+   "how": "none",
+   "listed": "yeti-platform/feeds-hub",
+   "evidence": "404"
+  },
+  "456": {
+   "slug": "",
+   "how": "none",
+   "listed": "greenbone/feed-hub",
+   "evidence": "404"
+  },
+  "457": {
+   "slug": "",
+   "how": "none",
+   "listed": "cuckoosandbox/signatures-hub",
+   "evidence": "404"
+  },
+  "458": {
+   "slug": "",
+   "how": "none",
+   "listed": "volatilityfoundation/symbols-hub",
+   "evidence": "404"
+  },
+  "459": {
+   "slug": "",
+   "how": "none",
+   "listed": "VirusTotal/yara-x-hub",
+   "evidence": "404"
+  },
+  "460": {
+   "slug": "",
+   "how": "none",
+   "listed": "Cisco-Talos/signatures-hub",
+   "evidence": "404"
+  },
+  "461": {
+   "slug": "",
+   "how": "none",
+   "listed": "keycloak/quickstarts-hub",
+   "evidence": "404"
+  },
+  "462": {
+   "slug": "",
+   "how": "none",
+   "listed": "authelia/config-hub",
+   "evidence": "404"
+  },
+  "463": {
+   "slug": "",
+   "how": "none",
+   "listed": "ory/hydra-hub",
+   "evidence": "404"
+  },
+  "464": {
+   "slug": "",
+   "how": "none",
+   "listed": "zitadel/login-hub",
+   "evidence": "404"
+  },
+  "465": {
+   "slug": "",
+   "how": "none",
+   "listed": "logto-io/experience-hub",
+   "evidence": "404"
+  },
+  "466": {
+   "slug": "",
+   "how": "none",
+   "listed": "casbin/model-hub",
+   "evidence": "404"
+  },
+  "467": {
+   "slug": "",
+   "how": "none",
+   "listed": "openfga/language-hub",
+   "evidence": "404"
+  },
+  "468": {
+   "slug": "cerbos/cerbos-hub-showcase",
+   "how": "search",
+   "listed": "cerbos/hub-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "469": {
+   "slug": "",
+   "how": "none",
+   "listed": "gravitational/plugins-hub",
+   "evidence": "404"
+  },
+  "470": {
+   "slug": "",
+   "how": "none",
+   "listed": "smallstep/step-hub",
+   "evidence": "404"
+  },
+  "471": {
+   "slug": "",
+   "how": "none",
+   "listed": "sigstore/root-hub",
+   "evidence": "404"
+  },
+  "472": {
+   "slug": "",
+   "how": "none",
+   "listed": "gitleaks/config-hub",
+   "evidence": "404"
+  },
+  "473": {
+   "slug": "",
+   "how": "none",
+   "listed": "semgrep/rules-hub",
+   "evidence": "404"
+  },
+  "474": {
+   "slug": "sravanchary-hub/nuclei-templates",
+   "how": "search",
+   "listed": "projectdiscovery/templates-hub",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "475": {
+   "slug": "amirahsyuhadah/OWASP-Juice-Shop-GitHub",
+   "how": "search",
+   "listed": "juice-shop/juice-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "476": {
+   "slug": "",
+   "how": "none",
+   "listed": "rapid7/data-hub",
+   "evidence": "404"
+  },
+  "477": {
+   "slug": "",
+   "how": "none",
+   "listed": "mitre/ability-hub",
+   "evidence": "404"
+  },
+  "478": {
+   "slug": "",
+   "how": "none",
+   "listed": "redcanaryco/red-hub",
+   "evidence": "404"
+  },
+  "479": {
+   "slug": "janderik/sigma-rules-hub",
+   "how": "search",
+   "listed": "SigmaHQ/rules-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "480": {
+   "slug": "",
+   "how": "none",
+   "listed": "Yamato-Security/evtx-hub",
+   "evidence": "404"
+  },
+  "481": {
+   "slug": "",
+   "how": "none",
+   "listed": "WithSecureLabs/hunt-hub",
+   "evidence": "404"
+  },
+  "482": {
+   "slug": "",
+   "how": "none",
+   "listed": "olafhartong/config-hub",
+   "evidence": "404"
+  },
+  "483": {
+   "slug": "",
+   "how": "none",
+   "listed": "Cyb3rWard0g/kafka-hub",
+   "evidence": "404"
+  },
+  "484": {
+   "slug": "",
+   "how": "none",
+   "listed": "Shuffle/workflow-hub",
+   "evidence": "404"
+  },
+  "485": {
+   "slug": "",
+   "how": "none",
+   "listed": "Velocidex/artifacts-hub",
+   "evidence": "404"
+  },
+  "486": {
+   "slug": "",
+   "how": "none",
+   "listed": "fleetdm/queries-hub",
+   "evidence": "404"
+  },
+  "487": {
+   "slug": "",
+   "how": "none",
+   "listed": "osquery/tables-hub",
+   "evidence": "404"
+  },
+  "488": {
+   "slug": "",
+   "how": "none",
+   "listed": "CTFd/plugins-hub",
+   "evidence": "404"
+  },
+  "489": {
+   "slug": "",
+   "how": "none",
+   "listed": "stripe-samples/hub",
+   "evidence": "404"
+  },
+  "490": {
+   "slug": "",
+   "how": "none",
+   "listed": "Shopify/functions-hub",
+   "evidence": "404"
+  },
+  "491": {
+   "slug": "",
+   "how": "none",
+   "listed": "paypal/docs-hub",
+   "evidence": "404"
+  },
+  "492": {
+   "slug": "",
+   "how": "none",
+   "listed": "plaid/pattern-hub",
+   "evidence": "404"
+  },
+  "493": {
+   "slug": "",
+   "how": "none",
+   "listed": "moov-io/ach-hub",
+   "evidence": "404"
+  },
+  "494": {
+   "slug": "",
+   "how": "none",
+   "listed": "firefly-iii/importer-hub",
+   "evidence": "404"
+  },
+  "495": {
+   "slug": "jcam/actual-sync-hub",
+   "how": "search",
+   "listed": "actualbudget/sync-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "496": {
+   "slug": "",
+   "how": "none",
+   "listed": "ghostfolio/scraper-hub",
+   "evidence": "404"
+  },
+  "497": {
+   "slug": "",
+   "how": "none",
+   "listed": "beancount/parser-hub",
+   "evidence": "404"
+  },
+  "498": {
+   "slug": "",
+   "how": "none",
+   "listed": "invoiceninja/flutter-hub",
+   "evidence": "404"
+  },
+  "499": {
+   "slug": "",
+   "how": "none",
+   "listed": "killbill/analytics-hub",
+   "evidence": "404"
+  },
+  "500": {
+   "slug": "",
+   "how": "none",
+   "listed": "getlago/golang-hub",
+   "evidence": "404"
+  },
+  "501": {
+   "slug": "",
+   "how": "none",
+   "listed": "ccxt/examples-hub",
+   "evidence": "404"
+  },
+  "502": {
+   "slug": "",
+   "how": "none",
+   "listed": "lballabio/swig-hub",
+   "evidence": "404"
+  },
+  "503": {
+   "slug": "",
+   "how": "none",
+   "listed": "QuantConnect/engine-hub",
+   "evidence": "404"
+  },
+  "504": {
+   "slug": "wuhai3752-hub/freqtrade-strategies",
+   "how": "search",
+   "listed": "freqtrade/strategies-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "505": {
+   "slug": "",
+   "how": "none",
+   "listed": "hummingbot/controllers-hub",
+   "evidence": "404"
+  },
+  "506": {
+   "slug": "",
+   "how": "none",
+   "listed": "OpenBB-finance/platform-hub",
+   "evidence": "404"
+  },
+  "507": {
+   "slug": "",
+   "how": "none",
+   "listed": "AI4Finance-Foundation/meta-hub",
+   "evidence": "404"
+  },
+  "508": {
+   "slug": "",
+   "how": "none",
+   "listed": "AI4Finance-Foundation/forecaster-hub",
+   "evidence": "404"
+  },
+  "509": {
+   "slug": "Eqilibrium-Hub/Odoo-Apps-Vertical-Aero",
+   "how": "search",
+   "listed": "odoo/apps-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "510": {
+   "slug": "",
+   "how": "none",
+   "listed": "frappe/pos-hub",
+   "evidence": "404"
+  },
+  "511": {
+   "slug": "",
+   "how": "none",
+   "listed": "Dolibarr/htdocs-hub",
+   "evidence": "404"
+  },
+  "512": {
+   "slug": "",
+   "how": "none",
+   "listed": "medusajs/admin-hub",
+   "evidence": "404"
+  },
+  "513": {
+   "slug": "",
+   "how": "none",
+   "listed": "saleor/dashboard-hub",
+   "evidence": "404"
+  },
+  "514": {
+   "slug": "",
+   "how": "none",
+   "listed": "vendure-ecommerce/dashboard-hub",
+   "evidence": "404"
+  },
+  "515": {
+   "slug": "",
+   "how": "none",
+   "listed": "bagisto/velocity-hub",
+   "evidence": "404"
+  },
+  "516": {
+   "slug": "",
+   "how": "none",
+   "listed": "Sylius/shop-hub",
+   "evidence": "404"
+  },
+  "517": {
+   "slug": "",
+   "how": "none",
+   "listed": "spree/backend-hub",
+   "evidence": "404"
+  },
+  "518": {
+   "slug": "",
+   "how": "none",
+   "listed": "solidusio/frontend-hub",
+   "evidence": "404"
+  },
+  "519": {
+   "slug": "",
+   "how": "none",
+   "listed": "shopware/storefront-hub",
+   "evidence": "404"
+  },
+  "520": {
+   "slug": "",
+   "how": "none",
+   "listed": "PrestaShop/classic-hub",
+   "evidence": "404"
+  },
+  "521": {
+   "slug": "",
+   "how": "none",
+   "listed": "twentyhq/front-hub",
+   "evidence": "404"
+  },
+  "522": {
+   "slug": "",
+   "how": "none",
+   "listed": "espocrm/atelier-hub",
+   "evidence": "404"
+  },
+  "523": {
+   "slug": "",
+   "how": "none",
+   "listed": "chatwoot/dashboard-hub",
+   "evidence": "404"
+  },
+  "524": {
+   "slug": "",
+   "how": "none",
+   "listed": "zammad/mobile-hub",
+   "evidence": "404"
+  },
+  "525": {
+   "slug": "",
+   "how": "none",
+   "listed": "calcom/embed-hub",
+   "evidence": "404"
+  },
+  "526": {
+   "slug": "",
+   "how": "none",
+   "listed": "pretix/presale-hub",
+   "evidence": "404"
+  },
+  "527": {
+   "slug": "",
+   "how": "none",
+   "listed": "indico/search-hub",
+   "evidence": "404"
+  },
+  "528": {
+   "slug": "",
+   "how": "none",
+   "listed": "mautic/plugins-hub",
+   "evidence": "404"
+  },
+  "529": {
+   "slug": "",
+   "how": "none",
+   "listed": "listmonk/frontend-hub",
+   "evidence": "404"
+  },
+  "530": {
+   "slug": "",
+   "how": "none",
+   "listed": "plausible/tracker-hub",
+   "evidence": "404"
+  },
+  "531": {
+   "slug": "",
+   "how": "none",
+   "listed": "umami-software/tracker-hub",
+   "evidence": "404"
+  },
+  "532": {
+   "slug": "",
+   "how": "none",
+   "listed": "PostHog/flutter-hub",
+   "evidence": "404"
+  },
+  "533": {
+   "slug": "",
+   "how": "none",
+   "listed": "growthbook/devtools-hub",
+   "evidence": "404"
+  },
+  "534": {
+   "slug": "",
+   "how": "none",
+   "listed": "Unleash/proxy-hub",
+   "evidence": "404"
+  },
+  "535": {
+   "slug": "",
+   "how": "none",
+   "listed": "binwiederhier/android-hub",
+   "evidence": "404"
+  },
+  "536": {
+   "slug": "",
+   "how": "none",
+   "listed": "novuhq/providers-hub",
+   "evidence": "404"
+  },
+  "537": {
+   "slug": "danhyrjak/twilio-flex-hubspot-cti",
+   "how": "search",
+   "listed": "twilio/flex-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "538": {
+   "slug": "",
+   "how": "none",
+   "listed": "Vonage/client-hub",
+   "evidence": "404"
+  },
+  "539": {
+   "slug": "",
+   "how": "none",
+   "listed": "plivo/console-hub",
+   "evidence": "404"
+  },
+  "540": {
+   "slug": "",
+   "how": "none",
+   "listed": "team-telnyx/video-hub",
+   "evidence": "404"
+  },
+  "541": {
+   "slug": "",
+   "how": "none",
+   "listed": "signalwire/dashboard-hub",
+   "evidence": "404"
+  },
+  "542": {
+   "slug": "",
+   "how": "none",
+   "listed": "freeswitch/cluecon-hub",
+   "evidence": "404"
+  },
+  "543": {
+   "slug": "",
+   "how": "none",
+   "listed": "asterisk/sounds-hub",
+   "evidence": "404"
+  },
+  "544": {
+   "slug": "",
+   "how": "none",
+   "listed": "kamailio/utils-hub",
+   "evidence": "404"
+  },
+  "545": {
+   "slug": "",
+   "how": "none",
+   "listed": "livekit/meet-hub",
+   "evidence": "404"
+  },
+  "546": {
+   "slug": "",
+   "how": "none",
+   "listed": "meetecho/echo-hub",
+   "evidence": "404"
+  },
+  "547": {
+   "slug": "",
+   "how": "none",
+   "listed": "versatica/broadcaster-hub",
+   "evidence": "404"
+  },
+  "548": {
+   "slug": "",
+   "how": "none",
+   "listed": "pion/interceptor-hub",
+   "evidence": "404"
+  },
+  "549": {
+   "slug": "",
+   "how": "none",
+   "listed": "jitsi/torture-hub",
+   "evidence": "404"
+  },
+  "550": {
+   "slug": "",
+   "how": "none",
+   "listed": "bigbluebutton/greenlight-hub",
+   "evidence": "404"
+  },
+  "551": {
+   "slug": "",
+   "how": "none",
+   "listed": "SYSTRAN/faster-hub",
+   "evidence": "404"
+  },
+  "552": {
+   "slug": "",
+   "how": "none",
+   "listed": "m-bain/diarize-hub",
+   "evidence": "404"
+  },
+  "553": {
+   "slug": "",
+   "how": "none",
+   "listed": "rhasspy/voices-hub",
+   "evidence": "404"
+  },
+  "554": {
+   "slug": "",
+   "how": "none",
+   "listed": "coqui-ai/model-hub",
+   "evidence": "404"
+  },
+  "555": {
+   "slug": "",
+   "how": "none",
+   "listed": "suno-ai/suno-hub",
+   "evidence": "404"
+  },
+  "556": {
+   "slug": "",
+   "how": "none",
+   "listed": "yl4579/hub",
+   "evidence": "404"
+  },
+  "557": {
+   "slug": "",
+   "how": "none",
+   "listed": "huggingface/mini-hub",
+   "evidence": "404"
+  },
+  "558": {
+   "slug": "CodeByDante/Fish-Audio-FlowHub",
+   "how": "search",
+   "listed": "fishaudio/hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "559": {
+   "slug": "",
+   "how": "none",
+   "listed": "2noise/speaker-hub",
+   "evidence": "404"
+  },
+  "560": {
+   "slug": "",
+   "how": "none",
+   "listed": "myshell-ai/versa-hub",
+   "evidence": "404"
+  },
+  "561": {
+   "slug": "",
+   "how": "none",
+   "listed": "WhiskeySockets/hub",
+   "evidence": "404"
+  },
+  "562": {
+   "slug": "",
+   "how": "none",
+   "listed": "EvolutionAPI/manager-hub",
+   "evidence": "404"
+  },
+  "563": {
+   "slug": "",
+   "how": "none",
+   "listed": "discordjs/guide-hub",
+   "evidence": "404"
+  },
+  "564": {
+   "slug": "t-ega/Terader-Movie-Hub-Telegram-Bot",
+   "how": "search",
+   "listed": "python-telegram-bot/hub",
+   "evidence": "label search, stars=21, tokens=1.00"
+  },
+  "565": {
+   "slug": "Abhay123-hub/rasa-calm-demo",
+   "how": "search",
+   "listed": "RasaHQ/demo-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "566": {
+   "slug": "",
+   "how": "none",
+   "listed": "botpress/studio-hub",
+   "evidence": "404"
+  },
+  "567": {
+   "slug": "oriondesign2015/n8n-nodes-notificame-hub",
+   "how": "search",
+   "listed": "n8n-io/nodes-hub",
+   "evidence": "label search, stars=13, tokens=1.00"
+  },
+  "568": {
+   "slug": "",
+   "how": "none",
+   "listed": "activepieces/pieces-hub",
+   "evidence": "404"
+  },
+  "569": {
+   "slug": "",
+   "how": "none",
+   "listed": "windmill-labs/workers-hub",
+   "evidence": "404"
+  },
+  "570": {
+   "slug": "",
+   "how": "none",
+   "listed": "triggerdotdev/jobs-hub",
+   "evidence": "404"
+  },
+  "571": {
+   "slug": "",
+   "how": "none",
+   "listed": "inngest/middleware-hub",
+   "evidence": "404"
+  },
+  "572": {
+   "slug": "",
+   "how": "none",
+   "listed": "hatchet-dev/examples-hub",
+   "evidence": "404"
+  },
+  "573": {
+   "slug": "",
+   "how": "none",
+   "listed": "restatedev/usecases-hub",
+   "evidence": "404"
+  },
+  "574": {
+   "slug": "",
+   "how": "none",
+   "listed": "temporalio/samples-hub",
+   "evidence": "404"
+  },
+  "575": {
+   "slug": "",
+   "how": "none",
+   "listed": "PrefectHQ/orion-hub",
+   "evidence": "404"
+  },
+  "576": {
+   "slug": "dlt-hub/dlt-dagster-demo",
+   "how": "search",
+   "listed": "dagster-io/dagster-hub",
+   "evidence": "label search, stars=14, tokens=1.00"
+  },
+  "577": {
+   "slug": "gregjhogan/selenium-grid-hub-site-extension",
+   "how": "search",
+   "listed": "SeleniumHQ/grid-hub",
+   "evidence": "label search, stars=4, tokens=1.00"
+  },
+  "578": {
+   "slug": "",
+   "how": "none",
+   "listed": "microsoft/trace-hub",
+   "evidence": "404"
+  },
+  "579": {
+   "slug": "",
+   "how": "none",
+   "listed": "cypress-io/driver-hub",
+   "evidence": "404"
+  },
+  "580": {
+   "slug": "",
+   "how": "none",
+   "listed": "grafana/studio-hub",
+   "evidence": "404"
+  },
+  "581": {
+   "slug": "",
+   "how": "none",
+   "listed": "flutter/gallery-hub",
+   "evidence": "404"
+  },
+  "582": {
+   "slug": "",
+   "how": "none",
+   "listed": "react-native-community/directory-hub",
+   "evidence": "404"
+  },
+  "583": {
+   "slug": "",
+   "how": "none",
+   "listed": "ionic-team/starters-hub",
+   "evidence": "404"
+  },
+  "584": {
+   "slug": "Exx-hub/react-native-nativewind-ecommerce-ui",
+   "how": "search",
+   "listed": "marklawlor/ui-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "585": {
+   "slug": "",
+   "how": "none",
+   "listed": "tamagui/kitchen-hub",
+   "evidence": "404"
+  },
+  "586": {
+   "slug": "pestana-dev-hub/expo-router-study",
+   "how": "search",
+   "listed": "expo/router-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "587": {
+   "slug": "",
+   "how": "none",
+   "listed": "software-mansion/playground-hub",
+   "evidence": "404"
+  },
+  "588": {
+   "slug": "",
+   "how": "none",
+   "listed": "mrousavy/frame-hub",
+   "evidence": "404"
+  },
+  "589": {
+   "slug": "",
+   "how": "none",
+   "listed": "mrousavy/storage-hub",
+   "evidence": "404"
+  },
+  "590": {
+   "slug": "rafsanza-hub/flutter-firebase",
+   "how": "search",
+   "listed": "firebase/flutter-hub",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "591": {
+   "slug": "",
+   "how": "none",
+   "listed": "supabase/quickstart-hub",
+   "evidence": "404"
+  },
+  "592": {
+   "slug": "",
+   "how": "none",
+   "listed": "appwrite/blog-hub",
+   "evidence": "404"
+  },
+  "593": {
+   "slug": "",
+   "how": "none",
+   "listed": "pocketbase/uis-hub",
+   "evidence": "404"
+  },
+  "594": {
+   "slug": "",
+   "how": "none",
+   "listed": "tauri-apps/bundler-hub",
+   "evidence": "404"
+  },
+  "595": {
+   "slug": "",
+   "how": "none",
+   "listed": "electron-userland/builder-hub",
+   "evidence": "404"
+  },
+  "596": {
+   "slug": "",
+   "how": "none",
+   "listed": "fyne-io/cmd-hub",
+   "evidence": "404"
+  },
+  "597": {
+   "slug": "",
+   "how": "none",
+   "listed": "wailsapp/templates-hub",
+   "evidence": "404"
+  },
+  "598": {
+   "slug": "",
+   "how": "none",
+   "listed": "AvaloniaUI/controls-hub",
+   "evidence": "404"
+  },
+  "599": {
+   "slug": "Synctest-hub/maui-effectsview-samples",
+   "how": "search",
+   "listed": "dotnet/samples-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "600": {
+   "slug": "",
+   "how": "none",
+   "listed": "android/jellyfish-hub",
+   "evidence": "404"
+  },
+  "601": {
+   "slug": "",
+   "how": "none",
+   "listed": "esphome/devices-hub",
+   "evidence": "404"
+  },
+  "602": {
+   "slug": "",
+   "how": "none",
+   "listed": "tasmota/device-hub",
+   "evidence": "404"
+  },
+  "603": {
+   "slug": "",
+   "how": "none",
+   "listed": "Koenkk/converters-hub",
+   "evidence": "404"
+  },
+  "604": {
+   "slug": "",
+   "how": "none",
+   "listed": "home-assistant/addons-hub",
+   "evidence": "404"
+  },
+  "605": {
+   "slug": "",
+   "how": "none",
+   "listed": "blakeblackshear/config-hub",
+   "evidence": "404"
+  },
+  "606": {
+   "slug": "",
+   "how": "none",
+   "listed": "arduino/libraries-hub",
+   "evidence": "404"
+  },
+  "607": {
+   "slug": "",
+   "how": "none",
+   "listed": "FastLED/demos-hub",
+   "evidence": "404"
+  },
+  "608": {
+   "slug": "bartlammers/esp32_wled_hub",
+   "how": "search",
+   "listed": "Aircoookie/wled-hub",
+   "evidence": "label search, stars=13, tokens=1.00"
+  },
+  "609": {
+   "slug": "",
+   "how": "none",
+   "listed": "platformio/registry-hub",
+   "evidence": "404"
+  },
+  "610": {
+   "slug": "MakerIO-Hub/raspberry-pi-pico-retro-game-console-setup-guide",
+   "how": "search",
+   "listed": "raspberrypi/pico-hub",
+   "evidence": "label search, stars=2, tokens=1.00"
+  },
+  "611": {
+   "slug": "",
+   "how": "none",
+   "listed": "PX4/msgs-hub",
+   "evidence": "404"
+  },
+  "612": {
+   "slug": "",
+   "how": "none",
+   "listed": "ArduPilot/methodic-hub",
+   "evidence": "404"
+  },
+  "613": {
+   "slug": "",
+   "how": "none",
+   "listed": "betaflight/unified-hub",
+   "evidence": "404"
+  },
+  "614": {
+   "slug": "",
+   "how": "none",
+   "listed": "ros2/rclpy-hub",
+   "evidence": "404"
+  },
+  "615": {
+   "slug": "",
+   "how": "none",
+   "listed": "ros-navigation/bt-hub",
+   "evidence": "404"
+  },
+  "616": {
+   "slug": "",
+   "how": "none",
+   "listed": "moveit/tutorials-hub",
+   "evidence": "404"
+  },
+  "617": {
+   "slug": "",
+   "how": "none",
+   "listed": "gazebosim/fuel-hub",
+   "evidence": "404"
+  },
+  "618": {
+   "slug": "",
+   "how": "none",
+   "listed": "cyberbotics/projects-hub",
+   "evidence": "404"
+  },
+  "619": {
+   "slug": "",
+   "how": "none",
+   "listed": "google-deepmind/menagerie-hub",
+   "evidence": "404"
+  },
+  "620": {
+   "slug": "",
+   "how": "none",
+   "listed": "facebookresearch/challenge-hub",
+   "evidence": "404"
+  },
+  "621": {
+   "slug": "",
+   "how": "none",
+   "listed": "isaac-sim/orbit-hub",
+   "evidence": "404"
+  },
+  "622": {
+   "slug": "",
+   "how": "none",
+   "listed": "huggingface/dataset-hub",
+   "evidence": "404"
+  },
+  "623": {
+   "slug": "ShuoHan-hub/openvla-libero-finetune",
+   "how": "search",
+   "listed": "openvla/libero-hub",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "624": {
+   "slug": "",
+   "how": "none",
+   "listed": "Physical-Intelligence/assets-hub",
+   "evidence": "404"
+  },
+  "625": {
+   "slug": "",
+   "how": "none",
+   "listed": "godotengine/shaders-hub",
+   "evidence": "404"
+  },
+  "626": {
+   "slug": "",
+   "how": "none",
+   "listed": "bevyengine/website-hub",
+   "evidence": "404"
+  },
+  "627": {
+   "slug": "SattPaingDtn/threejs-journey-burmese-hub",
+   "how": "search",
+   "listed": "mrdoob/journey-hub",
+   "evidence": "label search, stars=0, tokens=1.00"
+  },
+  "628": {
+   "slug": "",
+   "how": "none",
+   "listed": "BabylonJS/materials-hub",
+   "evidence": "404"
+  },
+  "629": {
+   "slug": "",
+   "how": "none",
+   "listed": "KhronosGroup/loader-hub",
+   "evidence": "404"
+  },
+  "630": {
+   "slug": "",
+   "how": "none",
+   "listed": "hacs/default-hub",
+   "evidence": "404"
+  },
+  "631": {
+   "slug": "",
+   "how": "none",
+   "listed": "IceWhaleTech/appstore-hub",
+   "evidence": "404"
+  },
+  "632": {
+   "slug": "",
+   "how": "none",
+   "listed": "getumbrel/apps-hub",
+   "evidence": "404"
+  },
+  "633": {
+   "slug": "",
+   "how": "none",
+   "listed": "YunoHost/core-hub",
+   "evidence": "404"
+  },
+  "634": {
+   "slug": "",
+   "how": "none",
+   "listed": "caprover/apps-hub",
+   "evidence": "404"
+  },
+  "635": {
+   "slug": "camunda-community-hub/zeebe-portainer-templates",
+   "how": "search",
+   "listed": "portainer/templates-hub",
+   "evidence": "label search, stars=3, tokens=1.00"
+  },
+  "636": {
+   "slug": "",
+   "how": "none",
+   "listed": "homarr-labs/integrations-hub",
+   "evidence": "404"
+  },
+  "637": {
+   "slug": "",
+   "how": "none",
+   "listed": "louislam/wiki-hub",
+   "evidence": "404"
+  },
+  "638": {
+   "slug": "",
+   "how": "none",
+   "listed": "netdata/go-hub",
+   "evidence": "404"
+  },
+  "639": {
+   "slug": "anuagarwaluk/Multi-agent-AI-GitHub-PR-reviewer-LangGraph-PostgreSQL-K8-Terraform-Langfuse-Prometheus-Grafana",
+   "how": "search",
+   "listed": "grafana/agent-hub",
+   "evidence": "label search, stars=1, tokens=1.00"
+  },
+  "640": {
+   "slug": "",
+   "how": "none",
+   "listed": "prometheus-community/hub",
+   "evidence": "404"
+  },
+  "641": {
+   "slug": "",
+   "how": "none",
+   "listed": "open-telemetry/java-hub",
+   "evidence": "404"
+  },
+  "642": {
+   "slug": "",
+   "how": "none",
+   "listed": "vectordotdev/docs-hub",
+   "evidence": "404"
+  },
+  "643": {
+   "slug": "",
+   "how": "none",
+   "listed": "getsentry/cocoa-hub",
+   "evidence": "404"
+  },
+  "644": {
+   "slug": "",
+   "how": "none",
+   "listed": "PostHog/docs-hub",
+   "evidence": "404"
+  },
+  "645": {
+   "slug": "",
+   "how": "none",
+   "listed": "plausible/site-hub",
+   "evidence": "404"
+  },
+  "646": {
+   "slug": "",
+   "how": "none",
+   "listed": "TryGhost/hub",
+   "evidence": "404"
+  },
+  "647": {
+   "slug": "",
+   "how": "none",
+   "listed": "medusajs/plugins-hub",
+   "evidence": "404"
+  },
+  "648": {
+   "slug": "",
+   "how": "none",
+   "listed": "saleor/apps-hub",
+   "evidence": "404"
+  },
+  "649": {
+   "slug": "oronts/vendure-data-hub-plugin",
+   "how": "search",
+   "listed": "vendure-ecommerce/plugin-hub",
+   "evidence": "label search, stars=3, tokens=1.00"
+  },
+  "650": {
+   "slug": "",
+   "how": "none",
+   "listed": "magento/pwa-hub",
+   "evidence": "404"
+  }
+ }
+}

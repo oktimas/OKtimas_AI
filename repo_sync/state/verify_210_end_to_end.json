@@ -1,0 +1,5651 @@
+{
+ "generated": "2026-12-23T11:10:47+00:00",
+ "list_id": "210",
+ "counts": {
+  "total": 210,
+  "module_ok": 210,
+  "contract_ok": 210,
+  "registry_ok": 210,
+  "licence_ok": 210,
+  "cloned": 6,
+  "tarball": 15,
+  "tarball_ledger_only": 0,
+  "broken": 3,
+  "missing": 186,
+  "t_store_mounted": true
+ },
+ "rows": [
+  {
+   "num": 1,
+   "listed_as": "langchain-ai/langgraph",
+   "canonical": "langchain-ai/langgraph",
+   "verdict": "integrated",
+   "programme_slug": "langchain-ai/langgraph",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "langchain_ai_langgraph",
+   "module": "brain/empire_langchain_ai_langgraph_integration.py",
+   "ops": [
+    "demo",
+    "agent_spec",
+    "tool_schema",
+    "handoff_plan",
+    "agent_cost_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "D:\\OKTIMAS_REPOS_210_SRC\\langchain-ai__langgraph",
+    "head": "e9711e6a0177877dde3ba2dfa08dbba69f678a7e",
+    "state": "cloned"
+   }
+  },
+  {
+   "num": 2,
+   "listed_as": "langchain-ai/langchain",
+   "canonical": "langchain-ai/langchain",
+   "verdict": "integrated",
+   "programme_slug": "langchain-ai/langchain",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "langchain_ai_langchain",
+   "module": "brain/empire_langchain_ai_langchain_integration.py",
+   "ops": [
+    "demo",
+    "route",
+    "rank",
+    "chunk",
+    "graph_extract"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "D:\\OKTIMAS_REPOS_210_SRC\\langchain-ai__langchain",
+    "head": "3ee2575da492966414032360e45f798945f730d2",
+    "state": "cloned"
+   }
+  },
+  {
+   "num": 3,
+   "listed_as": "microsoft/autogen",
+   "canonical": "microsoft/autogen",
+   "verdict": "integrated",
+   "programme_slug": "microsoft/autogen",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "microsoft_autogen",
+   "module": "brain/empire_microsoft_autogen_integration.py",
+   "ops": [
+    "demo",
+    "role_plan",
+    "debate_round",
+    "consensus_check",
+    "turn_budget"
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "path": "D:\\OKTIMAS_REPOS_210_SRC\\microsoft__autogen",
+    "head": "8390985108cb1e3881f5f7297765758d8ad2540c",
+    "state": "cloned"
+   }
+  },
+  {
+   "num": 4,
+   "listed_as": "crewAIInc/crewAI",
+   "canonical": "crewAIInc/crewAI",
+   "verdict": "integrated",
+   "programme_slug": "crewaiinc/crewai",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "crewaiinc_crewai",
+   "module": "brain/empire_crewaiinc_crewai_integration.py",
+   "ops": [
+    "demo",
+    "role_plan",
+    "debate_round",
+    "consensus_check",
+    "turn_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "D:\\OKTIMAS_REPOS_210_SRC\\crewaiinc__crewai",
+    "head": "5b7c413bedd79ea45dc5648593983f53558292f1",
+    "state": "cloned"
+   }
+  },
+  {
+   "num": 5,
+   "listed_as": "openai/openai-agents-python",
+   "canonical": "openai/openai-agents-python",
+   "verdict": "integrated",
+   "programme_slug": "openai/openai-agents-python",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "openai_openai_agents_python",
+   "module": "brain/empire_openai_openai_agents_python_integration.py",
+   "ops": [
+    "demo",
+    "agent_spec",
+    "tool_schema",
+    "handoff_plan",
+    "agent_cost_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "D:\\OKTIMAS_REPOS_210_SRC\\openai__openai-agents-python",
+    "head": "f7ac2cad8e334d781edc43ec7e1b7362093242f1",
+    "state": "cloned"
+   }
+  },
+  {
+   "num": 6,
+   "listed_as": "huggingface/smolagents",
+   "canonical": "huggingface/smolagents",
+   "verdict": "integrated",
+   "programme_slug": "huggingface/smolagents",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "huggingface_smolagents",
+   "module": "brain/empire_huggingface_smolagents_integration.py",
+   "ops": [
+    "demo",
+    "agent_spec",
+    "tool_schema",
+    "handoff_plan",
+    "agent_cost_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "D:\\OKTIMAS_REPOS_210_SRC\\huggingface__smolagents",
+    "head": "0d5bf340c2799e5c8954d69b5760b9126f2041ff",
+    "state": "cloned"
+   }
+  },
+  {
+   "num": 7,
+   "listed_as": "pydantic/pydantic-ai",
+   "canonical": "pydantic/pydantic-ai",
+   "verdict": "integrated",
+   "programme_slug": "pydantic/pydantic-ai",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "pydantic_pydantic_ai",
+   "module": "brain/empire_pydantic_pydantic_ai_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 8,
+   "listed_as": "agno-agi/agno",
+   "canonical": "agno-agi/agno",
+   "verdict": "integrated",
+   "programme_slug": "agno-agi/agno",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "agno_agi_agno",
+   "module": "brain/empire_agno_agi_agno_integration.py",
+   "ops": [
+    "demo",
+    "agent_spec",
+    "tool_schema",
+    "handoff_plan",
+    "agent_cost_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 9,
+   "listed_as": "run-llama/llama_index",
+   "canonical": "run-llama/llama_index",
+   "verdict": "integrated",
+   "programme_slug": "run-llama/llama_index",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "run_llama_llama_index",
+   "module": "brain/empire_run_llama_llama_index_integration.py",
+   "ops": [
+    "demo",
+    "route",
+    "rank",
+    "chunk",
+    "graph_extract"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "D:\\OKTIMAS_REPOS_210_SRC\\run-llama__llama_index",
+    "head": "",
+    "state": "broken"
+   }
+  },
+  {
+   "num": 10,
+   "listed_as": "microsoft/semantic-kernel",
+   "canonical": "microsoft/semantic-kernel",
+   "verdict": "integrated",
+   "programme_slug": "microsoft/semantic-kernel",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "microsoft_semantic_kernel",
+   "module": "brain/empire_microsoft_semantic_kernel_integration.py",
+   "ops": [
+    "demo",
+    "role_plan",
+    "debate_round",
+    "consensus_check",
+    "turn_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 11,
+   "listed_as": "deepset-ai/haystack",
+   "canonical": "deepset-ai/haystack",
+   "verdict": "integrated",
+   "programme_slug": "deepset-ai/haystack",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "deepset_ai_haystack",
+   "module": "brain/empire_deepset_ai_haystack_integration.py",
+   "ops": [
+    "demo",
+    "route",
+    "rank",
+    "chunk",
+    "graph_extract"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 12,
+   "listed_as": "stanfordnlp/dspy",
+   "canonical": "stanfordnlp/dspy",
+   "verdict": "integrated",
+   "programme_slug": "stanfordnlp/dspy",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "stanfordnlp_dspy",
+   "module": "brain/empire_stanfordnlp_dspy_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 13,
+   "listed_as": "camel-ai/camel",
+   "canonical": "camel-ai/camel",
+   "verdict": "integrated",
+   "programme_slug": "camel-ai/camel",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "camel_ai_camel",
+   "module": "brain/empire_camel_ai_camel_integration.py",
+   "ops": [
+    "demo",
+    "role_plan",
+    "debate_round",
+    "consensus_check",
+    "turn_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 14,
+   "listed_as": "geekan/MetaGPT",
+   "canonical": "FoundationAgents/MetaGPT",
+   "verdict": "integrated",
+   "programme_slug": "geekan/metagpt",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "geekan_metagpt",
+   "module": "brain/empire_geekan_metagpt_integration.py",
+   "ops": [
+    "demo",
+    "role_plan",
+    "debate_round",
+    "consensus_check",
+    "turn_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 15,
+   "listed_as": "OpenBMB/ChatDev",
+   "canonical": "OpenBMB/ChatDev",
+   "verdict": "integrated",
+   "programme_slug": "openbmb/chatdev",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "openbmb_chatdev",
+   "module": "brain/empire_openbmb_chatdev_integration.py",
+   "ops": [
+    "demo",
+    "role_plan",
+    "consensus_check",
+    "debate_round",
+    "turn_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 16,
+   "listed_as": "Significant-Gravitas/AutoGPT",
+   "canonical": "Significant-Gravitas/AutoGPT",
+   "verdict": "integrated",
+   "programme_slug": "significant-gravitas/autogpt",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "significant_gravitas_autogpt",
+   "module": "brain/empire_significant_gravitas_autogpt_integration.py",
+   "ops": [
+    "demo",
+    "agent_spec",
+    "tool_schema",
+    "handoff_plan",
+    "agent_cost_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 17,
+   "listed_as": "TransformerOptimus/SuperAGI",
+   "canonical": "TransformerOptimus/SuperAGI",
+   "verdict": "integrated",
+   "programme_slug": "transformeroptimus/superagi",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "transformeroptimus_superagi",
+   "module": "brain/empire_transformeroptimus_superagi_integration.py",
+   "ops": [
+    "demo",
+    "context_budget_plan",
+    "patch_plan",
+    "repo_map",
+    "agent_cost_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 18,
+   "listed_as": "yoheinakajima/babyagi",
+   "canonical": "yoheinakajima/babyagi",
+   "verdict": "integrated",
+   "programme_slug": "yoheinakajima/babyagi",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "yoheinakajima_babyagi",
+   "module": "brain/empire_yoheinakajima_babyagi_integration.py",
+   "ops": [
+    "demo",
+    "agent_spec",
+    "tool_schema",
+    "handoff_plan",
+    "agent_cost_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\yoheinakajima__babyagi.tar.gz",
+    "bytes": 502155,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 19,
+   "listed_as": "FoundationAgents/OpenManus",
+   "canonical": "FoundationAgents/OpenManus",
+   "verdict": "integrated",
+   "programme_slug": "foundationagents/openmanus",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "foundationagents_openmanus",
+   "module": "brain/empire_foundationagents_openmanus_integration.py",
+   "ops": [
+    "demo",
+    "context_budget_plan",
+    "patch_plan",
+    "repo_map",
+    "agent_cost_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 20,
+   "listed_as": "OpenInterpreter/open-interpreter",
+   "canonical": "openinterpreter/openinterpreter",
+   "verdict": "integrated",
+   "programme_slug": "openinterpreter/open-interpreter",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "openinterpreter_open_interpreter",
+   "module": "brain/empire_openinterpreter_open_interpreter_integration.py",
+   "ops": [
+    "demo",
+    "shell_plan",
+    "rc_check",
+    "shell_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 21,
+   "listed_as": "browser-use/browser-use",
+   "canonical": "browser-use/browser-use",
+   "verdict": "integrated",
+   "programme_slug": "browser-use/browser-use",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "browser_use_browser_use",
+   "module": "brain/empire_browser_use_browser_use_integration.py",
+   "ops": [
+    "demo",
+    "automation_plan",
+    "stealth_check",
+    "session_budget",
+    "browser_plan",
+    "selector_check",
+    "browser_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 22,
+   "listed_as": "microsoft/playwright",
+   "canonical": "microsoft/playwright",
+   "verdict": "integrated",
+   "programme_slug": "microsoft/playwright",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "microsoft_playwright",
+   "module": "brain/empire_microsoft_playwright_integration.py",
+   "ops": [
+    "demo",
+    "test_plan",
+    "property_plan",
+    "mutation_plan",
+    "fixture_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 23,
+   "listed_as": "microsoft/playwright-mcp",
+   "canonical": "microsoft/playwright-mcp",
+   "verdict": "integrated",
+   "programme_slug": "microsoft/playwright-mcp",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "microsoft_playwright_mcp",
+   "module": "brain/empire_microsoft_playwright_mcp_integration.py",
+   "ops": [
+    "demo",
+    "mcp_tool_surface",
+    "mcp_risk_review",
+    "mcp_args_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\microsoft__playwright-mcp.tar.gz",
+    "bytes": 72368,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 24,
+   "listed_as": "browserbase/stagehand",
+   "canonical": "browserbase/stagehand",
+   "verdict": "integrated",
+   "programme_slug": "browserbase/stagehand",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "browserbase_stagehand",
+   "module": "brain/empire_browserbase_stagehand_integration.py",
+   "ops": [
+    "demo",
+    "automation_plan",
+    "stealth_check",
+    "session_budget",
+    "browser_plan",
+    "selector_check",
+    "browser_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 25,
+   "listed_as": "Skyvern-AI/skyvern",
+   "canonical": "Skyvern-AI/skyvern",
+   "verdict": "integrated",
+   "programme_slug": "skyvern-ai/skyvern",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "skyvern_ai_skyvern",
+   "module": "brain/empire_skyvern_ai_skyvern_integration.py",
+   "ops": [
+    "demo",
+    "automation_plan",
+    "stealth_check",
+    "session_budget",
+    "browser_plan",
+    "selector_check",
+    "browser_budget"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 26,
+   "listed_as": "steel-dev/steel-browser",
+   "canonical": "steel-dev/steel-browser",
+   "verdict": "integrated",
+   "programme_slug": "steel-dev/steel-browser",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "steel_dev_steel_browser",
+   "module": "brain/empire_steel_dev_steel_browser_integration.py",
+   "ops": [
+    "demo",
+    "automation_plan",
+    "stealth_check",
+    "session_budget",
+    "browser_plan",
+    "selector_check",
+    "browser_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 27,
+   "listed_as": "web-infra-dev/midscene",
+   "canonical": "web-infra-dev/midscene",
+   "verdict": "new",
+   "programme_slug": "web-infra-dev/midscene",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "web_infra_dev_midscene",
+   "module": "brain/empire_web_infra_dev_midscene_integration.py",
+   "ops": [
+    "demo",
+    "automation_plan",
+    "stealth_check",
+    "session_budget",
+    "browser_plan",
+    "selector_check",
+    "browser_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 28,
+   "listed_as": "simular-ai/Agent-S",
+   "canonical": "simular-ai/Agent-S",
+   "verdict": "integrated",
+   "programme_slug": "simular-ai/agent-s",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "simular_ai_agent_s",
+   "module": "brain/empire_simular_ai_agent_s_integration.py",
+   "ops": [
+    "demo",
+    "computer_plan",
+    "action_check",
+    "vision_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 29,
+   "listed_as": "trycua/cua",
+   "canonical": "trycua/cua",
+   "verdict": "integrated",
+   "programme_slug": "trycua/cua",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "trycua_cua",
+   "module": "brain/empire_trycua_cua_integration.py",
+   "ops": [
+    "demo",
+    "computer_plan",
+    "action_check",
+    "vision_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 30,
+   "listed_as": "bytedance/UI-TARS-desktop",
+   "canonical": "bytedance/UI-TARS-desktop",
+   "verdict": "integrated",
+   "programme_slug": "bytedance/ui-tars-desktop",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "bytedance_ui_tars_desktop",
+   "module": "brain/empire_bytedance_ui_tars_desktop_integration.py",
+   "ops": [
+    "demo",
+    "computer_plan",
+    "action_check",
+    "vision_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 31,
+   "listed_as": "microsoft/OmniParser",
+   "canonical": "microsoft/OmniParser",
+   "verdict": "integrated",
+   "programme_slug": "microsoft/omniparser",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "microsoft_omniparser",
+   "module": "brain/empire_microsoft_omniparser_integration.py",
+   "ops": [
+    "demo",
+    "automation_plan",
+    "stealth_check",
+    "session_budget",
+    "browser_plan",
+    "selector_check",
+    "browser_budget"
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 32,
+   "listed_as": "anthropics/anthropic-quickstarts",
+   "canonical": "anthropics/claude-quickstarts",
+   "verdict": "integrated",
+   "programme_slug": "anthropics/anthropic-quickstarts",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "anthropics_anthropic_quickstarts",
+   "module": "brain/empire_anthropics_anthropic_quickstarts_integration.py",
+   "ops": [
+    "demo",
+    "agent_spec",
+    "tool_schema",
+    "handoff_plan",
+    "agent_cost_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 33,
+   "listed_as": "asweigart/pyautogui",
+   "canonical": "asweigart/pyautogui",
+   "verdict": "integrated",
+   "programme_slug": "asweigart/pyautogui",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "asweigart_pyautogui",
+   "module": "brain/empire_asweigart_pyautogui_integration.py",
+   "ops": [
+    "demo",
+    "action_plan",
+    "window_map",
+    "selector_strategy",
+    "risk_check"
+   ],
+   "license": "BSD-3-Clause",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\asweigart__pyautogui.tar.gz",
+    "bytes": 271583,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 34,
+   "listed_as": "jordansissel/xdotool",
+   "canonical": "jordansissel/xdotool",
+   "verdict": "new",
+   "programme_slug": "jordansissel/xdotool",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "jordansissel_xdotool",
+   "module": "brain/empire_jordansissel_xdotool_integration.py",
+   "ops": [
+    "demo",
+    "action_plan",
+    "window_map",
+    "selector_strategy",
+    "risk_check"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\jordansissel__xdotool.tar.gz",
+    "bytes": 115583,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 35,
+   "listed_as": "e2b-dev/E2B",
+   "canonical": "e2b-dev/E2B",
+   "verdict": "integrated",
+   "programme_slug": "e2b-dev/e2b",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "e2b_dev_e2b",
+   "module": "brain/empire_e2b_dev_e2b_integration.py",
+   "ops": [
+    "demo",
+    "sandbox_plan",
+    "isolation_check",
+    "exec_plan",
+    "mount_policy",
+    "egress_policy"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 36,
+   "listed_as": "e2b-dev/desktop",
+   "canonical": "e2b-dev/desktop",
+   "verdict": "new",
+   "programme_slug": "e2b-dev/desktop",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "e2b_dev_desktop",
+   "module": "brain/empire_e2b_dev_desktop_integration.py",
+   "ops": [
+    "demo",
+    "sandbox_plan",
+    "isolation_check",
+    "exec_plan",
+    "mount_policy",
+    "egress_policy"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 37,
+   "listed_as": "OpenAdaptAI/OpenAdapt",
+   "canonical": "OpenAdaptAI/OpenAdapt",
+   "verdict": "new",
+   "programme_slug": "openadaptai/openadapt",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "openadaptai_openadapt",
+   "module": "brain/empire_openadaptai_openadapt_integration.py",
+   "ops": [
+    "demo",
+    "computer_plan",
+    "action_check",
+    "vision_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 38,
+   "listed_as": "X-PLUG/MobileAgent",
+   "canonical": "X-PLUG/MobileAgent",
+   "verdict": "new",
+   "programme_slug": "x-plug/mobileagent",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "x_plug_mobileagent",
+   "module": "brain/empire_x_plug_mobileagent_integration.py",
+   "ops": [
+    "demo",
+    "computer_plan",
+    "action_check",
+    "vision_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 39,
+   "listed_as": "TencentQQGYLab/AppAgent",
+   "canonical": "TencentQQGYLab/AppAgent",
+   "verdict": "new",
+   "programme_slug": "tencentqqgylab/appagent",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "tencentqqgylab_appagent",
+   "module": "brain/empire_tencentqqgylab_appagent_integration.py",
+   "ops": [
+    "demo",
+    "computer_plan",
+    "action_check",
+    "vision_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 40,
+   "listed_as": "droidrun/droidrun",
+   "canonical": "droidrun/mobilerun",
+   "verdict": "new",
+   "programme_slug": "droidrun/mobilerun",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "droidrun_mobilerun",
+   "module": "brain/empire_droidrun_mobilerun_integration.py",
+   "ops": [
+    "demo",
+    "computer_plan",
+    "action_check",
+    "vision_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 41,
+   "listed_as": "google-research/android_world",
+   "canonical": "google-research/android_world",
+   "verdict": "new",
+   "programme_slug": "google-research/android_world",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "google_research_android_world",
+   "module": "brain/empire_google_research_android_world_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 42,
+   "listed_as": "modelcontextprotocol/servers",
+   "canonical": "modelcontextprotocol/servers",
+   "verdict": "integrated",
+   "programme_slug": "modelcontextprotocol/servers",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "modelcontextprotocol_servers",
+   "module": "brain/empire_modelcontextprotocol_servers_integration.py",
+   "ops": [
+    "demo",
+    "mcp_tool_surface",
+    "mcp_risk_review",
+    "mcp_args_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 43,
+   "listed_as": "modelcontextprotocol/python-sdk",
+   "canonical": "modelcontextprotocol/python-sdk",
+   "verdict": "integrated",
+   "programme_slug": "modelcontextprotocol/python-sdk",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "modelcontextprotocol_python_sdk",
+   "module": "brain/empire_modelcontextprotocol_python_sdk_integration.py",
+   "ops": [
+    "demo",
+    "mcp_tool_surface",
+    "mcp_risk_review",
+    "mcp_args_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 44,
+   "listed_as": "modelcontextprotocol/typescript-sdk",
+   "canonical": "modelcontextprotocol/typescript-sdk",
+   "verdict": "integrated",
+   "programme_slug": "modelcontextprotocol/typescript-sdk",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "modelcontextprotocol_typescript_sdk",
+   "module": "brain/empire_modelcontextprotocol_typescript_sdk_integration.py",
+   "ops": [
+    "demo",
+    "mcp_tool_surface",
+    "mcp_risk_review",
+    "mcp_args_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 45,
+   "listed_as": "punkpeye/awesome-mcp-servers",
+   "canonical": "punkpeye/awesome-mcp-servers",
+   "verdict": "integrated",
+   "programme_slug": "punkpeye/awesome-mcp-servers",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "punkpeye_awesome_mcp_servers",
+   "module": "brain/empire_punkpeye_awesome_mcp_servers_integration.py",
+   "ops": [
+    "demo",
+    "mcp_tool_surface",
+    "mcp_risk_review",
+    "mcp_args_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 46,
+   "listed_as": "appcypher/awesome-mcp-servers",
+   "canonical": "appcypher/awesome-mcp-servers",
+   "verdict": "new",
+   "programme_slug": "appcypher/awesome-mcp-servers",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "appcypher_awesome_mcp_servers",
+   "module": "brain/empire_appcypher_awesome_mcp_servers_integration.py",
+   "ops": [
+    "demo",
+    "mcp_tool_surface",
+    "mcp_risk_review",
+    "mcp_args_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\appcypher__awesome-mcp-servers.tar.gz",
+    "bytes": 20567,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 47,
+   "listed_as": "github/github-mcp-server",
+   "canonical": "github/github-mcp-server",
+   "verdict": "integrated",
+   "programme_slug": "github/github-mcp-server",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "github_github_mcp_server",
+   "module": "brain/empire_github_github_mcp_server_integration.py",
+   "ops": [
+    "demo",
+    "mcp_tool_surface",
+    "mcp_args_plan",
+    "mcp_risk_review"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 48,
+   "listed_as": "tavily-ai/tavily-mcp",
+   "canonical": "tavily-ai/tavily-mcp",
+   "verdict": "integrated",
+   "programme_slug": "tavily-ai/tavily-mcp",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "tavily_ai_tavily_mcp",
+   "module": "brain/empire_tavily_ai_tavily_mcp_integration.py",
+   "ops": [
+    "demo",
+    "mcp_tool_surface",
+    "mcp_args_plan",
+    "mcp_risk_review"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 49,
+   "listed_as": "exa-labs/exa-mcp-server",
+   "canonical": "exa-labs/exa-mcp-server",
+   "verdict": "integrated",
+   "programme_slug": "exa-labs/exa-mcp-server",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "exa_labs_exa_mcp_server",
+   "module": "brain/empire_exa_labs_exa_mcp_server_integration.py",
+   "ops": [
+    "demo",
+    "mcp_tool_surface",
+    "mcp_args_plan",
+    "mcp_risk_review"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 50,
+   "listed_as": "openai/whisper",
+   "canonical": "openai/whisper",
+   "verdict": "integrated",
+   "programme_slug": "openai/whisper",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "openai_whisper",
+   "module": "brain/empire_openai_whisper_integration.py",
+   "ops": [
+    "demo",
+    "voice_asr_plan",
+    "voice_tts_plan",
+    "wakeword_plan",
+    "voice_assistant_plan",
+    "alignment_plan_speech"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 51,
+   "listed_as": "SYSTRAN/faster-whisper",
+   "canonical": "SYSTRAN/faster-whisper",
+   "verdict": "integrated",
+   "programme_slug": "systran/faster-whisper",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "systran_faster_whisper",
+   "module": "brain/empire_systran_faster_whisper_integration.py",
+   "ops": [
+    "demo",
+    "asr_engine_plan",
+    "wer_budget",
+    "speech_audio_check"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 52,
+   "listed_as": "ggerganov/whisper.cpp",
+   "canonical": "ggml-org/whisper.cpp",
+   "verdict": "integrated",
+   "programme_slug": "ggerganov/whisper.cpp",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "ggerganov_whisper_cpp",
+   "module": "brain/empire_ggerganov_whisper_cpp_integration.py",
+   "ops": [
+    "demo",
+    "voice_asr_plan",
+    "voice_tts_plan",
+    "wakeword_plan",
+    "voice_assistant_plan",
+    "alignment_plan_speech"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 53,
+   "listed_as": "m-bain/whisperX",
+   "canonical": "m-bain/whisperX",
+   "verdict": "integrated",
+   "programme_slug": "m-bain/whisperx",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "m_bain_whisperx",
+   "module": "brain/empire_m_bain_whisperx_integration.py",
+   "ops": [
+    "demo",
+    "asr_engine_plan",
+    "wer_budget",
+    "speech_audio_check"
+   ],
+   "license": "BSD-2-Clause",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 54,
+   "listed_as": "pyannote/pyannote-audio",
+   "canonical": "pyannote/pyannote-audio",
+   "verdict": "integrated",
+   "programme_slug": "pyannote/pyannote-audio",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "pyannote_pyannote_audio",
+   "module": "brain/empire_pyannote_pyannote_audio_integration.py",
+   "ops": [
+    "demo",
+    "asr_engine_plan",
+    "wer_budget",
+    "speech_audio_check"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 55,
+   "listed_as": "tesseract-ocr/tesseract",
+   "canonical": "tesseract-ocr/tesseract",
+   "verdict": "integrated",
+   "programme_slug": "tesseract-ocr/tesseract",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "tesseract_ocr_tesseract",
+   "module": "brain/empire_tesseract_ocr_tesseract_integration.py",
+   "ops": [
+    "demo",
+    "ocr_pipeline_plan",
+    "ocr_input_check",
+    "ocr_throughput_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 56,
+   "listed_as": "JaidedAI/EasyOCR",
+   "canonical": "JaidedAI/EasyOCR",
+   "verdict": "integrated",
+   "programme_slug": "jaidedai/easyocr",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "jaidedai_easyocr",
+   "module": "brain/empire_jaidedai_easyocr_integration.py",
+   "ops": [
+    "demo",
+    "model_zoo_plan",
+    "tiling_plan",
+    "tracking_plan",
+    "embedding_plan",
+    "face_pipeline_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 57,
+   "listed_as": "PaddlePaddle/PaddleOCR",
+   "canonical": "PaddlePaddle/PaddleOCR",
+   "verdict": "integrated",
+   "programme_slug": "paddlepaddle/paddleocr",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "paddlepaddle_paddleocr",
+   "module": "brain/empire_paddlepaddle_paddleocr_integration.py",
+   "ops": [
+    "demo",
+    "ocr_pipeline_plan",
+    "ocr_input_check",
+    "ocr_throughput_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 58,
+   "listed_as": "DS4SD/docling",
+   "canonical": "docling-project/docling",
+   "verdict": "integrated",
+   "programme_slug": "docling-project/docling",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "docling_project_docling",
+   "module": "brain/empire_docling_project_docling_integration.py",
+   "ops": [
+    "demo",
+    "parse_plan",
+    "layout_plan",
+    "table_plan",
+    "ocr_budget",
+    "extract_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 59,
+   "listed_as": "opendatalab/MinerU",
+   "canonical": "opendatalab/MinerU",
+   "verdict": "integrated",
+   "programme_slug": "opendatalab/mineru",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "opendatalab_mineru",
+   "module": "brain/empire_opendatalab_mineru_integration.py",
+   "ops": [
+    "demo",
+    "parse_plan",
+    "layout_plan",
+    "table_plan",
+    "ocr_budget",
+    "extract_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 60,
+   "listed_as": "VikParuchuri/marker",
+   "canonical": "datalab-to/marker",
+   "verdict": "integrated",
+   "programme_slug": "vikparuchuri/marker",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "vikparuchuri_marker",
+   "module": "brain/empire_vikparuchuri_marker_integration.py",
+   "ops": [
+    "demo",
+    "ocr_pipeline_plan",
+    "ocr_input_check",
+    "ocr_throughput_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 61,
+   "listed_as": "Unstructured-IO/unstructured",
+   "canonical": "Unstructured-IO/unstructured",
+   "verdict": "integrated",
+   "programme_slug": "unstructured-io/unstructured",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "unstructured_io_unstructured",
+   "module": "brain/empire_unstructured_io_unstructured_integration.py",
+   "ops": [
+    "demo",
+    "parse_plan",
+    "layout_plan",
+    "table_plan",
+    "ocr_budget",
+    "extract_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 62,
+   "listed_as": "microsoft/markitdown",
+   "canonical": "microsoft/markitdown",
+   "verdict": "integrated",
+   "programme_slug": "microsoft/markitdown",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "microsoft_markitdown",
+   "module": "brain/empire_microsoft_markitdown_integration.py",
+   "ops": [
+    "demo",
+    "parse_plan",
+    "layout_plan",
+    "table_plan",
+    "ocr_budget",
+    "extract_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 63,
+   "listed_as": "opencv/opencv",
+   "canonical": "opencv/opencv",
+   "verdict": "integrated",
+   "programme_slug": "opencv/opencv",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "opencv_opencv",
+   "module": "brain/empire_opencv_opencv_integration.py",
+   "ops": [
+    "demo",
+    "detection_plan",
+    "augmentation_plan",
+    "segmentation_plan",
+    "pose_plan",
+    "ocr_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 64,
+   "listed_as": "ultralytics/ultralytics",
+   "canonical": "ultralytics/ultralytics",
+   "verdict": "integrated",
+   "programme_slug": "ultralytics/ultralytics",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "ultralytics_ultralytics",
+   "module": "brain/empire_ultralytics_ultralytics_integration.py",
+   "ops": [
+    "demo",
+    "ocr_pipeline_plan",
+    "ocr_input_check",
+    "ocr_throughput_budget"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 65,
+   "listed_as": "facebookresearch/segment-anything",
+   "canonical": "facebookresearch/segment-anything",
+   "verdict": "integrated",
+   "programme_slug": "facebookresearch/segment-anything",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "facebookresearch_segment_anything",
+   "module": "brain/empire_facebookresearch_segment_anything_integration.py",
+   "ops": [
+    "demo",
+    "model_card",
+    "config_review",
+    "quant_plan",
+    "train_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 66,
+   "listed_as": "FFmpeg/FFmpeg",
+   "canonical": "FFmpeg/FFmpeg",
+   "verdict": "integrated",
+   "programme_slug": "ffmpeg/ffmpeg",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "ffmpeg_ffmpeg",
+   "module": "brain/empire_ffmpeg_ffmpeg_integration.py",
+   "ops": [
+    "demo",
+    "edit_plan",
+    "render_budget",
+    "timeline_check"
+   ],
+   "license": "LGPL-2.1",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 67,
+   "listed_as": "Aider-AI/aider",
+   "canonical": "Aider-AI/aider",
+   "verdict": "integrated",
+   "programme_slug": "aider-ai/aider",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "aider_ai_aider",
+   "module": "brain/empire_aider_ai_aider_integration.py",
+   "ops": [
+    "demo",
+    "capacity",
+    "quant_plan",
+    "config_review"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 68,
+   "listed_as": "cline/cline",
+   "canonical": "cline/cline",
+   "verdict": "integrated",
+   "programme_slug": "cline/cline",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "cline_cline",
+   "module": "brain/empire_cline_cline_integration.py",
+   "ops": [
+    "demo",
+    "capacity",
+    "quant_plan",
+    "config_review"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 69,
+   "listed_as": "continuedev/continue",
+   "canonical": "continuedev/continue",
+   "verdict": "integrated",
+   "programme_slug": "continuedev/continue",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "continuedev_continue",
+   "module": "brain/empire_continuedev_continue_integration.py",
+   "ops": [
+    "demo",
+    "capacity",
+    "quant_plan",
+    "config_review"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 70,
+   "listed_as": "SWE-agent/SWE-agent",
+   "canonical": "SWE-agent/SWE-agent",
+   "verdict": "integrated",
+   "programme_slug": "swe-agent/swe-agent",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "swe_agent_swe_agent",
+   "module": "brain/empire_swe_agent_swe_agent_integration.py",
+   "ops": [
+    "demo",
+    "context_budget_plan",
+    "patch_plan",
+    "repo_map",
+    "agent_cost_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 71,
+   "listed_as": "All-Hands-AI/OpenHands",
+   "canonical": "OpenHands/OpenHands",
+   "verdict": "integrated",
+   "programme_slug": "openhands/openhands",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "openhands_openhands",
+   "module": "brain/empire_openhands_openhands_integration.py",
+   "ops": [
+    "demo",
+    "context_budget_plan",
+    "patch_plan",
+    "repo_map",
+    "agent_cost_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 72,
+   "listed_as": "Pythagora-io/gpt-pilot",
+   "canonical": "Pythagora-io/gpt-pilot",
+   "verdict": "integrated",
+   "programme_slug": "pythagora-io/gpt-pilot",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "pythagora_io_gpt_pilot",
+   "module": "brain/empire_pythagora_io_gpt_pilot_integration.py",
+   "ops": [
+    "demo",
+    "context_budget_plan",
+    "patch_plan",
+    "repo_map",
+    "agent_cost_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 73,
+   "listed_as": "anthropics/claude-code",
+   "canonical": "anthropics/claude-code",
+   "verdict": "integrated",
+   "programme_slug": "anthropics/claude-code",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "anthropics_claude_code",
+   "module": "brain/empire_anthropics_claude_code_integration.py",
+   "ops": [
+    "demo",
+    "capacity",
+    "quant_plan",
+    "config_review"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 74,
+   "listed_as": "google-gemini/gemini-cli",
+   "canonical": "google-gemini/gemini-cli",
+   "verdict": "integrated",
+   "programme_slug": "google-gemini/gemini-cli",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "google_gemini_gemini_cli",
+   "module": "brain/empire_google_gemini_gemini_cli_integration.py",
+   "ops": [
+    "demo",
+    "plan",
+    "score",
+    "vote",
+    "reflect",
+    "compress"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 75,
+   "listed_as": "openai/codex",
+   "canonical": "openai/codex",
+   "verdict": "integrated",
+   "programme_slug": "openai/codex",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "openai_codex",
+   "module": "brain/empire_openai_codex_integration.py",
+   "ops": [
+    "demo",
+    "plan",
+    "score",
+    "vote",
+    "reflect",
+    "compress"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 76,
+   "listed_as": "python-openxml/python-docx",
+   "canonical": "python-openxml/python-docx",
+   "verdict": "integrated",
+   "programme_slug": "python-openxml/python-docx",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "python_openxml_python_docx",
+   "module": "brain/empire_python_openxml_python_docx_integration.py",
+   "ops": [
+    "demo",
+    "parse_plan",
+    "layout_plan",
+    "table_plan",
+    "ocr_budget",
+    "extract_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 77,
+   "listed_as": "scanny/python-pptx",
+   "canonical": "scanny/python-pptx",
+   "verdict": "integrated",
+   "programme_slug": "scanny/python-pptx",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "scanny_python_pptx",
+   "module": "brain/empire_scanny_python_pptx_integration.py",
+   "ops": [
+    "demo",
+    "parse_plan",
+    "layout_plan",
+    "table_plan",
+    "ocr_budget",
+    "extract_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 78,
+   "listed_as": "jmcnamara/XlsxWriter",
+   "canonical": "jmcnamara/XlsxWriter",
+   "verdict": "integrated",
+   "programme_slug": "jmcnamara/xlsxwriter",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "jmcnamara_xlsxwriter",
+   "module": "brain/empire_jmcnamara_xlsxwriter_integration.py",
+   "ops": [
+    "demo",
+    "parse_plan",
+    "layout_plan",
+    "table_plan",
+    "ocr_budget",
+    "extract_plan"
+   ],
+   "license": "BSD-2-Clause",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 79,
+   "listed_as": "marp-team/marp",
+   "canonical": "marp-team/marp",
+   "verdict": "new",
+   "programme_slug": "marp-team/marp",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "marp_team_marp",
+   "module": "brain/empire_marp_team_marp_integration.py",
+   "ops": [
+    "demo",
+    "md_render_plan",
+    "md_ast_audit",
+    "md_safety_check"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "E:\\OKTIMAS_REPOS_210_SRC\\marp-team__marp",
+    "head": "",
+    "state": "broken"
+   }
+  },
+  {
+   "num": 80,
+   "listed_as": "comfyanonymous/ComfyUI",
+   "canonical": "Comfy-Org/ComfyUI",
+   "verdict": "integrated",
+   "programme_slug": "comfy-org/comfyui",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "comfy_org_comfyui",
+   "module": "brain/empire_comfy_org_comfyui_integration.py",
+   "ops": [
+    "demo",
+    "image_plan",
+    "enhance_plan",
+    "augment_plan"
+   ],
+   "license": "GPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 81,
+   "listed_as": "AUTOMATIC1111/stable-diffusion-webui",
+   "canonical": "AUTOMATIC1111/stable-diffusion-webui",
+   "verdict": "integrated",
+   "programme_slug": "automatic1111/stable-diffusion-webui",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "automatic1111_stable_diffusion_webui",
+   "module": "brain/empire_automatic1111_stable_diffusion_webui_integration.py",
+   "ops": [
+    "demo",
+    "detection_plan",
+    "segmentation_plan",
+    "pose_plan",
+    "ocr_plan",
+    "augmentation_plan"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 82,
+   "listed_as": "huggingface/diffusers",
+   "canonical": "huggingface/diffusers",
+   "verdict": "integrated",
+   "programme_slug": "huggingface/diffusers",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "huggingface_diffusers",
+   "module": "brain/empire_huggingface_diffusers_integration.py",
+   "ops": [
+    "demo",
+    "image_plan",
+    "enhance_plan",
+    "augment_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 83,
+   "listed_as": "Zulko/moviepy",
+   "canonical": "Zulko/moviepy",
+   "verdict": "integrated",
+   "programme_slug": "zulko/moviepy",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "zulko_moviepy",
+   "module": "brain/empire_zulko_moviepy_integration.py",
+   "ops": [
+    "demo",
+    "edit_plan",
+    "render_budget",
+    "timeline_check"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 84,
+   "listed_as": "remotion-dev/remotion",
+   "canonical": "remotion-dev/remotion",
+   "verdict": "integrated",
+   "programme_slug": "remotion-dev/remotion",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "remotion_dev_remotion",
+   "module": "brain/empire_remotion_dev_remotion_integration.py",
+   "ops": [
+    "demo",
+    "transcode_plan",
+    "scene_split",
+    "render_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 85,
+   "listed_as": "coqui-ai/TTS",
+   "canonical": "coqui-ai/TTS",
+   "verdict": "integrated",
+   "programme_slug": "coqui-ai/tts",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "coqui_ai_tts",
+   "module": "brain/empire_coqui_ai_tts_integration.py",
+   "ops": [
+    "demo",
+    "voice_asr_plan",
+    "voice_tts_plan",
+    "wakeword_plan",
+    "voice_assistant_plan",
+    "alignment_plan_speech"
+   ],
+   "license": "MPL-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 86,
+   "listed_as": "rhasspy/piper",
+   "canonical": "rhasspy/piper",
+   "verdict": "integrated",
+   "programme_slug": "rhasspy/piper",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "rhasspy_piper",
+   "module": "brain/empire_rhasspy_piper_integration.py",
+   "ops": [
+    "demo",
+    "voice_asr_plan",
+    "voice_tts_plan",
+    "wakeword_plan",
+    "voice_assistant_plan",
+    "alignment_plan_speech"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 87,
+   "listed_as": "suno-ai/bark",
+   "canonical": "suno-ai/bark",
+   "verdict": "integrated",
+   "programme_slug": "suno-ai/bark",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "suno_ai_bark",
+   "module": "brain/empire_suno_ai_bark_integration.py",
+   "ops": [
+    "demo",
+    "voice_asr_plan",
+    "voice_tts_plan",
+    "wakeword_plan",
+    "voice_assistant_plan",
+    "alignment_plan_speech"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\suno-ai__bark.tar.gz",
+    "bytes": 0,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 88,
+   "listed_as": "facebookresearch/audiocraft",
+   "canonical": "facebookresearch/audiocraft",
+   "verdict": "new",
+   "programme_slug": "facebookresearch/audiocraft",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "facebookresearch_audiocraft",
+   "module": "brain/empire_facebookresearch_audiocraft_integration.py",
+   "ops": [
+    "demo",
+    "audio_features",
+    "stem_plan",
+    "tts_plan",
+    "asr_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 89,
+   "listed_as": "fishaudio/fish-speech",
+   "canonical": "fishaudio/fish-speech",
+   "verdict": "integrated",
+   "programme_slug": "fishaudio/fish-speech",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "fishaudio_fish_speech",
+   "module": "brain/empire_fishaudio_fish_speech_integration.py",
+   "ops": [
+    "demo",
+    "asr_engine_plan",
+    "wer_budget",
+    "speech_audio_check"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 90,
+   "listed_as": "stackblitz-labs/bolt.diy",
+   "canonical": "stackblitz-labs/bolt.diy",
+   "verdict": "integrated",
+   "programme_slug": "stackblitz-labs/bolt.diy",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "stackblitz_labs_bolt_diy",
+   "module": "brain/empire_stackblitz_labs_bolt_diy_integration.py",
+   "ops": [
+    "demo",
+    "project_scaffold_plan",
+    "template_var_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 91,
+   "listed_as": "abi/screenshot-to-code",
+   "canonical": "abi/screenshot-to-code",
+   "verdict": "new",
+   "programme_slug": "abi/screenshot-to-code",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "abi_screenshot_to_code",
+   "module": "brain/empire_abi_screenshot_to_code_integration.py",
+   "ops": [
+    "demo",
+    "visual_plan",
+    "snapshot_policy",
+    "visual_diff_check"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 92,
+   "listed_as": "vercel/next.js",
+   "canonical": "vercel/next.js",
+   "verdict": "integrated",
+   "programme_slug": "vercel/next.js",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "vercel_next_js",
+   "module": "brain/empire_vercel_next_js_integration.py",
+   "ops": [
+    "demo",
+    "bundle_plan",
+    "bundle_budget",
+    "config_check"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 93,
+   "listed_as": "vercel/ai",
+   "canonical": "vercel/ai",
+   "verdict": "integrated",
+   "programme_slug": "vercel/ai",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "vercel_ai",
+   "module": "brain/empire_vercel_ai_integration.py",
+   "ops": [
+    "demo",
+    "route_model",
+    "fallback_plan",
+    "cost_estimate",
+    "gateway_rate_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 94,
+   "listed_as": "assafelovic/gpt-researcher",
+   "canonical": "assafelovic/gpt-researcher",
+   "verdict": "integrated",
+   "programme_slug": "assafelovic/gpt-researcher",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "assafelovic_gpt_researcher",
+   "module": "brain/empire_assafelovic_gpt_researcher_integration.py",
+   "ops": [
+    "demo",
+    "route",
+    "rank",
+    "chunk",
+    "graph_extract"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 95,
+   "listed_as": "stanford-oval/storm",
+   "canonical": "stanford-oval/storm",
+   "verdict": "integrated",
+   "programme_slug": "stanford-oval/storm",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "stanford_oval_storm",
+   "module": "brain/empire_stanford_oval_storm_integration.py",
+   "ops": [
+    "demo",
+    "route",
+    "rank",
+    "chunk",
+    "graph_extract"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 96,
+   "listed_as": "langchain-ai/open_deep_research",
+   "canonical": "langchain-ai/open_deep_research",
+   "verdict": "integrated",
+   "programme_slug": "langchain-ai/open_deep_research",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "langchain_ai_open_deep_research",
+   "module": "brain/empire_langchain_ai_open_deep_research_integration.py",
+   "ops": [
+    "demo",
+    "agent_spec",
+    "tool_schema",
+    "handoff_plan",
+    "agent_cost_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 97,
+   "listed_as": "dzhng/deep-research",
+   "canonical": "dzhng/deep-research",
+   "verdict": "integrated",
+   "programme_slug": "dzhng/deep-research",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "dzhng_deep_research",
+   "module": "brain/empire_dzhng_deep_research_integration.py",
+   "ops": [
+    "demo",
+    "route",
+    "rank",
+    "chunk",
+    "graph_extract"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\dzhng__deep-research.tar.gz",
+    "bytes": 39553,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 98,
+   "listed_as": "searxng/searxng",
+   "canonical": "searxng/searxng",
+   "verdict": "integrated",
+   "programme_slug": "searxng/searxng",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "searxng_searxng",
+   "module": "brain/empire_searxng_searxng_integration.py",
+   "ops": [
+    "demo",
+    "extract_text",
+    "extract_links",
+    "page_metadata",
+    "html_clean"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 99,
+   "listed_as": "firecrawl/firecrawl",
+   "canonical": "firecrawl/firecrawl",
+   "verdict": "integrated",
+   "programme_slug": "firecrawl/firecrawl",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "firecrawl_firecrawl",
+   "module": "brain/empire_firecrawl_firecrawl_integration.py",
+   "ops": [
+    "demo",
+    "extract_text",
+    "extract_links",
+    "page_metadata",
+    "html_clean"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 100,
+   "listed_as": "unclecode/crawl4ai",
+   "canonical": "unclecode/crawl4ai",
+   "verdict": "integrated",
+   "programme_slug": "unclecode/crawl4ai",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "unclecode_crawl4ai",
+   "module": "brain/empire_unclecode_crawl4ai_integration.py",
+   "ops": [
+    "demo",
+    "extract_text",
+    "extract_links",
+    "page_metadata",
+    "html_clean"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 101,
+   "listed_as": "jina-ai/reader",
+   "canonical": "jina-ai/reader",
+   "verdict": "integrated",
+   "programme_slug": "jina-ai/reader",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "jina_ai_reader",
+   "module": "brain/empire_jina_ai_reader_integration.py",
+   "ops": [
+    "demo",
+    "extract_text",
+    "extract_links",
+    "page_metadata",
+    "html_clean"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 102,
+   "listed_as": "scrapy/scrapy",
+   "canonical": "scrapy/scrapy",
+   "verdict": "integrated",
+   "programme_slug": "scrapy/scrapy",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "scrapy_scrapy",
+   "module": "brain/empire_scrapy_scrapy_integration.py",
+   "ops": [
+    "demo",
+    "extract_text",
+    "extract_links",
+    "page_metadata",
+    "html_clean"
+   ],
+   "license": "BSD-3-Clause",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 103,
+   "listed_as": "apify/crawlee",
+   "canonical": "apify/crawlee",
+   "verdict": "integrated",
+   "programme_slug": "apify/crawlee",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "apify_crawlee",
+   "module": "brain/empire_apify_crawlee_integration.py",
+   "ops": [
+    "demo",
+    "extract_text",
+    "extract_links",
+    "page_metadata",
+    "html_clean"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 104,
+   "listed_as": "lukasschwab/arxiv.py",
+   "canonical": "lukasschwab/arxiv.py",
+   "verdict": "integrated",
+   "programme_slug": "lukasschwab/arxiv.py",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "lukasschwab_arxiv_py",
+   "module": "brain/empire_lukasschwab_arxiv_py_integration.py",
+   "ops": [
+    "demo",
+    "doi_normalize",
+    "citation_parse",
+    "metadata_check"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\lukasschwab__arxiv.py.tar.gz",
+    "bytes": 180400,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 105,
+   "listed_as": "LibreTranslate/LibreTranslate",
+   "canonical": "LibreTranslate/LibreTranslate",
+   "verdict": "new",
+   "programme_slug": "libretranslate/libretranslate",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "libretranslate_libretranslate",
+   "module": "brain/empire_libretranslate_libretranslate_integration.py",
+   "ops": [
+    "demo",
+    "l10n_plan",
+    "locale_check",
+    "locale_matrix"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 106,
+   "listed_as": "argosopentech/argos-translate",
+   "canonical": "argosopentech/argos-translate",
+   "verdict": "new",
+   "programme_slug": "argosopentech/argos-translate",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "argosopentech_argos_translate",
+   "module": "brain/empire_argosopentech_argos_translate_integration.py",
+   "ops": [
+    "demo",
+    "l10n_plan",
+    "locale_check",
+    "locale_matrix"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "E:\\OKTIMAS_REPOS_210_SRC\\argosopentech__argos-translate",
+    "head": "",
+    "state": "broken"
+   }
+  },
+  {
+   "num": 107,
+   "listed_as": "slackapi/bolt-python",
+   "canonical": "slackapi/bolt-python",
+   "verdict": "integrated",
+   "programme_slug": "slackapi/bolt-python",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "slackapi_bolt_python",
+   "module": "brain/empire_slackapi_bolt_python_integration.py",
+   "ops": [
+    "demo",
+    "usage_rating",
+    "sla_breach",
+    "capacity_plan",
+    "cdr_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 108,
+   "listed_as": "slackapi/bolt-js",
+   "canonical": "slackapi/bolt-js",
+   "verdict": "integrated",
+   "programme_slug": "slackapi/bolt-js",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "slackapi_bolt_js",
+   "module": "brain/empire_slackapi_bolt_js_integration.py",
+   "ops": [
+    "demo",
+    "usage_rating",
+    "sla_breach",
+    "capacity_plan",
+    "cdr_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 109,
+   "listed_as": "twilio/twilio-python",
+   "canonical": "twilio/twilio-python",
+   "verdict": "integrated",
+   "programme_slug": "twilio/twilio-python",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "twilio_twilio_python",
+   "module": "brain/empire_twilio_twilio_python_integration.py",
+   "ops": [
+    "demo",
+    "plan",
+    "score",
+    "compress"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 110,
+   "listed_as": "pipecat-ai/pipecat",
+   "canonical": "pipecat-ai/pipecat",
+   "verdict": "integrated",
+   "programme_slug": "pipecat-ai/pipecat",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "pipecat_ai_pipecat",
+   "module": "brain/empire_pipecat_ai_pipecat_integration.py",
+   "ops": [
+    "demo",
+    "voice_asr_plan",
+    "voice_tts_plan",
+    "wakeword_plan",
+    "voice_assistant_plan",
+    "alignment_plan_speech"
+   ],
+   "license": "BSD-2-Clause",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 111,
+   "listed_as": "livekit/agents",
+   "canonical": "livekit/agents",
+   "verdict": "integrated",
+   "programme_slug": "livekit/agents",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "livekit_agents",
+   "module": "brain/empire_livekit_agents_integration.py",
+   "ops": [
+    "demo",
+    "asr_plan",
+    "model_quality_check",
+    "inference_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 112,
+   "listed_as": "vocodedev/vocode-core",
+   "canonical": "vocodedev/vocode-core",
+   "verdict": "new",
+   "programme_slug": "vocodedev/vocode-core",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "vocodedev_vocode_core",
+   "module": "brain/empire_vocodedev_vocode_core_integration.py",
+   "ops": [
+    "demo",
+    "voice_asr_plan",
+    "voice_tts_plan",
+    "wakeword_plan",
+    "voice_assistant_plan",
+    "alignment_plan_speech"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 113,
+   "listed_as": "chatwoot/chatwoot",
+   "canonical": "chatwoot/chatwoot",
+   "verdict": "integrated",
+   "programme_slug": "chatwoot/chatwoot",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "chatwoot_chatwoot",
+   "module": "brain/empire_chatwoot_chatwoot_integration.py",
+   "ops": [
+    "demo",
+    "crm_plan",
+    "pipeline_check",
+    "ticket_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 114,
+   "listed_as": "zammad/zammad",
+   "canonical": "zammad/zammad",
+   "verdict": "integrated",
+   "programme_slug": "zammad/zammad",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "zammad_zammad",
+   "module": "brain/empire_zammad_zammad_integration.py",
+   "ops": [
+    "demo",
+    "plan",
+    "score",
+    "compress"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 115,
+   "listed_as": "frappe/helpdesk",
+   "canonical": "frappe/helpdesk",
+   "verdict": "integrated",
+   "programme_slug": "frappe/helpdesk",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "frappe_helpdesk",
+   "module": "brain/empire_frappe_helpdesk_integration.py",
+   "ops": [
+    "demo",
+    "module_map",
+    "erp_ledger_plan",
+    "stock_plan",
+    "payroll_plan"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 116,
+   "listed_as": "WhiskeySockets/Baileys",
+   "canonical": "WhiskeySockets/Baileys",
+   "verdict": "integrated",
+   "programme_slug": "whiskeysockets/baileys",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "whiskeysockets_baileys",
+   "module": "brain/empire_whiskeysockets_baileys_integration.py",
+   "ops": [
+    "demo",
+    "topology_plan",
+    "delivery_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 117,
+   "listed_as": "pedroslopez/whatsapp-web.js",
+   "canonical": "wwebjs/whatsapp-web.js",
+   "verdict": "integrated",
+   "programme_slug": "wwebjs/whatsapp-web.js",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "wwebjs_whatsapp_web_js",
+   "module": "brain/empire_wwebjs_whatsapp_web_js_integration.py",
+   "ops": [
+    "demo",
+    "plan",
+    "score",
+    "compress"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 118,
+   "listed_as": "twentyhq/twenty",
+   "canonical": "twentyhq/twenty",
+   "verdict": "integrated",
+   "programme_slug": "twentyhq/twenty",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "twentyhq_twenty",
+   "module": "brain/empire_twentyhq_twenty_integration.py",
+   "ops": [
+    "demo",
+    "crm_plan",
+    "pipeline_check",
+    "ticket_budget"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 119,
+   "listed_as": "frappe/erpnext",
+   "canonical": "frappe/erpnext",
+   "verdict": "integrated",
+   "programme_slug": "frappe/erpnext",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "frappe_erpnext",
+   "module": "brain/empire_frappe_erpnext_integration.py",
+   "ops": [
+    "demo",
+    "deploy_plan",
+    "service_catalog",
+    "rollback_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 120,
+   "listed_as": "odoo/odoo",
+   "canonical": "odoo/odoo",
+   "verdict": "integrated",
+   "programme_slug": "odoo/odoo",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "odoo_odoo",
+   "module": "brain/empire_odoo_odoo_integration.py",
+   "ops": [
+    "demo",
+    "deploy_plan",
+    "service_catalog",
+    "rollback_plan"
+   ],
+   "license": "LGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 121,
+   "listed_as": "frappe/hrms",
+   "canonical": "frappe/hrms",
+   "verdict": "integrated",
+   "programme_slug": "frappe/hrms",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "frappe_hrms",
+   "module": "brain/empire_frappe_hrms_integration.py",
+   "ops": [
+    "demo",
+    "module_map",
+    "erp_ledger_plan",
+    "stock_plan",
+    "payroll_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 122,
+   "listed_as": "akaunting/akaunting",
+   "canonical": "akaunting/akaunting",
+   "verdict": "integrated",
+   "programme_slug": "akaunting/akaunting",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "akaunting_akaunting",
+   "module": "brain/empire_akaunting_akaunting_integration.py",
+   "ops": [
+    "demo",
+    "ledger_balance",
+    "invoice_plan",
+    "billing_meter",
+    "reconciliation"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 123,
+   "listed_as": "invoiceninja/invoiceninja",
+   "canonical": "invoiceninja/invoiceninja",
+   "verdict": "integrated",
+   "programme_slug": "invoiceninja/invoiceninja",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "invoiceninja_invoiceninja",
+   "module": "brain/empire_invoiceninja_invoiceninja_integration.py",
+   "ops": [
+    "demo",
+    "ledger_balance",
+    "invoice_plan",
+    "billing_meter",
+    "reconciliation"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 124,
+   "listed_as": "InvoiceShelf/InvoiceShelf",
+   "canonical": "InvoiceShelf/InvoiceShelf",
+   "verdict": "new",
+   "programme_slug": "invoiceshelf/invoiceshelf",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "invoiceshelf_invoiceshelf",
+   "module": "brain/empire_invoiceshelf_invoiceshelf_integration.py",
+   "ops": [
+    "demo",
+    "invoice_format",
+    "id_check",
+    "tax_calc",
+    "fx_convert"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 125,
+   "listed_as": "firefly-iii/firefly-iii",
+   "canonical": "firefly-iii/firefly-iii",
+   "verdict": "integrated",
+   "programme_slug": "firefly-iii/firefly-iii",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "firefly_iii_firefly_iii",
+   "module": "brain/empire_firefly_iii_firefly_iii_integration.py",
+   "ops": [
+    "demo",
+    "ledger_balance",
+    "invoice_plan",
+    "billing_meter",
+    "reconciliation"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 126,
+   "listed_as": "actualbudget/actual",
+   "canonical": "actualbudget/actual",
+   "verdict": "integrated",
+   "programme_slug": "actualbudget/actual",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "actualbudget_actual",
+   "module": "brain/empire_actualbudget_actual_integration.py",
+   "ops": [
+    "demo",
+    "ledger_balance",
+    "invoice_plan",
+    "billing_meter",
+    "reconciliation"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 127,
+   "listed_as": "makeplane/plane",
+   "canonical": "makeplane/plane",
+   "verdict": "integrated",
+   "programme_slug": "makeplane/plane",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "makeplane_plane",
+   "module": "brain/empire_makeplane_plane_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 128,
+   "listed_as": "knadh/listmonk",
+   "canonical": "knadh/listmonk",
+   "verdict": "integrated",
+   "programme_slug": "knadh/listmonk",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "knadh_listmonk",
+   "module": "brain/empire_knadh_listmonk_integration.py",
+   "ops": [
+    "demo",
+    "campaign_plan",
+    "list_hygiene",
+    "send_budget",
+    "deliverability_check"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 129,
+   "listed_as": "mautic/mautic",
+   "canonical": "mautic/mautic",
+   "verdict": "integrated",
+   "programme_slug": "mautic/mautic",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "mautic_mautic",
+   "module": "brain/empire_mautic_mautic_integration.py",
+   "ops": [
+    "demo",
+    "campaign_plan",
+    "list_hygiene",
+    "send_budget",
+    "deliverability_check"
+   ],
+   "license": "GPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 130,
+   "listed_as": "GoogleChrome/lighthouse",
+   "canonical": "GoogleChrome/lighthouse",
+   "verdict": "integrated",
+   "programme_slug": "googlechrome/lighthouse",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "googlechrome_lighthouse",
+   "module": "brain/empire_googlechrome_lighthouse_integration.py",
+   "ops": [
+    "demo",
+    "profile_plan",
+    "hotspot_report",
+    "roofline_check",
+    "trace_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 131,
+   "listed_as": "louislam/uptime-kuma",
+   "canonical": "louislam/uptime-kuma",
+   "verdict": "integrated",
+   "programme_slug": "louislam/uptime-kuma",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "louislam_uptime_kuma",
+   "module": "brain/empire_louislam_uptime_kuma_integration.py",
+   "ops": [
+    "demo",
+    "monitor_plan",
+    "alert_check",
+    "monitor_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 132,
+   "listed_as": "netdata/netdata",
+   "canonical": "netdata/netdata",
+   "verdict": "integrated",
+   "programme_slug": "netdata/netdata",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "netdata_netdata",
+   "module": "brain/empire_netdata_netdata_integration.py",
+   "ops": [
+    "demo",
+    "monitor_plan",
+    "alert_check",
+    "monitor_budget"
+   ],
+   "license": "GPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 133,
+   "listed_as": "pandas-dev/pandas",
+   "canonical": "pandas-dev/pandas",
+   "verdict": "integrated",
+   "programme_slug": "pandas-dev/pandas",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "pandas_dev_pandas",
+   "module": "brain/empire_pandas_dev_pandas_integration.py",
+   "ops": [
+    "demo",
+    "df_plan",
+    "dtype_check",
+    "df_budget"
+   ],
+   "license": "BSD-3-Clause",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 134,
+   "listed_as": "pola-rs/polars",
+   "canonical": "pola-rs/polars",
+   "verdict": "integrated",
+   "programme_slug": "pola-rs/polars",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "pola_rs_polars",
+   "module": "brain/empire_pola_rs_polars_integration.py",
+   "ops": [
+    "demo",
+    "partition_plan",
+    "compaction_plan",
+    "table_design",
+    "query_cost"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 135,
+   "listed_as": "duckdb/duckdb",
+   "canonical": "duckdb/duckdb",
+   "verdict": "integrated",
+   "programme_slug": "duckdb/duckdb",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "duckdb_duckdb",
+   "module": "brain/empire_duckdb_duckdb_integration.py",
+   "ops": [
+    "demo",
+    "partition_plan",
+    "compaction_plan",
+    "table_design",
+    "query_cost"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 136,
+   "listed_as": "OpenRefine/OpenRefine",
+   "canonical": "OpenRefine/OpenRefine",
+   "verdict": "new",
+   "programme_slug": "openrefine/openrefine",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "openrefine_openrefine",
+   "module": "brain/empire_openrefine_openrefine_integration.py",
+   "ops": [
+    "demo",
+    "profile_table",
+    "eda_report",
+    "outlier_scan"
+   ],
+   "license": "BSD-3-Clause",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 137,
+   "listed_as": "great-expectations/great_expectations",
+   "canonical": "fivetran/great_expectations",
+   "verdict": "integrated",
+   "programme_slug": "great-expectations/great_expectations",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "great_expectations_great_expectations",
+   "module": "brain/empire_great_expectations_great_expectations_integration.py",
+   "ops": [
+    "demo",
+    "partition_plan",
+    "compaction_plan",
+    "table_design",
+    "query_cost"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 138,
+   "listed_as": "vanna-ai/vanna",
+   "canonical": "vanna-ai/vanna",
+   "verdict": "integrated",
+   "programme_slug": "vanna-ai/vanna",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "vanna_ai_vanna",
+   "module": "brain/empire_vanna_ai_vanna_integration.py",
+   "ops": [
+    "demo",
+    "partition_plan",
+    "compaction_plan",
+    "table_design",
+    "query_cost"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 139,
+   "listed_as": "defog-ai/sqlcoder",
+   "canonical": "defog-ai/sqlcoder",
+   "verdict": "integrated",
+   "programme_slug": "defog-ai/sqlcoder",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "defog_ai_sqlcoder",
+   "module": "brain/empire_defog_ai_sqlcoder_integration.py",
+   "ops": [
+    "demo",
+    "dbres_plan",
+    "query_plan_check",
+    "dbres_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\defog-ai__sqlcoder.tar.gz",
+    "bytes": 1391189,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 140,
+   "listed_as": "dbt-labs/dbt-core",
+   "canonical": "dbt-labs/dbt",
+   "verdict": "integrated",
+   "programme_slug": "dbt-labs/dbt-core",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "dbt_labs_dbt_core",
+   "module": "brain/empire_dbt_labs_dbt_core_integration.py",
+   "ops": [
+    "demo",
+    "partition_plan",
+    "compaction_plan",
+    "table_design",
+    "query_cost"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 141,
+   "listed_as": "facebook/prophet",
+   "canonical": "meta/prophet",
+   "verdict": "integrated",
+   "programme_slug": "facebook/prophet",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "facebook_prophet",
+   "module": "brain/empire_facebook_prophet_integration.py",
+   "ops": [
+    "demo",
+    "stat_plan",
+    "assumption_check",
+    "power_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 142,
+   "listed_as": "unit8co/darts",
+   "canonical": "unit8co/darts",
+   "verdict": "integrated",
+   "programme_slug": "unit8co/darts",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "unit8co_darts",
+   "module": "brain/empire_unit8co_darts_integration.py",
+   "ops": [
+    "demo",
+    "stat_plan",
+    "assumption_check",
+    "power_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 143,
+   "listed_as": "yzhao062/pyod",
+   "canonical": "yzhao062/pyod",
+   "verdict": "integrated",
+   "programme_slug": "yzhao062/pyod",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "yzhao062_pyod",
+   "module": "brain/empire_yzhao062_pyod_integration.py",
+   "ops": [
+    "demo",
+    "ml_plan",
+    "ml_config_check",
+    "ml_memory_budget"
+   ],
+   "license": "BSD-2-Clause",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 144,
+   "listed_as": "apache/superset",
+   "canonical": "apache/superset",
+   "verdict": "integrated",
+   "programme_slug": "apache/superset",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "apache_superset",
+   "module": "brain/empire_apache_superset_integration.py",
+   "ops": [
+    "demo",
+    "bi_plan",
+    "metric_check",
+    "bi_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 145,
+   "listed_as": "metabase/metabase",
+   "canonical": "metabase/metabase",
+   "verdict": "integrated",
+   "programme_slug": "metabase/metabase",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "metabase_metabase",
+   "module": "brain/empire_metabase_metabase_integration.py",
+   "ops": [
+    "demo",
+    "bi_plan",
+    "metric_check",
+    "bi_budget"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 146,
+   "listed_as": "grafana/grafana",
+   "canonical": "grafana/grafana",
+   "verdict": "integrated",
+   "programme_slug": "grafana/grafana",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "grafana_grafana",
+   "module": "brain/empire_grafana_grafana_integration.py",
+   "ops": [
+    "demo",
+    "check_plan",
+    "slo_plan",
+    "status_page_plan"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 147,
+   "listed_as": "streamlit/streamlit",
+   "canonical": "streamlit/streamlit",
+   "verdict": "integrated",
+   "programme_slug": "streamlit/streamlit",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "streamlit_streamlit",
+   "module": "brain/empire_streamlit_streamlit_integration.py",
+   "ops": [
+    "demo",
+    "dashboard_plan",
+    "callback_check",
+    "dashboard_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 148,
+   "listed_as": "gradio-app/gradio",
+   "canonical": "gradio-app/gradio",
+   "verdict": "integrated",
+   "programme_slug": "gradio-app/gradio",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "gradio_app_gradio",
+   "module": "brain/empire_gradio_app_gradio_integration.py",
+   "ops": [
+    "demo",
+    "dashboard_plan",
+    "callback_check",
+    "dashboard_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 149,
+   "listed_as": "plotly/plotly.py",
+   "canonical": "plotly/plotly.py",
+   "verdict": "integrated",
+   "programme_slug": "plotly/plotly.py",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "plotly_plotly_py",
+   "module": "brain/empire_plotly_plotly_py_integration.py",
+   "ops": [
+    "demo",
+    "viz_plan",
+    "viz_check",
+    "chart_budget"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 150,
+   "listed_as": "n8n-io/n8n",
+   "canonical": "n8n-io/n8n",
+   "verdict": "integrated",
+   "programme_slug": "n8n-io/n8n",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "n8n_io_n8n",
+   "module": "brain/empire_n8n_io_n8n_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 151,
+   "listed_as": "activepieces/activepieces",
+   "canonical": "activepieces/activepieces",
+   "verdict": "integrated",
+   "programme_slug": "activepieces/activepieces",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "activepieces_activepieces",
+   "module": "brain/empire_activepieces_activepieces_integration.py",
+   "ops": [
+    "demo",
+    "orchestration_check",
+    "signal_wait_plan",
+    "durable_exec_plan",
+    "saga_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 152,
+   "listed_as": "huginn/huginn",
+   "canonical": "huginn/huginn",
+   "verdict": "integrated",
+   "programme_slug": "huginn/huginn",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "huginn_huginn",
+   "module": "brain/empire_huginn_huginn_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 153,
+   "listed_as": "windmill-labs/windmill",
+   "canonical": "windmill-labs/windmill",
+   "verdict": "integrated",
+   "programme_slug": "windmill-labs/windmill",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "windmill_labs_windmill",
+   "module": "brain/empire_windmill_labs_windmill_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 154,
+   "listed_as": "node-red/node-red",
+   "canonical": "node-red/node-red",
+   "verdict": "integrated",
+   "programme_slug": "node-red/node-red",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "node_red_node_red",
+   "module": "brain/empire_node_red_node_red_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 155,
+   "listed_as": "temporalio/temporal",
+   "canonical": "temporalio/temporal",
+   "verdict": "integrated",
+   "programme_slug": "temporalio/temporal",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "temporalio_temporal",
+   "module": "brain/empire_temporalio_temporal_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 156,
+   "listed_as": "apache/airflow",
+   "canonical": "apache/airflow",
+   "verdict": "integrated",
+   "programme_slug": "apache/airflow",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "apache_airflow",
+   "module": "brain/empire_apache_airflow_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 157,
+   "listed_as": "PrefectHQ/prefect",
+   "canonical": "PrefectHQ/prefect",
+   "verdict": "integrated",
+   "programme_slug": "prefecthq/prefect",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "prefecthq_prefect",
+   "module": "brain/empire_prefecthq_prefect_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 158,
+   "listed_as": "dagster-io/dagster",
+   "canonical": "dagster-io/dagster",
+   "verdict": "integrated",
+   "programme_slug": "dagster-io/dagster",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "dagster_io_dagster",
+   "module": "brain/empire_dagster_io_dagster_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 159,
+   "listed_as": "langgenius/dify",
+   "canonical": "langgenius/dify",
+   "verdict": "integrated",
+   "programme_slug": "langgenius/dify",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "langgenius_dify",
+   "module": "brain/empire_langgenius_dify_integration.py",
+   "ops": [
+    "demo",
+    "route",
+    "rank",
+    "chunk",
+    "graph_extract"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 160,
+   "listed_as": "FlowiseAI/Flowise",
+   "canonical": "FlowiseAI/Flowise",
+   "verdict": "integrated",
+   "programme_slug": "flowiseai/flowise",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "flowiseai_flowise",
+   "module": "brain/empire_flowiseai_flowise_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 161,
+   "listed_as": "langflow-ai/langflow",
+   "canonical": "langflow-ai/langflow",
+   "verdict": "integrated",
+   "programme_slug": "langflow-ai/langflow",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "langflow_ai_langflow",
+   "module": "brain/empire_langflow_ai_langflow_integration.py",
+   "ops": [
+    "demo",
+    "durable_exec_plan",
+    "saga_plan",
+    "signal_wait_plan",
+    "orchestration_check"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 162,
+   "listed_as": "home-assistant/core",
+   "canonical": "home-assistant/core",
+   "verdict": "integrated",
+   "programme_slug": "home-assistant/core",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "home_assistant_core",
+   "module": "brain/empire_home_assistant_core_integration.py",
+   "ops": [
+    "demo",
+    "home_plan",
+    "device_check",
+    "iot_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 163,
+   "listed_as": "eclipse/mosquitto",
+   "canonical": "eclipse-mosquitto/mosquitto",
+   "verdict": "integrated",
+   "programme_slug": "eclipse-mosquitto/mosquitto",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "eclipse_mosquitto_mosquitto",
+   "module": "brain/empire_eclipse_mosquitto_mosquitto_integration.py",
+   "ops": [
+    "demo",
+    "home_plan",
+    "device_check",
+    "iot_budget"
+   ],
+   "license": "EPL-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 164,
+   "listed_as": "ros2/ros2",
+   "canonical": "ros2/ros2",
+   "verdict": "integrated",
+   "programme_slug": "ros2/ros2",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "ros2_ros2",
+   "module": "brain/empire_ros2_ros2_integration.py",
+   "ops": [
+    "demo",
+    "ros_graph_plan",
+    "qos_profile",
+    "tf_tree_check",
+    "launch_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\ros2__ros2.tar.gz",
+    "bytes": 106644,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 165,
+   "listed_as": "huggingface/lerobot",
+   "canonical": "huggingface/lerobot",
+   "verdict": "integrated",
+   "programme_slug": "huggingface/lerobot",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "huggingface_lerobot",
+   "module": "brain/empire_huggingface_lerobot_integration.py",
+   "ops": [
+    "demo",
+    "model_card",
+    "config_review",
+    "quant_plan",
+    "train_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 166,
+   "listed_as": "immich-app/immich",
+   "canonical": "immich-app/immich",
+   "verdict": "integrated",
+   "programme_slug": "immich-app/immich",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "immich_app_immich",
+   "module": "brain/empire_immich_app_immich_integration.py",
+   "ops": [
+    "demo",
+    "backup_plan",
+    "deploy_plan",
+    "service_catalog",
+    "rollback_plan"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 167,
+   "listed_as": "photoprism/photoprism",
+   "canonical": "photoprism/photoprism",
+   "verdict": "integrated",
+   "programme_slug": "photoprism/photoprism",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "photoprism_photoprism",
+   "module": "brain/empire_photoprism_photoprism_integration.py",
+   "ops": [
+    "demo",
+    "photo_plan",
+    "photo_metadata_schema",
+    "library_plan"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 168,
+   "listed_as": "ente-io/ente",
+   "canonical": "ente/ente",
+   "verdict": "integrated",
+   "programme_slug": "ente/ente",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "ente_ente",
+   "module": "brain/empire_ente_ente_integration.py",
+   "ops": [
+    "demo",
+    "photo_plan",
+    "photo_metadata_schema",
+    "library_plan"
+   ],
+   "license": "AGPL-3.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 169,
+   "listed_as": "mem0ai/mem0",
+   "canonical": "mem0ai/mem0",
+   "verdict": "integrated",
+   "programme_slug": "mem0ai/mem0",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "mem0ai_mem0",
+   "module": "brain/empire_mem0ai_mem0_integration.py",
+   "ops": [
+    "demo",
+    "rank",
+    "chunk",
+    "temporal",
+    "compress"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 170,
+   "listed_as": "letta-ai/letta",
+   "canonical": "letta-ai/letta",
+   "verdict": "integrated",
+   "programme_slug": "letta-ai/letta",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "letta_ai_letta",
+   "module": "brain/empire_letta_ai_letta_integration.py",
+   "ops": [
+    "demo",
+    "agent_spec",
+    "tool_schema",
+    "handoff_plan",
+    "agent_cost_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 171,
+   "listed_as": "chroma-core/chroma",
+   "canonical": "chroma-core/chroma",
+   "verdict": "integrated",
+   "programme_slug": "chroma-core/chroma",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "chroma_core_chroma",
+   "module": "brain/empire_chroma_core_chroma_integration.py",
+   "ops": [
+    "demo",
+    "ann_config",
+    "index_plan",
+    "recall_estimate",
+    "vector_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 172,
+   "listed_as": "qdrant/qdrant",
+   "canonical": "qdrant/qdrant",
+   "verdict": "integrated",
+   "programme_slug": "qdrant/qdrant",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "qdrant_qdrant",
+   "module": "brain/empire_qdrant_qdrant_integration.py",
+   "ops": [
+    "demo",
+    "ann_config",
+    "index_plan",
+    "recall_estimate",
+    "vector_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 173,
+   "listed_as": "milvus-io/milvus",
+   "canonical": "milvus-io/milvus",
+   "verdict": "integrated",
+   "programme_slug": "milvus-io/milvus",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "milvus_io_milvus",
+   "module": "brain/empire_milvus_io_milvus_integration.py",
+   "ops": [
+    "demo",
+    "ann_config",
+    "index_plan",
+    "recall_estimate",
+    "vector_budget"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 174,
+   "listed_as": "weaviate/weaviate",
+   "canonical": "weaviate/weaviate",
+   "verdict": "integrated",
+   "programme_slug": "weaviate/weaviate",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "weaviate_weaviate",
+   "module": "brain/empire_weaviate_weaviate_integration.py",
+   "ops": [
+    "demo",
+    "ann_config",
+    "index_plan",
+    "recall_estimate",
+    "vector_budget"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 175,
+   "listed_as": "pgvector/pgvector",
+   "canonical": "pgvector/pgvector",
+   "verdict": "integrated",
+   "programme_slug": "pgvector/pgvector",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "pgvector_pgvector",
+   "module": "brain/empire_pgvector_pgvector_integration.py",
+   "ops": [
+    "demo",
+    "ann_config",
+    "index_plan",
+    "recall_estimate",
+    "vector_budget"
+   ],
+   "license": "ISC",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\pgvector__pgvector.tar.gz",
+    "bytes": 151018,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 176,
+   "listed_as": "guardrails-ai/guardrails",
+   "canonical": "guardrails-ai/guardrails",
+   "verdict": "integrated",
+   "programme_slug": "guardrails-ai/guardrails",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "guardrails_ai_guardrails",
+   "module": "brain/empire_guardrails_ai_guardrails_integration.py",
+   "ops": [
+    "demo",
+    "ioc_extract",
+    "engagement_plan",
+    "finding_triage",
+    "detonation_plan",
+    "attack_map"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 177,
+   "listed_as": "NVIDIA/NeMo-Guardrails",
+   "canonical": "NVIDIA-NeMo/Guardrails",
+   "verdict": "integrated",
+   "programme_slug": "nvidia/nemo-guardrails",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "nvidia_nemo_guardrails",
+   "module": "brain/empire_nvidia_nemo_guardrails_integration.py",
+   "ops": [
+    "demo",
+    "attack_plan",
+    "robustness_check",
+    "model_scan_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 178,
+   "listed_as": "protectai/llm-guard",
+   "canonical": "protectai/llm-guard",
+   "verdict": "integrated",
+   "programme_slug": "protectai/llm-guard",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "protectai_llm_guard",
+   "module": "brain/empire_protectai_llm_guard_integration.py",
+   "ops": [
+    "demo",
+    "ioc_extract",
+    "engagement_plan",
+    "finding_triage",
+    "detonation_plan",
+    "attack_map"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 179,
+   "listed_as": "NVIDIA/garak",
+   "canonical": "NVIDIA/garak",
+   "verdict": "integrated",
+   "programme_slug": "nvidia/garak",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "nvidia_garak",
+   "module": "brain/empire_nvidia_garak_integration.py",
+   "ops": [
+    "demo",
+    "ioc_extract",
+    "engagement_plan",
+    "finding_triage",
+    "detonation_plan",
+    "attack_map"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 180,
+   "listed_as": "Azure/PyRIT",
+   "canonical": "Azure/PyRIT",
+   "verdict": "integrated",
+   "programme_slug": "azure/pyrit",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "azure_pyrit",
+   "module": "brain/empire_azure_pyrit_integration.py",
+   "ops": [
+    "demo",
+    "attack_plan",
+    "robustness_check",
+    "model_scan_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\azure__pyrit.tar.gz",
+    "bytes": 1304911,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 181,
+   "listed_as": "langfuse/langfuse",
+   "canonical": "langfuse/langfuse",
+   "verdict": "integrated",
+   "programme_slug": "langfuse/langfuse",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "langfuse_langfuse",
+   "module": "brain/empire_langfuse_langfuse_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 182,
+   "listed_as": "Arize-ai/phoenix",
+   "canonical": "Arize-ai/phoenix",
+   "verdict": "integrated",
+   "programme_slug": "arize-ai/phoenix",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "arize_ai_phoenix",
+   "module": "brain/empire_arize_ai_phoenix_integration.py",
+   "ops": [
+    "demo",
+    "route",
+    "rank",
+    "chunk",
+    "graph_extract"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 183,
+   "listed_as": "comet-ml/opik",
+   "canonical": "comet-ml/opik",
+   "verdict": "integrated",
+   "programme_slug": "comet-ml/opik",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "comet_ml_opik",
+   "module": "brain/empire_comet_ml_opik_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 184,
+   "listed_as": "traceloop/openllmetry",
+   "canonical": "traceloop/openllmetry",
+   "verdict": "integrated",
+   "programme_slug": "traceloop/openllmetry",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "traceloop_openllmetry",
+   "module": "brain/empire_traceloop_openllmetry_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 185,
+   "listed_as": "AgentOps-AI/agentops",
+   "canonical": "AgentOps-AI/agentops",
+   "verdict": "integrated",
+   "programme_slug": "agentops-ai/agentops",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "agentops_ai_agentops",
+   "module": "brain/empire_agentops_ai_agentops_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 186,
+   "listed_as": "promptfoo/promptfoo",
+   "canonical": "promptfoo/promptfoo",
+   "verdict": "integrated",
+   "programme_slug": "promptfoo/promptfoo",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "promptfoo_promptfoo",
+   "module": "brain/empire_promptfoo_promptfoo_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 187,
+   "listed_as": "confident-ai/deepeval",
+   "canonical": "confident-ai/deepeval",
+   "verdict": "integrated",
+   "programme_slug": "confident-ai/deepeval",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "confident_ai_deepeval",
+   "module": "brain/empire_confident_ai_deepeval_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 188,
+   "listed_as": "explodinggradients/ragas",
+   "canonical": "vibrantlabsai/ragas",
+   "verdict": "integrated",
+   "programme_slug": "explodinggradients/ragas",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "explodinggradients_ragas",
+   "module": "brain/empire_explodinggradients_ragas_integration.py",
+   "ops": [
+    "demo",
+    "route",
+    "rank",
+    "chunk",
+    "graph_extract"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 189,
+   "listed_as": "openai/evals",
+   "canonical": "openai/evals",
+   "verdict": "integrated",
+   "programme_slug": "openai/evals",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "openai_evals",
+   "module": "brain/empire_openai_evals_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 190,
+   "listed_as": "UKGovernmentBEIS/inspect_ai",
+   "canonical": "UKGovernmentBEIS/inspect_ai",
+   "verdict": "integrated",
+   "programme_slug": "ukgovernmentbeis/inspect_ai",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "ukgovernmentbeis_inspect_ai",
+   "module": "brain/empire_ukgovernmentbeis_inspect_ai_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 191,
+   "listed_as": "BerriAI/litellm",
+   "canonical": "BerriAI/litellm",
+   "verdict": "integrated",
+   "programme_slug": "berriai/litellm",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "berriai_litellm",
+   "module": "brain/empire_berriai_litellm_integration.py",
+   "ops": [
+    "demo",
+    "route_model",
+    "fallback_plan",
+    "cost_estimate",
+    "gateway_rate_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 192,
+   "listed_as": "Portkey-AI/gateway",
+   "canonical": "Portkey-AI/gateway",
+   "verdict": "integrated",
+   "programme_slug": "portkey-ai/gateway",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "portkey_ai_gateway",
+   "module": "brain/empire_portkey_ai_gateway_integration.py",
+   "ops": [
+    "demo",
+    "capacity",
+    "quant_plan",
+    "config_review"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 193,
+   "listed_as": "princeton-nlp/SWE-bench",
+   "canonical": "SWE-bench/SWE-bench",
+   "verdict": "integrated",
+   "programme_slug": "swe-bench/swe-bench",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "swe_bench_swe_bench",
+   "module": "brain/empire_swe_bench_swe_bench_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 194,
+   "listed_as": "xlang-ai/OSWorld",
+   "canonical": "xlang-ai/OSWorld",
+   "verdict": "integrated",
+   "programme_slug": "xlang-ai/osworld",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "xlang_ai_osworld",
+   "module": "brain/empire_xlang_ai_osworld_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 195,
+   "listed_as": "web-arena-x/webarena",
+   "canonical": "web-arena-x/webarena",
+   "verdict": "integrated",
+   "programme_slug": "web-arena-x/webarena",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "web_arena_x_webarena",
+   "module": "brain/empire_web_arena_x_webarena_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 196,
+   "listed_as": "ServiceNow/BrowserGym",
+   "canonical": "ServiceNow/BrowserGym",
+   "verdict": "new",
+   "programme_slug": "servicenow/browsergym",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "servicenow_browsergym",
+   "module": "brain/empire_servicenow_browsergym_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\servicenow__browsergym.tar.gz",
+    "bytes": 605950,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 197,
+   "listed_as": "sierra-research/tau-bench",
+   "canonical": "sierra-research/tau-bench",
+   "verdict": "integrated",
+   "programme_slug": "sierra-research/tau-bench",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "sierra_research_tau_bench",
+   "module": "brain/empire_sierra_research_tau_bench_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 198,
+   "listed_as": "THUDM/AgentBench",
+   "canonical": "THUDM/AgentBench",
+   "verdict": "integrated",
+   "programme_slug": "thudm/agentbench",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "thudm_agentbench",
+   "module": "brain/empire_thudm_agentbench_integration.py",
+   "ops": [
+    "demo",
+    "grade",
+    "report",
+    "needle",
+    "normalize"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 199,
+   "listed_as": "e2b-dev/awesome-ai-agents",
+   "canonical": "e2b-dev/awesome-ai-agents",
+   "verdict": "integrated",
+   "programme_slug": "e2b-dev/awesome-ai-agents",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "e2b_dev_awesome_ai_agents",
+   "module": "brain/empire_e2b_dev_awesome_ai_agents_integration.py",
+   "ops": [
+    "demo",
+    "catalog_search",
+    "catalog_entry",
+    "catalog_audit"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 200,
+   "listed_as": "kyrolabs/awesome-agents",
+   "canonical": "kyrolabs/awesome-agents",
+   "verdict": "integrated",
+   "programme_slug": "kyrolabs/awesome-agents",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "kyrolabs_awesome_agents",
+   "module": "brain/empire_kyrolabs_awesome_agents_integration.py",
+   "ops": [
+    "demo",
+    "curriculum_map",
+    "study_plan",
+    "corpus_audit",
+    "exercise_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\kyrolabs__awesome-agents.tar.gz",
+    "bytes": 24900,
+    "state": "tarball"
+   }
+  },
+  {
+   "num": 201,
+   "listed_as": "microsoft/ai-agents-for-beginners",
+   "canonical": "microsoft/ai-agents-for-beginners",
+   "verdict": "integrated",
+   "programme_slug": "microsoft/ai-agents-for-beginners",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "microsoft_ai_agents_for_beginners",
+   "module": "brain/empire_microsoft_ai_agents_for_beginners_integration.py",
+   "ops": [
+    "demo",
+    "srs_schedule",
+    "retention_estimate",
+    "assessment_plan",
+    "curriculum_plan"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 202,
+   "listed_as": "huggingface/agents-course",
+   "canonical": "huggingface/agents-course",
+   "verdict": "integrated",
+   "programme_slug": "huggingface/agents-course",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "huggingface_agents_course",
+   "module": "brain/empire_huggingface_agents_course_integration.py",
+   "ops": [
+    "demo",
+    "srs_schedule",
+    "retention_estimate",
+    "assessment_plan",
+    "curriculum_plan"
+   ],
+   "license": "Apache-2.0",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 203,
+   "listed_as": "NirDiamant/GenAI_Agents",
+   "canonical": "NirDiamant/GenAI_Agents",
+   "verdict": "integrated",
+   "programme_slug": "nirdiamant/genai_agents",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "nirdiamant_genai_agents",
+   "module": "brain/empire_nirdiamant_genai_agents_integration.py",
+   "ops": [
+    "demo",
+    "srs_schedule",
+    "retention_estimate",
+    "assessment_plan",
+    "curriculum_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 204,
+   "listed_as": "NirDiamant/Prompt_Engineering",
+   "canonical": "NirDiamant/Prompt_Engineering",
+   "verdict": "integrated",
+   "programme_slug": "nirdiamant/prompt_engineering",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "nirdiamant_prompt_engineering",
+   "module": "brain/empire_nirdiamant_prompt_engineering_integration.py",
+   "ops": [
+    "demo",
+    "prompt_score",
+    "search_space",
+    "evolve",
+    "compress"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 205,
+   "listed_as": "dair-ai/Prompt-Engineering-Guide",
+   "canonical": "dair-ai/Prompt-Engineering-Guide",
+   "verdict": "integrated",
+   "programme_slug": "dair-ai/prompt-engineering-guide",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "dair_ai_prompt_engineering_guide",
+   "module": "brain/empire_dair_ai_prompt_engineering_guide_integration.py",
+   "ops": [
+    "demo",
+    "prompt_score",
+    "search_space",
+    "evolve",
+    "compress"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 206,
+   "listed_as": "anthropics/prompt-eng-interactive-tutorial",
+   "canonical": "anthropics/prompt-eng-interactive-tutorial",
+   "verdict": "integrated",
+   "programme_slug": "anthropics/prompt-eng-interactive-tutorial",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "anthropics_prompt_eng_interactive_tutorial",
+   "module": "brain/empire_anthropics_prompt_eng_interactive_tutorial_integration.py",
+   "ops": [
+    "demo",
+    "srs_schedule",
+    "retention_estimate",
+    "assessment_plan",
+    "curriculum_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 207,
+   "listed_as": "anthropics/anthropic-cookbook",
+   "canonical": "anthropics/claude-cookbooks",
+   "verdict": "integrated",
+   "programme_slug": "anthropics/anthropic-cookbook",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "anthropics_anthropic_cookbook",
+   "module": "brain/empire_anthropics_anthropic_cookbook_integration.py",
+   "ops": [
+    "demo",
+    "prompt_score",
+    "search_space",
+    "evolve",
+    "compress"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 208,
+   "listed_as": "anthropics/skills",
+   "canonical": "anthropics/skills",
+   "verdict": "integrated",
+   "programme_slug": "anthropics/skills",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "anthropics_skills",
+   "module": "brain/empire_anthropics_skills_integration.py",
+   "ops": [
+    "demo",
+    "model_card",
+    "config_review",
+    "quant_plan",
+    "train_plan"
+   ],
+   "license": "unverified",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 209,
+   "listed_as": "openai/openai-cookbook",
+   "canonical": "openai/openai-cookbook",
+   "verdict": "integrated",
+   "programme_slug": "openai/openai-cookbook",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "openai_openai_cookbook",
+   "module": "brain/empire_openai_openai_cookbook_integration.py",
+   "ops": [
+    "demo",
+    "prompt_score",
+    "search_space",
+    "evolve",
+    "compress"
+   ],
+   "license": "MIT",
+   "source": {
+    "path": "",
+    "head": "",
+    "state": "missing"
+   }
+  },
+  {
+   "num": 210,
+   "listed_as": "x1xhlol/system-prompts-and-models-of-ai-tools",
+   "canonical": "x1xhlol/system-prompts-and-models-of-ai-tools",
+   "verdict": "integrated",
+   "programme_slug": "x1xhlol/system-prompts-and-models-of-ai-tools",
+   "module_ok": true,
+   "contract_ok": true,
+   "registry_ok": true,
+   "licence_ok": true,
+   "errors": [],
+   "ident": "x1xhlol_system_prompts_and_models_of_ai_tools",
+   "module": "brain/empire_x1xhlol_system_prompts_and_models_of_ai_tools_integration.py",
+   "ops": [
+    "demo",
+    "srs_schedule",
+    "retention_estimate",
+    "assessment_plan",
+    "curriculum_plan"
+   ],
+   "license": "GPL-3.0",
+   "source": {
+    "path": "T:\\OKTIMAS_REPOS_210_SRC\\x1xhlol__system-prompts-and-models-of-ai-tools.tar.gz",
+    "bytes": 807195,
+    "state": "tarball"
+   }
+  }
+ ]
+}

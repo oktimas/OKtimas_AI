@@ -1,0 +1,358 @@
+{
+ "generated_at": "2026-12-20T12:57:42+00:00",
+ "remote": "mega:OKTIMAS_BACKUP/650d_clones",
+ "repos": {
+  "cilium/networkpolicy": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "rehost_alls3_001.tar.gz",
+   "target": "W:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 1137830,
+   "at": "2026-12-20T12:57:42+00:00",
+   "error": "stem at //?/W:/OKTIMAS_650D_CLONES) \"99b833a8a269533958ee59f22db80d61\"\n2026/12/20 17:57:42 ERROR : Attempt 2/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 ERROR : Attempt 3/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 NOTICE: Failed to copyto: object not found\n"
+  },
+  "open-policy-agent/library": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "rehost_alls3_001.tar.gz",
+   "target": "W:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 1137830,
+   "at": "2026-12-20T12:57:42+00:00",
+   "error": "stem at //?/W:/OKTIMAS_650D_CLONES) \"99b833a8a269533958ee59f22db80d61\"\n2026/12/20 17:57:42 ERROR : Attempt 2/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 ERROR : Attempt 3/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 NOTICE: Failed to copyto: object not found\n"
+  },
+  "microsoft/vscode-remote-try-python": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "rehost_alls3_001.tar.gz",
+   "target": "W:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 1137830,
+   "at": "2026-12-20T12:57:42+00:00",
+   "error": "stem at //?/W:/OKTIMAS_650D_CLONES) \"99b833a8a269533958ee59f22db80d61\"\n2026/12/20 17:57:42 ERROR : Attempt 2/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 ERROR : Attempt 3/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 NOTICE: Failed to copyto: object not found\n"
+  },
+  "tpope/vim-surround": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "rehost_alls3_001.tar.gz",
+   "target": "W:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 1137830,
+   "at": "2026-12-20T12:57:42+00:00",
+   "error": "stem at //?/W:/OKTIMAS_650D_CLONES) \"99b833a8a269533958ee59f22db80d61\"\n2026/12/20 17:57:42 ERROR : Attempt 2/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 ERROR : Attempt 3/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 NOTICE: Failed to copyto: object not found\n"
+  },
+  "coredns/deployment": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "rehost_alls3_001.tar.gz",
+   "target": "W:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 1137830,
+   "at": "2026-12-20T12:57:42+00:00",
+   "error": "stem at //?/W:/OKTIMAS_650D_CLONES) \"99b833a8a269533958ee59f22db80d61\"\n2026/12/20 17:57:42 ERROR : Attempt 2/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 ERROR : Attempt 3/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 NOTICE: Failed to copyto: object not found\n"
+  },
+  "pocketbase/dart-sdk": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "rehost_alls3_001.tar.gz",
+   "target": "W:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 1137830,
+   "at": "2026-12-20T12:57:42+00:00",
+   "error": "stem at //?/W:/OKTIMAS_650D_CLONES) \"99b833a8a269533958ee59f22db80d61\"\n2026/12/20 17:57:42 ERROR : Attempt 2/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 ERROR : Attempt 3/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 NOTICE: Failed to copyto: object not found\n"
+  },
+  "teeworlds/teeworlds-maps": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "rehost_alls3_001.tar.gz",
+   "target": "W:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 1137830,
+   "at": "2026-12-20T12:57:42+00:00",
+   "error": "stem at //?/W:/OKTIMAS_650D_CLONES) \"99b833a8a269533958ee59f22db80d61\"\n2026/12/20 17:57:42 ERROR : Attempt 2/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 ERROR : Attempt 3/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 NOTICE: Failed to copyto: object not found\n"
+  },
+  "zigpy/zigpy-deconz": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "rehost_alls3_001.tar.gz",
+   "target": "W:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 1137830,
+   "at": "2026-12-20T12:57:42+00:00",
+   "error": "stem at //?/W:/OKTIMAS_650D_CLONES) \"99b833a8a269533958ee59f22db80d61\"\n2026/12/20 17:57:42 ERROR : Attempt 2/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 ERROR : Attempt 3/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 NOTICE: Failed to copyto: object not found\n"
+  },
+  "awslabs/aws-fluent-plugin-kinesis": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "rehost_alls3_001.tar.gz",
+   "target": "W:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 1137830,
+   "at": "2026-12-20T12:57:42+00:00",
+   "error": "stem at //?/W:/OKTIMAS_650D_CLONES) \"99b833a8a269533958ee59f22db80d61\"\n2026/12/20 17:57:42 ERROR : Attempt 2/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 ERROR : Attempt 3/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 NOTICE: Failed to copyto: object not found\n"
+  },
+  "YunoHost/example_ynh": {
+   "status": "upload-failed",
+   "phase": "source",
+   "archive": "rehost_alls3_001.tar.gz",
+   "target": "W:/OKTIMAS_650D_CLONES",
+   "batch": 1,
+   "bytes": 1137830,
+   "at": "2026-12-20T12:57:42+00:00",
+   "error": "stem at //?/W:/OKTIMAS_650D_CLONES) \"99b833a8a269533958ee59f22db80d61\"\n2026/12/20 17:57:42 ERROR : Attempt 2/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 ERROR : Attempt 3/3 failed with 1 errors and: object not found\n2026/12/20 17:57:42 NOTICE: Failed to copyto: object not found\n"
+  },
+  "folke/flash.nvim": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "DavidAnson/vscode-markdownlint": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "magnusbaeck/logstash-filter-verifier": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "folke/which-key.nvim": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "dessant/lock-threads": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "jekyll/minima": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "mkdocs-material/examples": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "KilledByAPixel/LittleJS-Demos": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "folke/noice.nvim": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "folke/tokyonight.nvim": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "jeanp413/open-remote-ssh": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "emberstack/helm-charts": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "pi-hole/docker-pi-hole": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "CGCookie/retopoflow-docs": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "astral-sh/ruff-vscode": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "mandiant/capa-rules": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "asyncapi/spec": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "SigNoz/examples": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "SigmaHQ/pySigma": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "itinance/react-native-fs": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "seagle0128/.emacs.d": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "cloudworkz/kube-eagle": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "vscode-neovim/vscode-neovim": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "ibhagwan/fzf-lua": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "NeogitOrg/neogit": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "sans-blue-team/DeepBlueCLI": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "FlutterGen/flutter_gen": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "Automattic/wp-super-cache": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "devcontainers/features": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "SirVer/ultisnips": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "bevy-cheatbook/bevy-cheatbook": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "yzhang-gh/vscode-markdown": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "MaikuB/flutter_local_notifications": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "percona/mongodb_exporter": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "zulip/zulip-desktop": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "zigpy/zigpy-znp": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "open-policy-agent/gatekeeper-library": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "supabase/supabase-flutter": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "mandiant/VM-Packages": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "defold/defold-examples": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "redhat-developer/vscode-java": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "prefix-dev/setup-pixi": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "DISTRHO/Cardinal": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "readthedocs/sphinx_rtd_theme": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "pmndrs/jotai": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "codecov/codecov-action": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "WithSecureOpenSource/chainsaw": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "caprover/one-click-apps": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "KhronosGroup/OpenXR-CTS": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "wix/react-native-calendars": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "Sylius/Sylius-Standard": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "VSCodeVim/Vim": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "falcosecurity/falcosidekick-ui": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "klembot/twinejs": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "actions/labeler": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "trustedsec/SysmonCommunityGuide": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "IO-Design-Team/hive_ce": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "gruntwork-io/terratest": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "jonataslaw/getx": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "fluttercommunity/plus_plugins": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "amannn/action-semantic-pull-request": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "fleaflet/flutter_map": {
+   "status": "tar-failed",
+   "phase": "source"
+  },
+  "grafana/helm-charts": {
+   "status": "tar-failed",
+   "phase": "source"
+  }
+ }
+}

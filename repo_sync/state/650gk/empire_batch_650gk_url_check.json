@@ -1,0 +1,3685 @@
+{
+ "generated_at": "2026-12-15T20:08:43+00:00",
+ "batch": "650gk",
+ "list_file": "brain/data/empire_user_list_650gk.txt",
+ "rows": {
+  "1": {
+   "status": "ok",
+   "slug": "freeCodeCamp/freeCodeCamp",
+   "full_name": "freeCodeCamp/freeCodeCamp",
+   "license": "BSD-3-Clause",
+   "size_kb": 588620,
+   "archived": false,
+   "stars": 460276,
+   "default_branch": "main",
+   "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free."
+  },
+  "2": {
+   "status": "ok",
+   "slug": "sindresorhus/awesome",
+   "full_name": "sindresorhus/awesome",
+   "license": "CC0-1.0",
+   "size_kb": 1566,
+   "archived": false,
+   "stars": 553230,
+   "default_branch": "main",
+   "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]"
+  },
+  "3": {
+   "status": "ok",
+   "slug": "codecrafters-io/build-your-own-x",
+   "full_name": "codecrafters-io/build-your-own-x",
+   "license": "NOASSERTION",
+   "size_kb": 1182,
+   "archived": false,
+   "stars": 569354,
+   "default_branch": "master",
+   "description": "Master programming by recreating your favorite technologies from scratch."
+  },
+  "4": {
+   "status": "ok",
+   "slug": "jwasham/coding-interview-university",
+   "full_name": "jwasham/coding-interview-university",
+   "license": "CC-BY-SA-4.0",
+   "size_kb": 24629,
+   "archived": false,
+   "stars": 365763,
+   "default_branch": "main",
+   "description": "A complete computer science study plan to become a software engineer."
+  },
+  "5": {
+   "status": "ok",
+   "slug": "trekhleb/javascript-algorithms",
+   "full_name": "trekhleb/javascript-algorithms",
+   "license": "MIT",
+   "size_kb": 14964,
+   "archived": false,
+   "stars": 196763,
+   "default_branch": "master",
+   "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings"
+  },
+  "6": {
+   "status": "ok",
+   "slug": "goldbergyoni/nodebestpractices",
+   "full_name": "goldbergyoni/nodebestpractices",
+   "license": "CC-BY-SA-4.0",
+   "size_kb": 69590,
+   "archived": false,
+   "stars": 105811,
+   "default_branch": "master",
+   "description": "✅ The Node.js best practices list (July 2026)"
+  },
+  "7": {
+   "status": "ok",
+   "slug": "airbnb/javascript",
+   "full_name": "airbnb/javascript",
+   "license": "MIT",
+   "size_kb": 3738,
+   "archived": false,
+   "stars": 148011,
+   "default_branch": "master",
+   "description": "JavaScript Style Guide"
+  },
+  "8": {
+   "status": "ok",
+   "slug": "google/styleguide",
+   "full_name": "google/styleguide",
+   "license": "NOASSERTION",
+   "size_kb": 4721,
+   "archived": false,
+   "stars": 39949,
+   "default_branch": "gh-pages",
+   "description": "Style guides for Google-originated open-source projects"
+  },
+  "9": {
+   "status": "ok",
+   "slug": "yangshun/tech-interview-handbook",
+   "full_name": "yangshun/tech-interview-handbook",
+   "license": "MIT",
+   "size_kb": 33702,
+   "archived": false,
+   "stars": 143974,
+   "default_branch": "main",
+   "description": "Curated coding interview preparation materials for busy software engineers"
+  },
+  "10": {
+   "status": "ok",
+   "slug": "doocs/leetcode",
+   "full_name": "doocs/leetcode",
+   "license": "CC-BY-SA-4.0",
+   "size_kb": 916726,
+   "archived": false,
+   "stars": 36814,
+   "default_branch": "main",
+   "description": "🔥LeetCode solutions in any programming language | 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解"
+  },
+  "11": {
+   "status": "ok",
+   "slug": "labuladong/fucking-algorithm",
+   "full_name": "labuladong/fucking-algorithm",
+   "license": "NOASSERTION",
+   "size_kb": 125948,
+   "archived": false,
+   "stars": 136148,
+   "default_branch": "master",
+   "description": "Crack LeetCode, not only how, but also why. "
+  },
+  "12": {
+   "status": "ok",
+   "slug": "krahets/hello-algo",
+   "full_name": "krahets/hello-algo",
+   "license": "NOASSERTION",
+   "size_kb": 1160879,
+   "archived": false,
+   "stars": 133267,
+   "default_branch": "main",
+   "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现"
+  },
+  "13": {
+   "status": "ok",
+   "slug": "donnemartin/interactive-coding-challenges",
+   "full_name": "donnemartin/interactive-coding-challenges",
+   "license": "NOASSERTION",
+   "size_kb": 7768,
+   "archived": false,
+   "stars": 32010,
+   "default_branch": "master",
+   "description": "120+ interactive Python coding interview challenges (algorithms and data structures).  Includes Anki flashcards."
+  },
+  "14": {
+   "status": "ok",
+   "slug": "bregman-arie/devops-exercises",
+   "full_name": "bregman-arie/devops-exercises",
+   "license": "NOASSERTION",
+   "size_kb": 8007,
+   "archived": false,
+   "stars": 87171,
+   "default_branch": "master",
+   "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions"
+  },
+  "15": {
+   "status": "ok",
+   "slug": "ossu/computer-science",
+   "full_name": "ossu/computer-science",
+   "license": "MIT",
+   "size_kb": 1796,
+   "archived": false,
+   "stars": 213453,
+   "default_branch": "master",
+   "description": "🎓 Path to a free self-taught education in Computer Science!"
+  },
+  "16": {
+   "status": "ok",
+   "slug": "practical-tutorials/project-based-learning",
+   "full_name": "practical-tutorials/project-based-learning",
+   "license": "MIT",
+   "size_kb": 475,
+   "archived": false,
+   "stars": 291577,
+   "default_branch": "master",
+   "description": "Curated list of project-based tutorials"
+  },
+  "17": {
+   "status": "ok",
+   "slug": "papers-we-love/papers-we-love",
+   "full_name": "papers-we-love/papers-we-love",
+   "license": "NOASSERTION",
+   "size_kb": 230779,
+   "archived": false,
+   "stars": 112417,
+   "default_branch": "main",
+   "description": "Papers from the computer science community to read and discuss."
+  },
+  "18": {
+   "status": "ok",
+   "slug": "mtdvio/every-programmer-should-know",
+   "full_name": "mtdvio/every-programmer-should-know",
+   "license": "CC-BY-4.0",
+   "size_kb": 226,
+   "archived": false,
+   "stars": 100706,
+   "default_branch": "master",
+   "description": "A collection of (mostly) technical things every software developer should know about"
+  },
+  "19": {
+   "status": "ok",
+   "slug": "karan/Projects",
+   "full_name": "karan/Projects",
+   "license": "MIT",
+   "size_kb": 1790,
+   "archived": true,
+   "stars": 48124,
+   "default_branch": "master",
+   "description": ":page_with_curl: A list of practical projects that anyone can solve in any programming language."
+  },
+  "20": {
+   "status": "ok",
+   "slug": "MunGell/awesome-for-beginners",
+   "full_name": "MunGell/awesome-for-beginners",
+   "license": "NOASSERTION",
+   "size_kb": 989,
+   "archived": false,
+   "stars": 92468,
+   "default_branch": "main",
+   "description": "A list of awesome beginners-friendly projects."
+  },
+  "21": {
+   "status": "ok",
+   "slug": "firstcontributions/first-contributions",
+   "full_name": "firstcontributions/first-contributions",
+   "license": "MIT",
+   "size_kb": 60236,
+   "archived": false,
+   "stars": 57173,
+   "default_branch": "main",
+   "description": "🚀✨ Help beginners to contribute to open source projects"
+  },
+  "22": {
+   "status": "ok",
+   "slug": "github/gitignore",
+   "full_name": "github/gitignore",
+   "license": "CC0-1.0",
+   "size_kb": 3331,
+   "archived": false,
+   "stars": 176540,
+   "default_branch": "main",
+   "description": "A collection of useful .gitignore templates"
+  },
+  "23": {
+   "status": "ok",
+   "slug": "thedaviddias/Front-End-Checklist",
+   "full_name": "thedaviddias/Front-End-Checklist",
+   "license": "MIT",
+   "size_kb": 8531,
+   "archived": false,
+   "stars": 75021,
+   "default_branch": "main",
+   "description": "🗂 The essential checklist for modern web development, for humans and AI agents"
+  },
+  "24": {
+   "status": "ok",
+   "slug": "leonardomso/33-js-concepts",
+   "full_name": "leonardomso/33-js-concepts",
+   "license": "MIT",
+   "size_kb": 2967,
+   "archived": false,
+   "stars": 66529,
+   "default_branch": "master",
+   "description": "📜 33 JavaScript concepts every developer should know."
+  },
+  "25": {
+   "status": "ok",
+   "slug": "getify/You-Dont-Know-JS",
+   "full_name": "getify/You-Dont-Know-JS",
+   "license": "NOASSERTION",
+   "size_kb": 15294,
+   "archived": false,
+   "stars": 184850,
+   "default_branch": "2nd-ed",
+   "description": "A book series (2 published editions) on the JS language."
+  },
+  "26": {
+   "status": "ok",
+   "slug": "iluwatar/java-design-patterns",
+   "full_name": "iluwatar/java-design-patterns",
+   "license": "NOASSERTION",
+   "size_kb": 48731,
+   "archived": false,
+   "stars": 94910,
+   "default_branch": "master",
+   "description": "Design patterns implemented in Java"
+  },
+  "27": {
+   "status": "ok",
+   "slug": "faif/python-patterns",
+   "full_name": "faif/python-patterns",
+   "license": "NOASSERTION",
+   "size_kb": 4090,
+   "archived": false,
+   "stars": 43147,
+   "default_branch": "master",
+   "description": "A collection of design patterns/idioms in Python"
+  },
+  "28": {
+   "status": "ok",
+   "slug": "jackfrued/Python-100-Days",
+   "full_name": "jackfrued/Python-100-Days",
+   "license": "NOASSERTION",
+   "size_kb": 405586,
+   "archived": false,
+   "stars": 188216,
+   "default_branch": "master",
+   "description": "Python - 100天从新手到大师"
+  },
+  "29": {
+   "status": "ok",
+   "slug": "Asabeneh/30-Days-Of-Python",
+   "full_name": "Asabeneh/30-Days-Of-Python",
+   "license": "NOASSERTION",
+   "size_kb": 31550,
+   "archived": false,
+   "stars": 80744,
+   "default_branch": "master",
+   "description": "The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100 days. Follow your own pace. These videos "
+  },
+  "30": {
+   "status": "ok",
+   "slug": "Asabeneh/30-Days-Of-JavaScript",
+   "full_name": "Asabeneh/30-Days-Of-JavaScript",
+   "license": "NOASSERTION",
+   "size_kb": 124996,
+   "archived": false,
+   "stars": 47062,
+   "default_branch": "master",
+   "description": "30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days. This challenge may take more than 100 days,  please just follow your own pace. "
+  },
+  "31": {
+   "status": "ok",
+   "slug": "ryanmcdermott/clean-code-javascript",
+   "full_name": "ryanmcdermott/clean-code-javascript",
+   "license": "MIT",
+   "size_kb": 520,
+   "archived": false,
+   "stars": 94668,
+   "default_branch": "master",
+   "description": "Clean Code concepts adapted for JavaScript"
+  },
+  "32": {
+   "status": "ok",
+   "slug": "jupeter/clean-code-php",
+   "full_name": "piotrplenik/clean-code-php",
+   "license": "MIT",
+   "size_kb": 368,
+   "archived": false,
+   "stars": 12450,
+   "default_branch": "master",
+   "description": ":bathtub: Clean Code concepts adapted for PHP"
+  },
+  "33": {
+   "status": "ok",
+   "slug": "CyC2018/CS-Notes",
+   "full_name": "CyC2018/CS-Notes",
+   "license": "NOASSERTION",
+   "size_kb": 260298,
+   "archived": false,
+   "stars": 186701,
+   "default_branch": "master",
+   "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计"
+  },
+  "34": {
+   "status": "ok",
+   "slug": "Snailclimb/JavaGuide",
+   "full_name": "Snailclimb/JavaGuide",
+   "license": "Apache-2.0",
+   "size_kb": 183757,
+   "archived": false,
+   "stars": 159889,
+   "default_branch": "main",
+   "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发"
+  },
+  "35": {
+   "status": "ok",
+   "slug": "doocs/advanced-java",
+   "full_name": "doocs/advanced-java",
+   "license": "CC-BY-SA-4.0",
+   "size_kb": 34523,
+   "archived": false,
+   "stars": 79201,
+   "default_branch": "main",
+   "description": "😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers | 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识"
+  },
+  "36": {
+   "status": "ok",
+   "slug": "ByteByteGoHq/system-design-101",
+   "full_name": "ByteByteGoHq/system-design-101",
+   "license": "NOASSERTION",
+   "size_kb": 46759,
+   "archived": false,
+   "stars": 91729,
+   "default_branch": "main",
+   "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews."
+  },
+  "37": {
+   "status": "ok",
+   "slug": "checkcheckzz/system-design-interview",
+   "full_name": "checkcheckzz/system-design-interview",
+   "license": "NOASSERTION",
+   "size_kb": 310,
+   "archived": false,
+   "stars": 23924,
+   "default_branch": "master",
+   "description": "System design interview for IT companies"
+  },
+  "38": {
+   "status": "ok",
+   "slug": "shashank88/system_design",
+   "full_name": "shashank88/system_design",
+   "license": "NOASSERTION",
+   "size_kb": 74,
+   "archived": false,
+   "stars": 9299,
+   "default_branch": "master",
+   "description": "Preparation links and resources for system design questions"
+  },
+  "39": {
+   "status": "ok",
+   "slug": "tssovi/grokking-the-object-oriented-design-interview",
+   "full_name": "tssovi/grokking-the-object-oriented-design-interview",
+   "license": "NOASSERTION",
+   "size_kb": 11752,
+   "archived": false,
+   "stars": 6433,
+   "default_branch": "master",
+   "description": ""
+  },
+  "40": {
+   "status": "ok",
+   "slug": "danielmiessler/SecLists",
+   "full_name": "danielmiessler/SecLists",
+   "license": "MIT",
+   "size_kb": 3774940,
+   "archived": false,
+   "stars": 75344,
+   "default_branch": "master",
+   "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensi"
+  },
+  "41": {
+   "status": "ok",
+   "slug": "AllenDowney/ThinkPython2",
+   "full_name": "AllenDowney/ThinkPython2",
+   "license": "NOASSERTION",
+   "size_kb": 4039,
+   "archived": false,
+   "stars": 2660,
+   "default_branch": "master",
+   "description": "LaTeX source and supporting code for Think Python, 2nd edition, by Allen Downey."
+  },
+  "42": {
+   "status": "ok",
+   "slug": "AllenDowney/ThinkDSP",
+   "full_name": "AllenDowney/ThinkDSP",
+   "license": "MIT",
+   "size_kb": 238874,
+   "archived": false,
+   "stars": 4713,
+   "default_branch": "master",
+   "description": "Think DSP: Digital Signal Processing in Python, by Allen B. Downey. First-edition book (free PDF and EPUB), chapter notebooks, and the think-dsp package."
+  },
+  "43": {
+   "status": "ok",
+   "slug": "trekhleb/learn-python",
+   "full_name": "trekhleb/learn-python",
+   "license": "MIT",
+   "size_kb": 48,
+   "archived": false,
+   "stars": 18696,
+   "default_branch": "master",
+   "description": "📚 Playground and cheatsheet for learning Python. Collection of Python scripts that are split by topics and contain code examples with explanations."
+  },
+  "44": {
+   "status": "ok",
+   "slug": "microsoft/Web-Dev-For-Beginners",
+   "full_name": "microsoft/Web-Dev-For-Beginners",
+   "license": "MIT",
+   "size_kb": 2236406,
+   "archived": false,
+   "stars": 97335,
+   "default_branch": "main",
+   "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer"
+  },
+  "45": {
+   "status": "ok",
+   "slug": "microsoft/IoT-For-Beginners",
+   "full_name": "microsoft/IoT-For-Beginners",
+   "license": "MIT",
+   "size_kb": 3418519,
+   "archived": false,
+   "stars": 17249,
+   "default_branch": "main",
+   "description": "12 Weeks, 24 Lessons, IoT for All!"
+  },
+  "46": {
+   "status": "ok",
+   "slug": "google/WebFundamentals",
+   "full_name": "google/WebFundamentals",
+   "license": "Apache-2.0",
+   "size_kb": 1729601,
+   "archived": true,
+   "stars": 13858,
+   "default_branch": "main",
+   "description": "Former git repo for WebFundamentals on developers.google.com"
+  },
+  "47": {
+   "status": "ok",
+   "slug": "airbnb/lottie-web",
+   "full_name": "airbnb/lottie-web",
+   "license": "MIT",
+   "size_kb": 358131,
+   "archived": false,
+   "stars": 33023,
+   "default_branch": "master",
+   "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/"
+  },
+  "48": {
+   "status": "ok",
+   "slug": "grab/front-end-guide",
+   "full_name": "grab/front-end-guide",
+   "license": "MIT",
+   "size_kb": 4399,
+   "archived": false,
+   "stars": 15215,
+   "default_branch": "master",
+   "description": "📚 Study guide and introduction to the modern front end stack."
+  },
+  "49": {
+   "status": "ok",
+   "slug": "lydiahallie/javascript-questions",
+   "full_name": "lydiahallie/javascript-questions",
+   "license": "MIT",
+   "size_kb": 4330,
+   "archived": false,
+   "stars": 65228,
+   "default_branch": "master",
+   "description": "A long list of (advanced) JavaScript questions, and their explanations :sparkles:  "
+  },
+  "50": {
+   "status": "not-found",
+   "slug": "labs42/clean-code-typescript"
+  },
+  "51": {
+   "status": "ok",
+   "slug": "DopplerHQ/awesome-interview-questions",
+   "full_name": "DopplerHQ/awesome-interview-questions",
+   "license": "NOASSERTION",
+   "size_kb": 488,
+   "archived": true,
+   "stars": 86031,
+   "default_branch": "master",
+   "description": ":octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board: "
+  },
+  "52": {
+   "status": "ok",
+   "slug": "DovAmir/awesome-design-patterns",
+   "full_name": "DovAmir/awesome-design-patterns",
+   "license": "NOASSERTION",
+   "size_kb": 98,
+   "archived": false,
+   "stars": 50121,
+   "default_branch": "master",
+   "description": "A curated list of software and architecture related design patterns."
+  },
+  "53": {
+   "status": "ok",
+   "slug": "Junnplus/awesome-python-books",
+   "full_name": "junnplus/awesome-python-books",
+   "license": "NOASSERTION",
+   "size_kb": 103,
+   "archived": false,
+   "stars": 4330,
+   "default_branch": "master",
+   "description": ":books: Directory of Python books"
+  },
+  "54": {
+   "status": "not-found",
+   "slug": "sorrycc/awesome-javascript-books"
+  },
+  "55": {
+   "status": "ok",
+   "slug": "marijnh/Eloquent-JavaScript",
+   "full_name": "marijnh/Eloquent-JavaScript",
+   "license": "NOASSERTION",
+   "size_kb": 21131,
+   "archived": false,
+   "stars": 3111,
+   "default_branch": "main",
+   "description": "The sources for the Eloquent JavaScript book"
+  },
+  "56": {
+   "status": "ok",
+   "slug": "javascript-tutorial/en.javascript.info",
+   "full_name": "javascript-tutorial/en.javascript.info",
+   "license": "NOASSERTION",
+   "size_kb": 772365,
+   "archived": false,
+   "stars": 25553,
+   "default_branch": "master",
+   "description": "Modern JavaScript Tutorial "
+  },
+  "57": {
+   "status": "ok",
+   "slug": "nodeschool/discussions",
+   "full_name": "nodeschool/discussions",
+   "license": "NOASSERTION",
+   "size_kb": 28,
+   "archived": false,
+   "stars": 482,
+   "default_branch": "master",
+   "description": ":school::speech_balloon: need help with nodeschool? or just wanna ask a question? open an issue on this repo!"
+  },
+  "58": {
+   "status": "ok",
+   "slug": "rust-lang/rust-by-example",
+   "full_name": "rust-lang/rust-by-example",
+   "license": "Apache-2.0",
+   "size_kb": 6595,
+   "archived": false,
+   "stars": 8188,
+   "default_branch": "master",
+   "description": "Learn Rust with examples (Live code editor included)"
+  },
+  "59": {
+   "status": "not-found",
+   "slug": "gobyexample/gobyexample"
+  },
+  "60": {
+   "status": "ok",
+   "slug": "gregmalcolm/python_koans",
+   "full_name": "gregmalcolm/python_koans",
+   "license": "MIT",
+   "size_kb": 576,
+   "archived": false,
+   "stars": 5140,
+   "default_branch": "master",
+   "description": "Python Koans - Learn Python through TDD"
+  },
+  "61": {
+   "status": "ok",
+   "slug": "wesbos/JavaScript30",
+   "full_name": "wesbos/JavaScript30",
+   "license": "NOASSERTION",
+   "size_kb": 46998,
+   "archived": false,
+   "stars": 29313,
+   "default_branch": "master",
+   "description": "30 Day Vanilla JS Challenge"
+  },
+  "62": {
+   "status": "ok",
+   "slug": "TheOdinProject/curriculum",
+   "full_name": "TheOdinProject/curriculum",
+   "license": "NOASSERTION",
+   "size_kb": 159643,
+   "archived": false,
+   "stars": 13351,
+   "default_branch": "main",
+   "description": "The open curriculum for learning web development"
+  },
+  "63": {
+   "status": "not-found",
+   "slug": "cs50/python"
+  },
+  "64": {
+   "status": "ok",
+   "slug": "nand2tetris/nand2tetris",
+   "full_name": "nand2tetris/web-ide",
+   "license": "NOASSERTION",
+   "size_kb": 58399,
+   "archived": false,
+   "stars": 247,
+   "default_branch": "main",
+   "description": "A web-based IDE for https://nand2tetris.org"
+  },
+  "65": {
+   "status": "ok",
+   "slug": "geekxh/hello-algorithm",
+   "full_name": "geekxh/hello-algorithm",
+   "license": "NOASSERTION",
+   "size_kb": 365053,
+   "archived": false,
+   "stars": 36115,
+   "default_branch": "master",
+   "description": "🌍 针对小白的算法训练 | 包括四部分：①.大厂面经 ②.力扣图解  ③.千本开源电子书 ④.百张技术思维导图（项目花了上百小时，希望可以点 star 支持，🌹感谢~）推荐免费ChatGPT使用网站"
+  },
+  "66": {
+   "status": "ok",
+   "slug": "neetcode-gh/leetcode",
+   "full_name": "neetcode-gh/leetcode",
+   "license": "MIT",
+   "size_kb": 26226,
+   "archived": false,
+   "stars": 6529,
+   "default_branch": "main",
+   "description": "Leetcode solutions"
+  },
+  "67": {
+   "status": "ok",
+   "slug": "seanprashad/leetcode-patterns",
+   "full_name": "seanprashad/leetcode-patterns",
+   "license": "NOASSERTION",
+   "size_kb": 11917,
+   "archived": false,
+   "stars": 14443,
+   "default_branch": "main",
+   "description": "A pattern-based approach to learn technical interview questions"
+  },
+  "68": {
+   "status": "not-found",
+   "slug": "Grind75/grind75"
+  },
+  "69": {
+   "status": "not-found",
+   "slug": "Christy-Zeng/Blind75"
+  },
+  "70": {
+   "status": "ok",
+   "slug": "ashishps1/awesome-system-design-resources",
+   "full_name": "ashishps1/awesome-system-design-resources",
+   "license": "GPL-3.0",
+   "size_kb": 2357,
+   "archived": false,
+   "stars": 43929,
+   "default_branch": "main",
+   "description": "Learn System Design concepts and prepare for interviews using free resources."
+  },
+  "71": {
+   "status": "ok",
+   "slug": "aws/aws-cdk",
+   "full_name": "aws/aws-cdk",
+   "license": "Apache-2.0",
+   "size_kb": 1586626,
+   "archived": false,
+   "stars": 13005,
+   "default_branch": "main",
+   "description": "The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code"
+  },
+  "72": {
+   "status": "ok",
+   "slug": "aws/aws-cli",
+   "full_name": "aws/aws-cli",
+   "license": "NOASSERTION",
+   "size_kb": 620040,
+   "archived": false,
+   "stars": 17422,
+   "default_branch": "v2",
+   "description": "Universal Command Line Interface for Amazon Web Services"
+  },
+  "73": {
+   "status": "ok",
+   "slug": "aws/aws-sam-cli",
+   "full_name": "aws/aws-sam-cli",
+   "license": "Apache-2.0",
+   "size_kb": 190083,
+   "archived": false,
+   "stars": 6739,
+   "default_branch": "develop",
+   "description": "CLI tool to build, test, debug, and deploy Serverless applications using AWS SAM"
+  },
+  "74": {
+   "status": "ok",
+   "slug": "aws/aws-sdk-pandas",
+   "full_name": "aws/aws-sdk-pandas",
+   "license": "Apache-2.0",
+   "size_kb": 36043,
+   "archived": false,
+   "stars": 4125,
+   "default_branch": "main",
+   "description": "pandas on AWS - Easy integration with Athena, Glue, Redshift, Timestream, Neptune, OpenSearch, QuickSight, Chime, CloudWatchLogs, DynamoDB, EMR, SecretManager, PostgreSQL, MySQL, SQLServer and S3 (Par"
+  },
+  "75": {
+   "status": "ok",
+   "slug": "aws/amazon-sagemaker-examples",
+   "full_name": "aws/amazon-sagemaker-examples",
+   "license": "Apache-2.0",
+   "size_kb": 708313,
+   "archived": false,
+   "stars": 11036,
+   "default_branch": "default",
+   "description": "Example 📓 Jupyter notebooks that demonstrate how to build, train, and deploy machine learning models using 🧠 Amazon SageMaker. "
+  },
+  "76": {
+   "status": "ok",
+   "slug": "aws-samples/aws-cdk-examples",
+   "full_name": "aws-samples/aws-cdk-examples",
+   "license": "Apache-2.0",
+   "size_kb": 120321,
+   "archived": false,
+   "stars": 5666,
+   "default_branch": "main",
+   "description": "Example projects using the AWS CDK"
+  },
+  "77": {
+   "status": "ok",
+   "slug": "aws-samples/amazon-bedrock-samples",
+   "full_name": "aws-samples/amazon-bedrock-samples",
+   "license": "MIT-0",
+   "size_kb": 1189133,
+   "archived": false,
+   "stars": 1546,
+   "default_branch": "main",
+   "description": "This repository contains examples for customers to get started using the Amazon Bedrock Service. This contains examples for all available foundational models"
+  },
+  "78": {
+   "status": "ok",
+   "slug": "aws-samples/eks-workshop",
+   "full_name": "aws-samples/eks-workshop",
+   "license": "MIT-0",
+   "size_kb": 93307,
+   "archived": false,
+   "stars": 827,
+   "default_branch": "main",
+   "description": "AWS Workshop for Learning EKS"
+  },
+  "79": {
+   "status": "ok",
+   "slug": "aws/eks-charts",
+   "full_name": "aws/eks-charts",
+   "license": "Apache-2.0",
+   "size_kb": 111787,
+   "archived": false,
+   "stars": 1312,
+   "default_branch": "master",
+   "description": "Amazon EKS Helm chart repository"
+  },
+  "80": {
+   "status": "ok",
+   "slug": "aws-powertools/powertools-lambda-python",
+   "full_name": "aws-powertools/powertools-lambda-python",
+   "license": "MIT-0",
+   "size_kb": 34374,
+   "archived": false,
+   "stars": 3303,
+   "default_branch": "develop",
+   "description": "A developer toolkit to implement Serverless best practices and increase developer velocity."
+  },
+  "81": {
+   "status": "ok",
+   "slug": "aws-powertools/powertools-lambda-typescript",
+   "full_name": "aws-powertools/powertools-lambda-typescript",
+   "license": "MIT-0",
+   "size_kb": 52227,
+   "archived": false,
+   "stars": 1796,
+   "default_branch": "main",
+   "description": "Powertools for AWS is a developer toolkit to implement Serverless best practices and increase developer velocity."
+  },
+  "82": {
+   "status": "ok",
+   "slug": "aws/aws-lc",
+   "full_name": "aws/aws-lc",
+   "license": "NOASSERTION",
+   "size_kb": 1922566,
+   "archived": false,
+   "stars": 901,
+   "default_branch": "main",
+   "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project."
+  },
+  "83": {
+   "status": "ok",
+   "slug": "aws/s2n-tls",
+   "full_name": "aws/s2n-tls",
+   "license": "Apache-2.0",
+   "size_kb": 44768,
+   "archived": false,
+   "stars": 4794,
+   "default_branch": "main",
+   "description": "An implementation of the TLS/SSL protocols"
+  },
+  "84": {
+   "status": "ok",
+   "slug": "awsdocs/aws-doc-sdk-examples",
+   "full_name": "awsdocs/aws-doc-sdk-examples",
+   "license": "Apache-2.0",
+   "size_kb": 274439,
+   "archived": false,
+   "stars": 10472,
+   "default_branch": "main",
+   "description": "Welcome to the AWS Code Examples Repository.  This repo contains code examples used in the AWS documentation, AWS SDK Developer Guides, and more. For more information, see the Readme.md file below."
+  },
+  "85": {
+   "status": "ok",
+   "slug": "aws-samples/serverless-patterns",
+   "full_name": "aws-samples/serverless-patterns",
+   "license": "NOASSERTION",
+   "size_kb": 616870,
+   "archived": false,
+   "stars": 1839,
+   "default_branch": "main",
+   "description": "Serverless patterns. Learn more at the website: https://serverlessland.com/patterns."
+  },
+  "86": {
+   "status": "ok",
+   "slug": "Azure-Samples/azure-search-openai-demo",
+   "full_name": "Azure-Samples/azure-search-openai-demo",
+   "license": "MIT",
+   "size_kb": 86770,
+   "archived": false,
+   "stars": 7818,
+   "default_branch": "main",
+   "description": "A sample app for the Retrieval-Augmented Generation pattern running in Azure, using Azure AI Search for retrieval and Azure OpenAI large language models  to power ChatGPT-style and Q&A experiences."
+  },
+  "87": {
+   "status": "ok",
+   "slug": "Azure-Samples/cognitive-services-speech-sdk",
+   "full_name": "Azure-Samples/cognitive-services-speech-sdk",
+   "license": "MIT",
+   "size_kb": 290821,
+   "archived": false,
+   "stars": 3461,
+   "default_branch": "master",
+   "description": "Sample code for the Microsoft Cognitive Services Speech SDK"
+  },
+  "88": {
+   "status": "ok",
+   "slug": "Azure-Samples/ms-identity-python",
+   "full_name": "Azure-Samples/ms-identity-python",
+   "license": "NOASSERTION",
+   "size_kb": 123,
+   "archived": false,
+   "stars": 11,
+   "default_branch": "main",
+   "description": "A helper library to power samples. This library, like all other samples hosted in Azure-Samples, is provided for demonstration purpose."
+  },
+  "89": {
+   "status": "not-found",
+   "slug": "Azure-Samples/ms-identity-javascript"
+  },
+  "90": {
+   "status": "ok",
+   "slug": "Azure-Samples/storage-blob-python-getting-started",
+   "full_name": "Azure-Samples/storage-blob-python-getting-started",
+   "license": "MIT",
+   "size_kb": 18,
+   "archived": true,
+   "stars": 14,
+   "default_branch": "master",
+   "description": "This sample demonstrates how to make a use of modules provided by Microsoft Azure Blob Service in Python."
+  },
+  "91": {
+   "status": "ok",
+   "slug": "microsoft/playwright",
+   "full_name": "microsoft/playwright",
+   "license": "Apache-2.0",
+   "size_kb": 251103,
+   "archived": false,
+   "stars": 102586,
+   "default_branch": "main",
+   "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. "
+  },
+  "92": {
+   "status": "ok",
+   "slug": "microsoft/terminal",
+   "full_name": "microsoft/terminal",
+   "license": "MIT",
+   "size_kb": 182918,
+   "archived": false,
+   "stars": 105672,
+   "default_branch": "main",
+   "description": "The new Windows Terminal and the original Windows console host, all in the same place!"
+  },
+  "93": {
+   "status": "ok",
+   "slug": "microsoft/PowerToys",
+   "full_name": "microsoft/PowerToys",
+   "license": "MIT",
+   "size_kb": 604146,
+   "archived": false,
+   "stars": 142341,
+   "default_branch": "main",
+   "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows"
+  },
+  "94": {
+   "status": "ok",
+   "slug": "microsoft/TypeScript-Handbook",
+   "full_name": "microsoft/TypeScript-Handbook",
+   "license": "Apache-2.0",
+   "size_kb": 7259,
+   "archived": true,
+   "stars": 4843,
+   "default_branch": "master",
+   "description": "Deprecated, please use the TypeScript-Website repo instead"
+  },
+  "95": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/python-docs-samples",
+   "full_name": "GoogleCloudPlatform/python-docs-samples",
+   "license": "Apache-2.0",
+   "size_kb": 311841,
+   "archived": false,
+   "stars": 8172,
+   "default_branch": "main",
+   "description": "Code samples used on cloud.google.com"
+  },
+  "96": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/nodejs-docs-samples",
+   "full_name": "GoogleCloudPlatform/nodejs-docs-samples",
+   "license": "Apache-2.0",
+   "size_kb": 127938,
+   "archived": false,
+   "stars": 2995,
+   "default_branch": "main",
+   "description": "Node.js samples for Google Cloud Platform products."
+  },
+  "97": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/golang-samples",
+   "full_name": "GoogleCloudPlatform/golang-samples",
+   "license": "Apache-2.0",
+   "size_kb": 110558,
+   "archived": false,
+   "stars": 4663,
+   "default_branch": "main",
+   "description": "Sample apps and code written for Google Cloud in the Go programming language."
+  },
+  "98": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/java-docs-samples",
+   "full_name": "GoogleCloudPlatform/java-docs-samples",
+   "license": "Apache-2.0",
+   "size_kb": 155596,
+   "archived": false,
+   "stars": 1905,
+   "default_branch": "main",
+   "description": "Java and Kotlin Code samples used on cloud.google.com"
+  },
+  "99": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/dotnet-docs-samples",
+   "full_name": "GoogleCloudPlatform/dotnet-docs-samples",
+   "license": "Apache-2.0",
+   "size_kb": 40046,
+   "archived": false,
+   "stars": 844,
+   "default_branch": "main",
+   "description": ".NET code samples used on https://cloud.google.com"
+  },
+  "100": {
+   "status": "ok",
+   "slug": "googleapis/google-cloud-python",
+   "full_name": "googleapis/google-cloud-python",
+   "license": "Apache-2.0",
+   "size_kb": 1088746,
+   "archived": false,
+   "stars": 5431,
+   "default_branch": "main",
+   "description": "Google Cloud Client Libraries for Python"
+  },
+  "101": {
+   "status": "ok",
+   "slug": "googleapis/java-genai",
+   "full_name": "googleapis/java-genai",
+   "license": "Apache-2.0",
+   "size_kb": 1081224,
+   "archived": false,
+   "stars": 401,
+   "default_branch": "main",
+   "description": "Google Gen AI Java SDK provides an interface for developers to integrate Google's generative models into their Java applications."
+  },
+  "102": {
+   "status": "ok",
+   "slug": "googleapis/js-genai",
+   "full_name": "googleapis/js-genai",
+   "license": "Apache-2.0",
+   "size_kb": 157978,
+   "archived": false,
+   "stars": 1734,
+   "default_branch": "main",
+   "description": "TypeScript/JavaScript SDK for Gemini and Vertex AI."
+  },
+  "103": {
+   "status": "ok",
+   "slug": "googleapis/go-genai",
+   "full_name": "googleapis/go-genai",
+   "license": "Apache-2.0",
+   "size_kb": 2953,
+   "archived": false,
+   "stars": 1220,
+   "default_branch": "main",
+   "description": "Google Gen AI Go SDK provides an interface for developers to integrate Google's generative models into their Go applications."
+  },
+  "104": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/vertex-ai-python"
+  },
+  "105": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/generative-ai",
+   "full_name": "GoogleCloudPlatform/generative-ai",
+   "license": "Apache-2.0",
+   "size_kb": 537889,
+   "archived": false,
+   "stars": 18121,
+   "default_branch": "main",
+   "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform"
+  },
+  "106": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/dialogflow-cx-samples"
+  },
+  "107": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/contact-center-ai-samples",
+   "full_name": "GoogleCloudPlatform/contact-center-ai-samples",
+   "license": "Apache-2.0",
+   "size_kb": 59069,
+   "archived": true,
+   "stars": 92,
+   "default_branch": "main",
+   "description": "Samples, tutorials, and demos for Conversational AI on Google Cloud"
+  },
+  "108": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/document-ai-samples",
+   "full_name": "GoogleCloudPlatform/document-ai-samples",
+   "license": "Apache-2.0",
+   "size_kb": 150182,
+   "archived": false,
+   "stars": 332,
+   "default_branch": "main",
+   "description": "Sample applications and demos for Document AI, the end-to-end document processing platform on Google Cloud"
+  },
+  "109": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/vision-samples"
+  },
+  "110": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/bqml-samples"
+  },
+  "111": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/DataflowTemplates",
+   "full_name": "GoogleCloudPlatform/DataflowTemplates",
+   "license": "Apache-2.0",
+   "size_kb": 89499,
+   "archived": false,
+   "stars": 1320,
+   "default_branch": "main",
+   "description": "Cloud Dataflow Google-provided templates for solving in-Cloud data tasks"
+  },
+  "112": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/dataform-samples"
+  },
+  "113": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/looker-samples"
+  },
+  "114": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/apigee-samples",
+   "full_name": "GoogleCloudPlatform/apigee-samples",
+   "license": "Apache-2.0",
+   "size_kb": 14043,
+   "archived": false,
+   "stars": 143,
+   "default_branch": "main",
+   "description": "A repo for Apigee X/hybrid samples"
+  },
+  "115": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/cloud-run-samples",
+   "full_name": "GoogleCloudPlatform/cloud-run-samples",
+   "license": "Apache-2.0",
+   "size_kb": 17603,
+   "archived": false,
+   "stars": 314,
+   "default_branch": "main",
+   "description": "Samples for Cloud Run"
+  },
+  "116": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/functions-samples"
+  },
+  "117": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/gke-gateway-samples"
+  },
+  "118": {
+   "status": "ok",
+   "slug": "GoogleCloudPlatform/anthos-samples",
+   "full_name": "GoogleCloudPlatform/anthos-samples",
+   "license": "Apache-2.0",
+   "size_kb": 6447,
+   "archived": false,
+   "stars": 106,
+   "default_branch": "main",
+   "description": "Anthos code samples"
+  },
+  "119": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/finops-samples"
+  },
+  "120": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/security-samples"
+  },
+  "121": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/cloud-armor-samples"
+  },
+  "122": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/kms-samples"
+  },
+  "123": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/secret-manager-samples"
+  },
+  "124": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/iap-samples"
+  },
+  "125": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/cloud-cdn-samples"
+  },
+  "126": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/media-cdn-samples"
+  },
+  "127": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/live-stream-samples"
+  },
+  "128": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/transcoder-samples"
+  },
+  "129": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/speech-samples"
+  },
+  "130": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/translation-samples"
+  },
+  "131": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/natural-language-samples"
+  },
+  "132": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/dlp-samples"
+  },
+  "133": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/retail-samples"
+  },
+  "134": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/discovery-engine-samples"
+  },
+  "135": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/agent-builder-samples"
+  },
+  "136": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/alloydb-samples"
+  },
+  "137": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/spanner-samples"
+  },
+  "138": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/firestore-samples"
+  },
+  "139": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/bigtable-samples"
+  },
+  "140": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/pubsub-samples"
+  },
+  "141": {
+   "status": "ok",
+   "slug": "vercel/examples",
+   "full_name": "vercel/examples",
+   "license": "MIT",
+   "size_kb": 130802,
+   "archived": false,
+   "stars": 5176,
+   "default_branch": "main",
+   "description": "Enjoy our curated collection of examples and solutions. Use these patterns to build your own robust and scalable applications."
+  },
+  "142": {
+   "status": "ok",
+   "slug": "vercel/commerce",
+   "full_name": "vercel/commerce",
+   "license": "MIT",
+   "size_kb": 11178,
+   "archived": true,
+   "stars": 14300,
+   "default_branch": "main",
+   "description": "Next.js Commerce"
+  },
+  "143": {
+   "status": "ok",
+   "slug": "vercel/next-learn",
+   "full_name": "vercel/next-learn",
+   "license": "MIT",
+   "size_kb": 5022,
+   "archived": false,
+   "stars": 4807,
+   "default_branch": "main",
+   "description": "Learn Next.js Starter Code"
+  },
+  "144": {
+   "status": "ok",
+   "slug": "vercel/platforms",
+   "full_name": "vercel/platforms",
+   "license": "NOASSERTION",
+   "size_kb": 7330,
+   "archived": false,
+   "stars": 6736,
+   "default_branch": "main",
+   "description": "A full-stack Next.js app with multi-tenancy."
+  },
+  "145": {
+   "status": "ok",
+   "slug": "vercel/nextjs-subscription-payments",
+   "full_name": "vercel/nextjs-subscription-payments",
+   "license": "MIT",
+   "size_kb": 1251,
+   "archived": true,
+   "stars": 7697,
+   "default_branch": "main",
+   "description": "Clone, deploy, and fully customize a SaaS subscription application with Next.js."
+  },
+  "146": {
+   "status": "ok",
+   "slug": "supabase/supabase",
+   "full_name": "supabase/supabase",
+   "license": "Apache-2.0",
+   "size_kb": 2581328,
+   "archived": false,
+   "stars": 116004,
+   "default_branch": "master",
+   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications."
+  },
+  "147": {
+   "status": "ok",
+   "slug": "supabase/examples",
+   "full_name": "supabase/examples-archive",
+   "license": "MIT",
+   "size_kb": 24801,
+   "archived": true,
+   "stars": 302,
+   "default_branch": "main",
+   "description": "Supabase Examples Archive"
+  },
+  "148": {
+   "status": "ok",
+   "slug": "supabase/ui",
+   "full_name": "supabase/ui",
+   "license": "MIT",
+   "size_kb": 13477,
+   "archived": true,
+   "stars": 1633,
+   "default_branch": "master",
+   "description": "Supabase UI Library"
+  },
+  "149": {
+   "status": "ok",
+   "slug": "firebase/quickstart-js",
+   "full_name": "firebase/quickstart-js",
+   "license": "Apache-2.0",
+   "size_kb": 22294,
+   "archived": false,
+   "stars": 5364,
+   "default_branch": "master",
+   "description": "Firebase Quickstart Samples for Web"
+  },
+  "150": {
+   "status": "ok",
+   "slug": "firebase/quickstart-android",
+   "full_name": "firebase/quickstart-android",
+   "license": "Apache-2.0",
+   "size_kb": 34553,
+   "archived": false,
+   "stars": 9350,
+   "default_branch": "master",
+   "description": "Firebase Quickstart Samples for Android"
+  },
+  "151": {
+   "status": "ok",
+   "slug": "firebase/quickstart-ios",
+   "full_name": "firebase/quickstart-ios",
+   "license": "Apache-2.0",
+   "size_kb": 184254,
+   "archived": false,
+   "stars": 3042,
+   "default_branch": "main",
+   "description": "Firebase Quickstart Samples for iOS"
+  },
+  "152": {
+   "status": "ok",
+   "slug": "firebase/extensions",
+   "full_name": "firebase/extensions",
+   "license": "Apache-2.0",
+   "size_kb": 49228,
+   "archived": false,
+   "stars": 978,
+   "default_branch": "next",
+   "description": "Source code for official Firebase extensions"
+  },
+  "153": {
+   "status": "ok",
+   "slug": "appwrite/appwrite",
+   "full_name": "appwrite/appwrite",
+   "license": "BSD-3-Clause",
+   "size_kb": 1300780,
+   "archived": false,
+   "stars": 58940,
+   "default_branch": "main",
+   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more"
+  },
+  "154": {
+   "status": "not-found",
+   "slug": "pocketbase/examples"
+  },
+  "155": {
+   "status": "ok",
+   "slug": "nhost/examples",
+   "full_name": "nhost/examples",
+   "license": "NOASSERTION",
+   "size_kb": 335,
+   "archived": true,
+   "stars": 5,
+   "default_branch": "main",
+   "description": ""
+  },
+  "156": {
+   "status": "ok",
+   "slug": "hasura/learn-graphql",
+   "full_name": "hasura/learn-graphql",
+   "license": "MIT",
+   "size_kb": 351684,
+   "archived": false,
+   "stars": 1230,
+   "default_branch": "master",
+   "description": "Real world GraphQL tutorials for frontend developers with deadlines!"
+  },
+  "157": {
+   "status": "ok",
+   "slug": "cloudflare/workers-sdk",
+   "full_name": "cloudflare/workers-sdk",
+   "license": "Apache-2.0",
+   "size_kb": 169147,
+   "archived": false,
+   "stars": 4818,
+   "default_branch": "main",
+   "description": "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®"
+  },
+  "158": {
+   "status": "not-found",
+   "slug": "cloudflare/pages-build-plugins"
+  },
+  "159": {
+   "status": "ok",
+   "slug": "cloudflare/agents-starter",
+   "full_name": "cloudflare/agents-starter",
+   "license": "MIT",
+   "size_kb": 1718,
+   "archived": false,
+   "stars": 1367,
+   "default_branch": "main",
+   "description": "A starter kit for building ai agents on Cloudflare"
+  },
+  "160": {
+   "status": "ok",
+   "slug": "netlify/functions",
+   "full_name": "netlify/functions",
+   "license": "NOASSERTION",
+   "size_kb": 2791,
+   "archived": true,
+   "stars": 48,
+   "default_branch": "main",
+   "description": "JavaScript and TypeScript utilities for Netlify Functions."
+  },
+  "161": {
+   "status": "ok",
+   "slug": "netlify/templates",
+   "full_name": "netlify/templates",
+   "license": "NOASSERTION",
+   "size_kb": 50756,
+   "archived": true,
+   "stars": 80,
+   "default_branch": "master",
+   "description": "This is board to showcase templates and boilerplates https://templates.netlify.com"
+  },
+  "162": {
+   "status": "ok",
+   "slug": "nuxt/examples",
+   "full_name": "nuxt/examples",
+   "license": "MIT",
+   "size_kb": 3844,
+   "archived": false,
+   "stars": 236,
+   "default_branch": "main",
+   "description": "Deployed Nuxt examples"
+  },
+  "163": {
+   "status": "ok",
+   "slug": "remix-run/indie-stack",
+   "full_name": "remix-run/indie-stack",
+   "license": "MIT",
+   "size_kb": 681,
+   "archived": true,
+   "stars": 1139,
+   "default_branch": "main",
+   "description": "The Remix Stack for deploying to Fly with SQLite, authentication, testing, linting, formatting, etc."
+  },
+  "164": {
+   "status": "ok",
+   "slug": "remix-run/blues-stack",
+   "full_name": "remix-run/blues-stack",
+   "license": "MIT",
+   "size_kb": 1103,
+   "archived": true,
+   "stars": 968,
+   "default_branch": "main",
+   "description": "The Remix Stack for deploying to Fly with PostgreSQL, authentication, testing, linting, formatting, etc."
+  },
+  "165": {
+   "status": "not-found",
+   "slug": "withastro/astro-examples"
+  },
+  "166": {
+   "status": "ok",
+   "slug": "sveltejs/examples",
+   "full_name": "sveltejs/examples",
+   "license": "MIT",
+   "size_kb": 103,
+   "archived": false,
+   "stars": 48,
+   "default_branch": "main",
+   "description": "A collection of Svelte(Kit) examples"
+  },
+  "167": {
+   "status": "not-found",
+   "slug": "solidjs/solid-start-examples"
+  },
+  "168": {
+   "status": "not-found",
+   "slug": "QwikDev/qwik-city-starters"
+  },
+  "169": {
+   "status": "ok",
+   "slug": "expo/examples",
+   "full_name": "expo/examples",
+   "license": "MIT",
+   "size_kb": 64082,
+   "archived": false,
+   "stars": 3768,
+   "default_branch": "master",
+   "description": "Example projects that demonstrate how to use Expo APIs and integrate Expo with other popular tools"
+  },
+  "170": {
+   "status": "ok",
+   "slug": "ionic-team/ionic-conference-app",
+   "full_name": "ionic-team/ionic-conference-app",
+   "license": "NOASSERTION",
+   "size_kb": 133428,
+   "archived": false,
+   "stars": 3587,
+   "default_branch": "main",
+   "description": "A conference app built with Ionic Framework and Angular to showcase components"
+  },
+  "171": {
+   "status": "ok",
+   "slug": "tauri-apps/awesome-tauri",
+   "full_name": "tauri-apps/awesome-tauri",
+   "license": "MIT",
+   "size_kb": 584,
+   "archived": false,
+   "stars": 8226,
+   "default_branch": "dev",
+   "description": "🚀 Awesome Tauri Apps, Plugins and Resources"
+  },
+  "172": {
+   "status": "ok",
+   "slug": "electron/fiddle",
+   "full_name": "electron/fiddle",
+   "license": "MIT",
+   "size_kb": 68536,
+   "archived": false,
+   "stars": 7799,
+   "default_branch": "main",
+   "description": ":electron: 🚀 The easiest way to get started with Electron"
+  },
+  "173": {
+   "status": "ok",
+   "slug": "electron/electron-quick-start",
+   "full_name": "electron/minimal-repro",
+   "license": "CC0-1.0",
+   "size_kb": 1425,
+   "archived": false,
+   "stars": 11432,
+   "default_branch": "main",
+   "description": "Clone to try a simple Electron app"
+  },
+  "174": {
+   "status": "ok",
+   "slug": "prisma/prisma-examples",
+   "full_name": "prisma/prisma-examples",
+   "license": "Apache-2.0",
+   "size_kb": 134857,
+   "archived": false,
+   "stars": 6645,
+   "default_branch": "latest",
+   "description": " 🚀 Ready-to-run Prisma example projects"
+  },
+  "175": {
+   "status": "ok",
+   "slug": "drizzle-team/drizzle-orm-docs",
+   "full_name": "drizzle-team/drizzle-orm-docs",
+   "license": "CC-BY-4.0",
+   "size_kb": 75467,
+   "archived": false,
+   "stars": 244,
+   "default_branch": "main",
+   "description": "Drizzle ORM documentation website"
+  },
+  "176": {
+   "status": "not-found",
+   "slug": "neondatabase/vercel-example"
+  },
+  "177": {
+   "status": "ok",
+   "slug": "upstash/examples",
+   "full_name": "upstash/examples",
+   "license": "MIT",
+   "size_kb": 46183,
+   "archived": false,
+   "stars": 43,
+   "default_branch": "main",
+   "description": "Examples how to use Upstash with various tech"
+  },
+  "178": {
+   "status": "not-found",
+   "slug": "clerk/javascript-starter"
+  },
+  "179": {
+   "status": "ok",
+   "slug": "auth0-samples/auth0-nextjs-samples",
+   "full_name": "auth0-samples/auth0-nextjs-samples",
+   "license": "MIT",
+   "size_kb": 3449,
+   "archived": false,
+   "stars": 136,
+   "default_branch": "main",
+   "description": "Auth0 Integration Samples for Next.js Applications"
+  },
+  "180": {
+   "status": "not-found",
+   "slug": "kinde-oss/kinde-starters"
+  },
+  "181": {
+   "status": "not-found",
+   "slug": "stripe-samples/nextjs-subscription-payments"
+  },
+  "182": {
+   "status": "not-found",
+   "slug": "Shopify/hydrogen-starter"
+  },
+  "183": {
+   "status": "ok",
+   "slug": "medusajs/nextjs-starter-medusa",
+   "full_name": "medusajs/nextjs-starter-medusa",
+   "license": "MIT",
+   "size_kb": 110109,
+   "archived": true,
+   "stars": 2784,
+   "default_branch": "main",
+   "description": "A performant frontend ecommerce starter template with Next.js"
+  },
+  "184": {
+   "status": "not-found",
+   "slug": "saleor/storefront-example"
+  },
+  "185": {
+   "status": "ok",
+   "slug": "sanity-io/nextjs-blog-cms-sanity-v3",
+   "full_name": "sanity-io/nextjs-blog-cms-sanity-v3",
+   "license": "NOASSERTION",
+   "size_kb": 5889,
+   "archived": true,
+   "stars": 476,
+   "default_branch": "main",
+   "description": "A Next.js Blog with a Native Authoring Experience"
+  },
+  "186": {
+   "status": "not-found",
+   "slug": "contentful/nextjs-contentful-starter"
+  },
+  "187": {
+   "status": "ok",
+   "slug": "strapi/nextjs-corporate-starter",
+   "full_name": "strapi/nextjs-corporate-starter",
+   "license": "MIT",
+   "size_kb": 275548,
+   "archived": true,
+   "stars": 1129,
+   "default_branch": "main",
+   "description": "Strapi Demo application for Corporate Websites using Next.js"
+  },
+  "188": {
+   "status": "ok",
+   "slug": "directus/examples",
+   "full_name": "directus-labs/examples",
+   "license": "MIT",
+   "size_kb": 20978,
+   "archived": true,
+   "stars": 266,
+   "default_branch": "main",
+   "description": "Integration Examples with Directus"
+  },
+  "189": {
+   "status": "not-found",
+   "slug": "payloadcms/website-template"
+  },
+  "190": {
+   "status": "not-found",
+   "slug": "sanity-io/templates"
+  },
+  "191": {
+   "status": "not-found",
+   "slug": "storyblok/nextjs-example"
+  },
+  "192": {
+   "status": "not-found",
+   "slug": "hygraph/examples"
+  },
+  "193": {
+   "status": "not-found",
+   "slug": "takeshape/samples"
+  },
+  "194": {
+   "status": "not-found",
+   "slug": "BuilderIO/builder-examples"
+  },
+  "195": {
+   "status": "not-found",
+   "slug": "plasmicapp/examples"
+  },
+  "196": {
+   "status": "not-found",
+   "slug": "framer/motion-examples"
+  },
+  "197": {
+   "status": "not-found",
+   "slug": "react-hook-form/examples"
+  },
+  "198": {
+   "status": "not-found",
+   "slug": "TanStack/query-examples"
+  },
+  "199": {
+   "status": "not-found",
+   "slug": "pmndrs/zustand-examples"
+  },
+  "200": {
+   "status": "not-found",
+   "slug": "pmndrs/jotai-examples"
+  },
+  "201": {
+   "status": "not-found",
+   "slug": "reduxjs/redux-examples"
+  },
+  "202": {
+   "status": "not-found",
+   "slug": "facebookexperimental/Recoil-examples"
+  },
+  "203": {
+   "status": "not-found",
+   "slug": "statelyai/xstate-examples"
+  },
+  "204": {
+   "status": "not-found",
+   "slug": "xyflow/react-flow-examples"
+  },
+  "205": {
+   "status": "not-found",
+   "slug": "recharts/recharts-examples"
+  },
+  "206": {
+   "status": "not-found",
+   "slug": "plouc/nivo-storybook"
+  },
+  "207": {
+   "status": "ok",
+   "slug": "FormidableLabs/victory-docs",
+   "full_name": "FormidableLabs/victory-docs",
+   "license": "NOASSERTION",
+   "size_kb": 21786,
+   "archived": true,
+   "stars": 30,
+   "default_branch": "master",
+   "description": "Documentation for Victory: A collection of composable React components for building interactive data visualizations"
+  },
+  "208": {
+   "status": "not-found",
+   "slug": "airbnb/visx-gallery"
+  },
+  "209": {
+   "status": "not-found",
+   "slug": "d3/d3-examples"
+  },
+  "210": {
+   "status": "not-found",
+   "slug": "observablehq/notebooks"
+  },
+  "211": {
+   "status": "ok",
+   "slug": "openai/openai-cookbook",
+   "full_name": "openai/openai-cookbook",
+   "license": "MIT",
+   "size_kb": 1090520,
+   "archived": false,
+   "stars": 78332,
+   "default_branch": "main",
+   "description": "Examples and guides for using the OpenAI API"
+  },
+  "212": {
+   "status": "ok",
+   "slug": "anthropics/anthropic-cookbook",
+   "full_name": "anthropics/claude-cookbooks",
+   "license": "MIT",
+   "size_kb": 224475,
+   "archived": false,
+   "stars": 56351,
+   "default_branch": "main",
+   "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude."
+  },
+  "213": {
+   "status": "ok",
+   "slug": "google-gemini/cookbook",
+   "full_name": "google-gemini/cookbook",
+   "license": "Apache-2.0",
+   "size_kb": 1121190,
+   "archived": false,
+   "stars": 18238,
+   "default_branch": "main",
+   "description": "Examples and guides for using the Gemini API"
+  },
+  "214": {
+   "status": "ok",
+   "slug": "meta-llama/llama-recipes",
+   "full_name": "meta-llama/llama-cookbook",
+   "license": "MIT",
+   "size_kb": 279946,
+   "archived": false,
+   "stars": 18611,
+   "default_branch": "main",
+   "description": "Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model f"
+  },
+  "215": {
+   "status": "ok",
+   "slug": "QwenLM/Qwen-Agent",
+   "full_name": "QwenLM/Qwen-Agent",
+   "license": "Apache-2.0",
+   "size_kb": 19689,
+   "archived": false,
+   "stars": 17337,
+   "default_branch": "main",
+   "description": "Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc."
+  },
+  "216": {
+   "status": "ok",
+   "slug": "deepseek-ai/DeepSeek-VL2",
+   "full_name": "deepseek-ai/DeepSeek-VL2",
+   "license": "MIT",
+   "size_kb": 23986,
+   "archived": false,
+   "stars": 5421,
+   "default_branch": "main",
+   "description": "DeepSeek-VL2: Mixture-of-Experts Vision-Language Models for Advanced Multimodal Understanding"
+  },
+  "217": {
+   "status": "not-found",
+   "slug": "MoonshotAI/open-platform"
+  },
+  "218": {
+   "status": "ok",
+   "slug": "MiniMax-AI/MiniMax-MCP-js",
+   "full_name": "MiniMax-AI/MiniMax-MCP-JS",
+   "license": "MIT",
+   "size_kb": 195,
+   "archived": false,
+   "stars": 133,
+   "default_branch": "main",
+   "description": "Official MiniMax Model Context Protocol (MCP) JavaScript implementation that provides seamless integration with MiniMax's powerful AI capabilities including image generation, video generation, text-to"
+  },
+  "219": {
+   "status": "not-found",
+   "slug": "THUDM/zhipu-cookbook"
+  },
+  "220": {
+   "status": "not-found",
+   "slug": "Tencent-Hunyuan/GameCraft"
+  },
+  "221": {
+   "status": "not-found",
+   "slug": "OpenBMB/MiniCPM-V-tutorial"
+  },
+  "222": {
+   "status": "ok",
+   "slug": "InternLM/lagent",
+   "full_name": "InternLM/lagent",
+   "license": "Apache-2.0",
+   "size_kb": 956,
+   "archived": false,
+   "stars": 2279,
+   "default_branch": "main",
+   "description": "A lightweight framework for building LLM-based agents"
+  },
+  "223": {
+   "status": "not-found",
+   "slug": "LLaVA-VL/LLaVA-NeXT-examples"
+  },
+  "224": {
+   "status": "not-found",
+   "slug": "allenai/molmo-cookbook"
+  },
+  "225": {
+   "status": "ok",
+   "slug": "allenai/olmo-cookbook",
+   "full_name": "allenai/olmo-cookbook",
+   "license": "Apache-2.0",
+   "size_kb": 6721,
+   "archived": false,
+   "stars": 76,
+   "default_branch": "main",
+   "description": "OLMost every training recipe you need to perform data interventions with the OLMo family of models."
+  },
+  "226": {
+   "status": "not-found",
+   "slug": "google-research/big_vision-paligemma"
+  },
+  "227": {
+   "status": "not-found",
+   "slug": "google/gemma-finetuning"
+  },
+  "228": {
+   "status": "not-found",
+   "slug": "microsoft/phi-microsoups"
+  },
+  "229": {
+   "status": "not-found",
+   "slug": "microsoft/agentinstruct"
+  },
+  "230": {
+   "status": "ok",
+   "slug": "nlpxucan/evol-instruct",
+   "full_name": "nlpxucan/evol-instruct",
+   "license": "NOASSERTION",
+   "size_kb": 122,
+   "archived": false,
+   "stars": 287,
+   "default_branch": "main",
+   "description": ""
+  },
+  "231": {
+   "status": "not-found",
+   "slug": "jzhang38/tinyllama-cheatsheet"
+  },
+  "232": {
+   "status": "not-found",
+   "slug": "Lightning-AI/litgpt-tutorials"
+  },
+  "233": {
+   "status": "not-found",
+   "slug": "axolotl-ai-cloud/configs"
+  },
+  "234": {
+   "status": "ok",
+   "slug": "unslothai/notebooks",
+   "full_name": "unslothai/notebooks",
+   "license": "LGPL-3.0",
+   "size_kb": 149313,
+   "archived": false,
+   "stars": 5933,
+   "default_branch": "main",
+   "description": "250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models."
+  },
+  "235": {
+   "status": "not-found",
+   "slug": "hiyouga/examples"
+  },
+  "236": {
+   "status": "not-found",
+   "slug": "arcee-ai/recipes"
+  },
+  "237": {
+   "status": "ok",
+   "slug": "anthropics/prompt-eng-interactive-tutorial",
+   "full_name": "anthropics/prompt-eng-interactive-tutorial",
+   "license": "NOASSERTION",
+   "size_kb": 5687,
+   "archived": false,
+   "stars": 40719,
+   "default_branch": "master",
+   "description": "Anthropic's Interactive Prompt Engineering Tutorial"
+  },
+  "238": {
+   "status": "ok",
+   "slug": "anthropics/claude-quickstarts",
+   "full_name": "anthropics/claude-quickstarts",
+   "license": "MIT",
+   "size_kb": 8656,
+   "archived": false,
+   "stars": 22611,
+   "default_branch": "main",
+   "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API"
+  },
+  "239": {
+   "status": "not-found",
+   "slug": "anthropics/claude-cookbook-advanced"
+  },
+  "240": {
+   "status": "ok",
+   "slug": "openai/openai-realtime-twilio-demo",
+   "full_name": "openai/openai-realtime-twilio-demo",
+   "license": "MIT",
+   "size_kb": 88,
+   "archived": false,
+   "stars": 539,
+   "default_branch": "main",
+   "description": ""
+  },
+  "241": {
+   "status": "not-found",
+   "slug": "openai/o1-examples"
+  },
+  "242": {
+   "status": "not-found",
+   "slug": "openai/evals-templates"
+  },
+  "243": {
+   "status": "not-found",
+   "slug": "google-gemini/function-calling-extras"
+  },
+  "244": {
+   "status": "not-found",
+   "slug": "GoogleCloudPlatform/agent-builder-extras"
+  },
+  "245": {
+   "status": "not-found",
+   "slug": "cohere-ai/cohere-rag-chat"
+  },
+  "246": {
+   "status": "not-found",
+   "slug": "mistralai/mistral-finetune-dry"
+  },
+  "247": {
+   "status": "not-found",
+   "slug": "togethercomputer/vision-demo"
+  },
+  "248": {
+   "status": "not-found",
+   "slug": "fw-ai/dreambooth-demo"
+  },
+  "249": {
+   "status": "not-found",
+   "slug": "groq/chat-demo"
+  },
+  "250": {
+   "status": "not-found",
+   "slug": "replicate/cog-examples"
+  },
+  "251": {
+   "status": "not-found",
+   "slug": "modal-labs/llm-examples"
+  },
+  "252": {
+   "status": "not-found",
+   "slug": "daytonaio/ai-examples"
+  },
+  "253": {
+   "status": "not-found",
+   "slug": "e2b-dev/cookbook-examples"
+  },
+  "254": {
+   "status": "not-found",
+   "slug": "langchain-ai/cookbook-plus"
+  },
+  "255": {
+   "status": "not-found",
+   "slug": "run-llama/starter-pack"
+  },
+  "256": {
+   "status": "not-found",
+   "slug": "deepset-ai/showcase"
+  },
+  "257": {
+   "status": "not-found",
+   "slug": "stanfordnlp/programs"
+  },
+  "258": {
+   "status": "not-found",
+   "slug": "jxnl/recipes"
+  },
+  "259": {
+   "status": "not-found",
+   "slug": "dottxt-ai/structured-demos"
+  },
+  "260": {
+   "status": "not-found",
+   "slug": "guidance-ai/acceleration-demos"
+  },
+  "261": {
+   "status": "not-found",
+   "slug": "BoundaryML/rag-demo"
+  },
+  "262": {
+   "status": "not-found",
+   "slug": "Portkey-AI/fallbacks-demo"
+  },
+  "263": {
+   "status": "not-found",
+   "slug": "Helicone/prompt-demo"
+  },
+  "264": {
+   "status": "not-found",
+   "slug": "langchain-ai/prompt-hub"
+  },
+  "265": {
+   "status": "not-found",
+   "slug": "langfuse/prompt-lib"
+  },
+  "266": {
+   "status": "not-found",
+   "slug": "braintrustdata/fewshot-demo"
+  },
+  "267": {
+   "status": "not-found",
+   "slug": "wandb/trace-demo"
+  },
+  "268": {
+   "status": "not-found",
+   "slug": "pydantic/demo-logfire"
+  },
+  "269": {
+   "status": "not-found",
+   "slug": "lmnr-ai/playground-demo"
+  },
+  "270": {
+   "status": "not-found",
+   "slug": "Scale3-Labs/traces-demo"
+  },
+  "271": {
+   "status": "not-found",
+   "slug": "traceloop/instrumentation-demo"
+  },
+  "272": {
+   "status": "not-found",
+   "slug": "AgentOps-AI/replays"
+  },
+  "273": {
+   "status": "not-found",
+   "slug": "agenta-ai/testsets-demo"
+  },
+  "274": {
+   "status": "not-found",
+   "slug": "latitude-dev/prompts-demo"
+  },
+  "275": {
+   "status": "not-found",
+   "slug": "MagnivOrg/history-demo"
+  },
+  "276": {
+   "status": "not-found",
+   "slug": "promptfoo/redteam-demo"
+  },
+  "277": {
+   "status": "not-found",
+   "slug": "vercel/ai-template"
+  },
+  "278": {
+   "status": "not-found",
+   "slug": "assistant-ui/starter"
+  },
+  "279": {
+   "status": "not-found",
+   "slug": "CopilotKit/travel-demo"
+  },
+  "280": {
+   "status": "not-found",
+   "slug": "mastra-ai/weather-demo"
+  },
+  "281": {
+   "status": "not-found",
+   "slug": "huggingface/transformers-examples"
+  },
+  "282": {
+   "status": "not-found",
+   "slug": "huggingface/diffusers-examples"
+  },
+  "283": {
+   "status": "not-found",
+   "slug": "huggingface/datasets-examples"
+  },
+  "284": {
+   "status": "not-found",
+   "slug": "huggingface/peft-examples"
+  },
+  "285": {
+   "status": "not-found",
+   "slug": "huggingface/trl-examples"
+  },
+  "286": {
+   "status": "not-found",
+   "slug": "huggingface/accelerate-examples"
+  },
+  "287": {
+   "status": "not-found",
+   "slug": "HuggingFaceTB/smollm-recipes"
+  },
+  "288": {
+   "status": "not-found",
+   "slug": "HuggingFaceTB/smolvlm-demo"
+  },
+  "289": {
+   "status": "not-found",
+   "slug": "HuggingFaceFW/utils"
+  },
+  "290": {
+   "status": "not-found",
+   "slug": "EleutherAI/tasks"
+  },
+  "291": {
+   "status": "not-found",
+   "slug": "bigcode/utils"
+  },
+  "292": {
+   "status": "not-found",
+   "slug": "mosaicml/streaming-demo"
+  },
+  "293": {
+   "status": "not-found",
+   "slug": "Lightning-AI/flash-demo"
+  },
+  "294": {
+   "status": "not-found",
+   "slug": "pytorch/ignite-examples"
+  },
+  "295": {
+   "status": "not-found",
+   "slug": "keras-team/keras-hub-examples"
+  },
+  "296": {
+   "status": "not-found",
+   "slug": "tensorflow/models-garden"
+  },
+  "297": {
+   "status": "not-found",
+   "slug": "google/flax-examples"
+  },
+  "298": {
+   "status": "not-found",
+   "slug": "scikit-learn/examples-hub"
+  },
+  "299": {
+   "status": "not-found",
+   "slug": "dmlc/demos-hub"
+  },
+  "300": {
+   "status": "not-found",
+   "slug": "microsoft/LightGBM-examples"
+  },
+  "301": {
+   "status": "not-found",
+   "slug": "catboost/tutorials-hub"
+  },
+  "302": {
+   "status": "not-found",
+   "slug": "facebook/prophet-hub"
+  },
+  "303": {
+   "status": "not-found",
+   "slug": "ourownstory/hub"
+  },
+  "304": {
+   "status": "not-found",
+   "slug": "unit8co/torch-hub"
+  },
+  "305": {
+   "status": "not-found",
+   "slug": "awslabs/zoo"
+  },
+  "306": {
+   "status": "not-found",
+   "slug": "sktime/estimators-hub"
+  },
+  "307": {
+   "status": "not-found",
+   "slug": "statsmodels/datasets-hub"
+  },
+  "308": {
+   "status": "not-found",
+   "slug": "shap/plots-hub"
+  },
+  "309": {
+   "status": "not-found",
+   "slug": "py-why/causal-hub"
+  },
+  "310": {
+   "status": "not-found",
+   "slug": "py-why/iv-hub"
+  },
+  "311": {
+   "status": "not-found",
+   "slug": "networkx/gallery-hub"
+  },
+  "312": {
+   "status": "not-found",
+   "slug": "projectmesa/models-hub"
+  },
+  "313": {
+   "status": "not-found",
+   "slug": "HumanSignal/ml-hub"
+  },
+  "314": {
+   "status": "not-found",
+   "slug": "opencv/auto-hub"
+  },
+  "315": {
+   "status": "not-found",
+   "slug": "argilla/feedback-hub"
+  },
+  "316": {
+   "status": "not-found",
+   "slug": "argilla/pipelines-hub"
+  },
+  "317": {
+   "status": "not-found",
+   "slug": "cleanlab/datalab-hub"
+  },
+  "318": {
+   "status": "not-found",
+   "slug": "snorkel-team/flow-hub"
+  },
+  "319": {
+   "status": "not-found",
+   "slug": "voxel51/zoo-hub"
+  },
+  "320": {
+   "status": "not-found",
+   "slug": "roboflow/universe-hub"
+  },
+  "321": {
+   "status": "not-found",
+   "slug": "lightly-ai/ssl-hub"
+  },
+  "322": {
+   "status": "not-found",
+   "slug": "encord-team/active-hub"
+  },
+  "323": {
+   "status": "not-found",
+   "slug": "kubeflow/katib-hub"
+  },
+  "324": {
+   "status": "not-found",
+   "slug": "optuna/hydra-hub"
+  },
+  "325": {
+   "status": "not-found",
+   "slug": "ray-project/tune-hub"
+  },
+  "326": {
+   "status": "not-found",
+   "slug": "mlflow/recipes-hub"
+  },
+  "327": {
+   "status": "not-found",
+   "slug": "flyteorg/snacks-hub"
+  },
+  "328": {
+   "status": "not-found",
+   "slug": "Netflix/tutorials-hub"
+  },
+  "329": {
+   "status": "not-found",
+   "slug": "kedro-org/starters-hub"
+  },
+  "330": {
+   "status": "not-found",
+   "slug": "DAGWorks-Inc/contributions-hub"
+  },
+  "331": {
+   "status": "not-found",
+   "slug": "great-expectations/expectations-hub"
+  },
+  "332": {
+   "status": "not-found",
+   "slug": "sodadata/checks-hub"
+  },
+  "333": {
+   "status": "not-found",
+   "slug": "monte-carlo-data/monitors-hub"
+  },
+  "334": {
+   "status": "not-found",
+   "slug": "elementary-data/alerts-hub"
+  },
+  "335": {
+   "status": "not-found",
+   "slug": "dbt-labs/packages-hub"
+  },
+  "336": {
+   "status": "not-found",
+   "slug": "TobikoData/models-hub"
+  },
+  "337": {
+   "status": "not-found",
+   "slug": "dagster-io/assets-hub"
+  },
+  "338": {
+   "status": "not-found",
+   "slug": "PrefectHQ/collections-hub"
+  },
+  "339": {
+   "status": "not-found",
+   "slug": "apache/dags-hub"
+  },
+  "340": {
+   "status": "not-found",
+   "slug": "kestra-io/flows-hub"
+  },
+  "341": {
+   "status": "not-found",
+   "slug": "postgres/postgres-docs"
+  },
+  "342": {
+   "status": "not-found",
+   "slug": "mysql/workbench-extras"
+  },
+  "343": {
+   "status": "not-found",
+   "slug": "mariadb-corporation/connectors-hub"
+  },
+  "344": {
+   "status": "not-found",
+   "slug": "cockroachdb/examples-hub"
+  },
+  "345": {
+   "status": "not-found",
+   "slug": "yugabyte/samples-hub"
+  },
+  "346": {
+   "status": "not-found",
+   "slug": "pingcap/operator-hub"
+  },
+  "347": {
+   "status": "not-found",
+   "slug": "planetscale/vitess-hub"
+  },
+  "348": {
+   "status": "not-found",
+   "slug": "neondatabase/branching-hub"
+  },
+  "349": {
+   "status": "not-found",
+   "slug": "supabase/realtime-hub"
+  },
+  "350": {
+   "status": "not-found",
+   "slug": "tursodatabase/sync-hub"
+  },
+  "351": {
+   "status": "not-found",
+   "slug": "surrealdb/surrealist-hub"
+  },
+  "352": {
+   "status": "not-found",
+   "slug": "redis/stack-hub"
+  },
+  "353": {
+   "status": "not-found",
+   "slug": "valkey-io/glossary-hub"
+  },
+  "354": {
+   "status": "not-found",
+   "slug": "dragonflydb/cloud-hub"
+  },
+  "355": {
+   "status": "not-found",
+   "slug": "memcached/wiki-hub"
+  },
+  "356": {
+   "status": "not-found",
+   "slug": "nats-io/natscli-hub"
+  },
+  "357": {
+   "status": "not-found",
+   "slug": "rabbitmq/tutorials-hub"
+  },
+  "358": {
+   "status": "not-found",
+   "slug": "apache/streams-hub"
+  },
+  "359": {
+   "status": "not-found",
+   "slug": "apache/functions-hub"
+  },
+  "360": {
+   "status": "not-found",
+   "slug": "redpanda-data/connect-hub"
+  },
+  "361": {
+   "status": "not-found",
+   "slug": "nsqio/apps-hub"
+  },
+  "362": {
+   "status": "not-found",
+   "slug": "redpanda-data/bloblang-hub"
+  },
+  "363": {
+   "status": "not-found",
+   "slug": "vectordotdev/remap-hub"
+  },
+  "364": {
+   "status": "not-found",
+   "slug": "fluent/lua-hub"
+  },
+  "365": {
+   "status": "not-found",
+   "slug": "elastic/grok-hub"
+  },
+  "366": {
+   "status": "not-found",
+   "slug": "opensearch-project/dashboards-hub"
+  },
+  "367": {
+   "status": "not-found",
+   "slug": "meilisearch/mini-hub"
+  },
+  "368": {
+   "status": "not-found",
+   "slug": "typesense/docsearch-hub"
+  },
+  "369": {
+   "status": "not-found",
+   "slug": "manticoresoftware/buddy-hub"
+  },
+  "370": {
+   "status": "not-found",
+   "slug": "quickwit-oss/chitchat-hub"
+  },
+  "371": {
+   "status": "not-found",
+   "slug": "quickwit-oss/columnar-hub"
+  },
+  "372": {
+   "status": "not-found",
+   "slug": "valeriansaliou/channels-hub"
+  },
+  "373": {
+   "status": "not-found",
+   "slug": "qdrant/demo-hub"
+  },
+  "374": {
+   "status": "not-found",
+   "slug": "milvus-io/lite-hub"
+  },
+  "375": {
+   "status": "not-found",
+   "slug": "weaviate/verba-hub"
+  },
+  "376": {
+   "status": "not-found",
+   "slug": "chroma-core/js-hub"
+  },
+  "377": {
+   "status": "not-found",
+   "slug": "lancedb/lance-hub"
+  },
+  "378": {
+   "status": "not-found",
+   "slug": "pgvector/scale-hub"
+  },
+  "379": {
+   "status": "not-found",
+   "slug": "vespa-engine/album-hub"
+  },
+  "380": {
+   "status": "not-found",
+   "slug": "neo4j/graph-academy-hub"
+  },
+  "381": {
+   "status": "not-found",
+   "slug": "memgraph/mage-hub"
+  },
+  "382": {
+   "status": "not-found",
+   "slug": "kuzudb/kuzu-hub"
+  },
+  "383": {
+   "status": "not-found",
+   "slug": "FalkorDB/cloud-hub"
+  },
+  "384": {
+   "status": "not-found",
+   "slug": "JanusGraph/docker-hub"
+  },
+  "385": {
+   "status": "not-found",
+   "slug": "vesoft-inc/docs-hub"
+  },
+  "386": {
+   "status": "not-found",
+   "slug": "dgraph-io/tour-hub"
+  },
+  "387": {
+   "status": "not-found",
+   "slug": "arangodb/oasis-hub"
+  },
+  "388": {
+   "status": "not-found",
+   "slug": "ClickHouse/observers-hub"
+  },
+  "389": {
+   "status": "not-found",
+   "slug": "duckdb/extensions-hub"
+  },
+  "390": {
+   "status": "not-found",
+   "slug": "trinodb/gateway-hub"
+  },
+  "391": {
+   "status": "not-found",
+   "slug": "prestodb/gateway-hub"
+  },
+  "392": {
+   "status": "not-found",
+   "slug": "apache/lookups-hub"
+  },
+  "393": {
+   "status": "not-found",
+   "slug": "apache/thirdeye-hub"
+  },
+  "394": {
+   "status": "not-found",
+   "slug": "timescale/toolkit-hub"
+  },
+  "395": {
+   "status": "not-found",
+   "slug": "influxdata/telegraf-hub"
+  },
+  "396": {
+   "status": "not-found",
+   "slug": "questdb/connect-hub"
+  },
+  "397": {
+   "status": "not-found",
+   "slug": "risingwavelabs/rising-hub"
+  },
+  "398": {
+   "status": "not-found",
+   "slug": "MaterializeInc/demos-hub"
+  },
+  "399": {
+   "status": "not-found",
+   "slug": "feldera/pipeline-hub"
+  },
+  "400": {
+   "status": "not-found",
+   "slug": "bytewax/patterns-hub"
+  },
+  "401": {
+   "status": "not-found",
+   "slug": "docker/compose-hub"
+  },
+  "402": {
+   "status": "not-found",
+   "slug": "docker/buildx-hub"
+  },
+  "403": {
+   "status": "not-found",
+   "slug": "docker/init-hub"
+  },
+  "404": {
+   "status": "not-found",
+   "slug": "moby/frontend-hub"
+  },
+  "405": {
+   "status": "not-found",
+   "slug": "containerd/nerdctl-hub"
+  },
+  "406": {
+   "status": "not-found",
+   "slug": "kubernetes/ingress-hub"
+  },
+  "407": {
+   "status": "not-found",
+   "slug": "kubernetes/autoscaler-hub"
+  },
+  "408": {
+   "status": "not-found",
+   "slug": "kubernetes/dashboard-hub"
+  },
+  "409": {
+   "status": "not-found",
+   "slug": "istio/ambient-hub"
+  },
+  "410": {
+   "status": "not-found",
+   "slug": "linkerd/viz-hub"
+  },
+  "411": {
+   "status": "not-found",
+   "slug": "cilium/tetragon-hub"
+  },
+  "412": {
+   "status": "not-found",
+   "slug": "projectcalico/tigera-hub"
+  },
+  "413": {
+   "status": "not-found",
+   "slug": "argoproj/gitops-hub"
+  },
+  "414": {
+   "status": "not-found",
+   "slug": "fluxcd/kustomize-hub"
+  },
+  "415": {
+   "status": "not-found",
+   "slug": "cert-manager/csi-hub"
+  },
+  "416": {
+   "status": "not-found",
+   "slug": "external-secrets/vault-hub"
+  },
+  "417": {
+   "status": "not-found",
+   "slug": "bitnami-labs/kubeseal-hub"
+  },
+  "418": {
+   "status": "not-found",
+   "slug": "kedacore/http-hub"
+  },
+  "419": {
+   "status": "not-found",
+   "slug": "aws/karpenter-hub"
+  },
+  "420": {
+   "status": "not-found",
+   "slug": "kyverno/json-hub"
+  },
+  "421": {
+   "status": "not-found",
+   "slug": "open-policy-agent/regal-hub"
+  },
+  "422": {
+   "status": "not-found",
+   "slug": "falcosecurity/plugins-hub"
+  },
+  "423": {
+   "status": "not-found",
+   "slug": "prometheus/alert-hub"
+  },
+  "424": {
+   "status": "not-found",
+   "slug": "thanos-io/receive-hub"
+  },
+  "425": {
+   "status": "not-found",
+   "slug": "cortexproject/blocks-hub"
+  },
+  "426": {
+   "status": "not-found",
+   "slug": "grafana/jsonnet-hub"
+  },
+  "427": {
+   "status": "not-found",
+   "slug": "grafana/logcli-hub"
+  },
+  "428": {
+   "status": "not-found",
+   "slug": "grafana/trace-hub"
+  },
+  "429": {
+   "status": "not-found",
+   "slug": "grafana/profiles-hub"
+  },
+  "430": {
+   "status": "not-found",
+   "slug": "grafana/modules-hub"
+  },
+  "431": {
+   "status": "not-found",
+   "slug": "jaegertracing/hotrod-hub"
+  },
+  "432": {
+   "status": "not-found",
+   "slug": "open-telemetry/collector-hub"
+  },
+  "433": {
+   "status": "not-found",
+   "slug": "backstage/scaffolder-hub"
+  },
+  "434": {
+   "status": "not-found",
+   "slug": "headlamp-k8s/plugins-catalog"
+  },
+  "435": {
+   "status": "not-found",
+   "slug": "terraform-aws-modules/hub"
+  },
+  "436": {
+   "status": "not-found",
+   "slug": "gruntwork-io/atlatl-hub"
+  },
+  "437": {
+   "status": "not-found",
+   "slug": "pulumi/registry-hub"
+  },
+  "438": {
+   "status": "not-found",
+   "slug": "ansible/galaxy-hub"
+  },
+  "439": {
+   "status": "not-found",
+   "slug": "hashicorp/plugin-hub"
+  },
+  "440": {
+   "status": "not-found",
+   "slug": "hashicorp/cloud-hub"
+  },
+  "441": {
+   "status": "not-found",
+   "slug": "hashicorp/pack-hub"
+  },
+  "442": {
+   "status": "not-found",
+   "slug": "hashicorp/template-hub"
+  },
+  "443": {
+   "status": "not-found",
+   "slug": "hashicorp/secrets-hub"
+  },
+  "444": {
+   "status": "not-found",
+   "slug": "hashicorp/reference-hub"
+  },
+  "445": {
+   "status": "not-found",
+   "slug": "infracost/breakdown-hub"
+  },
+  "446": {
+   "status": "not-found",
+   "slug": "bridgecrewio/bridgecrew-hub"
+  },
+  "447": {
+   "status": "not-found",
+   "slug": "aquasecurity/db-hub"
+  },
+  "448": {
+   "status": "not-found",
+   "slug": "prowler-cloud/cis-hub"
+  },
+  "449": {
+   "status": "not-found",
+   "slug": "nccgroup/rules-hub"
+  },
+  "450": {
+   "status": "not-found",
+   "slug": "wazuh/kibana-hub"
+  },
+  "451": {
+   "status": "not-found",
+   "slug": "TheHive-Project/cortex-hub"
+  },
+  "452": {
+   "status": "not-found",
+   "slug": "MISP/warninglists-hub"
+  },
+  "453": {
+   "status": "not-found",
+   "slug": "OpenCTI-Platform/feeds-hub"
+  },
+  "454": {
+   "status": "not-found",
+   "slug": "intelowlproject/playbooks-hub"
+  },
+  "455": {
+   "status": "not-found",
+   "slug": "yeti-platform/feeds-hub"
+  },
+  "456": {
+   "status": "not-found",
+   "slug": "greenbone/feed-hub"
+  },
+  "457": {
+   "status": "not-found",
+   "slug": "cuckoosandbox/signatures-hub"
+  },
+  "458": {
+   "status": "not-found",
+   "slug": "volatilityfoundation/symbols-hub"
+  },
+  "459": {
+   "status": "not-found",
+   "slug": "VirusTotal/yara-x-hub"
+  },
+  "460": {
+   "status": "not-found",
+   "slug": "Cisco-Talos/signatures-hub"
+  },
+  "461": {
+   "status": "not-found",
+   "slug": "keycloak/quickstarts-hub"
+  },
+  "462": {
+   "status": "not-found",
+   "slug": "authelia/config-hub"
+  },
+  "463": {
+   "status": "not-found",
+   "slug": "ory/hydra-hub"
+  },
+  "464": {
+   "status": "not-found",
+   "slug": "zitadel/login-hub"
+  },
+  "465": {
+   "status": "not-found",
+   "slug": "logto-io/experience-hub"
+  },
+  "466": {
+   "status": "not-found",
+   "slug": "casbin/model-hub"
+  },
+  "467": {
+   "status": "not-found",
+   "slug": "openfga/language-hub"
+  },
+  "468": {
+   "status": "not-found",
+   "slug": "cerbos/hub-hub"
+  },
+  "469": {
+   "status": "not-found",
+   "slug": "gravitational/plugins-hub"
+  },
+  "470": {
+   "status": "not-found",
+   "slug": "smallstep/step-hub"
+  },
+  "471": {
+   "status": "not-found",
+   "slug": "sigstore/root-hub"
+  },
+  "472": {
+   "status": "not-found",
+   "slug": "gitleaks/config-hub"
+  },
+  "473": {
+   "status": "not-found",
+   "slug": "semgrep/rules-hub"
+  },
+  "474": {
+   "status": "not-found",
+   "slug": "projectdiscovery/templates-hub"
+  },
+  "475": {
+   "status": "not-found",
+   "slug": "juice-shop/juice-hub"
+  },
+  "476": {
+   "status": "not-found",
+   "slug": "rapid7/data-hub"
+  },
+  "477": {
+   "status": "not-found",
+   "slug": "mitre/ability-hub"
+  },
+  "478": {
+   "status": "not-found",
+   "slug": "redcanaryco/red-hub"
+  },
+  "479": {
+   "status": "not-found",
+   "slug": "SigmaHQ/rules-hub"
+  },
+  "480": {
+   "status": "not-found",
+   "slug": "Yamato-Security/evtx-hub"
+  },
+  "481": {
+   "status": "not-found",
+   "slug": "WithSecureLabs/hunt-hub"
+  },
+  "482": {
+   "status": "not-found",
+   "slug": "olafhartong/config-hub"
+  },
+  "483": {
+   "status": "not-found",
+   "slug": "Cyb3rWard0g/kafka-hub"
+  },
+  "484": {
+   "status": "not-found",
+   "slug": "Shuffle/workflow-hub"
+  },
+  "485": {
+   "status": "not-found",
+   "slug": "Velocidex/artifacts-hub"
+  },
+  "486": {
+   "status": "not-found",
+   "slug": "fleetdm/queries-hub"
+  },
+  "487": {
+   "status": "not-found",
+   "slug": "osquery/tables-hub"
+  },
+  "488": {
+   "status": "not-found",
+   "slug": "CTFd/plugins-hub"
+  },
+  "489": {
+   "status": "not-found",
+   "slug": "stripe-samples/hub"
+  },
+  "490": {
+   "status": "not-found",
+   "slug": "Shopify/functions-hub"
+  },
+  "491": {
+   "status": "not-found",
+   "slug": "paypal/docs-hub"
+  },
+  "492": {
+   "status": "not-found",
+   "slug": "plaid/pattern-hub"
+  },
+  "493": {
+   "status": "not-found",
+   "slug": "moov-io/ach-hub"
+  },
+  "494": {
+   "status": "not-found",
+   "slug": "firefly-iii/importer-hub"
+  },
+  "495": {
+   "status": "not-found",
+   "slug": "actualbudget/sync-hub"
+  },
+  "496": {
+   "status": "not-found",
+   "slug": "ghostfolio/scraper-hub"
+  },
+  "497": {
+   "status": "not-found",
+   "slug": "beancount/parser-hub"
+  },
+  "498": {
+   "status": "not-found",
+   "slug": "invoiceninja/flutter-hub"
+  },
+  "499": {
+   "status": "not-found",
+   "slug": "killbill/analytics-hub"
+  },
+  "500": {
+   "status": "not-found",
+   "slug": "getlago/golang-hub"
+  },
+  "501": {
+   "status": "not-found",
+   "slug": "ccxt/examples-hub"
+  },
+  "502": {
+   "status": "not-found",
+   "slug": "lballabio/swig-hub"
+  },
+  "503": {
+   "status": "not-found",
+   "slug": "QuantConnect/engine-hub"
+  },
+  "504": {
+   "status": "not-found",
+   "slug": "freqtrade/strategies-hub"
+  },
+  "505": {
+   "status": "not-found",
+   "slug": "hummingbot/controllers-hub"
+  },
+  "506": {
+   "status": "not-found",
+   "slug": "OpenBB-finance/platform-hub"
+  },
+  "507": {
+   "status": "not-found",
+   "slug": "AI4Finance-Foundation/meta-hub"
+  },
+  "508": {
+   "status": "not-found",
+   "slug": "AI4Finance-Foundation/forecaster-hub"
+  },
+  "509": {
+   "status": "not-found",
+   "slug": "odoo/apps-hub"
+  },
+  "510": {
+   "status": "not-found",
+   "slug": "frappe/pos-hub"
+  },
+  "511": {
+   "status": "not-found",
+   "slug": "Dolibarr/htdocs-hub"
+  },
+  "512": {
+   "status": "not-found",
+   "slug": "medusajs/admin-hub"
+  },
+  "513": {
+   "status": "not-found",
+   "slug": "saleor/dashboard-hub"
+  },
+  "514": {
+   "status": "not-found",
+   "slug": "vendure-ecommerce/dashboard-hub"
+  },
+  "515": {
+   "status": "not-found",
+   "slug": "bagisto/velocity-hub"
+  },
+  "516": {
+   "status": "not-found",
+   "slug": "Sylius/shop-hub"
+  },
+  "517": {
+   "status": "not-found",
+   "slug": "spree/backend-hub"
+  },
+  "518": {
+   "status": "not-found",
+   "slug": "solidusio/frontend-hub"
+  },
+  "519": {
+   "status": "not-found",
+   "slug": "shopware/storefront-hub"
+  },
+  "520": {
+   "status": "not-found",
+   "slug": "PrestaShop/classic-hub"
+  },
+  "521": {
+   "status": "not-found",
+   "slug": "twentyhq/front-hub"
+  },
+  "522": {
+   "status": "not-found",
+   "slug": "espocrm/atelier-hub"
+  },
+  "523": {
+   "status": "not-found",
+   "slug": "chatwoot/dashboard-hub"
+  },
+  "524": {
+   "status": "not-found",
+   "slug": "zammad/mobile-hub"
+  },
+  "525": {
+   "status": "not-found",
+   "slug": "calcom/embed-hub"
+  },
+  "526": {
+   "status": "not-found",
+   "slug": "pretix/presale-hub"
+  },
+  "527": {
+   "status": "not-found",
+   "slug": "indico/search-hub"
+  },
+  "528": {
+   "status": "not-found",
+   "slug": "mautic/plugins-hub"
+  },
+  "529": {
+   "status": "not-found",
+   "slug": "listmonk/frontend-hub"
+  },
+  "530": {
+   "status": "not-found",
+   "slug": "plausible/tracker-hub"
+  },
+  "531": {
+   "status": "not-found",
+   "slug": "umami-software/tracker-hub"
+  },
+  "532": {
+   "status": "not-found",
+   "slug": "PostHog/flutter-hub"
+  },
+  "533": {
+   "status": "not-found",
+   "slug": "growthbook/devtools-hub"
+  },
+  "534": {
+   "status": "not-found",
+   "slug": "Unleash/proxy-hub"
+  },
+  "535": {
+   "status": "not-found",
+   "slug": "binwiederhier/android-hub"
+  },
+  "536": {
+   "status": "not-found",
+   "slug": "novuhq/providers-hub"
+  },
+  "537": {
+   "status": "not-found",
+   "slug": "twilio/flex-hub"
+  },
+  "538": {
+   "status": "not-found",
+   "slug": "Vonage/client-hub"
+  },
+  "539": {
+   "status": "not-found",
+   "slug": "plivo/console-hub"
+  },
+  "540": {
+   "status": "not-found",
+   "slug": "team-telnyx/video-hub"
+  },
+  "541": {
+   "status": "not-found",
+   "slug": "signalwire/dashboard-hub"
+  },
+  "542": {
+   "status": "not-found",
+   "slug": "freeswitch/cluecon-hub"
+  },
+  "543": {
+   "status": "not-found",
+   "slug": "asterisk/sounds-hub"
+  },
+  "544": {
+   "status": "not-found",
+   "slug": "kamailio/utils-hub"
+  },
+  "545": {
+   "status": "not-found",
+   "slug": "livekit/meet-hub"
+  },
+  "546": {
+   "status": "not-found",
+   "slug": "meetecho/echo-hub"
+  },
+  "547": {
+   "status": "not-found",
+   "slug": "versatica/broadcaster-hub"
+  },
+  "548": {
+   "status": "not-found",
+   "slug": "pion/interceptor-hub"
+  },
+  "549": {
+   "status": "not-found",
+   "slug": "jitsi/torture-hub"
+  },
+  "550": {
+   "status": "not-found",
+   "slug": "bigbluebutton/greenlight-hub"
+  },
+  "551": {
+   "status": "not-found",
+   "slug": "SYSTRAN/faster-hub"
+  },
+  "552": {
+   "status": "not-found",
+   "slug": "m-bain/diarize-hub"
+  },
+  "553": {
+   "status": "not-found",
+   "slug": "rhasspy/voices-hub"
+  },
+  "554": {
+   "status": "not-found",
+   "slug": "coqui-ai/model-hub"
+  },
+  "555": {
+   "status": "not-found",
+   "slug": "suno-ai/suno-hub"
+  },
+  "556": {
+   "status": "not-found",
+   "slug": "yl4579/hub"
+  },
+  "557": {
+   "status": "not-found",
+   "slug": "huggingface/mini-hub"
+  },
+  "558": {
+   "status": "not-found",
+   "slug": "fishaudio/hub"
+  },
+  "559": {
+   "status": "not-found",
+   "slug": "2noise/speaker-hub"
+  },
+  "560": {
+   "status": "not-found",
+   "slug": "myshell-ai/versa-hub"
+  },
+  "561": {
+   "status": "not-found",
+   "slug": "WhiskeySockets/hub"
+  },
+  "562": {
+   "status": "not-found",
+   "slug": "EvolutionAPI/manager-hub"
+  },
+  "563": {
+   "status": "not-found",
+   "slug": "discordjs/guide-hub"
+  },
+  "564": {
+   "status": "not-found",
+   "slug": "python-telegram-bot/hub"
+  },
+  "565": {
+   "status": "not-found",
+   "slug": "RasaHQ/demo-hub"
+  },
+  "566": {
+   "status": "not-found",
+   "slug": "botpress/studio-hub"
+  },
+  "567": {
+   "status": "not-found",
+   "slug": "n8n-io/nodes-hub"
+  },
+  "568": {
+   "status": "not-found",
+   "slug": "activepieces/pieces-hub"
+  },
+  "569": {
+   "status": "not-found",
+   "slug": "windmill-labs/workers-hub"
+  },
+  "570": {
+   "status": "not-found",
+   "slug": "triggerdotdev/jobs-hub"
+  },
+  "571": {
+   "status": "not-found",
+   "slug": "inngest/middleware-hub"
+  },
+  "572": {
+   "status": "not-found",
+   "slug": "hatchet-dev/examples-hub"
+  },
+  "573": {
+   "status": "not-found",
+   "slug": "restatedev/usecases-hub"
+  },
+  "574": {
+   "status": "not-found",
+   "slug": "temporalio/samples-hub"
+  },
+  "575": {
+   "status": "not-found",
+   "slug": "PrefectHQ/orion-hub"
+  },
+  "576": {
+   "status": "not-found",
+   "slug": "dagster-io/dagster-hub"
+  },
+  "577": {
+   "status": "not-found",
+   "slug": "SeleniumHQ/grid-hub"
+  },
+  "578": {
+   "status": "not-found",
+   "slug": "microsoft/trace-hub"
+  },
+  "579": {
+   "status": "not-found",
+   "slug": "cypress-io/driver-hub"
+  },
+  "580": {
+   "status": "not-found",
+   "slug": "grafana/studio-hub"
+  },
+  "581": {
+   "status": "not-found",
+   "slug": "flutter/gallery-hub"
+  },
+  "582": {
+   "status": "not-found",
+   "slug": "react-native-community/directory-hub"
+  },
+  "583": {
+   "status": "not-found",
+   "slug": "ionic-team/starters-hub"
+  },
+  "584": {
+   "status": "not-found",
+   "slug": "marklawlor/ui-hub"
+  },
+  "585": {
+   "status": "not-found",
+   "slug": "tamagui/kitchen-hub"
+  },
+  "586": {
+   "status": "not-found",
+   "slug": "expo/router-hub"
+  },
+  "587": {
+   "status": "not-found",
+   "slug": "software-mansion/playground-hub"
+  },
+  "588": {
+   "status": "not-found",
+   "slug": "mrousavy/frame-hub"
+  },
+  "589": {
+   "status": "not-found",
+   "slug": "mrousavy/storage-hub"
+  },
+  "590": {
+   "status": "not-found",
+   "slug": "firebase/flutter-hub"
+  },
+  "591": {
+   "status": "not-found",
+   "slug": "supabase/quickstart-hub"
+  },
+  "592": {
+   "status": "not-found",
+   "slug": "appwrite/blog-hub"
+  },
+  "593": {
+   "status": "not-found",
+   "slug": "pocketbase/uis-hub"
+  },
+  "594": {
+   "status": "not-found",
+   "slug": "tauri-apps/bundler-hub"
+  },
+  "595": {
+   "status": "not-found",
+   "slug": "electron-userland/builder-hub"
+  },
+  "596": {
+   "status": "not-found",
+   "slug": "fyne-io/cmd-hub"
+  },
+  "597": {
+   "status": "not-found",
+   "slug": "wailsapp/templates-hub"
+  },
+  "598": {
+   "status": "not-found",
+   "slug": "AvaloniaUI/controls-hub"
+  },
+  "599": {
+   "status": "not-found",
+   "slug": "dotnet/samples-hub"
+  },
+  "600": {
+   "status": "not-found",
+   "slug": "android/jellyfish-hub"
+  },
+  "601": {
+   "status": "not-found",
+   "slug": "esphome/devices-hub"
+  },
+  "602": {
+   "status": "not-found",
+   "slug": "tasmota/device-hub"
+  },
+  "603": {
+   "status": "not-found",
+   "slug": "Koenkk/converters-hub"
+  },
+  "604": {
+   "status": "not-found",
+   "slug": "home-assistant/addons-hub"
+  },
+  "605": {
+   "status": "not-found",
+   "slug": "blakeblackshear/config-hub"
+  },
+  "606": {
+   "status": "not-found",
+   "slug": "arduino/libraries-hub"
+  },
+  "607": {
+   "status": "not-found",
+   "slug": "FastLED/demos-hub"
+  },
+  "608": {
+   "status": "not-found",
+   "slug": "Aircoookie/wled-hub"
+  },
+  "609": {
+   "status": "not-found",
+   "slug": "platformio/registry-hub"
+  },
+  "610": {
+   "status": "not-found",
+   "slug": "raspberrypi/pico-hub"
+  },
+  "611": {
+   "status": "not-found",
+   "slug": "PX4/msgs-hub"
+  },
+  "612": {
+   "status": "not-found",
+   "slug": "ArduPilot/methodic-hub"
+  },
+  "613": {
+   "status": "not-found",
+   "slug": "betaflight/unified-hub"
+  },
+  "614": {
+   "status": "not-found",
+   "slug": "ros2/rclpy-hub"
+  },
+  "615": {
+   "status": "not-found",
+   "slug": "ros-navigation/bt-hub"
+  },
+  "616": {
+   "status": "not-found",
+   "slug": "moveit/tutorials-hub"
+  },
+  "617": {
+   "status": "not-found",
+   "slug": "gazebosim/fuel-hub"
+  },
+  "618": {
+   "status": "not-found",
+   "slug": "cyberbotics/projects-hub"
+  },
+  "619": {
+   "status": "not-found",
+   "slug": "google-deepmind/menagerie-hub"
+  },
+  "620": {
+   "status": "not-found",
+   "slug": "facebookresearch/challenge-hub"
+  },
+  "621": {
+   "status": "not-found",
+   "slug": "isaac-sim/orbit-hub"
+  },
+  "622": {
+   "status": "not-found",
+   "slug": "huggingface/dataset-hub"
+  },
+  "623": {
+   "status": "not-found",
+   "slug": "openvla/libero-hub"
+  },
+  "624": {
+   "status": "not-found",
+   "slug": "Physical-Intelligence/assets-hub"
+  },
+  "625": {
+   "status": "not-found",
+   "slug": "godotengine/shaders-hub"
+  },
+  "626": {
+   "status": "not-found",
+   "slug": "bevyengine/website-hub"
+  },
+  "627": {
+   "status": "not-found",
+   "slug": "mrdoob/journey-hub"
+  },
+  "628": {
+   "status": "not-found",
+   "slug": "BabylonJS/materials-hub"
+  },
+  "629": {
+   "status": "not-found",
+   "slug": "KhronosGroup/loader-hub"
+  },
+  "630": {
+   "status": "not-found",
+   "slug": "hacs/default-hub"
+  },
+  "631": {
+   "status": "not-found",
+   "slug": "IceWhaleTech/appstore-hub"
+  },
+  "632": {
+   "status": "not-found",
+   "slug": "getumbrel/apps-hub"
+  },
+  "633": {
+   "status": "not-found",
+   "slug": "YunoHost/core-hub"
+  },
+  "634": {
+   "status": "not-found",
+   "slug": "caprover/apps-hub"
+  },
+  "635": {
+   "status": "not-found",
+   "slug": "portainer/templates-hub"
+  },
+  "636": {
+   "status": "not-found",
+   "slug": "homarr-labs/integrations-hub"
+  },
+  "637": {
+   "status": "not-found",
+   "slug": "louislam/wiki-hub"
+  },
+  "638": {
+   "status": "not-found",
+   "slug": "netdata/go-hub"
+  },
+  "639": {
+   "status": "not-found",
+   "slug": "grafana/agent-hub"
+  },
+  "640": {
+   "status": "not-found",
+   "slug": "prometheus-community/hub"
+  },
+  "641": {
+   "status": "not-found",
+   "slug": "open-telemetry/java-hub"
+  },
+  "642": {
+   "status": "not-found",
+   "slug": "vectordotdev/docs-hub"
+  },
+  "643": {
+   "status": "not-found",
+   "slug": "getsentry/cocoa-hub"
+  },
+  "644": {
+   "status": "not-found",
+   "slug": "PostHog/docs-hub"
+  },
+  "645": {
+   "status": "not-found",
+   "slug": "plausible/site-hub"
+  },
+  "646": {
+   "status": "not-found",
+   "slug": "TryGhost/hub"
+  },
+  "647": {
+   "status": "not-found",
+   "slug": "medusajs/plugins-hub"
+  },
+  "648": {
+   "status": "not-found",
+   "slug": "saleor/apps-hub"
+  },
+  "649": {
+   "status": "not-found",
+   "slug": "vendure-ecommerce/plugin-hub"
+  },
+  "650": {
+   "status": "not-found",
+   "slug": "magento/pwa-hub"
+  }
+ }
+}

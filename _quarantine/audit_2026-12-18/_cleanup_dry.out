@@ -1,0 +1,26 @@
+empty dirs      : 43
+zero-byte files : 348
+duplicate groups: 2128
+duplicate extras: 2349
+    _audit.err
+    _cleanup_dry.err
+    _cleanup_dry.out
+    anthropics_skills_clone\skills\pptx\scripts\__init__.py
+    anthropics_skills_clone\skills\skill-creator\scripts\__init__.py
+    brain\data\import_failures.json.lock
+    brain\data\langfuse.db-wal
+    brain\data\nemo_rails_audit.jsonl
+    brain\data\_quality.log
+    brain\galaxy\catalog\android_ios.py.tmp
+    brain\skills\anthropic-pptx\scripts\__init__.py
+    brain\skills\anthropic-skill-creator\scripts\__init__.py
+    data\milvus_oktimas.db\LOCK
+    docs\USER_AUTONOMY_DECISION_2026-12-07.md
+    docs\repo_queue_parts\audit_cad690_run2.log
+    docs\repo_queue_parts\cad690_clone_detached.err.log
+    docs\repo_queue_parts\cad690_clone_run4_2026-12-10.log
+    docs\repo_queue_parts\tool_census_1217.log
+    external\OpenMontage\.agents\skills\remotion-to-hyperframes\assets\.gitkeep
+    external\OpenMontage\.agents\skills\remotion-to-hyperframes\scripts\.gitkeep
+
+(dry-run — pass --apply to quarantine/remove)

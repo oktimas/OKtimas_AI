@@ -1,0 +1,91 @@
+{
+ "updated": "2026-12-16T19:20:58+00:00",
+ "dest": "F:\\OKTIMAS_REPOS",
+ "repos": {
+  "MVAPICH/mvapich2": {
+   "n": "3",
+   "slug": "MVAPICH/mvapich2",
+   "path": "F:\\OKTIMAS_REPOS\\MVAPICH__mvapich2",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "slepc/slepc": {
+   "n": "5",
+   "slug": "slepc/slepc",
+   "path": "U:\\OKTIMAS_REPOS\\slepc__slepc",
+   "status": "skipped",
+   "note": "not a GitHub project (slepc/slepc)"
+  },
+  "petsc/tao": {
+   "n": "6",
+   "slug": "petsc/tao",
+   "path": "U:\\OKTIMAS_REPOS\\petsc__tao",
+   "status": "skipped",
+   "note": "not a GitHub project (petsc/tao)"
+  },
+  "petsc/petsc": {
+   "n": "4",
+   "slug": "petsc/petsc",
+   "path": "U:\\OKTIMAS_REPOS\\petsc__petsc",
+   "status": "skipped",
+   "note": "not a GitHub project (petsc/petsc)"
+  },
+  "spatie/laravel-permission": {
+   "n": "1",
+   "slug": "spatie/laravel-permission",
+   "path": "G:\\OKTIMAS_REPOS\\spatie__laravel-permission",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.03,
+   "url": "https://codeload.github.com/spatie/laravel-permission/tar.gz/refs/heads/main"
+  },
+  "spatie/laravel-medialibrary": {
+   "slug": "spatie/laravel-medialibrary",
+   "status": "failed",
+   "note": "Error([('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_rk78xu4p\\\\x\\\\laravel-medialibrary-main\\\\src\\\\Support', 'G:\\\\OKTIMAS_REPOS\\\\spatie__laravel-medialibrary\\\\src\\\\Support', \"[WinError 1117] The request could not be performed because of an I/O device error: 'G:\\\\\\\\OKTIMAS_REPOS\\\\\\\\spatie__laravel-medialibrary\\\\\\\\src\\\\\\\\Support'\")])"
+  },
+  "spatie/laravel-activitylog": {
+   "n": "4",
+   "slug": "spatie/laravel-activitylog",
+   "path": "G:\\OKTIMAS_REPOS\\spatie__laravel-activitylog",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.49,
+   "url": "https://codeload.github.com/spatie/laravel-activitylog/tar.gz/refs/heads/main"
+  },
+  "spatie/laravel-backup": {
+   "n": "2",
+   "slug": "spatie/laravel-backup",
+   "path": "G:\\OKTIMAS_REPOS\\spatie__laravel-backup",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.06,
+   "url": "https://codeload.github.com/spatie/laravel-backup/tar.gz/refs/heads/main"
+  },
+  "autonoML/auton-survival": {
+   "n": "327",
+   "slug": "autonoML/auton-survival",
+   "path": "T:\\OKTIMAS_REPOS\\autonoML__auton-survival",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "arviz-devs/preliz": {
+   "slug": "arviz-devs/preliz",
+   "status": "failed",
+   "note": "Error([('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\preliz\\\\tests\\\\test_distributions.py', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\preliz\\\\tests\\\\test_distributions.py', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\preliz\\\\tests\\\\test_quartile.py', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\preliz\\\\tests\\\\test_quartile.py', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\preliz\\\\unidimensional\\\\combine_roulette.py', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\preliz\\\\unidimensional\\\\combine_roulette.py', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\preliz\\\\unidimensional\\\\matching.py', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\preliz\\\\unidimensional\\\\matching.py', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\preliz\\\\unidimensional\\\\maxent.py', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\preliz\\\\unidimensional\\\\maxent.py', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\preliz\\\\unidimensional\\\\mle.py', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\preliz\\\\unidimensional\\\\mle.py', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\preliz\\\\unidimensional\\\\quartile.py', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\preliz\\\\unidimensional\\\\quartile.py', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\preliz\\\\unidimensional\\\\quartile_int.py', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\preliz\\\\unidimensional\\\\quartile_int.py', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\preliz\\\\unidimensional\\\\roulette.py', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\preliz\\\\unidimensional\\\\roulette.py', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\preliz\\\\__init__.py', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\preliz\\\\__init__.py', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\pyproject.toml', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\pyproject.toml', '[WinError 1117] The request could not be performed because of an I/O device error'), ('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_7s8423v1\\\\x\\\\preliz-main\\\\README.md', 'T:\\\\OKTIMAS_REPOS\\\\arviz-devs__preliz\\\\README.md', '[WinError 1117] The request could not be performed because of an I/O device error')])"
+  },
+  "dmlc/xgboost": {
+   "slug": "dmlc/xgboost",
+   "status": "failed",
+   "note": "OSError(28, 'No space left on device')"
+  },
+  "open-mpi/ompi": {
+   "n": "1",
+   "slug": "open-mpi/ompi",
+   "path": "U:\\OKTIMAS_REPOS\\open-mpi__ompi",
+   "status": "failed",
+   "note": "IncompleteRead(376832 bytes read)",
+   "url": "https://codeload.github.com/open-mpi/ompi/tar.gz/refs/heads/main"
+  }
+ }
+}

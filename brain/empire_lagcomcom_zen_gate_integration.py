@@ -1,0 +1,77 @@
+"""Zen Gate integration for OKTIMAS (10205/550) — inference-serving.
+
+Upstream : https://github.com/LAGcomcom/zen-gate
+License  : NOASSERTION
+Tier     : native-offline
+Ops      : demo | capacity | quant_plan | config_review
+
+What OKTIMAS does with it: 把 OpenCode Zen 免费模型装进你所有的 AI Agent —— Windows 托盘网关，OpenAI/Anthropic 兼容，自动适配 10+ Agent，限流自动切换.
+
+House implementation only.  The algorithm behind each op is written from the
+upstream paper / public API contract in brain/reasoning_impl + domain_impl + specialized_impl.py; no upstream source
+is copied, so the only obligation is this attribution.
+"""
+
+from __future__ import annotations
+
+from brain import empire_repos as _er
+from brain import repo_bridge as _rb
+
+SPEC = {'num': 10205, 'slug': 'LAGcomcom/zen-gate', 'name': 'Zen Gate', 'license': 'NOASSERTION', 'domain': 'inference-serving', 'summary': '把 OpenCode Zen 免费模型装进你所有的 AI Agent —— Windows 托盘网关，OpenAI/Anthropic 兼容，自动适配 10+ Agent，限流自动切换.', 'link_status': 'ok', 'license_verified': False, 'license_detail': 'Other'}
+
+SLUG = SPEC["slug"]
+SLUG_ID = _er.slug_of(SPEC)
+INFO = {
+    "name": SPEC["name"],
+    "slug": SLUG,
+    "url": "https://github.com/" + SLUG,
+    "license": SPEC["license"],
+    "domain": SPEC["domain"],
+    "tier": "native-offline",
+    "offline": True,
+    "available": True,
+    "ops": _er.ops_of(SPEC),
+    "summary": SPEC["summary"],
+    "memory_namespace": SLUG_ID,
+    "link_status": SPEC.get("link_status", "unchecked"),
+    "license_verified": SPEC.get("license_verified", False),
+    "license_detail": SPEC.get("license_detail", ""),
+}
+
+
+def is_lagcomcom_zen_gate_available() -> bool:
+    """Native offline implementation — always available, needs no upstream install."""
+    return True
+
+
+def lagcomcom_zen_gate_get_info() -> dict:
+    """Discovery payload used by the registry and by the agent."""
+    return dict(INFO)
+
+
+def lagcomcom_zen_gate_memory_add(text: str, namespace: str = "") -> str:
+    """Store one artefact (trace, config, result) for this repo's namespace."""
+    return _rb.memory_add(SLUG_ID, text, namespace)
+
+
+def lagcomcom_zen_gate_memory_search(query: str, namespace: str = "", k: int = 3) -> list:
+    """Retrieve stored artefacts relevant to the query."""
+    return _rb.memory_search(SLUG_ID, query, namespace, k)
+
+
+def lagcomcom_zen_gate_run(op: str = "demo", **kwargs) -> dict:
+    """Run any capability of this integration (see INFO["ops"])."""
+    return _er.run_op(SPEC, op, **kwargs)
+
+
+__all__ = [
+    "SPEC",
+    "SLUG",
+    "SLUG_ID",
+    "INFO",
+    "is_lagcomcom_zen_gate_available",
+    "lagcomcom_zen_gate_get_info",
+    "lagcomcom_zen_gate_memory_add",
+    "lagcomcom_zen_gate_memory_search",
+    "lagcomcom_zen_gate_run",
+]

@@ -1,0 +1,83 @@
+"""CalebBell/fluids integration for OKTIMAS.
+
+CalebBell/fluids (license unverified) — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/CalebBell/fluids
+
+License: unverified. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ('CALEBBELL_FLUIDS_URL',)
+_CALEBBELL_FLUIDS_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _CALEBBELL_FLUIDS_ENDPOINT = _val
+        break
+_CALEBBELL_FLUIDS_AVAILABLE = bool(_CALEBBELL_FLUIDS_ENDPOINT)
+_CALEBBELL_FLUIDS_IMPORT_ERROR = None if _CALEBBELL_FLUIDS_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the CalebBell/fluids adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.calebbell_fluids")
+
+
+def is_calebbell_fluids_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _CALEBBELL_FLUIDS_AVAILABLE
+
+
+def calebbell_fluids_memory_add(text: str, namespace: str = "calebbell_fluids") -> str:
+    """Store a note in the OKTIMAS memory layer under the CalebBell/fluids namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def calebbell_fluids_memory_search(query: str, namespace: str = "calebbell_fluids", k: int = 3) -> list:
+    """Search OKTIMAS memory for CalebBell/fluids notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def calebbell_fluids_get_info() -> dict:
+    """Return CalebBell/fluids integration info for discovery/registry."""
+    return {
+        "name": "CalebBell/fluids",
+        "repo": "https://github.com/CalebBell/fluids",
+        "license": "unverified",
+        "kind": "adapter",
+        "available": _CALEBBELL_FLUIDS_AVAILABLE,
+        "load_error": _CALEBBELL_FLUIDS_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_calebbell_fluids_available",
+            "calebbell_fluids_memory_add",
+            "calebbell_fluids_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_calebbell_fluids_available",
+    "calebbell_fluids_memory_add",
+    "calebbell_fluids_memory_search",
+    "calebbell_fluids_get_info",
+]
+
+if _CALEBBELL_FLUIDS_AVAILABLE:
+    _logger.info("CalebBell/fluids adapter configured")
+else:
+    _logger.debug("CalebBell/fluids adapter not configured")

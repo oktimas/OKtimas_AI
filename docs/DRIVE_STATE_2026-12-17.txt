@@ -1,0 +1,13 @@
+C: free=4.68GB used=92.44GB
+D: free=0.11GB used=140.70GB
+F: free=0.00GB used=0.00GB
+
+CLOUD DRIVES PROBE RESULT (2026-12-17):
+  G,T,U,V,W,X,Y,Z,S  -> DO NOT EXIST (Test-Path False)
+  On 2026-12-16 they existed with ~14.9 GB free each and were writable,
+  but with 150-2827 ms per 4 KB write -> ephemeral cloud / network mounts.
+  Bare git clone into Y:/U: failed with exit=128 (DriveNotFoundException).
+
+CONCLUSION: the '15 GB drives' cannot hold 772 repo clones. They are
+cloud mounts that appear and disappear. Real local capacity right now:
+  C: ~4.7 GB free   D: ~1.1 GB free   F: 0 (removable, no space)

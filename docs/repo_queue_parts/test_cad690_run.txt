@@ -1,0 +1,232 @@
+﻿C:\Python315\python.exe : C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\tests\test_wave_cad690.py:96: ResourceWarning: 
+unclosed file <_io.TextIOWrapper name='C:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\brain\\repo_clone_bridge.py' 
+mode='r' encoding='utf-8'>
+At line:1 char:179
++ ... 0_run.txt'; C:\Python315\python.exe -X utf8 -m unittest tests.test_wa ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Ibm\On...coding='utf-8'>:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  src = open(bridge.__file__, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\repo_clone_bridge.py:72: ResourceWarning: unclosed file 
+<_io.TextIOWrapper name='C:\\Users\\Ibm\\OneDrive\\Desktop\\OKtimas_AI\\brain\\data\\cad690_state.json' mode='r' 
+encoding='utf-8'>
+  data = json.load(open(STATE_FILE, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+............C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\casbin_integration.py:16: UserWarning: casbin not 
+installed. Install with: pip install casbin
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\opa_integration.py:16: UserWarning: opa not installed. Install with: 
+pip install opa
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\keycloak_integration.py:16: UserWarning: keycloak not installed. 
+Install with: pip install keycloak
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\garak_integration.py:16: UserWarning: garak not installed. Install 
+with: pip install garak
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\arize_phoenix_integration.py:16: UserWarning: arize-phoenix not 
+installed. Install with: pip install arize-phoenix
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\open_webui_integration.py:16: UserWarning: open-webui not installed. 
+Install with: pip install open-webui
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\ai_agents_for_beginners_integration.py:16: UserWarning: 
+ai-agents-for-beginners not installed. Install with: pip install ai-agents-for-beginners
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\react_integration.py:16: UserWarning: react not installed. Install 
+with: pip install react
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\chainlit_integration.py:16: UserWarning: chainlit not installed. 
+Install with: pip install chainlit
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\slack_bolt_python_integration.py:16: UserWarning: slack-bolt-python not 
+installed. Install with: pip install slack-bolt-python
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\slack_bolt_js_integration.py:16: UserWarning: slack-bolt-js not 
+installed. Install with: npm install slack-bolt-js
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\cedar_integration.py:16: UserWarning: cedar not installed. Install 
+with: pip install cedar
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\openfga_integration.py:16: UserWarning: openfga not installed. Install 
+with: pip install openfga
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\airflow_integration.py:16: UserWarning: apache airflow not installed. 
+Install with: pip install apache-airflow
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\temporal_integration.py:16: UserWarning: temporal not installed. 
+Install with: pip install temporal
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\dbt_core_integration.py:16: UserWarning: dbt-core not installed. 
+Install with: pip install dbt-core
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\evidently_integration.py:16: UserWarning: evidently not installed. 
+Install with: pip install evidently
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\metabase_integration.py:16: UserWarning: metabase not installed. 
+Install with: pip install metabase
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\superset_integration.py:16: UserWarning: apache superset not installed. 
+Install with: pip install apache-superset
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\lancedb_integration.py:16: UserWarning: lancedb not installed. Install 
+with: pip install lancedb
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\openreplay_integration.py:16: UserWarning: openreplay not installed. 
+Install with: pip install openreplay
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\rrweb_integration.py:16: UserWarning: rrweb not installed. Install 
+with: pip install rrweb
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\formbricks_integration.py:16: UserWarning: formbricks not installed. 
+Install with: pip install formbricks
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\fider_integration.py:16: UserWarning: fider not installed. Install 
+with: pip install fider
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\chatwoot_integration.py:16: UserWarning: chatwoot not installed. 
+Install with: pip install chatwoot
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\zammad_integration.py:16: UserWarning: zammad not installed. Install 
+with: pip install zammad
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\frappe_helpdesk_integration.py:16: UserWarning: frappe helpdesk not 
+installed. Install with: pip install frappe-helpdesk
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\twenty_crm_integration.py:16: UserWarning: twenty crm not installed. 
+Install with: pip install twenty-crm
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\bertopic_integration.py:16: UserWarning: bertopic not installed. 
+Install with: pip install bertopic
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\hdbscan_integration.py:16: UserWarning: hdbscan not installed. Install 
+with: pip install hdbscan
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\fasttext_integration.py:16: UserWarning: fasttext not installed. 
+Install with: pip install fasttext
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\libretranslate_integration.py:16: UserWarning: libretranslate not 
+installed. Install with: pip install libretranslate-py
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\outlines_integration.py:16: UserWarning: outlines not installed. 
+Install with: pip install outlines
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\helicone_integration.py:16: UserWarning: Helicone not installed. 
+Install with: pip install Helicone
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\openllmetry_integration.py:16: UserWarning: openllmetry not installed. 
+Install with: pip install openllmetry
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\prompt_engineering_guide_integration.py:16: UserWarning: prompt 
+engineering guide not installed. Install with: pip install prompt-engineering-guide
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\anthropic_cookbook_integration.py:16: UserWarning: anthropic cookbook 
+not installed. Install with: pip install anthropic-cookbook
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\openai_cookbook_integration.py:16: UserWarning: openai cookbook not 
+installed. Install with: pip install openai-cookbook
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\cerbos_integration.py:16: UserWarning: cerbos not installed. Install 
+with: pip install cerbos
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\authentik_integration.py:16: UserWarning: authentik not installed. 
+Install with: pip install authentik
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\ory_kratos_integration.py:16: UserWarning: ory-kratos not installed. 
+Install with: pip install ory-kratos
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\postgresql_integration.py:20: UserWarning: psycopg2 not installed. 
+Install with: pip install psycopg2-binary
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\minio_integration.py:16: UserWarning: minio not installed. Install 
+with: pip install minio
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\terraform_integration.py:16: UserWarning: terraform not installed. 
+Install with: pip install terraform
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\mlflow_integration.py:16: UserWarning: mlflow not installed. Install 
+with: pip install mlflow
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\vault_integration.py:16: UserWarning: vault not installed. Install 
+with: pip install hvac
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\finrobot_integration.py:16: UserWarning: finrobot not installed. 
+Install with: pip install finrobot
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\qlib_integration.py:16: UserWarning: qlib not installed. Install with: 
+pip install qlib
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\vectorbt_integration.py:16: UserWarning: vectorbt not installed. 
+Install with: pip install vectorbt
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\technical_indicators_integration.py:16: UserWarning: TA-Lib not 
+installed. Install with: pip install TA-Lib
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\finbert_integration.py:16: UserWarning: finbert not installed. Install 
+with: pip install finbert
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\ai_hedge_fund_integration.py:16: UserWarning: ai-hedge-fund not 
+installed. Install with: pip install ai-hedge-fund
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\tradingagents_integration.py:16: UserWarning: tradingagents not 
+installed. Install with: pip install tradingagents
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\darts_integration.py:16: UserWarning: darts not installed. Install 
+with: pip install darts
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\nixtla_statsforecast_integration.py:16: UserWarning: statsforecast not 
+installed. Install with: pip install statsforecast
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\nixtla_neuralforecast_integration.py:16: UserWarning: neuralforecast 
+not installed. Install with: pip install neuralforecast
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\gluonts_integration.py:16: UserWarning: gluonts not installed. Install 
+with: pip install gluonts
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\pytorch_forecasting_integration.py:16: UserWarning: pytorch-forecasting 
+not installed. Install with: pip install pytorch-forecasting
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\pypsa_integration.py:16: UserWarning: pypsa not installed. Install 
+with: pip install pypsa
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\matpower_integration.py:16: UserWarning: matpower not installed. 
+Install with: pip install matpower
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\neuralforecast_integration.py:16: UserWarning: neuralforecast not 
+installed. Install with: pip install neuralforecast
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\statsforecast_integration.py:19: UserWarning: StatsForecast integration 
+unavailable (ModuleNotFoundError: No module named 'statsforecast'); install with: pip install ".[statsforecast]"
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\faiss_integration.py:16: UserWarning: faiss not installed. Install 
+with: pip install faiss-cpu
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\graphiti_integration.py:16: UserWarning: graphiti not installed. 
+Install with: pip install graphiti
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\lightrag_integration.py:16: UserWarning: lightrag not installed. 
+Install with: pip install lightrag
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\unstructured_integration.py:16: UserWarning: unstructured not 
+installed. Install with: pip install unstructured
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\docling_integration.py:16: UserWarning: docling not installed. Install 
+with: pip install docling
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\nango_integration.py:16: UserWarning: nango not installed. Install 
+with: pip install nango
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\pipedream_integration.py:16: UserWarning: pipedream not installed. 
+Install with: pip install pipedream
+  warnings.warn(
+C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\brain\skyvern_integration.py:16: UserWarning: skyvern not installed. Install 
+with: pip install skyvern
+  warnings.warn(
+......
+----------------------------------------------------------------------
+Ran 20 tests in 171.796s
+
+OK
+[OKT] 12 enhanced cursor tools registered

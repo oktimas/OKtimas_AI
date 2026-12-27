@@ -1,0 +1,10 @@
+FAIL antonis19/autobrowse | robocopy rc=16
+FAIL agentsystems/agentsystems | robocopy rc=16
+FAIL kgmkm/novel2agent-jp | robocopy rc=16
+FAIL landedjobs/ai-engineer-portfolio-projects | robocopy rc=16
+FAIL dmitryryabkov/local-ai-mac | robocopy rc=16
+FAIL RapierCraftStudios/ForgeDock | robocopy rc=16
+FAIL 0xrsydn/idx-cli | robocopy rc=16
+FAIL ndesv21/socialclaw | robocopy rc=16
+FAIL rawprogress/fable-cities | robocopy OSError: [WinError 1455] The paging file is too small for this operat
+FAIL severian42/MoA-Ollama-Chat | robocopy rc=16

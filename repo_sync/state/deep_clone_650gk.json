@@ -1,0 +1,239 @@
+{
+ "generated_at": "2026-12-18T16:57:15+00:00",
+ "repos": {
+  "2noise/chattts": {
+   "slug": "2noise/ChatTTS",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\2noise__ChatTTS",
+   "size_mb": 7.07,
+   "source_size_kb": 0
+  },
+  "actualbudget/actual": {
+   "slug": "actualbudget/actual",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\actualbudget__actual",
+   "size_mb": 179.28,
+   "source_size_kb": 0
+  },
+  "ai4finance-foundation/fingpt": {
+   "slug": "AI4Finance-Foundation/FinGPT",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\AI4Finance-Foundation__FinGPT",
+   "size_mb": 34.25,
+   "source_size_kb": 0
+  },
+  "ai4finance-foundation/finrl-meta": {
+   "slug": "AI4Finance-Foundation/FinRL-Meta",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\AI4Finance-Foundation__FinRL-Meta",
+   "size_mb": 607.12,
+   "source_size_kb": 0
+  },
+  "airbnb/visx": {
+   "slug": "airbnb/visx",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\airbnb__visx",
+   "size_mb": 9.82,
+   "source_size_kb": 0
+  },
+  "aircoookie/wled-app": {
+   "slug": "Aircoookie/WLED-App",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\Aircoookie__WLED-App",
+   "size_mb": 6.14,
+   "source_size_kb": 0
+  },
+  "allenai/molmo": {
+   "slug": "allenai/molmo",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\allenai__molmo",
+   "size_mb": 3.99,
+   "source_size_kb": 0
+  },
+  "android/compose-samples": {
+   "slug": "android/compose-samples",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\android__compose-samples",
+   "size_mb": 208.59,
+   "source_size_kb": 0
+  },
+  "ansible/galaxy": {
+   "slug": "ansible/galaxy",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\ansible__galaxy",
+   "size_mb": 14.36,
+   "source_size_kb": 0
+  },
+  "anthropics/claude-code": {
+   "slug": "anthropics/claude-code",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\anthropics__claude-code",
+   "size_mb": 30.29,
+   "source_size_kb": 0
+  },
+  "apache/airflow": {
+   "slug": "apache/airflow",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\apache__airflow",
+   "size_mb": 330.76,
+   "source_size_kb": 0
+  },
+  "apache/druid": {
+   "slug": "apache/druid",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\apache__druid",
+   "size_mb": 317.69,
+   "source_size_kb": 0
+  },
+  "apache/kafka": {
+   "slug": "apache/kafka",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "D:\\OKTIMAS_REPOS_650GK_SRC\\apache__kafka",
+   "size_mb": 114.15,
+   "source_size_kb": 0
+  },
+  "apache/pinot": {
+   "slug": "apache/pinot",
+   "status": "failed",
+   "error": "TimeoutExpired: Command '['git', 'clone', '--depth', '1', '--single-branch', '--no-tags', 'https://github.com/apache/pinot.git', 'D:\\\\OKTIMAS_REPOS_650GK_SRC\\\\a"
+  },
+  "apache/pulsar": {
+   "slug": "apache/pulsar",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\apache__pulsar",
+   "size_mb": 87.35,
+   "source_size_kb": 0
+  },
+  "appwrite/template-for-blog": {
+   "slug": "appwrite/template-for-blog",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\appwrite__template-for-blog",
+   "size_mb": 0.03,
+   "source_size_kb": 0
+  },
+  "aquasecurity/trivy-db": {
+   "slug": "aquasecurity/trivy-db",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\aquasecurity__trivy-db",
+   "size_mb": 44.41,
+   "source_size_kb": 0
+  },
+  "arcee-ai/mergekit": {
+   "slug": "arcee-ai/mergekit",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\arcee-ai__mergekit",
+   "size_mb": 1.38,
+   "source_size_kb": 0
+  },
+  "argoproj/argo-cd": {
+   "slug": "argoproj/argo-cd",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\argoproj__argo-cd",
+   "size_mb": 164.0,
+   "source_size_kb": 0
+  },
+  "avaloniaui/avalonia.controls.treedatagrid": {
+   "slug": "AvaloniaUI/Avalonia.Controls.TreeDataGrid",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\AvaloniaUI__Avalonia.Controls.TreeDataGrid",
+   "size_mb": 1.74,
+   "source_size_kb": 0
+  },
+  "aws/karpenter-provider-aws": {
+   "slug": "aws/karpenter-provider-aws",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\aws__karpenter-provider-aws",
+   "size_mb": 28.11,
+   "source_size_kb": 0
+  },
+  "awslabs/gluonts": {
+   "slug": "awslabs/gluonts",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\awslabs__gluonts",
+   "size_mb": 8.04,
+   "source_size_kb": 0
+  },
+  "babylonjs/babylon.js": {
+   "slug": "BabylonJS/Babylon.js",
+   "status": "failed",
+   "error": "TimeoutExpired: Command '['git', 'clone', '--depth', '1', '--single-branch', '--no-tags', 'https://github.com/BabylonJS/Babylon.js.git', 'C:\\\\OKTIMAS_REPOS_650G"
+  },
+  "betaflight/unified-targets": {
+   "slug": "betaflight/unified-targets",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\betaflight__unified-targets",
+   "size_mb": 1.7,
+   "source_size_kb": 0
+  },
+  "bevyengine/bevy-website": {
+   "slug": "bevyengine/bevy-website",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\bevyengine__bevy-website",
+   "size_mb": 643.71,
+   "source_size_kb": 0
+  },
+  "bigbluebutton/greenlight": {
+   "slug": "bigbluebutton/greenlight",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\bigbluebutton__greenlight",
+   "size_mb": 118.66,
+   "source_size_kb": 0
+  },
+  "binwiederhier/ntfy-android": {
+   "slug": "binwiederhier/ntfy-android",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\binwiederhier__ntfy-android",
+   "size_mb": 8.28,
+   "source_size_kb": 0
+  },
+  "blakeblackshear/frigate": {
+   "slug": "blakeblackshear/frigate",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\blakeblackshear__frigate",
+   "size_mb": 116.75,
+   "source_size_kb": 0
+  },
+  "botpress/studio": {
+   "slug": "botpress/studio",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\botpress__studio",
+   "size_mb": 18.68,
+   "source_size_kb": 0
+  },
+  "boundaryml/baml": {
+   "slug": "BoundaryML/baml",
+   "status": "cloned",
+   "strategy": "shallow",
+   "path": "C:\\OKTIMAS_REPOS_650GK_SRC\\BoundaryML__baml",
+   "size_mb": 640.46,
+   "source_size_kb": 0
+  }
+ }
+}

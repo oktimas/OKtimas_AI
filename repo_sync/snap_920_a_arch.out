@@ -1,0 +1,472 @@
+wave rows: 272 | to snapshot: 272
+[1/272] present   LLNL/Caliper                                   
+[2/272] present   LLNL/Umpire                                    
+[3/272] present   petsc/petsc                                    
+[4/272] present   slepc/slepc                                    
+[5/272] present   open-mpi/ompi                                  
+[6/272] present   MVAPICH/mvapich2                               
+[7/272] present   HPCToolkit/hpctoolkit                          
+[8/272] missing   ParaTools/tau2                                 404 on main and master
+[9/272] missing   petsc/tao                                      404 on main and master
+[10/272] present   Scalasca/scalasca                              
+[11/272] present   RRZE-HPC/likwid                                
+[12/272] present   xiaoyeli/superlu                               
+[13/272] missing   ScilabConsortium/mumps                         404 on main and master
+[14/272] missing   Score-P/vampir                                 404 on main and master
+[15/272] present   KarypisLab/METIS                               
+[16/272] present   KarypisLab/ParMETIS                            
+[17/272] missing   scotch/scotch                                  404 on main and master
+[18/272] snapshot  sandialabs/Zoltan                             49.18 
+[19/272] snapshot  OpenFOAM/OpenFOAM-dev                         58.9 
+[20/272] missing   nektar/nektar                                  404 on main and master
+[21/272] missing   palabos/palabos                                404 on main and master
+[22/272] snapshot  su2code/SU2                                   19.08 
+[23/272] snapshot  OpenLB/OpenLB                                 1.38 
+[24/272] failed    SCHISM-DEV/SCHISM                              over cap (100663296 bytes)
+[25/272] snapshot  FVCOM-GitHub/FVCOM                            26.96 
+[26/272] snapshot  Deltares/hydromt                              6.7 
+[27/272] snapshot  openearth/xbeach                              59.95 
+wave rows: 272 | to snapshot: 272
+[1/272] present   LLNL/Caliper                                   
+[2/272] present   petsc/petsc                                    
+[3/272] present   slepc/slepc                                    
+[4/272] present   open-mpi/ompi                                  
+[5/272] present   MVAPICH/mvapich2                               
+[6/272] present   LLNL/Umpire                                    
+[7/272] present   HPCToolkit/hpctoolkit                          
+[8/272] missing   petsc/tao                                      404 on main and master
+[9/272] present   Scalasca/scalasca                              
+[10/272] missing   ParaTools/tau2                                 404 on main and master
+[11/272] present   RRZE-HPC/likwid                                
+[12/272] present   xiaoyeli/superlu                               
+[13/272] missing   Score-P/vampir                                 404 on main and master
+[14/272] present   KarypisLab/METIS                               
+[15/272] present   KarypisLab/ParMETIS                            
+[16/272] missing   ScilabConsortium/mumps                         404 on main and master
+[17/272] present   sandialabs/Zoltan                              
+[18/272] present   OpenFOAM/OpenFOAM-dev                          
+[19/272] present   su2code/SU2                                    
+[20/272] missing   scotch/scotch                                  404 on main and master
+[21/272] missing   palabos/palabos                                404 on main and master
+[22/272] present   OpenLB/OpenLB                                  
+[23/272] missing   nektar/nektar                                  404 on main and master
+[24/272] present   FVCOM-GitHub/FVCOM                             
+[25/272] present   openearth/xbeach                               
+[26/272] present   Deltares/hydromt                               
+[27/272] failed    SCHISM-DEV/SCHISM                              
+[28/272] failed    DualSPHysics/DualSPHysics                      
+[29/272] failed    kvos/CoastSat                                  
+[30/272] missing   espressomd/espresso                            404 on main and master
+[31/272] missing   glotzerlab/hoomd-blue                          404 on main and master
+[32/272] snapshot  wrf-model/WRF                                 0.0 
+wave rows: 272 | to snapshot: 272
+[1/272] failed    microsoft/autogen                              <urlopen error unknown url type: https>
+[2/272] failed    biobakery/phylophlan                           <urlopen error unknown url type: https>
+[3/272] failed    zillow/luminaire                               <urlopen error unknown url type: https>
+[4/272] failed    geekan/MetaGPT                                 <urlopen error unknown url type: https>
+[5/272] failed    jeetsukumaran/DendroPy                         <urlopen error unknown url type: https>
+[6/272] failed    facebookresearch/Kats                          <urlopen error unknown url type: https>
+[7/272] failed    danny-avila/LibreChat                          <urlopen error unknown url type: https>
+[8/272] failed    eaton-lab/toytree                              <urlopen error unknown url type: https>
+[9/272] present   HPCToolkit/hpctoolkit                          
+[10/272] failed    etetoolkit/ete                                 <urlopen error unknown url type: https>
+[11/272] failed    awslabs/gluonts                                <urlopen error unknown url type: https>
+[12/272] failed    crewAIInc/crewAI                               <urlopen error unknown url type: https>
+[13/272] failed    MyersResearchGroup/relate                      <urlopen error unknown url type: https>
+[14/272] failed    khundman/telemanom                             <urlopen error unknown url type: https>
+[15/272] failed    open-webui/open-webui                          <urlopen error unknown url type: https>
+[16/272] failed    Z3Prover/z3                                    <urlopen error unknown url type: https>
+[17/272] failed    jina-ai/jina                                   <urlopen error unknown url type: https>
+[18/272] failed    popsim-consortium/stdpopsim                    <urlopen error unknown url type: https>
+[19/272] failed    python-constraint/python-constraint            <urlopen error unknown url type: https>
+[20/272] present   LLNL/Caliper                                   
+[21/272] failed    biocore/biom-format                            <urlopen error unknown url type: https>
+[22/272] failed    python-control/python-control                  <urlopen error unknown url type: https>
+[23/272] failed    deepset-ai/haystack                            <urlopen error unknown url type: https>
+[24/272] failed    tskit-dev/tskit                                <urlopen error unknown url type: https>
+[25/272] failed    neuml/txtai                                    <urlopen error unknown url type: https>
+[26/272] failed    tskit-dev/msprime                              <urlopen error unknown url type: https>
+[27/272] failed    eleurent/highway-env                           <urlopen error unknown url type: https>
+[28/272] failed    danswer-ai/danswer                             <urlopen error unknown url type: https>
+[29/272] failed    cggh/scikit-allel                              <urlopen error unknown url type: https>
+[30/272] failed    proroklab/VMAS                                 <urlopen error unknown url type: https>
+[31/272] failed    brentp/cyvcf2                                  <urlopen error unknown url type: https>
+[32/272] failed    Farama-Foundation/MAgent2                      <urlopen error unknown url type: https>
+[33/272] present   xiaoyeli/superlu                               
+[34/272] failed    weaviate/Verba                                 <urlopen error unknown url type: https>
+[35/272] failed    brentp/mosdepth                                <urlopen error unknown url type: https>
+[36/272] failed    HumanCompatibleAI/imitation                    <urlopen error unknown url type: https>
+[37/272] failed    langgenius/dify                                <urlopen error unknown url type: https>
+[38/272] failed    broadinstitute/picard                          <urlopen error unknown url type: https>
+[39/272] failed    ompl/ompl                                      <urlopen error unknown url type: https>
+[40/272] failed    Mintplex-Labs/anything-llm                     <urlopen error unknown url type: https>
+[41/272] failed    MonashBioinformaticsPlatform/RSeQC             <urlopen error unknown url type: https>
+[42/272] failed    rlworkgroup/garage                             <urlopen error unknown url type: https>
+[43/272] failed    HKU-BAL/Clair3                                 <urlopen error unknown url type: https>
+[44/272] failed    Stable-Baselines-Team/sb3-contrib              <urlopen error unknown url type: https>
+[45/272] failed    infiniflow/ragflow                             <urlopen error unknown url type: https>
+[46/272] failed    skypjack/entt                                  <urlopen error unknown url type: https>
+[47/272] failed    bwa-mem2/bwa-mem2                              <urlopen error unknown url type: https>
+[48/272] failed    run-llama/llama_index                          <urlopen error unknown url type: https>
+[49/272] failed    freebayes/freebayes                            <urlopen error unknown url type: https>
+[50/272] failed    SanderMertens/flecs                            <urlopen error unknown url type: https>
+[51/272] failed    run-llama/llama_parse                          <urlopen error unknown url type: https>
+[52/272] failed    marcelm/cutadapt                               <urlopen error unknown url type: https>
+[53/272] failed    google-deepmind/mujoco_mjx                     <urlopen error unknown url type: https>
+[54/272] failed    microsoft/Florence-2                           <urlopen error unknown url type: https>
+[55/272] failed    DaehwanKimLab/hisat2                           <urlopen error unknown url type: https>
+[56/272] failed    Genesis-EmbodiedAI/Genesis                     <urlopen error unknown url type: https>
+[57/272] failed    palabos/palabos                                <urlopen error unknown url type: https>
+[58/272] failed    camelot-dev/camelot                            <urlopen error unknown url type: https>
+[59/272] failed    benjjneb/dada2                                 <urlopen error unknown url type: https>
+[60/272] failed    taichi-dev/taichi                              <urlopen error unknown url type: https>
+[61/272] failed    Unstructured-IO/unstructured                   <urlopen error unknown url type: https>
+[62/272] failed    BenLangmead/bowtie2                            <urlopen error unknown url type: https>
+[63/272] present   Scalasca/scalasca                              
+[64/272] failed    madmaze/pytesseract                            <urlopen error unknown url type: https>
+[65/272] failed    mothur/mothur                                  <urlopen error unknown url type: https>
+[66/272] failed    google/liquidfun                               <urlopen error unknown url type: https>
+[67/272] failed    sirfz/tesserocr                                <urlopen error unknown url type: https>
+[68/272] failed    torognes/vsearch                               <urlopen error unknown url type: https>
+[69/272] failed    dartsim/dart                                   <urlopen error unknown url type: https>
+[70/272] failed    faustomorales/keras-ocr                        <urlopen error unknown url type: https>
+[71/272] failed    gnss-sdr/gnss-sdr                              <urlopen error unknown url type: https>
+[72/272] failed    slembcke/Chipmunk2D                            <urlopen error unknown url type: https>
+[73/272] failed    RapidAI/RapidOCR                               <urlopen error unknown url type: https>
+[74/272] failed    qiime2/qiime2                                  <urlopen error unknown url type: https>
+[75/272] failed    facebookresearch/nougat                        <urlopen error unknown url type: https>
+[76/272] failed    ejeschke/ginga                                 <urlopen error unknown url type: https>
+[77/272] failed    ttadano/alamode                                <urlopen error unknown url type: https>
+[78/272] failed    dstndstn/astrometry.net                        <urlopen error unknown url type: https>
+[79/272] failed    ParaTools/tau2                                 <urlopen error unknown url type: https>
+[80/272] failed    OpenMolcas/OpenMolcas                          <urlopen error unknown url type: https>
+[81/272] present   KarypisLab/METIS                               
+[82/272] failed    VikParuchuri/surya                             <urlopen error unknown url type: https>
+[83/272] failed    glue-viz/glue                                  <urlopen error unknown url type: https>
+[84/272] failed    phonopy/phonopy                                <urlopen error unknown url type: https>
+[85/272] failed    scotch/scotch                                  <urlopen error unknown url type: https>
+[86/272] failed    sml2h3/ddddocr                                 <urlopen error unknown url type: https>
+[87/272] failed    aplpy/aplpy                                    <urlopen error unknown url type: https>
+[88/272] failed    wannier-berri/wannier-berri                    <urlopen error unknown url type: https>
+[89/272] failed    astropy/photutils                              <urlopen error unknown url type: https>
+[90/272] failed    daltonproject/dalton                           <urlopen error unknown url type: https>
+[91/272] failed    filyp/autocorrect                              <urlopen error unknown url type: https>
+[92/272] failed    astropy/reproject                              <urlopen error unknown url type: https>
+[93/272] failed    evaleev/libint                                 <urlopen error unknown url type: https>
+[94/272] failed    lukas-blecher/LaTeX-OCR                        <urlopen error unknown url type: https>
+[95/272] present   LLNL/Umpire                                    
+[96/272] failed    astropy/specutils                              <urlopen error unknown url type: https>
+[97/272] failed    libxc/libxc                                    <urlopen error unknown url type: https>
+[98/272] present   KarypisLab/ParMETIS                            
+[99/272] failed    barrust/pyspellchecker                         <urlopen error unknown url type: https>
+[100/272] failed    astropy/astroplan                              <urlopen error unknown url type: https>
+[101/272] failed    gpaw/gpaw                                      <urlopen error unknown url type: https>
+[102/272] failed    languagetool-org/languagetool                  <urlopen error unknown url type: https>
+[103/272] failed    lightkurve/lightkurve                          <urlopen error unknown url type: https>
+[104/272] failed    unitaryai/toxic-bert                           <urlopen error unknown url type: https>
+[105/272] failed    petsc/tao                                      <urlopen error unknown url type: https>
+[106/272] failed    deGrootLab/pmx                                 <urlopen error unknown url type: https>
+[107/272] failed    poliastro/pyorbital                            <urlopen error unknown url type: https>
+[108/272] failed    choderalab/yank                                <urlopen error unknown url type: https>
+[109/272] failed    pytroll/pyresample                             <urlopen error unknown url type: https>
+[110/272] failed    gromacs/gromacs                                <urlopen error unknown url type: https>
+[111/272] failed    sloria/TextBlob                                <urlopen error unknown url type: https>
+[112/272] failed    westpa/westpa                                  <urlopen error unknown url type: https>
+[113/272] failed    cjhutto/vaderSentiment                         <urlopen error unknown url type: https>
+[114/272] failed    pytroll/satpy                                  <urlopen error unknown url type: https>
+[115/272] failed    openpathsampling/openpathsampling              <urlopen error unknown url type: https>
+[116/272] present   slepc/slepc                                    
+[117/272] failed    unitaryai/detoxify                             <urlopen error unknown url type: https>
+[118/272] failed    msmbuilder/msmbuilder                          <urlopen error unknown url type: https>
+[119/272] failed    leondz/scrubadub                               <urlopen error unknown url type: https>
+[120/272] failed    JCSDA/jedi                                     <urlopen error unknown url type: https>
+[121/272] failed    markovmodel/PyEMMA                             <urlopen error unknown url type: https>
+[122/272] present   petsc/petsc                                    
+[123/272] present   OpenFOAM/OpenFOAM-dev                          
+[124/272] failed    microsoft/presidio                             <urlopen error unknown url type: https>
+[125/272] failed    NCAR/DART                                      <urlopen error unknown url type: https>
+[126/272] failed    ChenghaoMou/text-dedup                         <urlopen error unknown url type: https>
+[127/272] failed    ufs-community/ufs-weather-model                <urlopen error unknown url type: https>
+[128/272] failed    OpenChemistry/avogadrolibs                     <urlopen error unknown url type: https>
+[129/272] failed    nektar/nektar                                  <urlopen error unknown url type: https>
+[130/272] present   MVAPICH/mvapich2                               
+[131/272] failed    dedupeio/dedupe                                <urlopen error unknown url type: https>
+[132/272] failed    FESOM/FESOM2                                   <urlopen error unknown url type: https>
+[133/272] present   sandialabs/Zoltan                              
+[134/272] failed    ekzhu/datasketch                               <urlopen error unknown url type: https>
+[135/272] failed    CICE-Consortium/CICE                           <urlopen error unknown url type: https>
+[136/272] failed    GerbenJavado/LinkFinder                        <urlopen error unknown url type: https>
+[137/272] failed    cinfony/cinfony                                <urlopen error unknown url type: https>
+[138/272] failed    life4/textdistance                             <urlopen error unknown url type: https>
+[139/272] failed    MPAS-Dev/MPAS-Model                            <urlopen error unknown url type: https>
+[140/272] present   su2code/SU2                                    
+[141/272] failed    pybel/pybel                                    <urlopen error unknown url type: https>
+[142/272] present   wrf-model/WRF                                  
+[143/272] failed    xnl-h4ck3r/xnLinkFinder                        <urlopen error unknown url type: https>
+[144/272] failed    cclib/cclib                                    <urlopen error unknown url type: https>
+[145/272] failed    csurfer/rake-nltk                              <urlopen error unknown url type: https>
+[146/272] failed    tomnomnom/unfurl                               <urlopen error unknown url type: https>
+[147/272] failed    MaartenGr/KeyBERT                              <urlopen error unknown url type: https>
+[148/272] failed    glotzerlab/hoomd-blue                          <urlopen error unknown url type: https>
+[149/272] failed    hakluke/hakrawler                              <urlopen error unknown url type: https>
+[150/272] failed    biojava/biojava                                <urlopen error unknown url type: https>
+[151/272] failed    boudinfl/pke                                   <urlopen error unknown url type: https>
+[152/272] failed    CFDEMproject/LIGGGHTS-PUBLIC                   <urlopen error unknown url type: https>
+[153/272] failed    MontFerret/ferret                              <urlopen error unknown url type: https>
+[154/272] failed    LIAAD/yake                                     <urlopen error unknown url type: https>
+[155/272] failed    DualSPHysics/DualSPHysics                      <urlopen error unknown url type: https>
+[156/272] failed    jaeles-project/gospider                        <urlopen error unknown url type: https>
+[157/272] failed    rdkit/rdkit                                    <urlopen error unknown url type: https>
+[158/272] present   open-mpi/ompi                                  
+[159/272] failed    ddangelov/Top2Vec                              <urlopen error unknown url type: https>
+[160/272] present   RRZE-HPC/likwid                                
+[161/272] failed    espressomd/espresso                            <urlopen error unknown url type: https>
+[162/272] failed    apify/crawlee-python                           <urlopen error unknown url type: https>
+[163/272] failed    common-workflow-language/cwltool               <urlopen error unknown url type: https>
+[164/272] failed    jxnl/instructor                                <urlopen error unknown url type: https>
+[165/272] failed    kvos/CoastSat                                  <urlopen error unknown url type: https>
+[166/272] failed    ultrafunkamsterdam/nodriver                    <urlopen error unknown url type: https>
+[167/272] failed    DataBiosphere/toil                             <urlopen error unknown url type: https>
+[168/272] failed    MaartenGr/BERTopic                             <urlopen error unknown url type: https>
+[169/272] present   Deltares/hydromt                               
+[170/272] failed    scrapy/scrapy                                  <urlopen error unknown url type: https>
+[171/272] failed    veg/hyphy                                      <urlopen error unknown url type: https>
+[172/272] failed    MinishLab/model2vec                            <urlopen error unknown url type: https>
+[173/272] failed    SCHISM-DEV/SCHISM                              <urlopen error unknown url type: https>
+[174/272] failed    daijro/camoufox                                <urlopen error unknown url type: https>
+[175/272] failed    abacus-gene/paml                               <urlopen error unknown url type: https>
+[176/272] failed    rapidfuzz/RapidFuzz                            <urlopen error unknown url type: https>
+[177/272] present   openearth/xbeach                               
+[178/272] failed    ultrafunkamsterdam/undetected-chromedriver     <urlopen error unknown url type: https>
+[179/272] failed    revbayes/revbayes                              <urlopen error unknown url type: https>
+[180/272] failed    FlagOpen/FlagEmbedding                         <urlopen error unknown url type: https>
+[181/272] failed    geoschem/GCClassic                             <urlopen error unknown url type: https>
+[182/272] failed    browser-use/browser-use                        <urlopen error unknown url type: https>
+[183/272] failed    brettc/partitionfinder                         <urlopen error unknown url type: https>
+[184/272] failed    Score-P/vampir                                 <urlopen error unknown url type: https>
+[185/272] failed    YingfanWang/PaCMAP                             <urlopen error unknown url type: https>
+[186/272] present   FVCOM-GitHub/FVCOM                             
+[187/272] failed    morgannprice/fasttree                          <urlopen error unknown url type: https>
+[188/272] failed    steel-dev/steel-browser                        <urlopen error unknown url type: https>
+[189/272] failed    lmcinnes/umap                                  <urlopen error unknown url type: https>
+[190/272] failed    Skyvern-AI/skyvern                             <urlopen error unknown url type: https>
+[191/272] failed    ddarriba/modeltest                             <urlopen error unknown url type: https>
+[192/272] failed    pavlin-policar/openTSNE                        <urlopen error unknown url type: https>
+[193/272] failed    ESCOMP/CESM                                    <urlopen error unknown url type: https>
+[194/272] failed    camel-ai/camel                                 <urlopen error unknown url type: https>
+[195/272] failed    amkozlov/raxml-ng                              <urlopen error unknown url type: https>
+[196/272] failed    ScilabConsortium/mumps                         <urlopen error unknown url type: https>
+[197/272] failed    scikit-learn-contrib/hdbscan                   <urlopen error unknown url type: https>
+[198/272] present   OpenLB/OpenLB                                  
+[199/272] failed    iqtree/iqtree2                                 <urlopen error unknown url type: https>
+[200/272] failed    Yelp/detect-secrets                            <urlopen error unknown url type: https>
+[201/272] failed    HumanSignal/label-studio                       <urlopen error unknown url type: https>
+[202/272] failed    cvat-ai/cvat                                   <urlopen error unknown url type: https>
+[203/272] failed    tzutalin/labelImg                              <urlopen error unknown url type: https>
+[204/272] failed    m4ll0k/SecretFinder                            <urlopen error unknown url type: https>
+[205/272] failed    inception-project/inception                    <urlopen error unknown url type: https>
+[206/272] failed    doccano/doccano                                <urlopen error unknown url type: https>
+[207/272] failed    UniversalDataTool/universal-data-tool          <urlopen error unknown url type: https>
+[208/272] failed    SkalskiP/make-sense                            <urlopen error unknown url type: https>
+[209/272] failed    weaviate/weaviate                              <urlopen error unknown url type: https>
+[210/272] failed    qdrant/qdrant                                  <urlopen error unknown url type: https>
+[211/272] failed    milvus-io/milvus                               <urlopen error unknown url type: https>
+[212/272] failed    diffgram/diffgram                              <urlopen error unknown url type: https>
+[213/272] failed    pgvector/pgvector                              <urlopen error unknown url type: https>
+[214/272] failed    facebookresearch/faiss                         <urlopen error unknown url type: https>
+[215/272] failed    google-research/google-research                <urlopen error unknown url type: https>
+[216/272] failed    vesoft-inc/nebula                              <urlopen error unknown url type: https>
+[217/272] failed    dgraph-io/dgraph                               <urlopen error unknown url type: https>
+[218/272] failed    memgraph/memgraph                              <urlopen error unknown url type: https>
+[219/272] failed    apache/age                                     <urlopen error unknown url type: https>
+[220/272] failed    ArcadeData/arcadedb                            <urlopen error unknown url type: https>
+[221/272] failed    lancedb/lancedb                                <urlopen error unknown url type: https>
+[222/272] failed    surrealdb/surrealdb                            <urlopen error unknown url type: https>
+[223/272] failed    VictoriaMetrics/VictoriaMetrics                <urlopen error unknown url type: https>
+[224/272] failed    m3db/m3                                        <urlopen error unknown url type: https>
+[225/272] failed    griddb/griddb                                  <urlopen error unknown url type: https>
+[226/272] failed    apache/iotdb                                   <urlopen error unknown url type: https>
+[227/272] failed    beanstalkd/beanstalkd                          <urlopen error unknown url type: https>
+[228/272] failed    nsqio/nsq                                      <urlopen error unknown url type: https>
+[229/272] failed    eclipse/paho.mqtt.python                       <urlopen error unknown url type: https>
+[230/272] failed    vernemq/vernemq                                <urlopen error unknown url type: https>
+[231/272] failed    sbtinlake/aiomqtt                              <urlopen error unknown url type: https>
+[232/272] failed    python-snap7/python-snap7                      <urlopen error unknown url type: https>
+[233/272] failed    XKNX/xknx                                      <urlopen error unknown url type: https>
+[234/272] failed    hbldh/bleak                                    <urlopen error unknown url type: https>
+[235/272] failed    chrysn/aiocoap                                 <urlopen error unknown url type: https>
+[236/272] failed    kpcyrd/sn0int                                  <urlopen error unknown url type: https>
+[237/272] failed    j3ssie/osmedeus                                <urlopen error unknown url type: https>
+[238/272] failed    opsdisk/metagoofil                             <urlopen error unknown url type: https>
+[239/272] failed    maurosoria/dirsearch                           <urlopen error unknown url type: https>
+[240/272] failed    assetnote/kiterunner                           <urlopen error unknown url type: https>
+[241/272] failed    kubescape/kubescape                            <urlopen error unknown url type: https>
+[242/272] failed    Shopify/kubeaudit                              <urlopen error unknown url type: https>
+[243/272] failed    i3visio/osrframework                           <urlopen error unknown url type: https>
+[244/272] failed    open-policy-agent/conftest                     <urlopen error unknown url type: https>
+[245/272] failed    open-policy-agent/opa                          <urlopen error unknown url type: https>
+[246/272] failed    kyverno/kyverno                                <urlopen error unknown url type: https>
+[247/272] failed    Cisco-Talos/clamav-devel                       <urlopen error unknown url type: https>
+[248/272] failed    ossec/ossec-hids                               <urlopen error unknown url type: https>
+[249/272] failed    aquasecurity/tracee                            <urlopen error unknown url type: https>
+[250/272] failed    cisagov/Malcolm                                <urlopen error unknown url type: https>
+[251/272] failed    arkime/arkime                                  <urlopen error unknown url type: https>
+[252/272] failed    google/stenographer                            <urlopen error unknown url type: https>
+[253/272] failed    504ensicsLabs/LiME                             <urlopen error unknown url type: https>
+[254/272] failed    letsencrypt/boulder                            <urlopen error unknown url type: https>
+[255/272] failed    hasherezade/pe-sieve                           <urlopen error unknown url type: https>
+[256/272] failed    sigstore/cosign                                <urlopen error unknown url type: https>
+[257/272] failed    sigstore/sigstore-python                       <urlopen error unknown url type: https>
+[258/272] failed    theupdateframework/tuf                         <urlopen error unknown url type: https>
+[259/272] failed    notaryproject/notary                           <urlopen error unknown url type: https>
+[260/272] failed    strongswan/strongswan                          <urlopen error unknown url type: https>
+[261/272] failed    libreswan/libreswan                            <urlopen error unknown url type: https>
+[262/272] failed    OpenVPN/openvpn                                <urlopen error unknown url type: https>
+[263/272] failed    shadowsocks/shadowsocks-libev                  <urlopen error unknown url type: https>
+[264/272] failed    XTLS/Xray-core                                 <urlopen error unknown url type: https>
+[265/272] failed    SagerNet/sing-box                              <urlopen error unknown url type: https>
+[266/272] failed    Dreamacro/clash                                <urlopen error unknown url type: https>
+[267/272] failed    MetaCubeX/mihomo                               <urlopen error unknown url type: https>
+[268/272] failed    sshuttle/sshuttle                              <urlopen error unknown url type: https>
+[269/272] failed    pritunl/pritunl                                <urlopen error unknown url type: https>
+[270/272] failed    StreisandEffect/streisand                      <urlopen error unknown url type: https>
+[271/272] failed    TechnitiumSoftware/DNSServer                   <urlopen error unknown url type: https>
+[272/272] failed    isc-projects/kea                               <urlopen error unknown url type: https>
+summary: {'failed': 252, 'present': 20}
+state: C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\repo_sync\state\snap_920_a_arch.json
+wave rows: 272 | to snapshot: 272
+[1/272] present   MVAPICH/mvapich2                               
+[2/272] failed    open-mpi/ompi                                  disk write: [WinError 2] The system cannot find the file specified: 'T:\\OKTIMAS_REPOS\\_archives\\open-mpi__ompi.tar.gz.tmp' -> 'T:\\OKTIMAS_REPOS\\_archives\\
+[3/272] failed    slepc/slepc                                    disk write: [WinError 995] The I/O operation has been aborted because of either a thread exit or an application request: 'T:\\OKTIMAS_REPOS\\_archives\\slepc__s
+[4/272] failed    petsc/petsc                                    disk write: [WinError 995] The I/O operation has been aborted because of either a thread exit or an application request: 'T:\\OKTIMAS_REPOS\\_archives\\petsc__p
+[5/272] missing   petsc/tao                                      404 on main and master
+[6/272] failed    LLNL/Umpire                                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[7/272] snapshot  LLNL/Caliper                                  2.1 
+[8/272] missing   ParaTools/tau2                                 404 on main and master
+[9/272] failed    HPCToolkit/hpctoolkit                          disk write: [WinError 2] The system cannot find the file specified: 'T:\\OKTIMAS_REPOS\\_archives\\HPCToolkit__hpctoolkit.tar.gz.tmp' -> 'T:\\OKTIMAS_REPOS\\_ar
+[10/272] missing   Score-P/vampir                                 404 on main and master
+wave rows: 272 | to snapshot: 272
+[space] free 0.00 GB below floor — stopping cleanly
+[1/244] failed    open-mpi/ompi                                  disk write: [Errno 22] Invalid argument: 'T:\\OKTIMAS_REPOS\\_archives\\open-mpi__ompi.json'
+[2/244] present   MVAPICH/mvapich2                               
+[3/244] failed    petsc/petsc                                    disk write: [WinError 2] The system cannot find the file specified: 'T:\\OKTIMAS_REPOS\\_archives\\petsc__petsc.tar.gz.tmp' -> 'T:\\OKTIMAS_REPOS\\_archives\\pe
+[4/244] failed    slepc/slepc                                    disk write: [WinError 995] The I/O operation has been aborted because of either a thread exit or an application request: 'T:\\OKTIMAS_REPOS\\_archives'
+[5/244] missing   petsc/tao                                      404 on main and master
+[6/244] failed    LLNL/Umpire                                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[7/244] failed    LLNL/Caliper                                   disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[8/244] missing   ParaTools/tau2                                 404 on main and master
+[9/244] failed    Scalasca/scalasca                              disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[10/244] missing   Score-P/vampir                                 404 on main and master
+[11/244] failed    RRZE-HPC/likwid                                disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[12/244] failed    xiaoyeli/superlu                               disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[13/244] missing   ScilabConsortium/mumps                         404 on main and master
+wave rows: 272 | to snapshot: 272
+[space] free 0.00 GB below floor — stopping cleanly
+summary: {}
+state: C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\repo_sync\state\snap_920_a_arch.json
+
+=== attempt 1 (257 remaining) ===
+wave rows: 272 | to snapshot: 272
+[1/272] present   HPCToolkit/hpctoolkit                          
+[2/272] missing   petsc/tao                                      404 on main and master
+[3/272] present   LLNL/Caliper                                   
+[4/272] snapshot  slepc/slepc                                   1.81 
+[5/272] present   open-mpi/ompi                                  
+[6/272] present   MVAPICH/mvapich2                               
+[7/272] present   LLNL/Umpire                                    
+[8/272] missing   ParaTools/tau2                                 404 on main and master
+[9/272] snapshot  Scalasca/scalasca                             0.0 
+[10/272] missing   Score-P/vampir                                 404 on main and master
+[11/272] snapshot  petsc/petsc                                   16.7 
+[12/272] snapshot  RRZE-HPC/likwid                               3.0 
+[13/272] missing   ScilabConsortium/mumps                         404 on main and master
+[14/272] present   KarypisLab/METIS                               
+[15/272] present   KarypisLab/ParMETIS                            
+[16/272] missing   scotch/scotch                                  404 on main and master
+[17/272] snapshot  xiaoyeli/superlu                              2.52 
+[18/272] present   OpenFOAM/OpenFOAM-dev                          
+[19/272] snapshot  sandialabs/Zoltan                             49.18 
+[20/272] snapshot  su2code/SU2                                   19.08 
+[21/272] missing   nektar/nektar                                  404 on main and master
+[22/272] missing   palabos/palabos                                404 on main and master
+[23/272] present   FVCOM-GitHub/FVCOM                             
+[24/272] snapshot  OpenLB/OpenLB                                 1.38 
+[25/272] present   openearth/xbeach                               
+[26/272] present   Deltares/hydromt                               
+[27/272] failed    SCHISM-DEV/SCHISM                              over cap (100663296 bytes)
+
+=== attempt 1 (246 remaining) ===
+wave rows: 272 | to snapshot: 272
+[1/272] snapshot  RRZE-HPC/likwid                               3.0 
+[2/272] present   KarypisLab/METIS                               
+[3/272] present   xiaoyeli/superlu                               
+[4/272] present   petsc/petsc                                    
+[5/272] missing   ScilabConsortium/mumps                         404 on main and master
+[6/272] missing   petsc/tao                                      404 on main and master
+[7/272] missing   ParaTools/tau2                                 404 on main and master
+[8/272] present   HPCToolkit/hpctoolkit                          
+[9/272] present   LLNL/Caliper                                   
+[10/272] missing   Score-P/vampir                                 404 on main and master
+[11/272] present   KarypisLab/ParMETIS                            
+[12/272] present   slepc/slepc                                    
+[13/272] missing   scotch/scotch                                  404 on main and master
+[14/272] present   Scalasca/scalasca                              
+[15/272] present   open-mpi/ompi                                  
+[16/272] present   MVAPICH/mvapich2                               
+[17/272] present   LLNL/Umpire                                    
+[18/272] failed    sandialabs/Zoltan                              disk write: [Errno 22] Invalid argument
+[19/272] present   su2code/SU2                                    
+[20/272] missing   nektar/nektar                                  404 on main and master
+[21/272] missing   palabos/palabos                                404 on main and master
+
+=== attempt 2 (265 remaining) ===
+wave rows: 272 | to snapshot: 272
+
+=== attempt 3 (265 remaining) ===
+wave rows: 272 | to snapshot: 272
+
+=== attempt 4 (247 remaining) ===
+wave rows: 272 | to snapshot: 272
+[1/272] present   HPCToolkit/hpctoolkit                          
+[2/272] present   OpenLB/OpenLB                                  
+[3/272] present   slepc/slepc                                    
+[4/272] snapshot  open-mpi/ompi                                 14.44 
+[5/272] missing   ScilabConsortium/mumps                         404 on main and master
+[6/272] present   RRZE-HPC/likwid                                
+[7/272] present   LLNL/Caliper                                   
+[8/272] missing   petsc/tao                                      404 on main and master
+[9/272] missing   nektar/nektar                                  404 on main and master
+[10/272] present   LLNL/Umpire                                    
+[11/272] missing   Score-P/vampir                                 404 on main and master
+[12/272] missing   scotch/scotch                                  404 on main and master
+[13/272] present   su2code/SU2                                    
+[14/272] missing   palabos/palabos                                404 on main and master
+[15/272] present   Deltares/hydromt                               
+[16/272] present   Scalasca/scalasca                              
+[17/272] present   openearth/xbeach                               
+[18/272] present   OpenFOAM/OpenFOAM-dev                          
+[19/272] present   MVAPICH/mvapich2                               
+[20/272] present   KarypisLab/ParMETIS                            
+[21/272] present   xiaoyeli/superlu                               
+[22/272] present   FVCOM-GitHub/FVCOM                             
+[23/272] present   sandialabs/Zoltan                              
+[24/272] present   KarypisLab/METIS                               
+[25/272] missing   ParaTools/tau2                                 404 on main and master
+[26/272] present   petsc/petsc                                    
+[27/272] snapshot  kvos/CoastSat                                 83.48 
+[28/272] failed    SCHISM-DEV/SCHISM                              over cap (100663296 bytes)
+[29/272] missing   espressomd/espresso                            404 on main and master
+[30/272] missing   glotzerlab/hoomd-blue                          404 on main and master
+[31/272] snapshot  CFDEMproject/LIGGGHTS-PUBLIC                  36.56 
+[32/272] snapshot  wrf-model/WRF                                 0.0 
+[33/272] snapshot  DualSPHysics/DualSPHysics                     54.76 
+[34/272] snapshot  ESCOMP/CESM                                   0.62 
+[35/272] snapshot  MPAS-Dev/MPAS-Model                           10.39 
+[36/272] snapshot  geoschem/GCClassic                            0.17 
+[37/272] snapshot  CICE-Consortium/CICE                          12.48 
+[38/272] missing   ufs-community/ufs-weather-model                404 on main and master
+[39/272] snapshot  JCSDA/jedi                                    0.01 
+[40/272] failed    FESOM/FESOM2                                   IncompleteRead(65536 bytes read)
+[41/272] snapshot  pytroll/satpy                                 1.76 
+[42/272] snapshot  pytroll/pyresample                            5.99 
+[43/272] snapshot  poliastro/pyorbital                           0.17 

@@ -1,0 +1,158 @@
+[
+ {
+  "num": 2,
+  "repo": "solidtime-io/solidtime",
+  "ok": true,
+  "tree_files": 1660,
+  "checked_at": "2026-12-20T18:48:08+0500",
+  "spec_files": [
+   "openapi.json"
+  ],
+  "spec": {
+   "file": "openapi.json",
+   "title": "Laravel",
+   "count": 9,
+   "sample": [
+    [
+     "GET",
+     "/v1/organization/{organization}/projects"
+    ],
+    [
+     "POST",
+     "/v1/organization/{organization}/projects"
+    ],
+    [
+     "GET",
+     "/v1/organization/{organization}/projects/{project}"
+    ],
+    [
+     "PUT",
+     "/v1/organization/{organization}/projects/{project}"
+    ],
+    [
+     "DELETE",
+     "/v1/organization/{organization}/projects/{project}"
+    ],
+    [
+     "GET",
+     "/v1/organization/{organization}/time-entries"
+    ],
+    [
+     "POST",
+     "/v1/organization/{organization}/time-entries"
+    ],
+    [
+     "PUT",
+     "/v1/organization/{organization}/time-entries/{timeEntry}"
+    ]
+   ]
+  },
+  "manifest": {
+   "file": "package.json",
+   "ecosystem": "npm",
+   "package": "solidtime"
+  },
+  "route_file": {
+   "file": "routes/web.php",
+   "count": 0,
+   "sample": []
+  },
+  "top_dirs": [
+   ".github",
+   ".oss-scanner",
+   "app",
+   "bootstrap",
+   "config",
+   "database",
+   "docker",
+   "docs",
+   "e2e",
+   "extensions",
+   "lang",
+   "playwright"
+  ]
+ },
+ {
+  "num": 9,
+  "repo": "hovancik/stretchly",
+  "ok": true,
+  "tree_files": 3102,
+  "checked_at": "2026-12-20T18:48:38+0500",
+  "spec_files": [],
+  "manifest": {
+   "file": "package.json",
+   "ecosystem": "npm",
+   "package": "Stretchly"
+  },
+  "top_dirs": [
+   ".devcontainer",
+   ".github",
+   ".husky",
+   "app",
+   "build",
+   "examples",
+   "graphics",
+   "test"
+  ]
+ },
+ {
+  "num": 20,
+  "repo": "toggl-open-source/toggldesktop",
+  "ok": true,
+  "tree_files": 13574,
+  "checked_at": "2026-12-20T18:48:54+0500",
+  "spec_files": [],
+  "top_dirs": [
+   ".github",
+   ".vscode",
+   "dist",
+   "docs",
+   "releases",
+   "src",
+   "testdata",
+   "third_party"
+  ]
+ },
+ {
+  "num": 31,
+  "repo": "horilla-opensource/horilla",
+  "ok": true,
+  "tree_files": 9428,
+  "checked_at": "2026-12-20T18:49:02+0500",
+  "spec_files": [],
+  "top_dirs": [
+   ".github",
+   "accessibility",
+   "additional_info",
+   "asset",
+   "attendance",
+   "auth",
+   "base",
+   "biometric",
+   "docker",
+   "docs",
+   "dynamic_fields",
+   "employee"
+  ]
+ },
+ {
+  "num": 34,
+  "repo": "sentrifugo/Sentrifugo",
+  "ok": true,
+  "tree_files": 8215,
+  "checked_at": "2026-12-20T18:49:15+0500",
+  "spec_files": [],
+  "top_dirs": [
+   "Classes",
+   "Zend",
+   "ZendX",
+   "application",
+   "data",
+   "install",
+   "logs",
+   "patches",
+   "public",
+   "sql"
+  ]
+ }
+]

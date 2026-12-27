@@ -1,0 +1,9032 @@
+[
+ {
+  "num": 1,
+  "slug": "open-mpi/ompi",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 2,
+  "slug": "pmodels/mpich",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\pmodels__mpich",
+  "status": "cloned-only"
+ },
+ {
+  "num": 3,
+  "slug": "MVAPICH/mvapich2",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 4,
+  "slug": "petsc/petsc",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 5,
+  "slug": "slepc/slepc",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 6,
+  "slug": "petsc/tao",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 7,
+  "slug": "kokkos/kokkos",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\kokkos__kokkos",
+  "status": "cloned-only"
+ },
+ {
+  "num": 8,
+  "slug": "LLNL/RAJA",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\LLNL__RAJA",
+  "status": "cloned-only"
+ },
+ {
+  "num": 9,
+  "slug": "LLNL/Umpire",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 10,
+  "slug": "LLNL/Caliper",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 11,
+  "slug": "HPCToolkit/hpctoolkit",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 12,
+  "slug": "ParaTools/tau2",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 13,
+  "slug": "Scalasca/scalasca",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 14,
+  "slug": "Score-P/vampir",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 15,
+  "slug": "RRZE-HPC/likwid",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 16,
+  "slug": "xiaoyeli/superlu",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 17,
+  "slug": "ScilabConsortium/mumps",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 18,
+  "slug": "KarypisLab/METIS",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 19,
+  "slug": "KarypisLab/ParMETIS",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 20,
+  "slug": "scotch/scotch",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 21,
+  "slug": "sandialabs/Zoltan",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 22,
+  "slug": "OpenFOAM/OpenFOAM-dev",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 23,
+  "slug": "su2code/SU2",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 24,
+  "slug": "nektar/nektar",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 25,
+  "slug": "palabos/palabos",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 26,
+  "slug": "OpenLB/OpenLB",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 27,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 28,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 29,
+  "slug": "FVCOM-GitHub/FVCOM",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 30,
+  "slug": "SCHISM-DEV/SCHISM",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 31,
+  "slug": "Deltares/SFINCS",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\deltares__sfincs",
+  "status": "cloned-only"
+ },
+ {
+  "num": 32,
+  "slug": "openearth/xbeach",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 33,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 34,
+  "slug": "Deltares/hydromt",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 35,
+  "slug": "kvos/CoastSat",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 36,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 37,
+  "slug": "DualSPHysics/DualSPHysics",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 38,
+  "slug": "espressomd/espresso",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 39,
+  "slug": "glotzerlab/hoomd-blue",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 40,
+  "slug": "CFDEMproject/LIGGGHTS-PUBLIC",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 41,
+  "slug": "wrf-model/WRF",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 42,
+  "slug": "MPAS-Dev/MPAS-Model",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 43,
+  "slug": "ESCOMP/CESM",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 44,
+  "slug": "CICE-Consortium/CICE",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 45,
+  "slug": "geoschem/GCClassic",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 46,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 47,
+  "slug": "FESOM/FESOM2",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 48,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 49,
+  "slug": "ufs-community/ufs-weather-model",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 50,
+  "slug": "JCSDA/jedi",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 51,
+  "slug": "NCAR/DART",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 52,
+  "slug": "pytroll/satpy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 53,
+  "slug": "pytroll/pyresample",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 54,
+  "slug": "brandon-rhodes/python-sgp4",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\brandon-rhodes__python-sgp4",
+  "status": "cloned-only"
+ },
+ {
+  "num": 55,
+  "slug": "poliastro/pyorbital",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 56,
+  "slug": "sunpy/sunpy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\sunpy__sunpy",
+  "status": "cloned-only"
+ },
+ {
+  "num": 57,
+  "slug": "lightkurve/lightkurve",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 58,
+  "slug": "astropy/astroplan",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 59,
+  "slug": "astropy/astroquery",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\astropy__astroquery",
+  "status": "cloned-only"
+ },
+ {
+  "num": 60,
+  "slug": "astropy/specutils",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 61,
+  "slug": "astropy/photutils",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 62,
+  "slug": "astropy/reproject",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 63,
+  "slug": "aplpy/aplpy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 64,
+  "slug": "glue-viz/glue",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 65,
+  "slug": "ejeschke/ginga",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 66,
+  "slug": "dstndstn/astrometry.net",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 67,
+  "slug": "gnss-sdr/gnss-sdr",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 68,
+  "slug": "qiime2/qiime2",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 69,
+  "slug": "mothur/mothur",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 70,
+  "slug": "torognes/vsearch",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 71,
+  "slug": "benjjneb/dada2",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 72,
+  "slug": "marcelm/cutadapt",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 73,
+  "slug": "OpenGene/fastp",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 74,
+  "slug": "alexdobin/STAR",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\alexdobin__star",
+  "status": "already-integrated"
+ },
+ {
+  "num": 75,
+  "slug": "DaehwanKimLab/hisat2",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 76,
+  "slug": "COMBINE-lab/salmon",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "BSD-3-Clause",
+  "has_module": true,
+  "clone_path": "F:\\OKTIMAS_REPOS\\combine-lab__salmon",
+  "status": "already-integrated"
+ },
+ {
+  "num": 77,
+  "slug": "pachterlab/kallisto",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "BSD-2-Clause",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 78,
+  "slug": "BenLangmead/bowtie2",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 79,
+  "slug": "lh3/bwa",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "GPL-3.0",
+  "has_module": false,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 80,
+  "slug": "bwa-mem2/bwa-mem2",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 81,
+  "slug": "lh3/minimap2",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "NOASSERTION",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 82,
+  "slug": "samtools/bcftools",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "NOASSERTION",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 83,
+  "slug": "freebayes/freebayes",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 84,
+  "slug": "google/deepvariant",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "BSD-3-Clause",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 85,
+  "slug": "HKU-BAL/Clair3",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 86,
+  "slug": "MonashBioinformaticsPlatform/RSeQC",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 87,
+  "slug": "broadinstitute/picard",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 88,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 89,
+  "slug": "brentp/mosdepth",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 90,
+  "slug": "samtools/htslib",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "NOASSERTION",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 91,
+  "slug": "brentp/cyvcf2",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 92,
+  "slug": "cggh/scikit-allel",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 93,
+  "slug": "tskit-dev/tskit",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 94,
+  "slug": "tskit-dev/msprime",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 95,
+  "slug": "popsim-consortium/stdpopsim",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 96,
+  "slug": "MyersResearchGroup/relate",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 97,
+  "slug": "biocore/biom-format",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 98,
+  "slug": "etetoolkit/ete",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 99,
+  "slug": "jeetsukumaran/DendroPy",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 100,
+  "slug": "eaton-lab/toytree",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 101,
+  "slug": "biobakery/phylophlan",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 102,
+  "slug": "iqtree/iqtree2",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 103,
+  "slug": "amkozlov/raxml-ng",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 104,
+  "slug": "morgannprice/fasttree",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 105,
+  "slug": "ddarriba/modeltest",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 106,
+  "slug": "brettc/partitionfinder",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 107,
+  "slug": "revbayes/revbayes",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 108,
+  "slug": "abacus-gene/paml",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 109,
+  "slug": "veg/hyphy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 110,
+  "slug": "snakemake/snakemake",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 111,
+  "slug": "common-workflow-language/cwltool",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 112,
+  "slug": "galaxyproject/galaxy",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "NOASSERTION",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 113,
+  "slug": "DataBiosphere/toil",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 114,
+  "slug": "broadinstitute/cromwell",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "bioinformatics",
+  "manifest_license": "BSD-3-Clause",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 115,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 116,
+  "slug": "biojava/biojava",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 117,
+  "slug": "rdkit/rdkit",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 118,
+  "slug": "pybel/pybel",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 119,
+  "slug": "cinfony/cinfony",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 120,
+  "slug": "cclib/cclib",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 121,
+  "slug": "OpenChemistry/avogadrolibs",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 122,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 123,
+  "slug": "openforcefield/openff-toolkit",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "datasets",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 124,
+  "slug": "mdtraj/mdtraj",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "simulation",
+  "manifest_license": "LGPL-2.1",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 125,
+  "slug": "markovmodel/PyEMMA",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 126,
+  "slug": "msmbuilder/msmbuilder",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 127,
+  "slug": "openpathsampling/openpathsampling",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 128,
+  "slug": "westpa/westpa",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 129,
+  "slug": "choderalab/yank",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 130,
+  "slug": "deGrootLab/pmx",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 131,
+  "slug": "gromacs/gromacs",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 132,
+  "slug": "UIUC-PPL/namd",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "materials-md",
+  "manifest_license": "unverified",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 133,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 134,
+  "slug": "siesta-project/siesta",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "quantum-chemistry",
+  "manifest_license": "unverified",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 135,
+  "slug": "dftbplus/dftbplus",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "quantum-chemistry",
+  "manifest_license": "LGPL-3.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 136,
+  "slug": "octopus-code/octopus",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "quantum-chemistry",
+  "manifest_license": "unverified",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 137,
+  "slug": "gpaw/gpaw",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 138,
+  "slug": "BerkeleyGW/BerkeleyGW",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "quantum-chemistry",
+  "manifest_license": "unverified",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 139,
+  "slug": "yambo-code/yambo",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "quantum-chemistry",
+  "manifest_license": "GPL-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 140,
+  "slug": "libxc/libxc",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 141,
+  "slug": "evaleev/libint",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 142,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 143,
+  "slug": "daltonproject/dalton",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 144,
+  "slug": "OpenMolcas/OpenMolcas",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 145,
+  "slug": "phonopy/phonopy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 146,
+  "slug": "ttadano/alamode",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 147,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 148,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 149,
+  "slug": "wannier-berri/wannier-berri",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 150,
+  "slug": "erincatto/box2d",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\erincatto__box2d",
+  "status": "cloned-only"
+ },
+ {
+  "num": 151,
+  "slug": "slembcke/Chipmunk2D",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 152,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 153,
+  "slug": "google/liquidfun",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 154,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 155,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 156,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 157,
+  "slug": "dartsim/dart",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 158,
+  "slug": "google/brax",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "rl-environment",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 159,
+  "slug": "taichi-dev/taichi",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 160,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 161,
+  "slug": "Genesis-EmbodiedAI/Genesis",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 162,
+  "slug": "google-deepmind/mujoco_mjx",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 163,
+  "slug": "SanderMertens/flecs",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 164,
+  "slug": "skypjack/entt",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 165,
+  "slug": "DLR-RM/stable-baselines3",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "rl-library",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 166,
+  "slug": "Stable-Baselines-Team/sb3-contrib",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 167,
+  "slug": "vwxyzjn/cleanrl",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "rl-library",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 168,
+  "slug": "thu-ml/tianshou",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "rl-library",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 169,
+  "slug": "google-deepmind/acme",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "rl-library",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 170,
+  "slug": "google/dopamine",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "rl-library",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 171,
+  "slug": "rlworkgroup/garage",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 172,
+  "slug": "takuseno/d3rlpy",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "rl-library",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 173,
+  "slug": "tinkoff-ai/CORL",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "rl-library",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 174,
+  "slug": "HumanCompatibleAI/imitation",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 175,
+  "slug": "Farama-Foundation/PettingZoo",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "rl-environment",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 176,
+  "slug": "Farama-Foundation/MAgent2",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 177,
+  "slug": "proroklab/VMAS",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 178,
+  "slug": "FLAIROx/JaxMARL",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "rl-environment",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 179,
+  "slug": "google-deepmind/open_spiel",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "rl-environment",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 180,
+  "slug": "eleurent/highway-env",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 181,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 182,
+  "slug": "cityflow-project/CityFlow",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\cityflow-project__CityFlow",
+  "status": "cloned-only"
+ },
+ {
+  "num": 183,
+  "slug": "huawei-noah/SMARTS",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\huawei-noah__SMARTS",
+  "status": "cloned-only"
+ },
+ {
+  "num": 184,
+  "slug": "ompl/ompl",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 185,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 186,
+  "slug": "python-control/python-control",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 187,
+  "slug": "python-constraint/python-constraint",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 188,
+  "slug": "Z3Prover/z3",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 189,
+  "slug": "cvc5/cvc5",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "neuro-symbolic",
+  "manifest_license": "BSD-3-Clause",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 190,
+  "slug": "awslabs/gluonts",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 191,
+  "slug": "linkedin/greykite",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "time-series",
+  "manifest_license": "BSD-2-Clause",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 192,
+  "slug": "facebookresearch/Kats",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 193,
+  "slug": "uber/orbit",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "time-series",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 194,
+  "slug": "khundman/telemanom",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 195,
+  "slug": "zillow/luminaire",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 196,
+  "slug": "scikit-learn-contrib/hdbscan",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 197,
+  "slug": "lmcinnes/umap",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 198,
+  "slug": "pavlin-policar/openTSNE",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 199,
+  "slug": "YingfanWang/PaCMAP",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 200,
+  "slug": "FlagOpen/FlagEmbedding",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 201,
+  "slug": "MinishLab/model2vec",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 202,
+  "slug": "jxnl/instructor",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 203,
+  "slug": "MaartenGr/BERTopic",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 204,
+  "slug": "ddangelov/Top2Vec",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 205,
+  "slug": "LIAAD/yake",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 206,
+  "slug": "MaartenGr/KeyBERT",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 207,
+  "slug": "csurfer/rake-nltk",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 208,
+  "slug": "boudinfl/pke",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 209,
+  "slug": "rapidfuzz/RapidFuzz",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 210,
+  "slug": "life4/textdistance",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 211,
+  "slug": "ekzhu/datasketch",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 212,
+  "slug": "dedupeio/dedupe",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 213,
+  "slug": "ChenghaoMou/text-dedup",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 214,
+  "slug": "microsoft/presidio",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 215,
+  "slug": "leondz/scrubadub",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 216,
+  "slug": "cjhutto/vaderSentiment",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 217,
+  "slug": "sloria/TextBlob",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 218,
+  "slug": "unitaryai/detoxify",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 219,
+  "slug": "unitaryai/toxic-bert",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 220,
+  "slug": "languagetool-org/languagetool",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 221,
+  "slug": "barrust/pyspellchecker",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 222,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 223,
+  "slug": "filyp/autocorrect",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 224,
+  "slug": "lukas-blecher/LaTeX-OCR",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 225,
+  "slug": "sml2h3/ddddocr",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 226,
+  "slug": "VikParuchuri/surya",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 227,
+  "slug": "facebookresearch/nougat",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 228,
+  "slug": "allenai/olmocr",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\allenai__olmocr",
+  "status": "cloned-only"
+ },
+ {
+  "num": 229,
+  "slug": "RapidAI/RapidOCR",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 230,
+  "slug": "faustomorales/keras-ocr",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 231,
+  "slug": "sirfz/tesserocr",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 232,
+  "slug": "madmaze/pytesseract",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 233,
+  "slug": "Unstructured-IO/unstructured",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 234,
+  "slug": "run-llama/llama_parse",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 235,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 236,
+  "slug": "camelot-dev/camelot",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 237,
+  "slug": "chezou/tabula-py",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\chezou__tabula-py",
+  "status": "cloned-only"
+ },
+ {
+  "num": 238,
+  "slug": "microsoft/unilm",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "asr-speech",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\microsoft__unilm",
+  "status": "already-integrated"
+ },
+ {
+  "num": 239,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 240,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 241,
+  "slug": "clovaai/donut",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\clovaai__donut",
+  "status": "cloned-only"
+ },
+ {
+  "num": 242,
+  "slug": "microsoft/Florence-2",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 243,
+  "slug": "run-llama/llama_index",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 244,
+  "slug": "infiniflow/ragflow",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 245,
+  "slug": "langgenius/dify",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 246,
+  "slug": "Mintplex-Labs/anything-llm",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 247,
+  "slug": "weaviate/Verba",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 248,
+  "slug": "danswer-ai/danswer",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 249,
+  "slug": "neuml/txtai",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 250,
+  "slug": "deepset-ai/haystack",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 251,
+  "slug": "jina-ai/jina",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 252,
+  "slug": "open-webui/open-webui",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 253,
+  "slug": "danny-avila/LibreChat",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 254,
+  "slug": "huggingface/chat-ui",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "self-hosting",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 255,
+  "slug": "crewAIInc/crewAI",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 256,
+  "slug": "microsoft/autogen",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 257,
+  "slug": "geekan/MetaGPT",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 258,
+  "slug": "camel-ai/camel",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 259,
+  "slug": "OpenBMB/AgentVerse",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "multi-agent",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\OpenBMB__AgentVerse",
+  "status": "already-integrated"
+ },
+ {
+  "num": 260,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 261,
+  "slug": "Skyvern-AI/skyvern",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 262,
+  "slug": "steel-dev/steel-browser",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 263,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 264,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 265,
+  "slug": "browser-use/browser-use",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 266,
+  "slug": "ultrafunkamsterdam/undetected-chromedriver",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 267,
+  "slug": "daijro/camoufox",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 268,
+  "slug": "ultrafunkamsterdam/nodriver",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 269,
+  "slug": "scrapy/scrapy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 270,
+  "slug": "apify/crawlee-python",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 271,
+  "slug": "gocolly/colly",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\gocolly__colly",
+  "status": "cloned-only"
+ },
+ {
+  "num": 272,
+  "slug": "MontFerret/ferret",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 273,
+  "slug": "projectdiscovery/katana",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "attack-surface",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 274,
+  "slug": "jaeles-project/gospider",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 275,
+  "slug": "hakluke/hakrawler",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 276,
+  "slug": "tomnomnom/waybackurls",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "attack-surface",
+  "manifest_license": "NONE",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\tomnomnom__waybackurls",
+  "status": "already-integrated"
+ },
+ {
+  "num": 277,
+  "slug": "lc/gau",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "attack-surface",
+  "manifest_license": "MIT",
+  "has_module": false,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 278,
+  "slug": "tomnomnom/unfurl",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 279,
+  "slug": "xnl-h4ck3r/xnLinkFinder",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 280,
+  "slug": "GerbenJavado/LinkFinder",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 281,
+  "slug": "m4ll0k/SecretFinder",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 282,
+  "slug": "Yelp/detect-secrets",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 283,
+  "slug": "HumanSignal/label-studio",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 284,
+  "slug": "cvat-ai/cvat",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 285,
+  "slug": "tzutalin/labelImg",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 286,
+  "slug": "doccano/doccano",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 287,
+  "slug": "inception-project/inception",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 288,
+  "slug": "UniversalDataTool/universal-data-tool",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 289,
+  "slug": "SkalskiP/make-sense",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 290,
+  "slug": "diffgram/diffgram",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 291,
+  "slug": "sdv-dev/SDV",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "synthetic-data",
+  "manifest_license": "BUSL-1.1",
+  "has_module": false,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 292,
+  "slug": "gretelai/gretel-synthetics",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "synthetic-data",
+  "manifest_license": "AGPL-3.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 293,
+  "slug": "lk-geimfari/mimesis",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "synthetic-data",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 294,
+  "slug": "weaviate/weaviate",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 295,
+  "slug": "qdrant/qdrant",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 296,
+  "slug": "milvus-io/milvus",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 297,
+  "slug": "chroma-core/chroma",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\chroma-core__chroma",
+  "status": "cloned-only"
+ },
+ {
+  "num": 298,
+  "slug": "lancedb/lancedb",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 299,
+  "slug": "pgvector/pgvector",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 300,
+  "slug": "facebookresearch/faiss",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 301,
+  "slug": "google-research/google-research",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 302,
+  "slug": "spotify/annoy",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "vector-search",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 303,
+  "slug": "vesoft-inc/nebula",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 304,
+  "slug": "dgraph-io/dgraph",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 305,
+  "slug": "JanusGraph/janusgraph",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "graph-database",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 306,
+  "slug": "memgraph/memgraph",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 307,
+  "slug": "apache/age",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 308,
+  "slug": "ArcadeData/arcadedb",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 309,
+  "slug": "surrealdb/surrealdb",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 310,
+  "slug": "VictoriaMetrics/VictoriaMetrics",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 311,
+  "slug": "m3db/m3",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 312,
+  "slug": "taosdata/TDengine",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\taosdata__TDengine",
+  "status": "cloned-only"
+ },
+ {
+  "num": 313,
+  "slug": "griddb/griddb",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 314,
+  "slug": "apache/iotdb",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 315,
+  "slug": "nsqio/nsq",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 316,
+  "slug": "beanstalkd/beanstalkd",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 317,
+  "slug": "eclipse/paho.mqtt.python",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 318,
+  "slug": "sbtinlake/aiomqtt",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 319,
+  "slug": "vernemq/vernemq",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 320,
+  "slug": "python-snap7/python-snap7",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 321,
+  "slug": "XKNX/xknx",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 322,
+  "slug": "hbldh/bleak",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 323,
+  "slug": "chrysn/aiocoap",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 324,
+  "slug": "kpcyrd/sn0int",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 325,
+  "slug": "j3ssie/osmedeus",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 326,
+  "slug": "i3visio/osrframework",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 327,
+  "slug": "opsdisk/metagoofil",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 328,
+  "slug": "mitmproxy/mitmproxy",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "security-ops",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 329,
+  "slug": "maurosoria/dirsearch",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 330,
+  "slug": "epi052/feroxbuster",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "security-ops",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 331,
+  "slug": "assetnote/kiterunner",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 332,
+  "slug": "kubescape/kubescape",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 333,
+  "slug": "Shopify/kubeaudit",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 334,
+  "slug": "open-policy-agent/conftest",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 335,
+  "slug": "open-policy-agent/opa",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 336,
+  "slug": "kyverno/kyverno",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 337,
+  "slug": "aquasecurity/tracee",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 338,
+  "slug": "cilium/tetragon",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\cilium__tetragon",
+  "status": "cloned-only"
+ },
+ {
+  "num": 339,
+  "slug": "hadolint/hadolint",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "code-quality",
+  "manifest_license": "GPL-3.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 340,
+  "slug": "securego/gosec",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\securego__gosec",
+  "status": "cloned-only"
+ },
+ {
+  "num": 341,
+  "slug": "presidentbeef/brakeman",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\presidentbeef__brakeman",
+  "status": "cloned-only"
+ },
+ {
+  "num": 342,
+  "slug": "Cisco-Talos/clamav-devel",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 343,
+  "slug": "ossec/ossec-hids",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 344,
+  "slug": "arkime/arkime",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 345,
+  "slug": "cisagov/Malcolm",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 346,
+  "slug": "google/stenographer",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 347,
+  "slug": "504ensicsLabs/LiME",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 348,
+  "slug": "hasherezade/pe-sieve",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 349,
+  "slug": "letsencrypt/boulder",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 350,
+  "slug": "smallstep/certificates",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "secrets-crypto",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 351,
+  "slug": "sigstore/cosign",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 352,
+  "slug": "sigstore/sigstore-python",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 353,
+  "slug": "theupdateframework/tuf",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 354,
+  "slug": "in-toto/in-toto",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "secrets-crypto",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 355,
+  "slug": "notaryproject/notary",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 356,
+  "slug": "strongswan/strongswan",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 357,
+  "slug": "libreswan/libreswan",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 358,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 359,
+  "slug": "OpenVPN/openvpn",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 360,
+  "slug": "shadowsocks/shadowsocks-libev",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 361,
+  "slug": "XTLS/Xray-core",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 362,
+  "slug": "SagerNet/sing-box",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 363,
+  "slug": "Dreamacro/clash",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 364,
+  "slug": "MetaCubeX/mihomo",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 365,
+  "slug": "sshuttle/sshuttle",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 366,
+  "slug": "netbirdio/netbird",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\netbirdio__netbird",
+  "status": "cloned-only"
+ },
+ {
+  "num": 367,
+  "slug": "pritunl/pritunl",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 368,
+  "slug": "trailofbits/algo",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "general",
+  "manifest_license": "AGPL-3.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 369,
+  "slug": "StreisandEffect/streisand",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 370,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 371,
+  "slug": "TechnitiumSoftware/DNSServer",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 372,
+  "slug": "isc-projects/kea",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 373,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 374,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 375,
+  "slug": "samba-team/samba",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 376,
+  "slug": "pyotp/pyotp",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 377,
+  "slug": "duo-labs/py_webauthn",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 378,
+  "slug": "privacyidea/privacyidea",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 379,
+  "slug": "dexidp/dex",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 380,
+  "slug": "authelia/authelia",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 381,
+  "slug": "pomerium/pomerium",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 382,
+  "slug": "hashicorp/boundary",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 383,
+  "slug": "keepassxreboot/keepassxc",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "secrets-crypto",
+  "manifest_license": "GPL-3.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 384,
+  "slug": "passbolt/passbolt_api",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\passbolt__passbolt_api",
+  "status": "cloned-only"
+ },
+ {
+  "num": 385,
+  "slug": "psono/psono-server",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 386,
+  "slug": "lesspass/lesspass",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 387,
+  "slug": "cloudflare/cfssl",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 388,
+  "slug": "seL4/seL4",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "sandbox-runtime",
+  "manifest_license": "NOASSERTION",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 389,
+  "slug": "mit-pdos/xv6-public",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 390,
+  "slug": "redox-os/redox",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 391,
+  "slug": "apache/nuttx",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\apache__nuttx",
+  "status": "cloned-only"
+ },
+ {
+  "num": 392,
+  "slug": "RIOT-OS/RIOT",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\RIOT-OS__RIOT",
+  "status": "cloned-only"
+ },
+ {
+  "num": 393,
+  "slug": "contiki-ng/contiki-ng",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 394,
+  "slug": "mirage/mirage",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 395,
+  "slug": "unikraft/unikraft",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\unikraft__unikraft",
+  "status": "cloned-only"
+ },
+ {
+  "num": 396,
+  "slug": "cloudius-systems/osv",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\cloudius-systems__osv",
+  "status": "cloned-only"
+ },
+ {
+  "num": 397,
+  "slug": "freebsd/freebsd",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 398,
+  "slug": "NetBSD/src",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 399,
+  "slug": "openbsd/src",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 400,
+  "slug": "DragonFlyBSD/DragonFlyBSD",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 401,
+  "slug": "illumos/illumos-gate",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 402,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 403,
+  "slug": "gluster/glusterfs",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 404,
+  "slug": "BeeGFS/beegfs",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 405,
+  "slug": "tahoe-lafs/tahoe-lafs",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 406,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 407,
+  "slug": "asdf-vm/asdf",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "dev-toolchain",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 408,
+  "slug": "chocolatey/choco",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 409,
+  "slug": "moonrepo/proto",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 410,
+  "slug": "volta-cli/volta",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "dev-toolchain",
+  "manifest_license": "BSD-2-Clause",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 411,
+  "slug": "Schniz/fnm",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "dev-toolchain",
+  "manifest_license": "GPL-3.0",
+  "has_module": false,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 412,
+  "slug": "nvm-sh/nvm",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "dev-toolchain",
+  "manifest_license": "MIT",
+  "has_module": false,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 413,
+  "slug": "pyenv/pyenv",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "dev-toolchain",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 414,
+  "slug": "pypa/pipx",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "dev-toolchain",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 415,
+  "slug": "mamba-org/mamba",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "dev-toolchain",
+  "manifest_license": "BSD-3-Clause",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\mamba-org__mamba",
+  "status": "already-integrated"
+ },
+ {
+  "num": 416,
+  "slug": "composer/composer",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 417,
+  "slug": "rubygems/rubygems",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 418,
+  "slug": "apache/maven",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 419,
+  "slug": "gradle/gradle",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 420,
+  "slug": "drogonframework/drogon",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 421,
+  "slug": "CrowCpp/Crow",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 422,
+  "slug": "pistacheio/pistache",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 423,
+  "slug": "yhirose/cpp-httplib",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 424,
+  "slug": "jorisvink/kore",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 425,
+  "slug": "helidon-io/helidon",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 426,
+  "slug": "adonisjs/core",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\adonisjs__core",
+  "status": "cloned-only"
+ },
+ {
+  "num": 427,
+  "slug": "balderdashy/sails",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 428,
+  "slug": "meteor/meteor",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 429,
+  "slug": "feathersjs/feathers",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 430,
+  "slug": "revel/revel",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 431,
+  "slug": "beego/beego",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 432,
+  "slug": "kataras/iris",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 433,
+  "slug": "bigskysoftware/htmx",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\bigskysoftware__htmx",
+  "status": "cloned-only"
+ },
+ {
+  "num": 434,
+  "slug": "alpinejs/alpine",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\alpinejs__alpine",
+  "status": "cloned-only"
+ },
+ {
+  "num": 435,
+  "slug": "lit/lit",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\lit__lit",
+  "status": "cloned-only"
+ },
+ {
+  "num": 436,
+  "slug": "ionic-team/stencil",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 437,
+  "slug": "preactjs/preact",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 438,
+  "slug": "MithrilJS/mithril.js",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 439,
+  "slug": "emberjs/ember.js",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 440,
+  "slug": "jquery/jquery",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 441,
+  "slug": "lodash/lodash",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 442,
+  "slug": "ramda/ramda",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 443,
+  "slug": "ReactiveX/rxjs",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 444,
+  "slug": "immerjs/immer",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 445,
+  "slug": "pmndrs/zustand",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\pmndrs__zustand",
+  "status": "cloned-only"
+ },
+ {
+  "num": 446,
+  "slug": "reduxjs/redux",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 447,
+  "slug": "mobxjs/mobx",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 448,
+  "slug": "pmndrs/jotai",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 449,
+  "slug": "pmndrs/valtio",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 450,
+  "slug": "statelyai/xstate",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\statelyai__xstate",
+  "status": "cloned-only"
+ },
+ {
+  "num": 451,
+  "slug": "TanStack/query",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\TanStack__query",
+  "status": "cloned-only"
+ },
+ {
+  "num": 452,
+  "slug": "vercel/swr",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 453,
+  "slug": "axios/axios",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 454,
+  "slug": "sindresorhus/ky",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 455,
+  "slug": "ai/nanoid",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 456,
+  "slug": "uuidjs/uuid",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 457,
+  "slug": "validatorjs/validator.js",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 458,
+  "slug": "auth0/node-jsonwebtoken",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 459,
+  "slug": "panva/jose",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\panva__jose",
+  "status": "cloned-only"
+ },
+ {
+  "num": 460,
+  "slug": "jaredhanson/passport",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\jaredhanson__passport",
+  "status": "cloned-only"
+ },
+ {
+  "num": 461,
+  "slug": "pure-css/pure",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 462,
+  "slug": "milligram/milligram",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 463,
+  "slug": "electron/electron",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 464,
+  "slug": "tauri-apps/tauri",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 465,
+  "slug": "neutralinojs/neutralinojs",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\neutralinojs__neutralinojs",
+  "status": "cloned-only"
+ },
+ {
+  "num": 466,
+  "slug": "wailsapp/wails",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\wailsapp__wails",
+  "status": "cloned-only"
+ },
+ {
+  "num": 467,
+  "slug": "wxWidgets/wxWidgets",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 468,
+  "slug": "hoffstadt/DearPyGui",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 469,
+  "slug": "kivy/kivy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\kivy__kivy",
+  "status": "cloned-only"
+ },
+ {
+  "num": 470,
+  "slug": "beeware/toga",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\beeware__toga",
+  "status": "cloned-only"
+ },
+ {
+  "num": 471,
+  "slug": "beeware/briefcase",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\beeware__briefcase",
+  "status": "cloned-only"
+ },
+ {
+  "num": 472,
+  "slug": "Nuitka/Nuitka",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\Nuitka__Nuitka",
+  "status": "cloned-only"
+ },
+ {
+  "num": 473,
+  "slug": "pyinstaller/pyinstaller",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\pyinstaller__pyinstaller",
+  "status": "cloned-only"
+ },
+ {
+  "num": 474,
+  "slug": "renpy/renpy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 475,
+  "slug": "inkle/ink",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 476,
+  "slug": "klembot/twinejs",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 477,
+  "slug": "aseprite/aseprite",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\aseprite__aseprite",
+  "status": "cloned-only"
+ },
+ {
+  "num": 478,
+  "slug": "mapeditor/tiled",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\mapeditor__tiled",
+  "status": "cloned-only"
+ },
+ {
+  "num": 479,
+  "slug": "deepnight/ldtk",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\deepnight__ldtk",
+  "status": "cloned-only"
+ },
+ {
+  "num": 480,
+  "slug": "4ian/GDevelop",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 481,
+  "slug": "HaxeFlixel/flixel",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 482,
+  "slug": "libgdx/libgdx",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\libgdx__libgdx",
+  "status": "cloned-only"
+ },
+ {
+  "num": 483,
+  "slug": "python-arcade/arcade",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 484,
+  "slug": "minetest/minetest",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 485,
+  "slug": "0ad/0ad",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 486,
+  "slug": "Warzone2100/warzone2100",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 487,
+  "slug": "widelands/widelands",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 488,
+  "slug": "freeciv/freeciv",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 489,
+  "slug": "yairm210/Unciv",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 490,
+  "slug": "wesnoth/wesnoth",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 491,
+  "slug": "simutrans/simutrans",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 492,
+  "slug": "OpenLoco/OpenLoco",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 493,
+  "slug": "tModLoader/tModLoader",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 494,
+  "slug": "spring/spring",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 495,
+  "slug": "OpenRLHF/OpenRLHF",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 496,
+  "slug": "volcengine/verl",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 497,
+  "slug": "hiyouga/LLaMA-Factory",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 498,
+  "slug": "axolotl-ai-cloud/axolotl",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 499,
+  "slug": "unslothai/unsloth",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 500,
+  "slug": "pytorch/torchtune",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 501,
+  "slug": "huggingface/nanotron",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "training-systems",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\huggingface__nanotron",
+  "status": "already-integrated"
+ },
+ {
+  "num": 502,
+  "slug": "microsoft/nni",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\microsoft__nni",
+  "status": "cloned-only"
+ },
+ {
+  "num": 503,
+  "slug": "Dao-AILab/flash-attention",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 504,
+  "slug": "state-spaces/mamba",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 505,
+  "slug": "apache/tvm",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 506,
+  "slug": "Tencent/ncnn",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "vision-toolkit",
+  "manifest_license": "NOASSERTION",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 507,
+  "slug": "alibaba/MNN",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "vision-toolkit",
+  "manifest_license": "Apache-2.0",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\alibaba__mnn",
+  "status": "already-integrated"
+ },
+ {
+  "num": 508,
+  "slug": "ModelTC/lightllm",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 509,
+  "slug": "NVIDIA/FasterTransformer",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 510,
+  "slug": "triton-inference-server/server",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 511,
+  "slug": "pytorch/serve",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 512,
+  "slug": "SeldonIO/MLServer",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 513,
+  "slug": "bentoml/OpenLLM",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 514,
+  "slug": "PygmalionAI/aphrodite-engine",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 515,
+  "slug": "logicalclocks/hopsworks",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 516,
+  "slug": "Netflix/metaflow",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 517,
+  "slug": "flyteorg/flyte",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 518,
+  "slug": "zenml-io/zenml",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 519,
+  "slug": "allegroai/clearml",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 520,
+  "slug": "aimhubio/aim",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 521,
+  "slug": "spotify/luigi",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 522,
+  "slug": "GoogleContainerTools/skaffold",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\GoogleContainerTools__skaffold",
+  "status": "cloned-only"
+ },
+ {
+  "num": 523,
+  "slug": "tilt-dev/tilt",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\tilt-dev__tilt",
+  "status": "cloned-only"
+ },
+ {
+  "num": 524,
+  "slug": "telepresenceio/telepresence",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\telepresenceio__telepresence",
+  "status": "cloned-only"
+ },
+ {
+  "num": 525,
+  "slug": "garden-io/garden",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\garden-io__garden",
+  "status": "cloned-only"
+ },
+ {
+  "num": 526,
+  "slug": "earthly/earthly",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "dev-toolchain",
+  "manifest_license": "MPL-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 527,
+  "slug": "ko-build/ko",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "container-build",
+  "manifest_license": "Apache-2.0",
+  "has_module": false,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 528,
+  "slug": "GoogleContainerTools/jib",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "container-build",
+  "manifest_license": "Apache-2.0",
+  "has_module": false,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 529,
+  "slug": "GoogleContainerTools/kaniko",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "container-build",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 530,
+  "slug": "moby/moby",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 531,
+  "slug": "cri-o/cri-o",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 532,
+  "slug": "containerd/nerdctl",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\containerd__nerdctl",
+  "status": "cloned-only"
+ },
+ {
+  "num": 533,
+  "slug": "abiosoft/colima",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "container-build",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\abiosoft__colima",
+  "status": "already-integrated"
+ },
+ {
+  "num": 534,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 535,
+  "slug": "backstage/backstage",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 536,
+  "slug": "rudderlabs/rudder-server",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 537,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 538,
+  "slug": "microsoft/clarity",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 539,
+  "slug": "airbytehq/airbyte",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\airbytehq__airbyte",
+  "status": "cloned-only"
+ },
+ {
+  "num": 540,
+  "slug": "meltano/meltano",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 541,
+  "slug": "apache/nifi",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 542,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 543,
+  "slug": "awslabs/deequ",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 544,
+  "slug": "prometheus/alertmanager",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 545,
+  "slug": "prymitive/karma",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\prymitive__karma",
+  "status": "cloned-only"
+ },
+ {
+  "num": 546,
+  "slug": "grafana/oncall",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 547,
+  "slug": "TwinProduction/gatus",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 548,
+  "slug": "Graylog2/graylog2-server",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\Graylog2__graylog2-server",
+  "status": "cloned-only"
+ },
+ {
+  "num": 549,
+  "slug": "grafana/loki",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "observability",
+  "manifest_license": "AGPL-3.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 550,
+  "slug": "google/cadvisor",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 551,
+  "slug": "kubernetes/kube-state-metrics",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 552,
+  "slug": "kubernetes-sigs/metrics-server",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 553,
+  "slug": "benfred/py-spy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\benfred__py-spy",
+  "status": "cloned-only"
+ },
+ {
+  "num": 554,
+  "slug": "bloomberg/memray",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 555,
+  "slug": "plasma-umass/scalene",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\plasma-umass__scalene",
+  "status": "cloned-only"
+ },
+ {
+  "num": 556,
+  "slug": "P403n1x87/austin",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\P403n1x87__austin",
+  "status": "cloned-only"
+ },
+ {
+  "num": 557,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 558,
+  "slug": "psf/pyperf",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 559,
+  "slug": "asv-runner/asv",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 560,
+  "slug": "processone/tsung",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 561,
+  "slug": "artilleryio/artillery",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "load-testing",
+  "manifest_license": "MPL-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 562,
+  "slug": "codesenberg/bombardier",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 563,
+  "slug": "fcsonline/drill",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 564,
+  "slug": "gotcha/ipdb",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 565,
+  "slug": "inducer/pudb",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 566,
+  "slug": "microsoft/debugpy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 567,
+  "slug": "bpython/bpython",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 568,
+  "slug": "prompt-toolkit/ptpython",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 569,
+  "slug": "jonas/tig",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\jonas__tig",
+  "status": "cloned-only"
+ },
+ {
+  "num": 570,
+  "slug": "Wilfred/difftastic",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "dev-toolchain",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 571,
+  "slug": "commitizen/cz-cli",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 572,
+  "slug": "ahmetb/kubectx",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\ahmetb__kubectx",
+  "status": "cloned-only"
+ },
+ {
+  "num": 573,
+  "slug": "stern/stern",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\stern__stern",
+  "status": "cloned-only"
+ },
+ {
+  "num": 574,
+  "slug": "johanhaleby/kubetail",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 575,
+  "slug": "Eugeny/tabby",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 576,
+  "slug": "Remmina/Remmina",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 577,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 578,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 579,
+  "slug": "lite-xl/lite-xl",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 580,
+  "slug": "qutebrowser/qutebrowser",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 581,
+  "slug": "atlas-engineer/nyxt",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 582,
+  "slug": "Jelmerro/Vieb",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 583,
+  "slug": "KDE/falkon",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 584,
+  "slug": "BrowserWorks/waterfox",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 585,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 586,
+  "slug": "asciinema/asciinema",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 587,
+  "slug": "charmbracelet/vhs",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 588,
+  "slug": "Genivia/ugrep",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\Genivia__ugrep",
+  "status": "cloned-only"
+ },
+ {
+  "num": 589,
+  "slug": "ggreer/the_silver_searcher",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 590,
+  "slug": "beyondgrep/ack3",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 591,
+  "slug": "dvorka/hstr",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 592,
+  "slug": "cantino/mcfly",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "dev-toolchain",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\cantino__mcfly",
+  "status": "already-integrated"
+ },
+ {
+  "num": 593,
+  "slug": "peco/peco",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 594,
+  "slug": "ccxt/ccxt",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 595,
+  "slug": "jesse-ai/jesse",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 596,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 597,
+  "slug": "dhis2/dhis2-core",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 598,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 599,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 600,
+  "slug": "medic/cht-core",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 601,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 602,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 603,
+  "slug": "microsoft/electionguard-python",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 604,
+  "slug": "jupyter/nbgrader",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "learning-science",
+  "manifest_license": "BSD-3-Clause",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 605,
+  "slug": "ucbds-infra/otter-grader",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "assessment-tool",
+  "manifest_license": "BSD-3-Clause",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 606,
+  "slug": "PrairieLearn/PrairieLearn",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 607,
+  "slug": "openwebwork/webwork2",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 608,
+  "slug": "orangehrm/orangehrm",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 609,
+  "slug": "ladybirdweb/faveo-helpdesk",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 610,
+  "slug": "helpyio/helpy",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 611,
+  "slug": "erxes/erxes",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 612,
+  "slug": "thelia/thelia",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 613,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 614,
+  "slug": "MediaBrowser/Emby",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 615,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 616,
+  "slug": "airsonic/airsonic",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 617,
+  "slug": "funkwhale/funkwhale",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 618,
+  "slug": "AzuraCast/AzuraCast",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 619,
+  "slug": "LibreTime/libretime",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 620,
+  "slug": "ampache/ampache",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 621,
+  "slug": "xiph/icecast-server",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 622,
+  "slug": "savonet/liquidsoap",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 623,
+  "slug": "ZoneMinder/zoneminder",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 624,
+  "slug": "koush/scrypted",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 625,
+  "slug": "homebridge/homebridge",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 626,
+  "slug": "GladysAssistant/Gladys",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 627,
+  "slug": "domoticz/domoticz",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 628,
+  "slug": "ioBroker/ioBroker",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 629,
+  "slug": "ethereum/go-ethereum",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "chain-node",
+  "manifest_license": "LGPL-3.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 630,
+  "slug": "NethermindEth/nethermind",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 631,
+  "slug": "erigontech/erigon",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 632,
+  "slug": "hyperledger/besu",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "chain-platform",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 633,
+  "slug": "paradigmxyz/reth",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "chain-node",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 634,
+  "slug": "sigp/lighthouse",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "chain-node",
+  "manifest_license": "Apache-2.0",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 635,
+  "slug": "OffchainLabs/prysm",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 636,
+  "slug": "Consensys/teku",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 637,
+  "slug": "status-im/nimbus-eth1",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 638,
+  "slug": "ChainSafe/lodestar",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 639,
+  "slug": "solana-labs/solana",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 640,
+  "slug": "aptos-labs/aptos-core",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "chain-client",
+  "manifest_license": "NOASSERTION",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 641,
+  "slug": "MystenLabs/sui",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "chain-client",
+  "manifest_license": "Apache-2.0",
+  "has_module": false,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 642,
+  "slug": "celestiaorg/celestia-node",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 643,
+  "slug": "ava-labs/avalanchego",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 644,
+  "slug": "near/nearcore",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 645,
+  "slug": "ethereum-optimism/optimism",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 646,
+  "slug": "OffchainLabs/nitro",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 647,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 648,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 649,
+  "slug": "appium/WebDriverAgent",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 650,
+  "slug": "robolectric/robolectric",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 651,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 652,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 653,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 654,
+  "slug": "expo/expo",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 655,
+  "slug": "nock/nock",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 656,
+  "slug": "ladjs/supertest",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 657,
+  "slug": "pact-foundation/pact-js",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 658,
+  "slug": "testcontainers/testcontainers-node",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 659,
+  "slug": "npm/node-semver",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 660,
+  "slug": "tj/commander.js",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 661,
+  "slug": "SBoudrias/Inquirer.js",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 662,
+  "slug": "chalk/chalk",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 663,
+  "slug": "sindresorhus/ora",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 664,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 665,
+  "slug": "sindresorhus/boxen",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 666,
+  "slug": "sindresorhus/log-symbols",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 667,
+  "slug": "enquirer/enquirer",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 668,
+  "slug": "yargs/yargs",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 669,
+  "slug": "minimistjs/minimist",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 670,
+  "slug": "vercel/arg",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 671,
+  "slug": "TypeStrong/ts-node",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 672,
+  "slug": "privatenumber/tsx",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 673,
+  "slug": "remy/nodemon",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 674,
+  "slug": "Unitech/pm2",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 675,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 676,
+  "slug": "Supervisor/supervisor",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 677,
+  "slug": "benoitc/gunicorn",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\benoitc__gunicorn",
+  "status": "cloned-only"
+ },
+ {
+  "num": 678,
+  "slug": "unbit/uwsgi",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 679,
+  "slug": "Pylons/waitress",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 680,
+  "slug": "django/daphne",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 681,
+  "slug": "pgjones/hypercorn",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\pgjones__hypercorn",
+  "status": "cloned-only"
+ },
+ {
+  "num": 682,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 683,
+  "slug": "gevent/gevent",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\gevent__gevent",
+  "status": "cloned-only"
+ },
+ {
+  "num": 684,
+  "slug": "eventlet/eventlet",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 685,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 686,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 687,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 688,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 689,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 690,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 691,
+  "slug": "ng-bootstrap/ng-bootstrap",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 692,
+  "slug": "angular/components",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 693,
+  "slug": "NG-ZORRO/ng-zorro-antd",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 694,
+  "slug": "valor-software/ngx-bootstrap",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 695,
+  "slug": "scttcper/ngx-toastr",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 696,
+  "slug": "ngx-formly/ngx-formly",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 697,
+  "slug": "ngrx/platform",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 698,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 699,
+  "slug": "ngx-translate/core",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 700,
+  "slug": "angular/angularfire",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 701,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 702,
+  "slug": "kamilkisiela/apollo-angular",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 703,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 704,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 705,
+  "slug": "dotansimha/graphql-code-generator",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "graphql-api",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 706,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 707,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 708,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 709,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 710,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 711,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 712,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 713,
+  "slug": "aws-amplify/amplify-js",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 714,
+  "slug": "aws/aws-sdk-js-v3",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 715,
+  "slug": "Azure/azure-sdk-for-js",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 716,
+  "slug": "googleapis/google-cloud-node",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 717,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 718,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 719,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 720,
+  "slug": "nodemailer/nodemailer",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 721,
+  "slug": "mjmlio/mjml",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 722,
+  "slug": "handlebars-lang/handlebars.js",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "templating",
+  "manifest_license": "MIT",
+  "has_module": false,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 723,
+  "slug": "mde/ejs",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 724,
+  "slug": "pugjs/pug",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 725,
+  "slug": "janl/mustache.js",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 726,
+  "slug": "mozilla/nunjucks",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "templating",
+  "manifest_license": "BSD-2-Clause",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 727,
+  "slug": "olado/doT",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 728,
+  "slug": "marko-js/marko",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 729,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 730,
+  "slug": "Shopify/liquid",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "templating",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 731,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 732,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 733,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 734,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 735,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 736,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 737,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 738,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 739,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 740,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 741,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 742,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 743,
+  "slug": "garris/BackstopJS",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "ui-visual",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 744,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 745,
+  "slug": "SeleniumHQ/docker-selenium",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 746,
+  "slug": "aerokube/selenoid",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 747,
+  "slug": "aerokube/moon",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 748,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 749,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 750,
+  "slug": "huginn/huginn",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\huginn__huginn",
+  "status": "cloned-only"
+ },
+ {
+  "num": 751,
+  "slug": "automatisch-io/automatisch",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 752,
+  "slug": "kestra-io/kestra",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 753,
+  "slug": "windmill-labs/windmill",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 754,
+  "slug": "triggerdotdev/trigger.dev",
+  "flag": "q",
+  "in_manifest": true,
+  "manifest_domain": "workflow-orchestration",
+  "manifest_license": "Apache-2.0",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\triggerdotdev__trigger.dev",
+  "status": "already-integrated"
+ },
+ {
+  "num": 755,
+  "slug": "n8n-io/n8n",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 756,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 757,
+  "slug": "open-rpa/openrpa",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 758,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 759,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 760,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 761,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 762,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 763,
+  "slug": "blechschmidt/massdns",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 764,
+  "slug": "achillean/shodan-python",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "osint",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 765,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 766,
+  "slug": "achillean/shodan",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 767,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 768,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 769,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 770,
+  "slug": "projectdiscovery/naabu",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "attack-surface",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 771,
+  "slug": "projectdiscovery/dnsx",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "attack-surface",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 772,
+  "slug": "projectdiscovery/shuffledns",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 773,
+  "slug": "projectdiscovery/alterx",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 774,
+  "slug": "projectdiscovery/httpx",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "attack-surface",
+  "manifest_license": "MIT",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 775,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 776,
+  "slug": "Netflix/chaosmonkey",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 777,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 778,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 779,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 780,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 781,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 782,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 783,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 784,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 785,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 786,
+  "slug": "valeriansaliou/vigil",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 787,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 788,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 789,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 790,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 791,
+  "slug": "bosun-monitor/bosun",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 792,
+  "slug": "arachnys/cabot",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 793,
+  "slug": "alerta/alerta",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 794,
+  "slug": "keephq/keep",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "D:\\OKTIMAS_REPOS\\keephq__keep",
+  "status": "cloned-only"
+ },
+ {
+  "num": 795,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 796,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 797,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 798,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 799,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 800,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 801,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 802,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 803,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 804,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 805,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 806,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 807,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 808,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 809,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 810,
+  "slug": "prometheus/node_exporter",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 811,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 812,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 813,
+  "slug": "prometheus/mysqld_exporter",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 814,
+  "slug": "prometheus-community/postgres_exporter",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 815,
+  "slug": "oliver006/redis_exporter",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 816,
+  "slug": "danielqsj/kafka_exporter",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 817,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 818,
+  "slug": "ncabatoff/process-exporter",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 819,
+  "slug": "prometheus-community/windows_exporter",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 820,
+  "slug": "NVIDIA/dcgm-exporter",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "D:\\OKTIMAS_REPOS\\NVIDIA__dcgm-exporter",
+  "status": "cloned-only"
+ },
+ {
+  "num": 821,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 822,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 823,
+  "slug": "prometheus-community/bind_exporter",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 824,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 825,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 826,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 827,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 828,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 829,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 830,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 831,
+  "slug": "hashicorp/nomad",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 832,
+  "slug": "hashicorp/packer",
+  "flag": "",
+  "in_manifest": true,
+  "manifest_domain": "self-hosting",
+  "manifest_license": "NOASSERTION",
+  "has_module": true,
+  "clone_path": "",
+  "status": "already-integrated"
+ },
+ {
+  "num": 833,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 834,
+  "slug": "hashicorp/terraform",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": true,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 835,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 836,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 837,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 838,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 839,
+  "slug": "hashicorp/waypoint",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 840,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 841,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 842,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 843,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 844,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 845,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 846,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 847,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 848,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 849,
+  "slug": "goharbor/harbor",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 850,
+  "slug": "quay/quay",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 851,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 852,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 853,
+  "slug": "distribution/distribution",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 854,
+  "slug": "dragonflyoss/Dragonfly2",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 855,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 856,
+  "slug": "solo-io/gloo",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 857,
+  "slug": "emissary-ingress/emissary",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 858,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 859,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 860,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 861,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 862,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 863,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 864,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 865,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 866,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 867,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 868,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 869,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 870,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 871,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 872,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 873,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 874,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 875,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 876,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 877,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 878,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 879,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 880,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 881,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 882,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 883,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 884,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 885,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 886,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 887,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 888,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 889,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 890,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 891,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 892,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 893,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 894,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 895,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 896,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 897,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 898,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 899,
+  "slug": "FusionAuth/fusionauth",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 900,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 901,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 902,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 903,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 904,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 905,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 906,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 907,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 908,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 909,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 910,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 911,
+  "slug": "parse-community/parse-server",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 912,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 913,
+  "slug": "kuzzleio/kuzzle",
+  "flag": "q",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 914,
+  "slug": "amplication/amplication",
+  "flag": "",
+  "in_manifest": false,
+  "manifest_domain": "",
+  "manifest_license": "",
+  "has_module": false,
+  "clone_path": "",
+  "status": "new"
+ },
+ {
+  "num": 915,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 916,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 917,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 918,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 919,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ },
+ {
+  "num": 920,
+  "slug": "-",
+  "flag": "x",
+  "status": "no-repo"
+ }
+]

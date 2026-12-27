@@ -1,0 +1,3856 @@
+{
+ "repos": {
+  "elfocrash/skills": {
+   "num": 374,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Elfocrash__skills.tar.gz",
+   "bytes": 2825,
+   "sha256": "b55ede36b7f8cce387acc1fc1e152b757b9dc1159bb9cc309577beaa2a813576",
+   "source": "https://codeload.github.com/Elfocrash/skills/tar.gz/HEAD",
+   "seconds": 4.1,
+   "at": "2026-12-25T10:47:12"
+  },
+  "nardeas/ssh-agent": {
+   "num": 484,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\nardeas__ssh-agent.tar.gz",
+   "bytes": 3992,
+   "sha256": "df381b49743c0eb3924dd60db4e3940ee9ead4527e5e776a73ae1bc9a610d736",
+   "source": "https://codeload.github.com/nardeas/ssh-agent/tar.gz/HEAD",
+   "seconds": 7.5,
+   "at": "2026-12-25T10:47:15"
+  },
+  "kaktusesquire6rmu/ai-polymarket-agent": {
+   "num": 244,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\kaktusesquire6rmu__ai-polymarket-agent.tar.gz",
+   "bytes": 2955,
+   "sha256": "99514b0a8a9b43bd4e2363cdf9f78b5e68bbb9693887f3ed8efd8f4d6d05c41e",
+   "source": "https://codeload.github.com/kaktusesquire6rmu/ai-polymarket-agent/tar.gz/HEAD",
+   "seconds": 12.8,
+   "at": "2026-12-25T10:47:20"
+  },
+  "robonuggets/notebooklm-skill": {
+   "num": 432,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\robonuggets__notebooklm-skill.tar.gz",
+   "bytes": 10752,
+   "sha256": "33af6d37c85dd8ffb0b1f57a7d9bec4581d2ad7d63aa014ec94855449a2f01e4",
+   "source": "https://codeload.github.com/robonuggets/notebooklm-skill/tar.gz/HEAD",
+   "seconds": 11.5,
+   "at": "2026-12-25T10:47:25"
+  },
+  "owenliang/agent": {
+   "num": 400,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\owenliang__agent.tar.gz",
+   "bytes": 5692,
+   "sha256": "b4ac2b1526fd0155622067682d676c93a8ece49cca15e4254cb5e034b348364f",
+   "source": "https://codeload.github.com/owenliang/agent/tar.gz/HEAD",
+   "seconds": 8.5,
+   "at": "2026-12-25T10:47:27"
+  },
+  "sequester-ag/bug-bounty-triage": {
+   "num": 56,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Sequester-AG__bug-bounty-triage.tar.gz",
+   "bytes": 12147,
+   "sha256": "127675dea6301ea609507dade623802253d6d517d024e1b7600853b68d1a4c7b",
+   "source": "https://codeload.github.com/Sequester-AG/bug-bounty-triage/tar.gz/HEAD",
+   "seconds": 10.5,
+   "at": "2026-12-25T10:47:33"
+  },
+  "lightconetech/mcp-gateway": {
+   "num": 453,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\lightconetech__mcp-gateway.tar.gz",
+   "bytes": 11401,
+   "sha256": "25ed3566fe18a5a9663cfd9f7cada530a976b90744ce15bfbbe7e20c75dfec69",
+   "source": "https://codeload.github.com/lightconetech/mcp-gateway/tar.gz/HEAD",
+   "seconds": 10.1,
+   "at": "2026-12-25T10:47:35"
+  },
+  "vystrcild/claude_code_journaling": {
+   "num": 492,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\vystrcild__claude_code_journaling.tar.gz",
+   "bytes": 12858,
+   "sha256": "0f1479a6ec8bbf84d1d2fcb8aaa0c3d760a208798cf270d72f38239be1858c44",
+   "source": "https://codeload.github.com/vystrcild/claude_code_journaling/tar.gz/HEAD",
+   "seconds": 7.7,
+   "at": "2026-12-25T10:47:37"
+  },
+  "ankitnayak-dev/crawlai-rag": {
+   "num": 243,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\AnkitNayak-dev__CrawlAI-RAG.tar.gz",
+   "bytes": 7795,
+   "sha256": "b920007cc0cbf3c61b850988547bf8d2497d2696798b295d0952b74156156f82",
+   "source": "https://codeload.github.com/AnkitNayak-dev/CrawlAI-RAG/tar.gz/HEAD",
+   "seconds": 9.4,
+   "at": "2026-12-25T10:47:42"
+  },
+  "swfdong/reliable-coding-agent": {
+   "num": 117,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Swfdong__reliable-coding-agent.tar.gz",
+   "bytes": 6648,
+   "sha256": "0d02d931668128042dd1b437afffacdc81b3d03dcb61d3bad4c606f5b7cfdc4a",
+   "source": "https://codeload.github.com/Swfdong/reliable-coding-agent/tar.gz/HEAD",
+   "seconds": 17.4,
+   "at": "2026-12-25T10:47:52"
+  },
+  "golioth/tinymcp": {
+   "num": 181,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\golioth__tinymcp.tar.gz",
+   "bytes": 14397,
+   "sha256": "b02a3845a3203987f23143fc892429f017b608525657d23c7b0f7508c0d75ee6",
+   "source": "https://codeload.github.com/golioth/tinymcp/tar.gz/HEAD",
+   "seconds": 19.2,
+   "at": "2026-12-25T10:47:59"
+  },
+  "thutmoseai/ontoflow": {
+   "num": 369,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ThutmoseAI__OntoFlow.tar.gz",
+   "bytes": 5152,
+   "sha256": "5ea16973a7c882a50cea771d535873f4a4a42737402413dbce8d9b182033f0f9",
+   "source": "https://codeload.github.com/ThutmoseAI/OntoFlow/tar.gz/HEAD",
+   "seconds": 15.9,
+   "at": "2026-12-25T10:48:01"
+  },
+  "burkeholland/anvil": {
+   "num": 324,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\burkeholland__anvil.tar.gz",
+   "bytes": 15072,
+   "sha256": "153b7608b2de154f64acbaaa2dafa76568465ac2bee3463601c8bbfb26d992a4",
+   "source": "https://codeload.github.com/burkeholland/anvil/tar.gz/HEAD",
+   "seconds": 19.3,
+   "at": "2026-12-25T10:48:11"
+  },
+  "dougdouggithub/multi-agent-gpt-characters": {
+   "num": 4,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\DougDougGithub__Multi-Agent-GPT-Characters.tar.gz",
+   "bytes": 20513,
+   "sha256": "3983fc1f67dde7345882d60b58358c25531738f1659d4f7de11f9b787a8e47e9",
+   "source": "https://codeload.github.com/DougDougGithub/Multi-Agent-GPT-Characters/tar.gz/HEAD",
+   "seconds": 17.3,
+   "at": "2026-12-25T10:48:16"
+  },
+  "alternbits/awesome-ai-agents": {
+   "num": 185,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\alternbits__awesome-ai-agents.tar.gz",
+   "bytes": 7073,
+   "sha256": "be1d78ccf8ab9399f756c5701ede7868f08cc39955e8baf8aac95a90b2ae6b3b",
+   "source": "https://codeload.github.com/alternbits/awesome-ai-agents/tar.gz/HEAD",
+   "seconds": 17.3,
+   "at": "2026-12-25T10:48:23"
+  },
+  "decodo/decodo-openclaw-skill": {
+   "num": 450,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Decodo__decodo-openclaw-skill.tar.gz",
+   "bytes": 6609,
+   "sha256": "b2fedf4a66b34c6e6f0e1857bfd86c5b70d55d234f980ec020f4673202f87a5e",
+   "source": "https://codeload.github.com/Decodo/decodo-openclaw-skill/tar.gz/HEAD",
+   "seconds": 10.6,
+   "at": "2026-12-25T10:48:25"
+  },
+  "zjp1997720/codex-model-routing-team": {
+   "num": 58,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\zjp1997720__codex-model-routing-team.tar.gz",
+   "bytes": 19114,
+   "sha256": "c1ae8bfea8ebc6ccd3267d1783d6e3ea2137fb5b9cf06dad27d7dd548dd78505",
+   "source": "https://codeload.github.com/zjp1997720/codex-model-routing-team/tar.gz/HEAD",
+   "seconds": 18.1,
+   "at": "2026-12-25T10:48:35"
+  },
+  "don-no7/hack-sql": {
+   "num": 342,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Don-No7__Hack-SQL.tar.gz",
+   "bytes": 7043,
+   "sha256": "db842e3f06719efb4d0a5ae98360efd24a7be445618870c220303279386ef2ac",
+   "source": "https://codeload.github.com/Don-No7/Hack-SQL/tar.gz/HEAD",
+   "seconds": 13.5,
+   "at": "2026-12-25T10:48:37"
+  },
+  "speedrunlab/reverse-engineer-anything-self-learning-loop": {
+   "num": 18,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Speedrunlab__reverse-engineer-anything-self-learning-loop.tar.gz",
+   "bytes": 25311,
+   "sha256": "16318ba101d5bb60c5d2614538829c94bf0fae5b155056cab166c89d84d99558",
+   "source": "https://codeload.github.com/Speedrunlab/reverse-engineer-anything-self-learning-loop/tar.gz/HEAD",
+   "seconds": 13.5,
+   "at": "2026-12-25T10:48:39"
+  },
+  "artemiimillier/bulletproof": {
+   "num": 196,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\artemiimillier__bulletproof.tar.gz",
+   "bytes": 16838,
+   "sha256": "98d0f1f8c2f1f7039417ff91fc87ed17fda80e3dab6e17991bdf701e813ca7ac",
+   "source": "https://codeload.github.com/artemiimillier/bulletproof/tar.gz/HEAD",
+   "seconds": 6.1,
+   "at": "2026-12-25T10:48:41"
+  },
+  "gnipbao/gpt6-prompt-writer": {
+   "num": 230,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\gnipbao__gpt6-prompt-writer.tar.gz",
+   "bytes": 29260,
+   "sha256": "468ac5a2185cd4f2b13e0d150f2724f79e312145c307d7b8f5862ff378452bb5",
+   "source": "https://codeload.github.com/gnipbao/gpt6-prompt-writer/tar.gz/HEAD",
+   "seconds": 14.0,
+   "at": "2026-12-25T10:48:51"
+  },
+  "gobinfan/python-mcp-server-client": {
+   "num": 402,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\GobinFan__python-mcp-server-client.tar.gz",
+   "bytes": 22513,
+   "sha256": "9bd222ddcdb28a6f023cb6b04adfb926f7681d5f33615d2198bec2e5154a7475",
+   "source": "https://codeload.github.com/GobinFan/python-mcp-server-client/tar.gz/HEAD",
+   "seconds": 14.1,
+   "at": "2026-12-25T10:48:53"
+  },
+  "gerstep/humancompiler": {
+   "num": 246,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Gerstep__HumanCompiler.tar.gz",
+   "bytes": 47865,
+   "sha256": "1b911c7d740d514b9cb9523e548e07d2ea3642219be3a70ca82784a00ee5e2f6",
+   "source": "https://codeload.github.com/Gerstep/HumanCompiler/tar.gz/HEAD",
+   "seconds": 14.5,
+   "at": "2026-12-25T10:48:55"
+  },
+  "rivaanranawat/ai-coding-agent": {
+   "num": 186,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\RivaanRanawat__ai-coding-agent.tar.gz",
+   "bytes": 47072,
+   "sha256": "b119f804b0a9e00916881fec87ff60b48a4a00685400389552034f9bf7c0ac13",
+   "source": "https://codeload.github.com/RivaanRanawat/ai-coding-agent/tar.gz/HEAD",
+   "seconds": 14.9,
+   "at": "2026-12-25T10:49:06"
+  },
+  "xenodium/emacs-skills": {
+   "num": 270,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\xenodium__emacs-skills.tar.gz",
+   "bytes": 20345,
+   "sha256": "1debf097c800ad01a703328a904040759c42ca59c8a73f4309f9c23db76be202",
+   "source": "https://codeload.github.com/xenodium/emacs-skills/tar.gz/HEAD",
+   "seconds": 18.7,
+   "at": "2026-12-25T10:49:12"
+  },
+  "berserkdisruptors/contextual-commits": {
+   "num": 75,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\berserkdisruptors__contextual-commits.tar.gz",
+   "bytes": 16385,
+   "sha256": "9008ad96a004651c503800337eaca1580b2902bfe5c3935fd57901d558650fdc",
+   "source": "https://codeload.github.com/berserkdisruptors/contextual-commits/tar.gz/HEAD",
+   "seconds": 24.0,
+   "at": "2026-12-25T10:49:19"
+  },
+  "aaronontheweb/mssql-mcp": {
+   "num": 76,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Aaronontheweb__mssql-mcp.tar.gz",
+   "bytes": 43004,
+   "sha256": "2de6bde37ad15f4e47906458d446dd4fe12b24df0174eac5ae5e63212e90c93f",
+   "source": "https://codeload.github.com/Aaronontheweb/mssql-mcp/tar.gz/HEAD",
+   "seconds": 17.4,
+   "at": "2026-12-25T10:49:23"
+  },
+  "aborche/qemu-guest-agent": {
+   "num": 423,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\aborche__qemu-guest-agent.tar.gz",
+   "bytes": 14384,
+   "sha256": "35f2435c7658116a3ac5bfc149d8e53772920c3d01ca1e258bf55f811b304457",
+   "source": "https://codeload.github.com/aborche/qemu-guest-agent/tar.gz/HEAD",
+   "seconds": 14.7,
+   "at": "2026-12-25T10:49:27"
+  },
+  "bil0000/hill-climb": {
+   "num": 105,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Bil0000__Hill-Climb.tar.gz",
+   "bytes": 47034,
+   "sha256": "3c7661d7bba769d9c94303c9c8ba412c70e63f394451ea66bbf7f5d774a750ff",
+   "source": "https://codeload.github.com/Bil0000/Hill-Climb/tar.gz/HEAD",
+   "seconds": 10.9,
+   "at": "2026-12-25T10:49:30"
+  },
+  "vybenetwork/x402-client": {
+   "num": 470,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\vybenetwork__x402-client.tar.gz",
+   "bytes": 73603,
+   "sha256": "15678bd5c526d6d57f762ad41490d4c8fe36e031f95be0f157826ca4be9e8ea0",
+   "source": "https://codeload.github.com/vybenetwork/x402-client/tar.gz/HEAD",
+   "seconds": 10.7,
+   "at": "2026-12-25T10:49:34"
+  },
+  "mr-funny/hbg-life-simulation": {
+   "num": 385,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Mr-funny__hbg-life-simulation.tar.gz",
+   "bytes": 65198,
+   "sha256": "8aef95986660e2ef4649295fcd8e337a3a0577b1ae8b5c3aa25d0a955c40c42a",
+   "source": "https://codeload.github.com/Mr-funny/hbg-life-simulation/tar.gz/HEAD",
+   "seconds": 18.1,
+   "at": "2026-12-25T10:49:45"
+  },
+  "opendatamcp/opendatamcp": {
+   "num": 290,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\OpenDataMCP__OpenDataMCP.tar.gz",
+   "bytes": 38133,
+   "sha256": "e0ca3fb3b16b8b954e0febe2b23227ad71688921298e916768757372192e1961",
+   "source": "https://codeload.github.com/OpenDataMCP/OpenDataMCP/tar.gz/HEAD",
+   "seconds": 18.1,
+   "at": "2026-12-25T10:49:48"
+  },
+  "openaccountant/skills": {
+   "num": 144,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\openaccountant__skills.tar.gz",
+   "bytes": 67606,
+   "sha256": "9283f534afc0f9ed5c702cf50b3d799362b4c52b4459b059c55084f0c64685f4",
+   "source": "https://codeload.github.com/openaccountant/skills/tar.gz/HEAD",
+   "seconds": 16.7,
+   "at": "2026-12-25T10:49:52"
+  },
+  "selmakcby/claude-agents-skills": {
+   "num": 428,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\selmakcby__claude-agents-skills.tar.gz",
+   "bytes": 81787,
+   "sha256": "5f4748bd4945f658a03c665a347425465e68189da347b94da1fb8e82bab9a4ce",
+   "source": "https://codeload.github.com/selmakcby/claude-agents-skills/tar.gz/HEAD",
+   "seconds": 20.2,
+   "at": "2026-12-25T10:50:05"
+  },
+  "olivierloverde/gmail-agent": {
+   "num": 191,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\olivierloverde__gmail-agent.tar.gz",
+   "bytes": 41278,
+   "sha256": "b0bc8df917ba305c00a2e60096fde9a00a2d54b712070f856194e1768ab70bbd",
+   "source": "https://codeload.github.com/olivierloverde/gmail-agent/tar.gz/HEAD",
+   "seconds": 20.3,
+   "at": "2026-12-25T10:50:09"
+  },
+  "lucas-flatwhite/claude-code-system-prompts": {
+   "num": 327,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\lucas-flatwhite__claude-code-system-prompts.tar.gz",
+   "bytes": 53469,
+   "sha256": "72d9cabcd5afaa79a975a81dcf320255fda6f33903f8174e4d448fc3037a7ff3",
+   "source": "https://codeload.github.com/lucas-flatwhite/claude-code-system-prompts/tar.gz/HEAD",
+   "seconds": 21.3,
+   "at": "2026-12-25T10:50:13"
+  },
+  "amanpriyanshu/awesome-ai-for-security": {
+   "num": 135,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\AmanPriyanshu__Awesome-AI-For-Security.tar.gz",
+   "bytes": 10756,
+   "sha256": "5cc80f0a0326d7a10f6fe5accd4097f3cd770865d1cfccb0ff82dcdecbca1983",
+   "source": "https://codeload.github.com/AmanPriyanshu/Awesome-AI-For-Security/tar.gz/HEAD",
+   "seconds": 12.3,
+   "at": "2026-12-25T10:50:17"
+  },
+  "llm-xiaoye/cc-connect-obsidian-knowledge-import": {
+   "num": 341,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\llm-xiaoye__cc-connect-obsidian-knowledge-import.tar.gz",
+   "bytes": 68667,
+   "sha256": "8eb743f48b65b993cdb26dc20bf788251b564126706317927456d90ed15a67b3",
+   "source": "https://codeload.github.com/llm-xiaoye/cc-connect-obsidian-knowledge-import/tar.gz/HEAD",
+   "seconds": 10.3,
+   "at": "2026-12-25T10:50:19"
+  },
+  "psinetron/echoes-vault-opencode": {
+   "num": 71,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\psinetron__echoes-vault-opencode.tar.gz",
+   "bytes": 85301,
+   "sha256": "711c12bed972ae0bc0416d65b46fe1703a93b0203e0dd22ce9d29bf5ff31a929",
+   "source": "https://codeload.github.com/psinetron/echoes-vault-opencode/tar.gz/HEAD",
+   "seconds": 10.4,
+   "at": "2026-12-25T10:50:24"
+  },
+  "agamm/awesome-ai-sre": {
+   "num": 297,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\agamm__awesome-ai-sre.tar.gz",
+   "bytes": 12701,
+   "sha256": "c754f586f65fba4e0e0c17366e9d135f47f324063d4de7f9017d1f1383bfd075",
+   "source": "https://codeload.github.com/agamm/awesome-ai-sre/tar.gz/HEAD",
+   "seconds": 8.3,
+   "at": "2026-12-25T10:50:25"
+  },
+  "somratpro/huggingmes": {
+   "num": 321,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\somratpro__HuggingMes.tar.gz",
+   "bytes": 52939,
+   "sha256": "3cc5283d7609b57ef94fba35ef3091a665809e6a045a58af77faea7553c146e9",
+   "source": "https://codeload.github.com/somratpro/HuggingMes/tar.gz/HEAD",
+   "seconds": 14.8,
+   "at": "2026-12-25T10:50:34"
+  },
+  "cunninger/my-ai-agent": {
+   "num": 352,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Cunninger__my-ai-agent.tar.gz",
+   "bytes": 65740,
+   "sha256": "854b6ea0c41c6b53f5388f15fdb4d0eb2b7034a77929c8d18fc35c63ac7cff3b",
+   "source": "https://codeload.github.com/Cunninger/my-ai-agent/tar.gz/HEAD",
+   "seconds": 15.9,
+   "at": "2026-12-25T10:50:40"
+  },
+  "langgraph-gui/langgraph-learn": {
+   "num": 68,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\LangGraph-GUI__LangGraph-learn.tar.gz",
+   "bytes": 20039,
+   "sha256": "047cef2a56ac05d580a7826b693b6b3ac9faffe8b9ccf030684def871e67ef1f",
+   "source": "https://codeload.github.com/LangGraph-GUI/LangGraph-learn/tar.gz/HEAD",
+   "seconds": 15.9,
+   "at": "2026-12-25T10:50:43"
+  },
+  "debugbase/glance": {
+   "num": 176,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\DebugBase__glance.tar.gz",
+   "bytes": 70147,
+   "sha256": "c453d22f59d85a55567ced81f0c201f0bc6e1ca5fdd98be2549d06d6d3269455",
+   "source": "https://codeload.github.com/DebugBase/glance/tar.gz/HEAD",
+   "seconds": 17.8,
+   "at": "2026-12-25T10:50:52"
+  },
+  "heptameta/heptabase-cli-skills": {
+   "num": 110,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\heptameta__heptabase-cli-skills.tar.gz",
+   "bytes": 29358,
+   "sha256": "2dcb659c39f4d7c45d9bd4b0a95032aa58298cb161a1f5325cae9d27fd3950f4",
+   "source": "https://codeload.github.com/heptameta/heptabase-cli-skills/tar.gz/HEAD",
+   "seconds": 15.9,
+   "at": "2026-12-25T10:50:55"
+  },
+  "locoremind/locooperator": {
+   "num": 332,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\LocoreMind__LocoOperator.tar.gz",
+   "bytes": 104986,
+   "sha256": "39de075d45f1c7700a9e71d968f694f7fc270e8be9984e8337febafd2c4186b9",
+   "source": "https://codeload.github.com/LocoreMind/LocoOperator/tar.gz/HEAD",
+   "seconds": 12.6,
+   "at": "2026-12-25T10:51:01"
+  },
+  "techjarves/odysseus-portable": {
+   "num": 357,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\techjarves__Odysseus-Portable.tar.gz",
+   "bytes": 36412,
+   "sha256": "d6cf96d3c0f0eb13052e7bb97bedd7b3a18b4af6e4340db2107d34373e4b085a",
+   "source": "https://codeload.github.com/techjarves/Odysseus-Portable/tar.gz/HEAD",
+   "seconds": 10.0,
+   "at": "2026-12-25T10:51:03"
+  },
+  "disler/fork-repository-skill": {
+   "num": 162,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\disler__fork-repository-skill.tar.gz",
+   "bytes": 143766,
+   "sha256": "dfc895c2488ac468d89145da0900821722f48efbae55194ca7f4d38618a40770",
+   "source": "https://codeload.github.com/disler/fork-repository-skill/tar.gz/HEAD",
+   "seconds": 13.3,
+   "at": "2026-12-25T10:51:11"
+  },
+  "happyapplehorse/agere": {
+   "num": 33,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\happyapplehorse__agere.tar.gz",
+   "bytes": 82564,
+   "sha256": "82b12f6b4e243d9b15280e4702dab0f0e67868ae5670bad9ca2f4ec63b8aa1df",
+   "source": "https://codeload.github.com/happyapplehorse/agere/tar.gz/HEAD",
+   "seconds": 13.8,
+   "at": "2026-12-25T10:51:15"
+  },
+  "stay-leave/enhance_llm": {
+   "num": 100,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\stay-leave__enhance_llm.tar.gz",
+   "bytes": 41936,
+   "sha256": "7a036d1cb68fe7c97d9a7d5410683aac107614228f0ce298d4b8b4618ed68e22",
+   "source": "https://codeload.github.com/stay-leave/enhance_llm/tar.gz/HEAD",
+   "seconds": 17.1,
+   "at": "2026-12-25T10:51:21"
+  },
+  "simulink/skills": {
+   "num": 92,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\simulink__skills.tar.gz",
+   "bytes": 58625,
+   "sha256": "8b5875f560bdee790e24bf7f73b9710910b521bb6bf7a704064d24f485e9efea",
+   "source": "https://codeload.github.com/simulink/skills/tar.gz/HEAD",
+   "seconds": 12.2,
+   "at": "2026-12-25T10:51:25"
+  },
+  "nothinx/naskah-id": {
+   "num": 295,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\nothinx__naskah-id.tar.gz",
+   "bytes": 81749,
+   "sha256": "ad762d9174a6b18a27a58da15207f2a0b952f9fb860ad70a8102e84d1cba769c",
+   "source": "https://codeload.github.com/nothinx/naskah-id/tar.gz/HEAD",
+   "seconds": 11.4,
+   "at": "2026-12-25T10:51:28"
+  },
+  "steamship-core/multimodal-agent-starter": {
+   "num": 65,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\steamship-core__multimodal-agent-starter.tar.gz",
+   "bytes": 19061,
+   "sha256": "484a5b80ccdff8b6dc5fd5bc79e9da850304e5f20b6b22ced87ec06ee6583be8",
+   "source": "https://codeload.github.com/steamship-core/multimodal-agent-starter/tar.gz/HEAD",
+   "seconds": 11.2,
+   "at": "2026-12-25T10:51:32"
+  },
+  "cheryyunl/awesome-generalist-agents": {
+   "num": 165,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\cheryyunl__awesome-generalist-agents.tar.gz",
+   "bytes": 7145,
+   "sha256": "6f238c8ebf62c558fa908ed6a2c5ae585641334d9cc93e1c2ba0aede58bea2c2",
+   "source": "https://codeload.github.com/cheryyunl/awesome-generalist-agents/tar.gz/HEAD",
+   "seconds": 9.4,
+   "at": "2026-12-25T10:51:34"
+  },
+  "jesseovo/papercash": {
+   "num": 64,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Jesseovo__PaperCash.tar.gz",
+   "bytes": 142012,
+   "sha256": "0693cab3ec4dcdc5d1d722bc940490b03e63576254fa6709963bfaf204150679",
+   "source": "https://codeload.github.com/Jesseovo/PaperCash/tar.gz/HEAD",
+   "seconds": 10.6,
+   "at": "2026-12-25T10:51:39"
+  },
+  "sleeplesshan/dual-brain": {
+   "num": 66,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\sleeplesshan__dual-brain.tar.gz",
+   "bytes": 75486,
+   "sha256": "e79d77e2111cdb474de7d683bae538bd0f2d81847ed54fb14c6d0d48cb47e269",
+   "source": "https://codeload.github.com/sleeplesshan/dual-brain/tar.gz/HEAD",
+   "seconds": 8.8,
+   "at": "2026-12-25T10:51:41"
+  },
+  "thehotwireclub/hotwire_club-skills": {
+   "num": 375,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\TheHotwireClub__hotwire_club-skills.tar.gz",
+   "bytes": 87676,
+   "sha256": "3f722ce44994ce6e32df014ebfae12ea96145a303f0024366271accadf9482a9",
+   "source": "https://codeload.github.com/TheHotwireClub/hotwire_club-skills/tar.gz/HEAD",
+   "seconds": 15.2,
+   "at": "2026-12-25T10:51:51"
+  },
+  "josephhampton/awesome-gemini-cli-subagents": {
+   "num": 312,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\JosephHampton__awesome-gemini-cli-subagents.tar.gz",
+   "bytes": 123485,
+   "sha256": "1b9cbd0b9d13f7bf0837b589af16c8afca13474a4663f5b5ad74b79b0d986fd0",
+   "source": "https://codeload.github.com/JosephHampton/awesome-gemini-cli-subagents/tar.gz/HEAD",
+   "seconds": 16.2,
+   "at": "2026-12-25T10:51:55"
+  },
+  "archishmansengupta/autovoiceevals": {
+   "num": 194,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ArchishmanSengupta__autovoiceevals.tar.gz",
+   "bytes": 44349,
+   "sha256": "8f30301cce1eee11c887d0334223fa948cfc429bfdd173d3dfd757103fefcb82",
+   "source": "https://codeload.github.com/ArchishmanSengupta/autovoiceevals/tar.gz/HEAD",
+   "seconds": 12.4,
+   "at": "2026-12-25T10:51:59"
+  },
+  "abdallah-ali-abdallah/pydantic-ai-agents-tutorial": {
+   "num": 458,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\abdallah-ali-abdallah__pydantic-ai-agents-tutorial.tar.gz",
+   "bytes": 169472,
+   "sha256": "ff48ba0967938ad796ca766410dbf73d816e2c60eba346ec662ed78a8aaa8924",
+   "source": "https://codeload.github.com/abdallah-ali-abdallah/pydantic-ai-agents-tutorial/tar.gz/HEAD",
+   "seconds": 15.9,
+   "at": "2026-12-25T10:52:07"
+  },
+  "mrdgbot/lanhu-mcp": {
+   "num": 395,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\MrDgbot__lanhu-mcp.tar.gz",
+   "bytes": 116860,
+   "sha256": "aa7a94704343518643c5bc0be3576a2480dfdfc17f932b3d7ce844449d1b3990",
+   "source": "https://codeload.github.com/MrDgbot/lanhu-mcp/tar.gz/HEAD",
+   "seconds": 13.1,
+   "at": "2026-12-25T10:52:08"
+  },
+  "davidyichengwei/agentic-engineering-framework": {
+   "num": 88,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\davidYichengWei__agentic-engineering-framework.tar.gz",
+   "bytes": 123451,
+   "sha256": "4e077beb314e8d660f389d4fa53416b3274a4b7f40f91712b13ff504cbb37738",
+   "source": "https://codeload.github.com/davidYichengWei/agentic-engineering-framework/tar.gz/HEAD",
+   "seconds": 10.3,
+   "at": "2026-12-25T10:52:14"
+  },
+  "emmetify/emmetify-py": {
+   "num": 177,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\emmetify__emmetify-py.tar.gz",
+   "bytes": 90315,
+   "sha256": "ab5099dfbab26ad019dcadbf603bf3fdbe9e3fcd720eb75841170b5f15a86b12",
+   "source": "https://codeload.github.com/emmetify/emmetify-py/tar.gz/HEAD",
+   "seconds": 11.7,
+   "at": "2026-12-25T10:52:18"
+  },
+  "quangbk/localllm_guidance": {
+   "num": 204,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\QuangBK__localLLM_guidance.tar.gz",
+   "bytes": 193515,
+   "sha256": "da4980844b0bfba4ecaadd9e3df146a5e35033bc15e990be8ad734b558c8aa3b",
+   "source": "https://codeload.github.com/QuangBK/localLLM_guidance/tar.gz/HEAD",
+   "seconds": 11.5,
+   "at": "2026-12-25T10:52:22"
+  },
+  "sonnysangha/ai-agent-langchain-langgraph-convex-clerk-ibm-wxtools-nextjs15": {
+   "num": 459,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\sonnysangha__ai-agent-langchain-langgraph-convex-clerk-ibm-wxtools-nextjs15.tar.gz",
+   "bytes": 151178,
+   "sha256": "c70d0f1ce408cd024086ffe7b989565d2fa7ea40aefd3b8ef8e7598e18585429",
+   "source": "https://codeload.github.com/sonnysangha/ai-agent-langchain-langgraph-convex-clerk-ibm-wxtools-nextjs15/tar.gz/HEAD",
+   "seconds": 12.6,
+   "at": "2026-12-25T10:52:27"
+  },
+  "pyl312/pcb-knowledge-agent": {
+   "num": 11,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\pyl312__pcb-knowledge-agent.tar.gz",
+   "bytes": 100840,
+   "sha256": "2080e5b496a0a18f5a3a5d82d2e3cb1ddf174f1e9db1c5b0558a7fa0ebba9c9f",
+   "source": "https://codeload.github.com/pyl312/pcb-knowledge-agent/tar.gz/HEAD",
+   "seconds": 153.8,
+   "at": "2026-12-25T10:54:52"
+  },
+  "mawero83/google-sre-skills": {
+   "num": 298,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\mawero83__google-sre-skills.tar.gz",
+   "bytes": 85897,
+   "sha256": "066e1a3eaf1a3e5e194a465eaf1174bcfbafaa5304bbf4fbaf84fed79a92f57c",
+   "source": "https://codeload.github.com/mawero83/google-sre-skills/tar.gz/HEAD",
+   "seconds": 151.9,
+   "at": "2026-12-25T10:54:54"
+  },
+  "astrabert/paperschat": {
+   "num": 198,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\AstraBert__PapersChat.tar.gz",
+   "bytes": 244435,
+   "sha256": "8f5342f66dd4bb72e3d2207e7f08913e35d2130fd770eb73f1a6ec3e97d4d840",
+   "source": "https://codeload.github.com/AstraBert/PapersChat/tar.gz/HEAD",
+   "seconds": 143.6,
+   "at": "2026-12-25T10:54:57"
+  },
+  "grapeot/codex_wide_research": {
+   "num": 247,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\grapeot__codex_wide_research.tar.gz",
+   "bytes": 67845,
+   "sha256": "1cc16992cc11c3785863c9b0b72992558e840f97a9c6977c77a9b9cffe299052",
+   "source": "https://codeload.github.com/grapeot/codex_wide_research/tar.gz/HEAD",
+   "seconds": 6.1,
+   "at": "2026-12-25T10:54:58"
+  },
+  "tapetide-hq/nse-bse-indian-stock-market-data-mcp": {
+   "num": 183,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Tapetide-hq__nse-bse-indian-stock-market-data-mcp.tar.gz",
+   "bytes": 92757,
+   "sha256": "24f279497bf77c19d8ff7a6334642d2173dba618b616b0e86fc99d1fabedc295",
+   "source": "https://codeload.github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp/tar.gz/HEAD",
+   "seconds": 5.9,
+   "at": "2026-12-25T10:55:01"
+  },
+  "criptogus/juridico-open": {
+   "num": 160,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\criptogus__juridico-open.tar.gz",
+   "bytes": 74856,
+   "sha256": "9ec73c4c1ad48a3acc9d7d920474269891b18cc97d9978d80e091f904e593cc1",
+   "source": "https://codeload.github.com/criptogus/juridico-open/tar.gz/HEAD",
+   "seconds": 6.3,
+   "at": "2026-12-25T10:55:03"
+  },
+  "mergedao/mcp-jobs": {
+   "num": 79,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\mergedao__mcp-jobs.tar.gz",
+   "bytes": 88136,
+   "sha256": "50071b4c307696e5aaabb71da6f0fb83db98eaa723cffcbc8dcb9a2a582cc074",
+   "source": "https://codeload.github.com/mergedao/mcp-jobs/tar.gz/HEAD",
+   "seconds": 11.8,
+   "at": "2026-12-25T10:55:11"
+  },
+  "thomsjack/dream-xi-ai": {
+   "num": 41,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\thomsjack__dream-xi-ai.tar.gz",
+   "bytes": 220064,
+   "sha256": "ccb66b2354692b5ade09b5aa0602fe17cdb6bcfd4cb738d4bbe1bd599fe82739",
+   "source": "https://codeload.github.com/thomsjack/dream-xi-ai/tar.gz/HEAD",
+   "seconds": 10.7,
+   "at": "2026-12-25T10:55:12"
+  },
+  "weike-zhang/architecture-canvas": {
+   "num": 25,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\weike-zhang__architecture-canvas.tar.gz",
+   "bytes": 291607,
+   "sha256": "e0bea0555c9c79ba2fffc1f7c25a01247ef3446ee19d08443bee2073350d0431",
+   "source": "https://codeload.github.com/weike-zhang/architecture-canvas/tar.gz/HEAD",
+   "seconds": 12.2,
+   "at": "2026-12-25T10:55:16"
+  },
+  "black-forest-labs/skills": {
+   "num": 447,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\black-forest-labs__skills.tar.gz",
+   "bytes": 115685,
+   "sha256": "5d3d4e35792eef11a5a895da78e3f0e5bfbf6243e8fe07bcf756ee2582def038",
+   "source": "https://codeload.github.com/black-forest-labs/skills/tar.gz/HEAD",
+   "seconds": 9.2,
+   "at": "2026-12-25T10:55:20"
+  },
+  "zenguard-ai/fast-llm-security-guardrails": {
+   "num": 356,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ZenGuard-AI__fast-llm-security-guardrails.tar.gz",
+   "bytes": 38186,
+   "sha256": "eeca2a56b862eb8387fff986a8c1e27f3ce0a7003911f36a85ddc6c08da9ddaf",
+   "source": "https://codeload.github.com/ZenGuard-AI/fast-llm-security-guardrails/tar.gz/HEAD",
+   "seconds": 12.0,
+   "at": "2026-12-25T10:55:24"
+  },
+  "tonykipkemboi/resume-optimization-crew": {
+   "num": 358,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\tonykipkemboi__resume-optimization-crew.tar.gz",
+   "bytes": 305328,
+   "sha256": "d52f8489e8326f11a4364df73e1d892ecd41ff595ce93fd280c95d80e3acc3dd",
+   "source": "https://codeload.github.com/tonykipkemboi/resume-optimization-crew/tar.gz/HEAD",
+   "seconds": 15.6,
+   "at": "2026-12-25T10:55:32"
+  },
+  "seanap/audiobooks.bundle": {
+   "num": 425,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\seanap__Audiobooks.bundle.tar.gz",
+   "bytes": 238407,
+   "sha256": "cf5159e9571521a3ea701f35196e1d1e5d7697f29d1f513dcbd56a4697c5432a",
+   "source": "https://codeload.github.com/seanap/Audiobooks.bundle/tar.gz/HEAD",
+   "seconds": 14.2,
+   "at": "2026-12-25T10:55:36"
+  },
+  "prism-php/relay": {
+   "num": 452,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\prism-php__relay.tar.gz",
+   "bytes": 352971,
+   "sha256": "d930e9ea5aa6af9177555f22d5e9e51d1833a6c669352c34bcb6111bb24d0961",
+   "source": "https://codeload.github.com/prism-php/relay/tar.gz/HEAD",
+   "seconds": 10.3,
+   "at": "2026-12-25T10:55:39"
+  },
+  "shopify/claude-for-commerce-examples": {
+   "num": 320,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Shopify__claude-for-commerce-examples.tar.gz",
+   "bytes": 262900,
+   "sha256": "2e34e65bb6c4840bd25c4a6c1e56a59b52b728c639d7b40b07ef2286447d8873",
+   "source": "https://codeload.github.com/Shopify/claude-for-commerce-examples/tar.gz/HEAD",
+   "seconds": 7.6,
+   "at": "2026-12-25T10:55:41"
+  },
+  "quazaai/unitymcpintegration": {
+   "num": 401,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\quazaai__UnityMCPIntegration.tar.gz",
+   "bytes": 138879,
+   "sha256": "f48cb75eeb687077a4865fee91f42014a8c3ba604bd720cf002022668bc84234",
+   "source": "https://codeload.github.com/quazaai/UnityMCPIntegration/tar.gz/HEAD",
+   "seconds": 12.0,
+   "at": "2026-12-25T10:55:49"
+  },
+  "superdesigndev/loopany": {
+   "num": 314,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\superdesigndev__loopany.tar.gz",
+   "bytes": 276957,
+   "sha256": "1429079e972b96379f60421866ec96e70e99944a8205ba4e35827f5548ebd1fc",
+   "source": "https://codeload.github.com/superdesigndev/loopany/tar.gz/HEAD",
+   "seconds": 13.4,
+   "at": "2026-12-25T10:55:52"
+  },
+  "shinglokto/openclaw-claude-bridge": {
+   "num": 471,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\shinglokto__openclaw-claude-bridge.tar.gz",
+   "bytes": 446335,
+   "sha256": "4c784e3ecd83b50bc37c58e3e45ca3bff21c8a7e190953321b68c7e6ec35728b",
+   "source": "https://codeload.github.com/shinglokto/openclaw-claude-bridge/tar.gz/HEAD",
+   "seconds": 11.1,
+   "at": "2026-12-25T10:55:57"
+  },
+  "0x09al/dropboxc2c": {
+   "num": 429,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\0x09AL__DropboxC2C.tar.gz",
+   "bytes": 451224,
+   "sha256": "d9bb2415012018833385a03ddd79ae32748f390831922d4c40b61ced9fc10a46",
+   "source": "https://codeload.github.com/0x09AL/DropboxC2C/tar.gz/HEAD",
+   "seconds": 8.9,
+   "at": "2026-12-25T10:56:00"
+  },
+  "webfuse-com/awesome-webmcp": {
+   "num": 474,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\webfuse-com__awesome-webmcp.tar.gz",
+   "bytes": 391326,
+   "sha256": "1bff43d2d1ae257d8906ab08d2131fc1dd8c029fdfdb2788b9f94e40dea31aba",
+   "source": "https://codeload.github.com/webfuse-com/awesome-webmcp/tar.gz/HEAD",
+   "seconds": 10.6,
+   "at": "2026-12-25T10:56:04"
+  },
+  "henworks/hermes-agent-android-pc-companion-app": {
+   "num": 168,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\HenWorks__Hermes-agent-android-PC-companion-app.tar.gz",
+   "bytes": 100530,
+   "sha256": "4dc223293858801c0527c18cd160174827d8fcdd28c3982f949dc26fa54accaa",
+   "source": "https://codeload.github.com/HenWorks/Hermes-agent-android-PC-companion-app/tar.gz/HEAD",
+   "seconds": 9.0,
+   "at": "2026-12-25T10:56:06"
+  },
+  "microsoft/clarity-mcp-server": {
+   "num": 184,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\microsoft__clarity-mcp-server.tar.gz",
+   "bytes": 366001,
+   "sha256": "4987a09032e3fdad2c92067b51f711eccda4385397fcb55986809be6164622cb",
+   "source": "https://codeload.github.com/microsoft/clarity-mcp-server/tar.gz/HEAD",
+   "seconds": 8.5,
+   "at": "2026-12-25T10:56:09"
+  },
+  "he-yufeng/contractguard": {
+   "num": 305,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\he-yufeng__ContractGuard.tar.gz",
+   "bytes": 318009,
+   "sha256": "5e75610bb0eabd6e313cff0a811ae532953352609f2ffef6f866ee2bfe2ae3cb",
+   "source": "https://codeload.github.com/he-yufeng/ContractGuard/tar.gz/HEAD",
+   "seconds": 11.4,
+   "at": "2026-12-25T10:56:16"
+  },
+  "yzddmr6/android-mainline-port": {
+   "num": 436,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\yzddmr6__android-mainline-port.tar.gz",
+   "bytes": 277731,
+   "sha256": "bcfc6c719baceb957b15399c8f14988e7e07f0b80f141ffb18ecde9d9239c1c5",
+   "source": "https://codeload.github.com/yzddmr6/android-mainline-port/tar.gz/HEAD",
+   "seconds": 11.2,
+   "at": "2026-12-25T10:56:18"
+  },
+  "bytedance-seed/widesearch": {
+   "num": 151,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ByteDance-Seed__WideSearch.tar.gz",
+   "bytes": 485418,
+   "sha256": "6e8b641e2b668c0b33bdfeaed15eac20cc1546f4b01f2157fa481921c605281f",
+   "source": "https://codeload.github.com/ByteDance-Seed/WideSearch/tar.gz/HEAD",
+   "seconds": 17.6,
+   "at": "2026-12-25T10:56:26"
+  },
+  "tryopendata/skills": {
+   "num": 10,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\tryopendata__skills.tar.gz",
+   "bytes": 185403,
+   "sha256": "e327223f1bbe00e491fecc98d2dbd10e37d15b189dc9011431d42d3f2bfcd743",
+   "source": "https://codeload.github.com/tryopendata/skills/tar.gz/HEAD",
+   "seconds": 17.1,
+   "at": "2026-12-25T10:56:34"
+  },
+  "delano/postman-mcp-server": {
+   "num": 178,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\delano__postman-mcp-server.tar.gz",
+   "bytes": 167248,
+   "sha256": "6cfda6ca93e775635de146ae422835a8a277e78fff5f84ee7ff32184bd7db550",
+   "source": "https://codeload.github.com/delano/postman-mcp-server/tar.gz/HEAD",
+   "seconds": 15.5,
+   "at": "2026-12-25T10:56:36"
+  },
+  "genorca/unreal-mcp": {
+   "num": 365,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\GenOrca__unreal-mcp.tar.gz",
+   "bytes": 211305,
+   "sha256": "59628105164d3f23e7ea48f38aad762539850047fa7547f972b76f1a47574022",
+   "source": "https://codeload.github.com/GenOrca/unreal-mcp/tar.gz/HEAD",
+   "seconds": 6.3,
+   "at": "2026-12-25T10:56:38"
+  },
+  "karthikponna/tryboxi": {
+   "num": 464,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\karthikponna__tryboxi.tar.gz",
+   "bytes": 426142,
+   "sha256": "509b37901d38cea1bb09c44eddd944880510a42c1c341ff86049178b1ba25579",
+   "source": "https://codeload.github.com/karthikponna/tryboxi/tar.gz/HEAD",
+   "seconds": 8.3,
+   "at": "2026-12-25T10:56:42"
+  },
+  "jayminwest/os-eco": {
+   "num": 139,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\jayminwest__os-eco.tar.gz",
+   "bytes": 218824,
+   "sha256": "ff822d5686bf67cddcdd2d988f02442c5d84bfadb03ab27e636da44bbe6c122c",
+   "source": "https://codeload.github.com/jayminwest/os-eco/tar.gz/HEAD",
+   "seconds": 12.4,
+   "at": "2026-12-25T10:56:49"
+  },
+  "mbrg/genai-attacks": {
+   "num": 478,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\mbrg__genai-attacks.tar.gz",
+   "bytes": 65647,
+   "sha256": "08ea2e276d8faf6c2b8424c01e05ed350afa74acee38eadf1fd0b6b95b20de67",
+   "source": "https://codeload.github.com/mbrg/genai-attacks/tar.gz/HEAD",
+   "seconds": 16.1,
+   "at": "2026-12-25T10:56:55"
+  },
+  "phiat/claude-esp": {
+   "num": 73,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\phiat__claude-esp.tar.gz",
+   "bytes": 197976,
+   "sha256": "97e49d227c1f1c3d8aa671476f695fb51490aa46dd2dd1b3dc03fc772d464cc6",
+   "source": "https://codeload.github.com/phiat/claude-esp/tar.gz/HEAD",
+   "seconds": 14.8,
+   "at": "2026-12-25T10:56:57"
+  },
+  "jimmylv/bibigpt-skill": {
+   "num": 280,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\JimmyLv__bibigpt-skill.tar.gz",
+   "bytes": 273177,
+   "sha256": "3a481843ab7a22e87154de233433f6bdd197cca4342249bca02ec4fe946bc6b7",
+   "source": "https://codeload.github.com/JimmyLv/bibigpt-skill/tar.gz/HEAD",
+   "seconds": 11.9,
+   "at": "2026-12-25T10:57:01"
+  },
+  "omdsh-dev/dsh_workflow": {
+   "num": 63,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\omdsh-dev__dsh_workflow.tar.gz",
+   "bytes": 245169,
+   "sha256": "131be8573c2e032ab23c6f7a40d8a124be87521be674c60165d88b347159f8cc",
+   "source": "https://codeload.github.com/omdsh-dev/dsh_workflow/tar.gz/HEAD",
+   "seconds": 7.1,
+   "at": "2026-12-25T10:57:03"
+  },
+  "narcotic-sh/modafinil": {
+   "num": 278,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\narcotic-sh__modafinil.tar.gz",
+   "bytes": 50631,
+   "sha256": "24149584baf942acfc3e566b828b139480dd3bf4a71c56e239038c850e1667fa",
+   "source": "https://codeload.github.com/narcotic-sh/modafinil/tar.gz/HEAD",
+   "seconds": 7.4,
+   "at": "2026-12-25T10:57:06"
+  },
+  "jhochenbaum/herdr-hunk-diff": {
+   "num": 426,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\jhochenbaum__herdr-hunk-diff.tar.gz",
+   "bytes": 136520,
+   "sha256": "84e22a4fb66caf1e62ca6bcdecbb591d66af8cda65c5dfb0ef679ef37bad88ff",
+   "source": "https://codeload.github.com/jhochenbaum/herdr-hunk-diff/tar.gz/HEAD",
+   "seconds": 7.2,
+   "at": "2026-12-25T10:57:08"
+  },
+  "microsoft/mcp-interviewer": {
+   "num": 104,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\microsoft__mcp-interviewer.tar.gz",
+   "bytes": 188398,
+   "sha256": "2db37b10bfb13ca887986c47e052ae4116dd9685afa125762d822ab851a3e8e2",
+   "source": "https://codeload.github.com/microsoft/mcp-interviewer/tar.gz/HEAD",
+   "seconds": 13.0,
+   "at": "2026-12-25T10:57:16"
+  },
+  "olsenbrands/fable-foreman": {
+   "num": 323,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\olsenbrands__fable-foreman.tar.gz",
+   "bytes": 257635,
+   "sha256": "49506c302900161339843f11877357df8fdd2d95d84ebdb23c98b8b6a638e962",
+   "source": "https://codeload.github.com/olsenbrands/fable-foreman/tar.gz/HEAD",
+   "seconds": 11.4,
+   "at": "2026-12-25T10:57:18"
+  },
+  "hexsleeves/tailscale-mcp": {
+   "num": 26,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\HexSleeves__tailscale-mcp.tar.gz",
+   "bytes": 116235,
+   "sha256": "b990459ac4a4da49261d7c1324f88f5567267233242b6c7fd04a8a72c2d76ded",
+   "source": "https://codeload.github.com/HexSleeves/tailscale-mcp/tar.gz/HEAD",
+   "seconds": 10.2,
+   "at": "2026-12-25T10:57:23"
+  },
+  "kngwyc3/agent-learning-hub": {
+   "num": 455,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\kngwyc3__Agent-Learning-Hub.tar.gz",
+   "bytes": 449517,
+   "sha256": "6375729d8f525d01782cc49f422bdedb90efdd2c28ee343999f16a272e67069a",
+   "source": "https://codeload.github.com/kngwyc3/Agent-Learning-Hub/tar.gz/HEAD",
+   "seconds": 14.0,
+   "at": "2026-12-25T10:57:30"
+  },
+  "jnrbsn/user-agents": {
+   "num": 330,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\jnrbsn__user-agents.tar.gz",
+   "bytes": 5545,
+   "sha256": "d43dc85ee40f77496a3aa297fceaaa207fd37c74b6760f34ce46ce2d748be159",
+   "source": "https://codeload.github.com/jnrbsn/user-agents/tar.gz/HEAD",
+   "seconds": 15.2,
+   "at": "2026-12-25T10:57:33"
+  },
+  "playcanvas/editor-mcp-server": {
+   "num": 396,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\playcanvas__editor-mcp-server.tar.gz",
+   "bytes": 165180,
+   "sha256": "8d90f111aa42c01bafa444bc882c8efb9bc34d3eead35c1618a7a115522830d6",
+   "source": "https://codeload.github.com/playcanvas/editor-mcp-server/tar.gz/HEAD",
+   "seconds": 20.7,
+   "at": "2026-12-25T10:57:46"
+  },
+  "natexcvi/go-llm": {
+   "num": 152,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\natexcvi__go-llm.tar.gz",
+   "bytes": 433237,
+   "sha256": "87b7b27055ad2a06be631918fec94732c9be1cd29007de5fe4fc5f679fc19c8c",
+   "source": "https://codeload.github.com/natexcvi/go-llm/tar.gz/HEAD",
+   "seconds": 18.1,
+   "at": "2026-12-25T10:57:48"
+  },
+  "abracadabra50/open-supermarkets": {
+   "num": 260,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\abracadabra50__open-supermarkets.tar.gz",
+   "bytes": 276868,
+   "sha256": "f5544171fa4a71194cc36f0e2e49c0823190245997f16d8a825a1e2474ac6d1b",
+   "source": "https://codeload.github.com/abracadabra50/open-supermarkets/tar.gz/HEAD",
+   "seconds": 17.1,
+   "at": "2026-12-25T10:57:51"
+  },
+  "xgzlucario/githubhunt": {
+   "num": 134,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\xgzlucario__githubhunt.tar.gz",
+   "bytes": 455180,
+   "sha256": "8cbb94361af82572e22372eef4d76c38a0ec1c8f3d9239e7372ceaf032aeb3ae",
+   "source": "https://codeload.github.com/xgzlucario/githubhunt/tar.gz/HEAD",
+   "seconds": 9.3,
+   "at": "2026-12-25T10:57:56"
+  },
+  "opper-ai/opperator": {
+   "num": 302,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\opper-ai__opperator.tar.gz",
+   "bytes": 532793,
+   "sha256": "ef834dc8603987a1084a07507407934aa3bdf6a4bb1b8d43a17b8cb320506378",
+   "source": "https://codeload.github.com/opper-ai/opperator/tar.gz/HEAD",
+   "seconds": 15.7,
+   "at": "2026-12-25T10:58:04"
+  },
+  "evanslyhan/fintech-cui-trust-framework": {
+   "num": 96,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\evanslyhan__Fintech-CUI-Trust-Framework.tar.gz",
+   "bytes": 32730,
+   "sha256": "18ab0f963ee84364f031a6991c181f4a726f498d2bef216ee59defb859673ab4",
+   "source": "https://codeload.github.com/evanslyhan/Fintech-CUI-Trust-Framework/tar.gz/HEAD",
+   "seconds": 28.8,
+   "at": "2026-12-25T10:58:20"
+  },
+  "skillland-io/skills": {
+   "num": 118,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\skillland-io__skills.tar.gz",
+   "bytes": 173076,
+   "sha256": "9d08779320cc18006ce01c73025b87f38877ccd62cf260e4cac0c36e379ad463",
+   "source": "https://codeload.github.com/skillland-io/skills/tar.gz/HEAD",
+   "seconds": 26.6,
+   "at": "2026-12-25T10:58:23"
+  },
+  "kargarisaac/telegram_link_summarizer_agent": {
+   "num": 333,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\kargarisaac__telegram_link_summarizer_agent.tar.gz",
+   "bytes": 310733,
+   "sha256": "410b46b3688713c2105a1745246e8d5dc186963f16cbaef841950419b9874197",
+   "source": "https://codeload.github.com/kargarisaac/telegram_link_summarizer_agent/tar.gz/HEAD",
+   "seconds": 21.7,
+   "at": "2026-12-25T10:58:26"
+  },
+  "notwitcheer/hermes-recipes": {
+   "num": 223,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\notwitcheer__hermes-recipes.tar.gz",
+   "bytes": 167591,
+   "sha256": "ec9ae5eee64bab18f5443658df3663ea84262e0b29246066ab387f438f25de08",
+   "source": "https://codeload.github.com/notwitcheer/hermes-recipes/tar.gz/HEAD",
+   "seconds": 12.4,
+   "at": "2026-12-25T10:58:33"
+  },
+  "mdexa-ai/mdexa-ai-native-database": {
+   "num": 467,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\mdexa-ai__mdexa-ai-native-database.tar.gz",
+   "bytes": 772650,
+   "sha256": "85f21da11e091329155e8a4e7007ba7c3c8552dd83dc25b4033ef46437a9d7f7",
+   "source": "https://codeload.github.com/mdexa-ai/mdexa-ai-native-database/tar.gz/HEAD",
+   "seconds": 12.4,
+   "at": "2026-12-25T10:58:36"
+  },
+  "juancf/scrcpy-mcp": {
+   "num": 364,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\JuanCF__scrcpy-mcp.tar.gz",
+   "bytes": 395145,
+   "sha256": "392dc14d223a31a080b39807f0a76ff4127627d345cb5add85d050029299d67f",
+   "source": "https://codeload.github.com/JuanCF/scrcpy-mcp/tar.gz/HEAD",
+   "seconds": 11.3,
+   "at": "2026-12-25T10:58:39"
+  },
+  "lonely-dance-lab/viral-topic-distill": {
+   "num": 279,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\lonely-dance-lab__viral-topic-distill.tar.gz",
+   "bytes": 796832,
+   "sha256": "ad84b8ebbebd9d5a55616acd148abed7331e701bbfb3c551d13b4b0f4cddfb40",
+   "source": "https://codeload.github.com/lonely-dance-lab/viral-topic-distill/tar.gz/HEAD",
+   "seconds": 11.6,
+   "at": "2026-12-25T10:58:44"
+  },
+  "anhtester/antigravity-testing-kit": {
+   "num": 97,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\anhtester__antigravity-testing-kit.tar.gz",
+   "bytes": 745637,
+   "sha256": "e297c584db2c90fb0c3cd7da15f0a7eec795acfb7ecdd4b45e4c621731f93f91",
+   "source": "https://codeload.github.com/anhtester/antigravity-testing-kit/tar.gz/HEAD",
+   "seconds": 12.7,
+   "at": "2026-12-25T10:58:49"
+  },
+  "genai-gurus/awesome-eu-ai-act": {
+   "num": 235,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\GenAI-Gurus__awesome-eu-ai-act.tar.gz",
+   "bytes": 24300,
+   "sha256": "a64ebad16b88101aa25e242140f4ab214521b3f55918da61ad5a115cfdc7e32e",
+   "source": "https://codeload.github.com/GenAI-Gurus/awesome-eu-ai-act/tar.gz/HEAD",
+   "seconds": 12.2,
+   "at": "2026-12-25T10:58:52"
+  },
+  "warmsum/deepseek-harness-python-tutorial": {
+   "num": 386,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\warmsum__deepseek-harness-python-tutorial.tar.gz",
+   "bytes": 302973,
+   "sha256": "683ee57f27f5a238f5e60da8f23ed0e20200eda794df79160d74a93d1609eb6d",
+   "source": "https://codeload.github.com/warmsum/deepseek-harness-python-tutorial/tar.gz/HEAD",
+   "seconds": 10.5,
+   "at": "2026-12-25T10:58:55"
+  },
+  "packtpublishing/agentic-architectural-patterns-for-building-multi-agent-systems": {
+   "num": 317,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\PacktPublishing__Agentic-Architectural-Patterns-for-Building-Multi-Agent-Systems.tar.gz",
+   "bytes": 39944,
+   "sha256": "fd0ab5508aa432f79ebbe8de730114ca8b10f309d67c187e0a1ba3b429232e40",
+   "source": "https://codeload.github.com/PacktPublishing/Agentic-Architectural-Patterns-for-Building-Multi-Agent-Systems/tar.gz/HEAD",
+   "seconds": 7.4,
+   "at": "2026-12-25T10:58:56"
+  },
+  "nickvasilescu/nicks-stack": {
+   "num": 43,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\nickvasilescu__nicks-stack.tar.gz",
+   "bytes": 827017,
+   "sha256": "df7c864d2720d56a80afc22a12a48b7c276bddfcfd473aa5db3ab8344b31ca79",
+   "source": "https://codeload.github.com/nickvasilescu/nicks-stack/tar.gz/HEAD",
+   "seconds": 8.7,
+   "at": "2026-12-25T10:59:01"
+  },
+  "tencent/tat-agent": {
+   "num": 166,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Tencent__tat-agent.tar.gz",
+   "bytes": 117702,
+   "sha256": "b0a3315c4cd1ac2aa4d4c7b9bfe5afba259144751c59bdcd955db869483b3569",
+   "source": "https://codeload.github.com/Tencent/tat-agent/tar.gz/HEAD",
+   "seconds": 8.7,
+   "at": "2026-12-25T10:59:04"
+  },
+  "postrv/forgemax": {
+   "num": 21,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\postrv__forgemax.tar.gz",
+   "bytes": 282405,
+   "sha256": "22f62216cf5dbf6a9b85c65d7f4c6067d153f5aab6d0d6d6effc992292e1eae0",
+   "source": "https://codeload.github.com/postrv/forgemax/tar.gz/HEAD",
+   "seconds": 10.1,
+   "at": "2026-12-25T10:59:07"
+  },
+  "rcarmo/agentbox": {
+   "num": 299,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\rcarmo__agentbox.tar.gz",
+   "bytes": 351732,
+   "sha256": "256fdc0b1aff38d04d0c904ef7287b6684bd7987cd724a7a4147a1ff928b2695",
+   "source": "https://codeload.github.com/rcarmo/agentbox/tar.gz/HEAD",
+   "seconds": 11.1,
+   "at": "2026-12-25T10:59:12"
+  },
+  "rsrohan99/llamaindex-docs-agent": {
+   "num": 382,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\rsrohan99__llamaindex-docs-agent.tar.gz",
+   "bytes": 462503,
+   "sha256": "f4966fd2b79187694999cdae08de43822981faba66248ab746627c95e6a4914d",
+   "source": "https://codeload.github.com/rsrohan99/llamaindex-docs-agent/tar.gz/HEAD",
+   "seconds": 11.2,
+   "at": "2026-12-25T10:59:15"
+  },
+  "nikolausm/imap-mcp-server": {
+   "num": 237,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\nikolausm__imap-mcp-server.tar.gz",
+   "bytes": 213421,
+   "sha256": "13273c4d83fe85ee5000e4cfe7beebd8c42da4dcb40b0e6dedbe2e59df64ecd3",
+   "source": "https://codeload.github.com/nikolausm/imap-mcp-server/tar.gz/HEAD",
+   "seconds": 16.5,
+   "at": "2026-12-25T10:59:24"
+  },
+  "wrencanfly/research-loop-skills": {
+   "num": 109,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\wrencanfly__research-loop-skills.tar.gz",
+   "bytes": 1191474,
+   "sha256": "6c979cafa45664b6bab52e78d6bd38a15a3a950540ed159a732c98ed108310cf",
+   "source": "https://codeload.github.com/wrencanfly/research-loop-skills/tar.gz/HEAD",
+   "seconds": 21.3,
+   "at": "2026-12-25T10:59:34"
+  },
+  "vigolium/piolium": {
+   "num": 421,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\vigolium__piolium.tar.gz",
+   "bytes": 931114,
+   "sha256": "13cb77ff97771a783df8a4f989337e4fcdd08dbf5b4a970cd783c5e8c4ab8b3b",
+   "source": "https://codeload.github.com/vigolium/piolium/tar.gz/HEAD",
+   "seconds": 23.1,
+   "at": "2026-12-25T10:59:41"
+  },
+  "lll6gg/ui-r1": {
+   "num": 14,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\lll6gg__UI-R1.tar.gz",
+   "bytes": 1025663,
+   "sha256": "14a22c271bd183d7f230614ddf8140b8beaa64b16535cacafb206130ffdeca1d",
+   "source": "https://codeload.github.com/lll6gg/UI-R1/tar.gz/HEAD",
+   "seconds": 19.1,
+   "at": "2026-12-25T10:59:44"
+  },
+  "pipecat-ai/pipecat-mcp-server": {
+   "num": 245,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\pipecat-ai__pipecat-mcp-server.tar.gz",
+   "bytes": 37254,
+   "sha256": "ff4867c42a3fde85181dc2a05b33ba4d77b8d0384f21fd9b36d9f31bfe62269f",
+   "source": "https://codeload.github.com/pipecat-ai/pipecat-mcp-server/tar.gz/HEAD",
+   "seconds": 15.8,
+   "at": "2026-12-25T10:59:50"
+  },
+  "gary149/h3-game-sprites": {
+   "num": 366,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\gary149__h3-game-sprites.tar.gz",
+   "bytes": 1152965,
+   "sha256": "ab31b0ad1fd8dce730de804aa20eefc41d200fa1da5c6a941ebe8b9858616f8b",
+   "source": "https://codeload.github.com/gary149/h3-game-sprites/tar.gz/HEAD",
+   "seconds": 16.9,
+   "at": "2026-12-25T10:59:58"
+  },
+  "yuki001/game-dev-skills": {
+   "num": 488,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Yuki001__game-dev-skills.tar.gz",
+   "bytes": 594653,
+   "sha256": "348f1618a092c2f6315216a922489541dcdbfe2152cf51d102c7fb4f1cb77c2b",
+   "source": "https://codeload.github.com/Yuki001/game-dev-skills/tar.gz/HEAD",
+   "seconds": 19.5,
+   "at": "2026-12-25T11:00:04"
+  },
+  "xdarkzx/reaper-mcp": {
+   "num": 291,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\xDarkzx__Reaper-MCP.tar.gz",
+   "bytes": 461023,
+   "sha256": "d15d6a0cb2e78b68b96bea00d57b03587b53eef2d0b3d7ee6c25eb28a7ca6b6c",
+   "source": "https://codeload.github.com/xDarkzx/Reaper-MCP/tar.gz/HEAD",
+   "seconds": 21.9,
+   "at": "2026-12-25T11:00:14"
+  },
+  "zjunlp/worfbench": {
+   "num": 5,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\zjunlp__WorfBench.tar.gz",
+   "bytes": 1256760,
+   "sha256": "e43d8a1a78c4909885044ea01a352a776008c41f5f5fdb3c523c73201ba2b8c7",
+   "source": "https://codeload.github.com/zjunlp/WorfBench/tar.gz/HEAD",
+   "seconds": 21.2,
+   "at": "2026-12-25T11:00:20"
+  },
+  "fchangjun/awesome-design-md-cn": {
+   "num": 413,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\fchangjun__awesome-design-md-cn.tar.gz",
+   "bytes": 1068813,
+   "sha256": "aaf38ddeec3f348495e1ab06a6eeb577a7d87df789d1e422648ab5fca712616a",
+   "source": "https://codeload.github.com/fchangjun/awesome-design-md-cn/tar.gz/HEAD",
+   "seconds": 20.7,
+   "at": "2026-12-25T11:00:25"
+  },
+  "eit-hai/thea": {
+   "num": 331,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\EIT-HAI__Thea.tar.gz",
+   "bytes": 1172949,
+   "sha256": "8c22414f06c743d4e03f0cd48ecfd280c068df5e9a5f66f2b11126d20a56e19e",
+   "source": "https://codeload.github.com/EIT-HAI/Thea/tar.gz/HEAD",
+   "seconds": 12.0,
+   "at": "2026-12-25T11:00:28"
+  },
+  "floriscornel/teams-mcp": {
+   "num": 398,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\floriscornel__teams-mcp.tar.gz",
+   "bytes": 138289,
+   "sha256": "236f3e63e5f20d64d027c94afd39a669440bf00713baa98687f1ab5edc490b54",
+   "source": "https://codeload.github.com/floriscornel/teams-mcp/tar.gz/HEAD",
+   "seconds": 11.9,
+   "at": "2026-12-25T11:00:32"
+  },
+  "holo-host/holo-envoy": {
+   "num": 119,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Holo-Host__holo-envoy.tar.gz",
+   "bytes": 84876,
+   "sha256": "8fd9839a61ae0eabc1da97d86713d52f44a05dadc034d750a5ed61951caac2ee",
+   "source": "https://codeload.github.com/Holo-Host/holo-envoy/tar.gz/HEAD",
+   "seconds": 16.2,
+   "at": "2026-12-25T11:00:41"
+  },
+  "zsa233/frida-analykit": {
+   "num": 148,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ZSA233__frida-analykit.tar.gz",
+   "bytes": 519617,
+   "sha256": "db9e50239caf898d946b01722f20a4585866498e71f35f62eb7030441ccb9aca",
+   "source": "https://codeload.github.com/ZSA233/frida-analykit/tar.gz/HEAD",
+   "seconds": 18.3,
+   "at": "2026-12-25T11:00:48"
+  },
+  "infrec-cardinal/aaaworld": {
+   "num": 338,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\InfRec-Cardinal__AAAWorld.tar.gz",
+   "bytes": 1217122,
+   "sha256": "82bc7106e0901959652e6e8fa23e69d83989410f2e207b7c6107ab82b233a013",
+   "source": "https://codeload.github.com/InfRec-Cardinal/AAAWorld/tar.gz/HEAD",
+   "seconds": 19.6,
+   "at": "2026-12-25T11:00:53"
+  },
+  "techwolf-ai/ai-first-toolkit": {
+   "num": 345,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\techwolf-ai__ai-first-toolkit.tar.gz",
+   "bytes": 331881,
+   "sha256": "002f3976dc57541886d3249f771905ae9d1fe7da1517cedecf6557c26568c820",
+   "source": "https://codeload.github.com/techwolf-ai/ai-first-toolkit/tar.gz/HEAD",
+   "seconds": 17.1,
+   "at": "2026-12-25T11:00:58"
+  },
+  "alibaba-nlp/masksearch": {
+   "num": 427,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Alibaba-NLP__MaskSearch.tar.gz",
+   "bytes": 1345421,
+   "sha256": "d94455ccd92e0e883ba1f1be79e69c339e8f06202e46dd2579750e37ba543af6",
+   "source": "https://codeload.github.com/Alibaba-NLP/MaskSearch/tar.gz/HEAD",
+   "seconds": 32.9,
+   "at": "2026-12-25T11:01:21"
+  },
+  "aemrebarut/herdr-dagr": {
+   "num": 16,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\aemrebarut__herdr-dagr.tar.gz",
+   "bytes": 639024,
+   "sha256": "c9a49aa10d0c3c028af35ae561c5a9709b5f238b1664f6f2f45ca0399da94855",
+   "source": "https://codeload.github.com/aemrebarut/herdr-dagr/tar.gz/HEAD",
+   "seconds": 32.6,
+   "at": "2026-12-25T11:01:26"
+  },
+  "payram/payram-mcp": {
+   "num": 218,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\PayRam__payram-mcp.tar.gz",
+   "bytes": 523112,
+   "sha256": "c944a0c59f49d9c2311c1bd8b4a186050c3a0a25258e03484038174ea0cd2808",
+   "source": "https://codeload.github.com/PayRam/payram-mcp/tar.gz/HEAD",
+   "seconds": 37.8,
+   "at": "2026-12-25T11:01:36"
+  },
+  "js713-lab/sonic-match-mcp": {
+   "num": 446,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\js713-lab__sonic-match-mcp.tar.gz",
+   "bytes": 1193787,
+   "sha256": "fc53f1b8d96b6b36b0d3144549705e1a0b5e5dca6685fb3feece2aacc391a0b1",
+   "source": "https://codeload.github.com/js713-lab/sonic-match-mcp/tar.gz/HEAD",
+   "seconds": 22.9,
+   "at": "2026-12-25T11:01:49"
+  },
+  "w0h1v/mcp-virustotal": {
+   "num": 179,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\w0h1v__mcp-virustotal.tar.gz",
+   "bytes": 1090676,
+   "sha256": "d8ad3794b74be1dc376a7d69b02f5efbc51595e07567fb03ac3d1146d64c1309",
+   "source": "https://codeload.github.com/w0h1v/mcp-virustotal/tar.gz/HEAD",
+   "seconds": 37.4,
+   "at": "2026-12-25T11:02:01"
+  },
+  "vortiago/mcp-outline": {
+   "num": 27,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Vortiago__mcp-outline.tar.gz",
+   "bytes": 901297,
+   "sha256": "0ae353dfaa463f458059963422ab672bd50506f81878712ffad3d7994f4c412c",
+   "source": "https://codeload.github.com/Vortiago/mcp-outline/tar.gz/HEAD",
+   "seconds": 36.7,
+   "at": "2026-12-25T11:02:14"
+  },
+  "pacifio/ui": {
+   "num": 381,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\pacifio__ui.tar.gz",
+   "bytes": 217049,
+   "sha256": "f50bfb8651efafdb1dd9482a413aa25af7746099e99118bc83acae6560e1461e",
+   "source": "https://codeload.github.com/pacifio/ui/tar.gz/HEAD",
+   "seconds": 31.2,
+   "at": "2026-12-25T11:02:20"
+  },
+  "r2e-project/r2e": {
+   "num": 433,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\r2e-project__r2e.tar.gz",
+   "bytes": 958023,
+   "sha256": "394fff8c064474dcc18e5dae45502cdc71457dc20834b1334f28eb39ca18188d",
+   "source": "https://codeload.github.com/r2e-project/r2e/tar.gz/HEAD",
+   "seconds": 32.7,
+   "at": "2026-12-25T11:02:34"
+  },
+  "meshy-dev/meshy-3d-agent": {
+   "num": 31,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\meshy-dev__meshy-3d-agent.tar.gz",
+   "bytes": 353329,
+   "sha256": "9613abb928972357a2453231ed538d579ec15bd55679edcbc3b04b90cc567762",
+   "source": "https://codeload.github.com/meshy-dev/meshy-3d-agent/tar.gz/HEAD",
+   "seconds": 35.8,
+   "at": "2026-12-25T11:02:50"
+  },
+  "ertembiyik/xcslot": {
+   "num": 431,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ertembiyik__xcslot.tar.gz",
+   "bytes": 687886,
+   "sha256": "17d00af441a30b46cddbf75ed5157cfda12fe26dc3a6572197a4d0c4f6cbee4c",
+   "source": "https://codeload.github.com/ertembiyik/xcslot/tar.gz/HEAD",
+   "seconds": 45.3,
+   "at": "2026-12-25T11:03:12"
+  },
+  "crosleythomas/mirrorgpt": {
+   "num": 1,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\crosleythomas__MirrorGPT.tar.gz",
+   "bytes": 705484,
+   "sha256": "ac58a72e53c01b24b34b5e627dd4bee745b1b90bf67e320837462b9c97f00fd6",
+   "source": "https://codeload.github.com/crosleythomas/MirrorGPT/tar.gz/HEAD",
+   "seconds": 53.4,
+   "at": "2026-12-25T11:03:30"
+  },
+  "wladpaiva/aibitat": {
+   "num": 296,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\wladpaiva__aibitat.tar.gz",
+   "bytes": 520576,
+   "sha256": "1f0cf69e3056d99dcbdcaec556f83fc674b268cb63d2b02afb8c7b891c881e2d",
+   "source": "https://codeload.github.com/wladpaiva/aibitat/tar.gz/HEAD",
+   "seconds": 44.5,
+   "at": "2026-12-25T11:03:44"
+  },
+  "liangdabiao/tikhub_api_skill": {
+   "num": 500,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\liangdabiao__tikhub_api_skill.tar.gz",
+   "bytes": 593813,
+   "sha256": "526a98eb6b9505ed27534eda035e072064f42e14913c20718531604007df804c",
+   "source": "https://codeload.github.com/liangdabiao/tikhub_api_skill/tar.gz/HEAD",
+   "seconds": 49.5,
+   "at": "2026-12-25T11:04:05"
+  },
+  "opengradient/ghost": {
+   "num": 438,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\OpenGradient__ghost.tar.gz",
+   "bytes": 572266,
+   "sha256": "bad3087403254bce58442bffba1762f635e6c997e1706a499f05276f4a74470d",
+   "source": "https://codeload.github.com/OpenGradient/ghost/tar.gz/HEAD",
+   "seconds": 48.6,
+   "at": "2026-12-25T11:04:20"
+  },
+  "noemuch/bridge": {
+   "num": 238,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\noemuch__bridge.tar.gz",
+   "bytes": 850745,
+   "sha256": "c7d31f5500f3d1999315e3678ae361a11a51d7386bfafa4808e8f49de820e3b6",
+   "source": "https://codeload.github.com/noemuch/bridge/tar.gz/HEAD",
+   "seconds": 51.8,
+   "at": "2026-12-25T11:04:38"
+  },
+  "jdforsythe/forge": {
+   "num": 325,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\jdforsythe__forge.tar.gz",
+   "bytes": 1352755,
+   "sha256": "a8fe84a714b65988195cc5373077e9282119f68045017c84fc55cb269599b9fb",
+   "source": "https://codeload.github.com/jdforsythe/forge/tar.gz/HEAD",
+   "seconds": 37.9,
+   "at": "2026-12-25T11:04:49"
+  },
+  "nyrok/flompt": {
+   "num": 182,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Nyrok__flompt.tar.gz",
+   "bytes": 538607,
+   "sha256": "8e57d0fe4f8f96c5e263a8da38c089e38cebbed3ebc0ecb2d19f2cfed7942d98",
+   "source": "https://codeload.github.com/Nyrok/flompt/tar.gz/HEAD",
+   "seconds": 46.9,
+   "at": "2026-12-25T11:05:11"
+  },
+  "open-policy-agent/npm-opa-wasm": {
+   "num": 8,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\open-policy-agent__npm-opa-wasm.tar.gz",
+   "bytes": 346467,
+   "sha256": "73164ec9358b999c27180dee1ce81c9fe4fc00fc7212df0ad3a2f391bf3b5e97",
+   "source": "https://codeload.github.com/open-policy-agent/npm-opa-wasm/tar.gz/HEAD",
+   "seconds": 53.6,
+   "at": "2026-12-25T11:05:32"
+  },
+  "oldsuns/pi-open-tui": {
+   "num": 12,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\OldSuns__pi-open-tui.tar.gz",
+   "bytes": 343949,
+   "sha256": "59eeb337198e5c04ce067b976b06d9a0b05f6cd821f9de7ea14a704085a466a5",
+   "source": "https://codeload.github.com/OldSuns/pi-open-tui/tar.gz/HEAD",
+   "seconds": 42.7,
+   "at": "2026-12-25T11:05:37"
+  },
+  "gauge-sh/gauge-cli": {
+   "num": 116,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\gauge-sh__gauge-cli.tar.gz",
+   "bytes": 626480,
+   "sha256": "4765b021d79bc85b600f4c6d9a4372f97ed883331e7fc56d89e8ad8579009bc7",
+   "source": "https://codeload.github.com/gauge-sh/gauge-cli/tar.gz/HEAD",
+   "seconds": 34.2,
+   "at": "2026-12-25T11:05:46"
+  },
+  "intincrab/blueprint": {
+   "num": 349,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\intincrab__blueprint.tar.gz",
+   "bytes": 754464,
+   "sha256": "1ee4411561a50ac071df4eaf841aa13778d0f33f82d6fc63991d9fb403099563",
+   "source": "https://codeload.github.com/intincrab/blueprint/tar.gz/HEAD",
+   "seconds": 24.6,
+   "at": "2026-12-25T11:05:56"
+  },
+  "wulawulu/learn-claude-code-rs": {
+   "num": 94,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\wulawulu__learn-claude-code-rs.tar.gz",
+   "bytes": 1537712,
+   "sha256": "da60afe97d17d58b36afaaa95936e0fe622fa23cd76bac2a08bb234ba81b7fa2",
+   "source": "https://codeload.github.com/wulawulu/learn-claude-code-rs/tar.gz/HEAD",
+   "seconds": 27.1,
+   "at": "2026-12-25T11:06:04"
+  },
+  "liangdabiao/reddit_business_idea_validator": {
+   "num": 84,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\liangdabiao__Reddit_Business_Idea_Validator.tar.gz",
+   "bytes": 925697,
+   "sha256": "8dea088127fb879ebe84901d2d2a38a3e8dbd684997fd8c5da85acd08af7d363",
+   "source": "https://codeload.github.com/liangdabiao/Reddit_Business_Idea_Validator/tar.gz/HEAD",
+   "seconds": 42.3,
+   "at": "2026-12-25T11:06:28"
+  },
+  "volcengine/ark-cli": {
+   "num": 46,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\volcengine__ark-cli.tar.gz",
+   "bytes": 873476,
+   "sha256": "89ace68da5c53e748ff08fb727971768f8446ef7e92d5a3b822256c4fac02cb9",
+   "source": "https://codeload.github.com/volcengine/ark-cli/tar.gz/HEAD",
+   "seconds": 44.0,
+   "at": "2026-12-25T11:06:40"
+  },
+  "crawlscript/mmclaw": {
+   "num": 404,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\CrawlScript__MMClaw.tar.gz",
+   "bytes": 772652,
+   "sha256": "5234d490e633ea68594164740a402f475ecaed5b7b6445e56237868da51a789f",
+   "source": "https://codeload.github.com/CrawlScript/MMClaw/tar.gz/HEAD",
+   "seconds": 39.4,
+   "at": "2026-12-25T11:06:43"
+  },
+  "tommyzihao/openvino_tonypi": {
+   "num": 59,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\TommyZihao__openvino_tonypi.tar.gz",
+   "bytes": 2126224,
+   "sha256": "4d028f4351cc10531d36c94d972f751d6c42cf86edd5b00c83fa1702229564e2",
+   "source": "https://codeload.github.com/TommyZihao/openvino_tonypi/tar.gz/HEAD",
+   "seconds": 32.2,
+   "at": "2026-12-25T11:07:02"
+  },
+  "ksm26/langchain-for-llm-application-development": {
+   "num": 150,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ksm26__LangChain-for-LLM-Application-Development.tar.gz",
+   "bytes": 1586978,
+   "sha256": "a785f98dd0469e47bb427939209b64cf7e71f47ab0b6833441bd6f6f6aba3c2a",
+   "source": "https://codeload.github.com/ksm26/LangChain-for-LLM-Application-Development/tar.gz/HEAD",
+   "seconds": 35.4,
+   "at": "2026-12-25T11:07:16"
+  },
+  "neural-maze/agent-api-cookiecutter": {
+   "num": 54,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\neural-maze__agent-api-cookiecutter.tar.gz",
+   "bytes": 1843872,
+   "sha256": "326569222452e6db0d25f2c0ec9a2713f9299cf40ba8c139f0d813292b4099f0",
+   "source": "https://codeload.github.com/neural-maze/agent-api-cookiecutter/tar.gz/HEAD",
+   "seconds": 42.0,
+   "at": "2026-12-25T11:07:30"
+  },
+  "gustavonline/pi-desktop": {
+   "num": 380,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\gustavonline__pi-desktop.tar.gz",
+   "bytes": 452932,
+   "sha256": "dc95750cf15108014765e1ad1bd5dbb1e9e7548407e676c00e7d8d0987a26cce",
+   "source": "https://codeload.github.com/gustavonline/pi-desktop/tar.gz/HEAD",
+   "seconds": 39.4,
+   "at": "2026-12-25T11:07:45"
+  },
+  "future-house/bixbench": {
+   "num": 49,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Future-House__BixBench.tar.gz",
+   "bytes": 1343104,
+   "sha256": "fd537775fd3c5bb307e37a72d81b99f672e34d41a8c56228f094691d9027a02a",
+   "source": "https://codeload.github.com/Future-House/BixBench/tar.gz/HEAD",
+   "seconds": 41.0,
+   "at": "2026-12-25T11:07:57"
+  },
+  "rimagination/good-story": {
+   "num": 271,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Rimagination__good-story.tar.gz",
+   "bytes": 634639,
+   "sha256": "e6467cd7c96aed46cde2a8b7ea03262cf211767e444294c3f8f1f2fdb73121c7",
+   "source": "https://codeload.github.com/Rimagination/good-story/tar.gz/HEAD",
+   "seconds": 41.5,
+   "at": "2026-12-25T11:08:12"
+  },
+  "kevinelliott/agentpipe": {
+   "num": 86,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\kevinelliott__agentpipe.tar.gz",
+   "bytes": 1016778,
+   "sha256": "92a73d0c80b05512a6451a9614ebdc161f7878f8274e4ca88347b70af24df7c1",
+   "source": "https://codeload.github.com/kevinelliott/agentpipe/tar.gz/HEAD",
+   "seconds": 41.1,
+   "at": "2026-12-25T11:08:26"
+  },
+  "epheterson/applemusic-mcp": {
+   "num": 454,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\epheterson__applemusic-mcp.tar.gz",
+   "bytes": 839691,
+   "sha256": "64ed4309908361502ef9ba11e2a749a340885423f58e39132a4c9af584373ea8",
+   "source": "https://codeload.github.com/epheterson/applemusic-mcp/tar.gz/HEAD",
+   "seconds": 42.0,
+   "at": "2026-12-25T11:08:39"
+  },
+  "letta-ai/skills": {
+   "num": 13,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\letta-ai__skills.tar.gz",
+   "bytes": 967998,
+   "sha256": "c2ab48e1df947a19a469a1e61f9ad20625a265b1e8515d409593b926396d9519",
+   "source": "https://codeload.github.com/letta-ai/skills/tar.gz/HEAD",
+   "seconds": 41.8,
+   "at": "2026-12-25T11:08:56"
+  },
+  "coleam00/ai-transformation-workshop": {
+   "num": 460,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\coleam00__ai-transformation-workshop.tar.gz",
+   "bytes": 2011923,
+   "sha256": "a472bee2c32b7de936bb72b9fb6ac616d9f380026218a4565cbce0ad73cda48b",
+   "source": "https://codeload.github.com/coleam00/ai-transformation-workshop/tar.gz/HEAD",
+   "seconds": 44.9,
+   "at": "2026-12-25T11:09:14"
+  },
+  "aialt/awesome-mobile-agents": {
+   "num": 57,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\aialt__awesome-mobile-agents.tar.gz",
+   "bytes": 669478,
+   "sha256": "f2f5f99d4c59ed63497253f2fc18301bb207e3eda349441862f990ff847c490a",
+   "source": "https://codeload.github.com/aialt/awesome-mobile-agents/tar.gz/HEAD",
+   "seconds": 47.8,
+   "at": "2026-12-25T11:09:30"
+  },
+  "sockcymbal/questionimprover": {
+   "num": 310,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\sockcymbal__QuestionImprover.tar.gz",
+   "bytes": 1850932,
+   "sha256": "6c6af532eef6961ddde96a991baaca6444796b7c3c3f63060a3a496ffce18735",
+   "source": "https://codeload.github.com/sockcymbal/QuestionImprover/tar.gz/HEAD",
+   "seconds": 55.6,
+   "at": "2026-12-25T11:09:53"
+  },
+  "rusiaaman/chat.md": {
+   "num": 146,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\rusiaaman__chat.md.tar.gz",
+   "bytes": 1624310,
+   "sha256": "868e65bfd614007da11efbd982c0842206109fc9ee8b86da2fd10e9add4f4943",
+   "source": "https://codeload.github.com/rusiaaman/chat.md/tar.gz/HEAD",
+   "seconds": 51.8,
+   "at": "2026-12-25T11:10:12"
+  },
+  "dont-see-big-shark/caduceus": {
+   "num": 170,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\dont-see-big-shark__Caduceus.tar.gz",
+   "bytes": 2986982,
+   "sha256": "180bb55ab55419f2dd6b95216e0f6123cd3f117d20f9d3287ab704414aa14714",
+   "source": "https://codeload.github.com/dont-see-big-shark/Caduceus/tar.gz/HEAD",
+   "seconds": 58.5,
+   "at": "2026-12-25T11:10:31"
+  },
+  "ahacker-1/cre-agent-skills": {
+   "num": 87,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ahacker-1__cre-agent-skills.tar.gz",
+   "bytes": 2713459,
+   "sha256": "7e646adfac592b72fbef3db36d0c6d90e495e09a91d0e462b25d95955a714f31",
+   "source": "https://codeload.github.com/ahacker-1/cre-agent-skills/tar.gz/HEAD",
+   "seconds": 52.5,
+   "at": "2026-12-25T11:10:47"
+  },
+  "playful-rats/rats": {
+   "num": 422,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Playful-RATs__RATs.tar.gz",
+   "bytes": 2519666,
+   "sha256": "82673cd277ee114b63ddc13ef7e73e2e257515c028eced62024ca3d6b6414302",
+   "source": "https://codeload.github.com/Playful-RATs/RATs/tar.gz/HEAD",
+   "seconds": 50.9,
+   "at": "2026-12-25T11:11:12"
+  },
+  "aieducations/edumcp": {
+   "num": 254,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\aieducations__edumcp.tar.gz",
+   "bytes": 655256,
+   "sha256": "99880afc10ee28b3a3de99128c8bb994a61760044c42a35dfe860734fd856836",
+   "source": "https://codeload.github.com/aieducations/edumcp/tar.gz/HEAD",
+   "seconds": 56.7,
+   "at": "2026-12-25T11:11:28"
+  },
+  "owainlewis/neo": {
+   "num": 215,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\owainlewis__neo.tar.gz",
+   "bytes": 227496,
+   "sha256": "16b39ef85cfdf10b8e87f6f0a325c07a5a673fa32e4effa5abac02aca325e136",
+   "source": "https://codeload.github.com/owainlewis/neo/tar.gz/HEAD",
+   "seconds": 48.7,
+   "at": "2026-12-25T11:11:41"
+  },
+  "aditthyass/iloveagents": {
+   "num": 241,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\AditthyaSS__iloveAgents.tar.gz",
+   "bytes": 612865,
+   "sha256": "aac4e3f81c5e5fba452c2aa2e970f5041d62eac05630751d5ddc307c5332af40",
+   "source": "https://codeload.github.com/AditthyaSS/iloveAgents/tar.gz/HEAD",
+   "seconds": 42.8,
+   "at": "2026-12-25T11:12:02"
+  },
+  "merit-systems/awesome-agentic-commerce": {
+   "num": 266,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Merit-Systems__awesome-agentic-commerce.tar.gz",
+   "bytes": 2520037,
+   "sha256": "dea981dbbeb8e465233a8723280455b877b8b92625178c3792e020b14c8c0df8",
+   "source": "https://codeload.github.com/Merit-Systems/awesome-agentic-commerce/tar.gz/HEAD",
+   "seconds": 54.7,
+   "at": "2026-12-25T11:12:23"
+  },
+  "op7418/ai-desk-card": {
+   "num": 248,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\op7418__ai-desk-card.tar.gz",
+   "bytes": 220310,
+   "sha256": "621dd655fda6bf33d5de71e5e41b85ac9821c5de50f459c70a9ee5e4d3fe679f",
+   "source": "https://codeload.github.com/op7418/ai-desk-card/tar.gz/HEAD",
+   "seconds": 60.9,
+   "at": "2026-12-25T11:12:43"
+  },
+  "httpwaf/linuxsec": {
+   "num": 368,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\httpwaf__linuxsec.tar.gz",
+   "bytes": 2603,
+   "sha256": "cce2077b1dbeda3f15b635ae586d3d8f3872013e2097953cb6a8876ebff3cf22",
+   "source": "https://codeload.github.com/httpwaf/linuxsec/tar.gz/HEAD",
+   "seconds": 53.2,
+   "at": "2026-12-25T11:12:55"
+  },
+  "little51/agent-dev": {
+   "num": 29,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\little51__agent-dev.tar.gz",
+   "bytes": 2595138,
+   "sha256": "7c5e3e930dab470ba65849ed1a18ec091d1707a20ee8527d5621d3d1c871153e",
+   "source": "https://codeload.github.com/little51/agent-dev/tar.gz/HEAD",
+   "seconds": 52.0,
+   "at": "2026-12-25T11:13:18"
+  },
+  "aws-bench/aws-bench": {
+   "num": 256,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\aws-bench__aws-bench.tar.gz",
+   "bytes": 1318359,
+   "sha256": "5dbc29ca17cb0e45faad0d32ca31c2b7d4df7487f1f3bcdbbce60b80b039cd32",
+   "source": "https://codeload.github.com/aws-bench/aws-bench/tar.gz/HEAD",
+   "seconds": 63.8,
+   "at": "2026-12-25T11:13:47"
+  },
+  "yklovepython/halfsize": {
+   "num": 81,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\YKLovePython__halfsize.tar.gz",
+   "bytes": 1844894,
+   "sha256": "846e8941ea63866e2c1e317d304c171c544aa7e1db1ec1337c7701518d99ffa5",
+   "source": "https://codeload.github.com/YKLovePython/halfsize/tar.gz/HEAD",
+   "seconds": 64.9,
+   "at": "2026-12-25T11:14:02"
+  },
+  "embabel/tripper": {
+   "num": 318,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\embabel__tripper.tar.gz",
+   "bytes": 2391067,
+   "sha256": "920bce84d5b0f26ca48e75196d709dec87dcbadeb0418fae03df322397e137a9",
+   "source": "https://codeload.github.com/embabel/tripper/tar.gz/HEAD",
+   "seconds": 72.1,
+   "at": "2026-12-25T11:14:32"
+  },
+  "dansugc/reelclaw": {
+   "num": 140,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\dansugc__reelclaw.tar.gz",
+   "bytes": 23329,
+   "sha256": "fd14eebd7938687e012d67b8c35a1870ac80b3554f5b2fdc079f0e3b8ae7b422",
+   "source": "https://codeload.github.com/dansugc/reelclaw/tar.gz/HEAD",
+   "seconds": 59.0,
+   "at": "2026-12-25T11:14:46"
+  },
+  "oscar-williams/dsh-deepcanary": {
+   "num": 24,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Oscar-Williams__dsh-deepcanary.tar.gz",
+   "bytes": 853736,
+   "sha256": "b97af2e6f67c98b673767e15182348e44c1216e6bbf9c409ef75871d2266061f",
+   "source": "https://codeload.github.com/Oscar-Williams/dsh-deepcanary/tar.gz/HEAD",
+   "seconds": 61.5,
+   "at": "2026-12-25T11:15:03"
+  },
+  "intelligent-internet/commonground": {
+   "num": 403,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Intelligent-Internet__CommonGround.tar.gz",
+   "bytes": 1405308,
+   "sha256": "94f043bd6116377667578d05eddc938f6e897bdbad05f6fd6982c32a95a9d8f9",
+   "source": "https://codeload.github.com/Intelligent-Internet/CommonGround/tar.gz/HEAD",
+   "seconds": 59.2,
+   "at": "2026-12-25T11:15:37"
+  },
+  "arcadia-1/gmoverid-skill": {
+   "num": 377,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Arcadia-1__gmoverid-skill.tar.gz",
+   "bytes": 2758614,
+   "sha256": "373cd10143228d8b99bfd59ba50c8f8185184799ce38d425439f2e032ea645eb",
+   "source": "https://codeload.github.com/Arcadia-1/gmoverid-skill/tar.gz/HEAD",
+   "seconds": 68.6,
+   "at": "2026-12-25T11:15:55"
+  },
+  "yofine/skills": {
+   "num": 322,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\yofine__skills.tar.gz",
+   "bytes": 2978355,
+   "sha256": "1cda51e3165c68a70c5f2817eab7708b004ae20c368e5b289d7378af2bcc75a6",
+   "source": "https://codeload.github.com/yofine/skills/tar.gz/HEAD",
+   "seconds": 74.9,
+   "at": "2026-12-25T11:16:25"
+  },
+  "cookiespiggy/agentic-rl": {
+   "num": 207,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\cookiespiggy__agentic-rl.tar.gz",
+   "bytes": 1952894,
+   "sha256": "a9ba8f504bd00c301b049c77e2f5afa37e266f92877febc13af050b6d2d1ab90",
+   "source": "https://codeload.github.com/cookiespiggy/agentic-rl/tar.gz/HEAD",
+   "seconds": 57.6,
+   "at": "2026-12-25T11:16:39"
+  },
+  "9929y/genai-mesh-gradient": {
+   "num": 445,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\9929y__genai-mesh-gradient.tar.gz",
+   "bytes": 244019,
+   "sha256": "5d47276f98c6deb413fefc0865f5090f2585ffd652c0dcee6fafc02bc90ce1e6",
+   "source": "https://codeload.github.com/9929y/genai-mesh-gradient/tar.gz/HEAD",
+   "seconds": 54.3,
+   "at": "2026-12-25T11:16:56"
+  },
+  "heyvhuang/copybook-skills": {
+   "num": 114,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Heyvhuang__copybook-skills.tar.gz",
+   "bytes": 1849250,
+   "sha256": "5bacc529d9291378bfd60ee8ac0dcd26b16934dd6b8802745d031be60820d1a3",
+   "source": "https://codeload.github.com/Heyvhuang/copybook-skills/tar.gz/HEAD",
+   "seconds": 55.7,
+   "at": "2026-12-25T11:17:21"
+  },
+  "achuan-2/siyuan-plugin-copilot": {
+   "num": 40,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Achuan-2__siyuan-plugin-copilot.tar.gz",
+   "bytes": 852460,
+   "sha256": "85f52145cd9fb159ded0351fa4b2acf8375cc7f1f9f5d677820359ce454980a5",
+   "source": "https://codeload.github.com/Achuan-2/siyuan-plugin-copilot/tar.gz/HEAD",
+   "seconds": 54.1,
+   "at": "2026-12-25T11:17:38"
+  },
+  "jaz-lang/jaz": {
+   "num": 416,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\jaz-lang__jaz.tar.gz",
+   "bytes": 923733,
+   "sha256": "e7145a2fca4c6fef436ca6b2c3d46ae4e4b6e2c203ff1444b980be8ace3195f4",
+   "source": "https://codeload.github.com/jaz-lang/jaz/tar.gz/HEAD",
+   "seconds": 63.7,
+   "at": "2026-12-25T11:18:00"
+  },
+  "zseven-w/codex-openpencil": {
+   "num": 120,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ZSeven-W__codex-openpencil.tar.gz",
+   "bytes": 3144690,
+   "sha256": "b2cd2b246a17981d7f61a5b8a6f6fd306d98932c2fe44a3da879e044d5230ebe",
+   "source": "https://codeload.github.com/ZSeven-W/codex-openpencil/tar.gz/HEAD",
+   "seconds": 62.6,
+   "at": "2026-12-25T11:18:28"
+  },
+  "leonzzz435/garmin-ai-coach": {
+   "num": 236,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\leonzzz435__garmin-ai-coach.tar.gz",
+   "bytes": 1034664,
+   "sha256": "526b8e12272c1be0f6aed1a1600b74a2fe9354984bd01e5b91183a11badd1c1b",
+   "source": "https://codeload.github.com/leonzzz435/garmin-ai-coach/tar.gz/HEAD",
+   "seconds": 62.0,
+   "at": "2026-12-25T11:18:44"
+  },
+  "however-yir/knowledgeops-agent": {
+   "num": 133,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\however-yir__knowledgeops-agent.tar.gz",
+   "bytes": 1777375,
+   "sha256": "b19ddbeff5d3e588cd5c5666a989cf2b3034e8f77bd7839176894ae70dede39c",
+   "source": "https://codeload.github.com/however-yir/knowledgeops-agent/tar.gz/HEAD",
+   "seconds": 50.4,
+   "at": "2026-12-25T11:18:58"
+  },
+  "ahmedbenaw/pstack": {
+   "num": 391,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ahmedbenaw__pstack.tar.gz",
+   "bytes": 3295575,
+   "sha256": "33bf8f05d96e8643b96d65d4bbe4b2b85a0282382456d1c07f64d961391e1273",
+   "source": "https://codeload.github.com/ahmedbenaw/pstack/tar.gz/HEAD",
+   "seconds": 67.6,
+   "at": "2026-12-25T11:19:36"
+  },
+  "ibm-granite-community/granite-retrieval-agent": {
+   "num": 158,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ibm-granite-community__granite-retrieval-agent.tar.gz",
+   "bytes": 3479126,
+   "sha256": "6b12dc90219feae23470d2342a096ee72647e21f841cefe6d687fad5fda0ed34",
+   "source": "https://codeload.github.com/ibm-granite-community/granite-retrieval-agent/tar.gz/HEAD",
+   "seconds": 81.0,
+   "at": "2026-12-25T11:20:06"
+  },
+  "shadowswaps/rea-reconstruction-companion": {
+   "num": 437,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ShadowSwaps__REA-Reconstruction-Companion.tar.gz",
+   "bytes": 2879294,
+   "sha256": "08655d668df916ae6177d392e4e64ae585f5973e4d8b91ac3948c45f282360f0",
+   "source": "https://codeload.github.com/ShadowSwaps/REA-Reconstruction-Companion/tar.gz/HEAD",
+   "seconds": 82.7,
+   "at": "2026-12-25T11:20:21"
+  },
+  "elkar-ai/elkar-a2a": {
+   "num": 362,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\elkar-ai__elkar-a2a.tar.gz",
+   "bytes": 3515001,
+   "sha256": "812a4783f30db6202533c1ba68d2f2de27a5b24b1f5f0967a034cb709a752243",
+   "source": "https://codeload.github.com/elkar-ai/elkar-a2a/tar.gz/HEAD",
+   "seconds": 71.5,
+   "at": "2026-12-25T11:20:57"
+  },
+  "qnguyen3/docpixie": {
+   "num": 319,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\qnguyen3__docpixie.tar.gz",
+   "bytes": 431746,
+   "sha256": "bec1de5013a5a4b164e9da6e0b495a63b15bf27a149e9a7f576c4b2874e41d43",
+   "source": "https://codeload.github.com/qnguyen3/docpixie/tar.gz/HEAD",
+   "seconds": 60.5,
+   "at": "2026-12-25T11:21:08"
+  },
+  "yuema137/pairtex": {
+   "num": 174,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\yuema137__PairTeX.tar.gz",
+   "bytes": 10604310,
+   "sha256": "b68f633a0231695317255bfa43ec4329bc2aca3117a20791d866e5bd9be6e097",
+   "source": "https://codeload.github.com/yuema137/PairTeX/tar.gz/HEAD",
+   "seconds": 81.3,
+   "at": "2026-12-25T11:21:44"
+  },
+  "professionalwiki/mediawiki-mcp-server": {
+   "num": 202,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ProfessionalWiki__MediaWiki-MCP-Server.tar.gz",
+   "bytes": 661541,
+   "sha256": "83d693d9a7cdf6c2bdb5cdb92e52a34d5f695e9a862b2ab109eb4317d353c200",
+   "source": "https://codeload.github.com/ProfessionalWiki/MediaWiki-MCP-Server/tar.gz/HEAD",
+   "seconds": 61.9,
+   "at": "2026-12-25T11:22:01"
+  },
+  "bramwalet/subliminal.bundle": {
+   "num": 267,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\bramwalet__Subliminal.bundle.tar.gz",
+   "bytes": 2020143,
+   "sha256": "6496a4c3b4fba7c20b1e800e4f4303dc152091a8f1f5f9b75fdeb52b5835e507",
+   "source": "https://codeload.github.com/bramwalet/Subliminal.bundle/tar.gz/HEAD",
+   "seconds": 72.5,
+   "at": "2026-12-25T11:22:23"
+  },
+  "shenjianan97/persistent-agent-runtime": {
+   "num": 461,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\shenjianan97__persistent-agent-runtime.tar.gz",
+   "bytes": 2060939,
+   "sha256": "63d28a3c5acd0c0acc6721d9951adfe367fbf342518a5b26a0f8fc43ffbfe888",
+   "source": "https://codeload.github.com/shenjianan97/persistent-agent-runtime/tar.gz/HEAD",
+   "seconds": 63.5,
+   "at": "2026-12-25T11:22:51"
+  },
+  "keithligh/hk-traffic-intelligence": {
+   "num": 496,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\keithligh__hk-traffic-intelligence.tar.gz",
+   "bytes": 3149788,
+   "sha256": "25c2ead6635cc257b6a8ba460e109088f1b7164e0aa099a78e8925dd2b1b00d4",
+   "source": "https://codeload.github.com/keithligh/hk-traffic-intelligence/tar.gz/HEAD",
+   "seconds": 84.8,
+   "at": "2026-12-25T11:23:28"
+  },
+  "aaddrick/building-with-typesafe-jev": {
+   "num": 145,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\aaddrick__building-with-typesafe-jev.tar.gz",
+   "bytes": 2893181,
+   "sha256": "3b60420216ef6c0cc8b296aba2b00a80f006cd9bceb869048b656d7da0aafa03",
+   "source": "https://codeload.github.com/aaddrick/building-with-typesafe-jev/tar.gz/HEAD",
+   "seconds": 81.8,
+   "at": "2026-12-25T11:23:53"
+  },
+  "baai-agents/gpa-lm": {
+   "num": 98,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\BAAI-Agents__GPA-LM.tar.gz",
+   "bytes": 1864795,
+   "sha256": "45608c67e2747c20210d0b4d1fd065b977eee1e518463db40a9c5246d474651e",
+   "source": "https://codeload.github.com/BAAI-Agents/GPA-LM/tar.gz/HEAD",
+   "seconds": 71.5,
+   "at": "2026-12-25T11:24:09"
+  },
+  "gcampton/agent-pixels": {
+   "num": 276,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\gcampton__Agent-Pixels.tar.gz",
+   "bytes": 4059653,
+   "sha256": "3a9f17c0b17ce3def4d0da15c5a85d538a8b8cd8db48c68657dccd097f08dba2",
+   "source": "https://codeload.github.com/gcampton/Agent-Pixels/tar.gz/HEAD",
+   "seconds": 65.6,
+   "at": "2026-12-25T11:24:36"
+  },
+  "l-forster/open-jet": {
+   "num": 307,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\L-Forster__open-jet.tar.gz",
+   "bytes": 2196328,
+   "sha256": "a92587fe2938df3d961f3a527129c55ea7978aa933f56751dc1fdc74b668755d",
+   "source": "https://codeload.github.com/L-Forster/open-jet/tar.gz/HEAD",
+   "seconds": 64.7,
+   "at": "2026-12-25T11:24:59"
+  },
+  "probabl-ai/skore-skills": {
+   "num": 301,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\probabl-ai__skore-skills.tar.gz",
+   "bytes": 2599086,
+   "sha256": "d692d6086f5637ae422c4a296a38a3fc583db9aec98623e711975c0464635bc9",
+   "source": "https://codeload.github.com/probabl-ai/skore-skills/tar.gz/HEAD",
+   "seconds": 75.8,
+   "at": "2026-12-25T11:25:32"
+  },
+  "dzcmemory-web/bazi-ziwei-skills": {
+   "num": 311,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\dzcmemory-web__bazi-ziwei-skills.tar.gz",
+   "bytes": 1272688,
+   "sha256": "53d24fdffd8fb9cbc990b3950ff63345b9b033c1513457dca181d8ef020bb4b9",
+   "source": "https://codeload.github.com/dzcmemory-web/bazi-ziwei-skills/tar.gz/HEAD",
+   "seconds": 113.1,
+   "at": "2026-12-25T11:26:31"
+  },
+  "opena2a-org/damn-vulnerable-ai-agent": {
+   "num": 242,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\opena2a-org__damn-vulnerable-ai-agent.tar.gz",
+   "bytes": 2807961,
+   "sha256": "bf459341672befd6fc0dea0a0484aee57e3b66b30fcfb17ea83ab71183d7d01c",
+   "source": "https://codeload.github.com/opena2a-org/damn-vulnerable-ai-agent/tar.gz/HEAD",
+   "seconds": 123.4,
+   "at": "2026-12-25T11:27:04"
+  },
+  "egma-ai/jev-code-reviewer": {
+   "num": 498,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\egma-ai__jev-code-reviewer.tar.gz",
+   "bytes": 1929005,
+   "sha256": "7563606478a96da56e9729883e1147492de674b94812ea3b041a320c7152c343",
+   "source": "https://codeload.github.com/egma-ai/jev-code-reviewer/tar.gz/HEAD",
+   "seconds": 111.5,
+   "at": "2026-12-25T11:27:35"
+  },
+  "openclaw/clawscan": {
+   "num": 212,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\openclaw__clawscan.tar.gz",
+   "bytes": 1893506,
+   "sha256": "ed8e2df0c4b0b19504c96413914295e121dd506aa1a9ae61ca311167c25d6151",
+   "source": "https://codeload.github.com/openclaw/clawscan/tar.gz/HEAD",
+   "seconds": 74.0,
+   "at": "2026-12-25T11:27:47"
+  },
+  "raullenchai/vnsh": {
+   "num": 253,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\raullenchai__vnsh.tar.gz",
+   "bytes": 1539375,
+   "sha256": "9f3a6b96d02cbf193d87dc5d58b1087d98bfd8450f6f21fd4b8fa7b1e5b56522",
+   "source": "https://codeload.github.com/raullenchai/vnsh/tar.gz/HEAD",
+   "seconds": 60.5,
+   "at": "2026-12-25T11:28:11"
+  },
+  "milind-soni/openmausbot-teams": {
+   "num": 234,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\milind-soni__openmausbot-teams.tar.gz",
+   "bytes": 3003201,
+   "sha256": "3a0c2d417a93da3f492be00c644a4218e9a280d6d212515e311aa1a515fc831b",
+   "source": "https://codeload.github.com/milind-soni/openmausbot-teams/tar.gz/HEAD",
+   "seconds": 42.9,
+   "at": "2026-12-25T11:28:24"
+  },
+  "yzlnew/infra-skills": {
+   "num": 143,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\yzlnew__infra-skills.tar.gz",
+   "bytes": 2199473,
+   "sha256": "6d331c9ef5e018de61e03c3f80d93c38926c93856c28ddd94fb75221abcc7009",
+   "source": "https://codeload.github.com/yzlnew/infra-skills/tar.gz/HEAD",
+   "seconds": 45.0,
+   "at": "2026-12-25T11:28:37"
+  },
+  "adsorgcn/workbuddy": {
+   "num": 399,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\adsorgcn__WorkBuddy.tar.gz",
+   "bytes": 3528284,
+   "sha256": "31936a4238a9a8b8336e25b85633461870dc8fa7c7ee8e080c0d1a67583fa6bd",
+   "source": "https://codeload.github.com/adsorgcn/WorkBuddy/tar.gz/HEAD",
+   "seconds": 59.6,
+   "at": "2026-12-25T11:29:11"
+  },
+  "robotbird/piwork": {
+   "num": 34,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\robotbird__piwork.tar.gz",
+   "bytes": 2977212,
+   "sha256": "8dc868761cb44bc75935d05e349fdb7f756379212555eef447c419be36ff84fb",
+   "source": "https://codeload.github.com/robotbird/piwork/tar.gz/HEAD",
+   "seconds": 56.9,
+   "at": "2026-12-25T11:29:21"
+  },
+  "polylint/uncomment": {
+   "num": 472,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\polylint__uncomment.tar.gz",
+   "bytes": 587880,
+   "sha256": "d00325ad29a09b905234a0a6fc85a7656f664fc7771ca02642565603ec444e6c",
+   "source": "https://codeload.github.com/polylint/uncomment/tar.gz/HEAD",
+   "seconds": 45.3,
+   "at": "2026-12-25T11:29:23"
+  },
+  "vitalops/datatune": {
+   "num": 477,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\vitalops__datatune.tar.gz",
+   "bytes": 1239919,
+   "sha256": "cf89fb000572dd67b7d585afc8e473f18520eb0f5d077833ce4d13cc20b4d329",
+   "source": "https://codeload.github.com/vitalops/datatune/tar.gz/HEAD",
+   "seconds": 27.4,
+   "at": "2026-12-25T11:29:39"
+  },
+  "hesper-labs/owly": {
+   "num": 354,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Hesper-Labs__owly.tar.gz",
+   "bytes": 4179719,
+   "sha256": "d72a05408f67398a3c169c52c30bba55b6ba9fc82d40cc570c35e26f01be5543",
+   "source": "https://codeload.github.com/Hesper-Labs/owly/tar.gz/HEAD",
+   "seconds": 198.9,
+   "at": "2026-12-25T11:32:40"
+  },
+  "byt3bl33d3r/figaro": {
+   "num": 281,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\byt3bl33d3r__figaro.tar.gz",
+   "bytes": 3880488,
+   "sha256": "2607af7dc9e2d40650a01c1c1bde2cb82bbc08b428ae8caa5aae3eb537cfe63c",
+   "source": "https://codeload.github.com/byt3bl33d3r/figaro/tar.gz/HEAD",
+   "seconds": 204.2,
+   "at": "2026-12-25T11:32:50"
+  },
+  "isenglab/awesome-self-evolving-coding-agents": {
+   "num": 273,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\iSEngLab__Awesome-Self-Evolving-Coding-Agents.tar.gz",
+   "bytes": 2660752,
+   "sha256": "84c7acf4c0635d47a9e6b54aba0b379417c8aa1650d6ed2cf5ee10ae9e923c0c",
+   "source": "https://codeload.github.com/iSEngLab/Awesome-Self-Evolving-Coding-Agents/tar.gz/HEAD",
+   "seconds": 197.4,
+   "at": "2026-12-25T11:32:59"
+  },
+  "jinghao-leon/dsh-alpha-desk": {
+   "num": 289,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\JingHao-Leon__dsh-alpha-desk.tar.gz",
+   "bytes": 3164700,
+   "sha256": "dd5f8fe8af5963e66df7fc4508b98b9733ce0748ccee39e6b77d8d70946636ca",
+   "source": "https://codeload.github.com/JingHao-Leon/dsh-alpha-desk/tar.gz/HEAD",
+   "seconds": 42.8,
+   "at": "2026-12-25T11:33:23"
+  },
+  "littlelittlecloud/stepwise": {
+   "num": 51,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\LittleLittleCloud__StepWise.tar.gz",
+   "bytes": 4449798,
+   "sha256": "69d416fe5a14f6c00342a09c6c113cf901c06b1ce91f4d46d37502ffde9f9b9d",
+   "source": "https://codeload.github.com/LittleLittleCloud/StepWise/tar.gz/HEAD",
+   "seconds": 51.9,
+   "at": "2026-12-25T11:33:42"
+  },
+  "hermes-labs-ai/lintlang": {
+   "num": 308,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\hermes-labs-ai__lintlang.tar.gz",
+   "bytes": 2576594,
+   "sha256": "5d10acf1791c3c4ae3167b8270d4cc8e9025559136cd33164c607013ab4bfc25",
+   "source": "https://codeload.github.com/hermes-labs-ai/lintlang/tar.gz/HEAD",
+   "seconds": 54.7,
+   "at": "2026-12-25T11:33:59"
+  },
+  "inter-science/codeevolve": {
+   "num": 3,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\inter-science__codeevolve.tar.gz",
+   "bytes": 4329473,
+   "sha256": "7df5a3da4b05bc949e892afe0223cd6d9627020189cf6f845f98baa52af33245",
+   "source": "https://codeload.github.com/inter-science/codeevolve/tar.gz/HEAD",
+   "seconds": 53.1,
+   "at": "2026-12-25T11:34:18"
+  },
+  "bybit-exchange/kaas": {
+   "num": 344,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\bybit-exchange__kaas.tar.gz",
+   "bytes": 3211842,
+   "sha256": "43cae25573adde69d90e8bd94b1731df743ff6301a751ba01f441353b29c88d7",
+   "source": "https://codeload.github.com/bybit-exchange/kaas/tar.gz/HEAD",
+   "seconds": 54.5,
+   "at": "2026-12-25T11:34:37"
+  },
+  "femto/minion": {
+   "num": 456,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\femto__minion.tar.gz",
+   "bytes": 2557089,
+   "sha256": "ce4f30c6ab2d9935939fee54bbc7ddc5ec25f8f334b22863d58356fbbb67d74d",
+   "source": "https://codeload.github.com/femto/minion/tar.gz/HEAD",
+   "seconds": 80.4,
+   "at": "2026-12-25T11:35:20"
+  },
+  "code-on-sunday/slide-deck-generator": {
+   "num": 409,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\code-on-sunday__slide-deck-generator.tar.gz",
+   "bytes": 2517447,
+   "sha256": "b8953b3c939c18a17526dd1a43d4cb54290be46c75850e47401f9db4ddf6b29c",
+   "source": "https://codeload.github.com/code-on-sunday/slide-deck-generator/tar.gz/HEAD",
+   "seconds": 72.5,
+   "at": "2026-12-25T11:35:31"
+  },
+  "nwiizo/ccswarm": {
+   "num": 233,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\nwiizo__ccswarm.tar.gz",
+   "bytes": 344042,
+   "sha256": "11dd4dec7231d8bdc9e2763f89d56c68363100af1af9a9b511f05dcf02f113b1",
+   "source": "https://codeload.github.com/nwiizo/ccswarm/tar.gz/HEAD",
+   "seconds": 82.6,
+   "at": "2026-12-25T11:36:01"
+  },
+  "essamamdani/openclaw-coolify": {
+   "num": 259,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\essamamdani__openclaw-coolify.tar.gz",
+   "bytes": 5235310,
+   "sha256": "d84eed80e2953d6616cf6defc364b5420a9915f4956abd5e0aba41da8c2d2c64",
+   "source": "https://codeload.github.com/essamamdani/openclaw-coolify/tar.gz/HEAD",
+   "seconds": 92.3,
+   "at": "2026-12-25T11:36:53"
+  },
+  "ro-anderson/multi-agent-rag-customer-support": {
+   "num": 490,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ro-anderson__multi-agent-rag-customer-support.tar.gz",
+   "bytes": 5236917,
+   "sha256": "0108e344e307452171eaeaadcc3311b4aaf29cdc432dba5fa54367918a8ec519",
+   "source": "https://codeload.github.com/ro-anderson/multi-agent-rag-customer-support/tar.gz/HEAD",
+   "seconds": 110.9,
+   "at": "2026-12-25T11:37:22"
+  },
+  "opendatabox/memorydata": {
+   "num": 370,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\OpenDataBox__MemoryData.tar.gz",
+   "bytes": 4770491,
+   "sha256": "0b69076450a396ebcfe463d9fbe0561a67b38ec80bfea83d845d7ba583165dc4",
+   "source": "https://codeload.github.com/OpenDataBox/MemoryData/tar.gz/HEAD",
+   "seconds": 88.6,
+   "at": "2026-12-25T11:37:58"
+  },
+  "block/rce-agent": {
+   "num": 420,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\block__rce-agent.tar.gz",
+   "bytes": 41315,
+   "sha256": "34d84db855d59d00d0a91a44e7d9e304a3a4336e98d0af96b823cac51e7e8b42",
+   "source": "https://codeload.github.com/block/rce-agent/tar.gz/HEAD",
+   "seconds": 89.8,
+   "at": "2026-12-25T11:38:22"
+  },
+  "jessfraz/beep-boop": {
+   "num": 155,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\jessfraz__beep-boop.tar.gz",
+   "bytes": 1026365,
+   "sha256": "0346f69f03525bc0d8a015439eda1c7a3dd976637033bcfecd2432b662a1a4fa",
+   "source": "https://codeload.github.com/jessfraz/beep-boop/tar.gz/HEAD",
+   "seconds": 85.2,
+   "at": "2026-12-25T11:38:47"
+  },
+  "inhwanbae/singulartrajectory": {
+   "num": 283,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\InhwanBae__SingularTrajectory.tar.gz",
+   "bytes": 4787424,
+   "sha256": "63b786d5cc570ef18b6b7c6e349c12acec38f9767eb6a2beaabc4963b9102d53",
+   "source": "https://codeload.github.com/InhwanBae/SingularTrajectory/tar.gz/HEAD",
+   "seconds": 76.8,
+   "at": "2026-12-25T11:39:20"
+  },
+  "openjiuwen-ai/agent-protocol": {
+   "num": 6,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\openJiuwen-ai__agent-protocol.tar.gz",
+   "bytes": 2347845,
+   "sha256": "81e30a8f7d128c63f547d60c95faba40832e6a2e241edd56e1200f7c1f6f2815",
+   "source": "https://codeload.github.com/openJiuwen-ai/agent-protocol/tar.gz/HEAD",
+   "seconds": 253.4,
+   "at": "2026-12-25T11:42:40"
+  },
+  "weixiangyan/clinicallab": {
+   "num": 282,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\WeixiangYAN__ClinicalLab.tar.gz",
+   "bytes": 5827687,
+   "sha256": "f671c72f7ea8ee60c6a3ca7eb97ed7d1d2f67b5ef47581370324e003dab8611e",
+   "source": "https://codeload.github.com/WeixiangYAN/ClinicalLab/tar.gz/HEAD",
+   "seconds": 274.5,
+   "at": "2026-12-25T11:43:28"
+  },
+  "eschatialabs/localdive": {
+   "num": 72,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\EschatiaLabs__localdive.tar.gz",
+   "bytes": 1968755,
+   "sha256": "8d39f2540dc0d49f70b2d1d50a74f85b628e11460eb967ff05f2a5f03fcab786",
+   "source": "https://codeload.github.com/EschatiaLabs/localdive/tar.gz/HEAD",
+   "seconds": 310.3,
+   "at": "2026-12-25T11:44:34"
+  },
+  "tardo/odooterminal": {
+   "num": 347,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Tardo__OdooTerminal.tar.gz",
+   "bytes": 760145,
+   "sha256": "f4975155dfa25ae053e6b3dcd7ca8a33fb3abfb4a768827f6d9fc14cae0a6dff",
+   "source": "https://codeload.github.com/Tardo/OdooTerminal/tar.gz/HEAD",
+   "seconds": 147.9,
+   "at": "2026-12-25T11:45:08"
+  },
+  "techdufus/openkanban": {
+   "num": 35,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\TechDufus__openkanban.tar.gz",
+   "bytes": 3448725,
+   "sha256": "c909535a49059fb70745c52d35fe11bbb9ef6bbf05da31469a46fa3361ef421c",
+   "source": "https://codeload.github.com/TechDufus/openkanban/tar.gz/HEAD",
+   "seconds": 145.7,
+   "at": "2026-12-25T11:45:54"
+  },
+  "ry-ops/proxmox-mcp-server": {
+   "num": 23,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ry-ops__proxmox-mcp-server.tar.gz",
+   "bytes": 2650327,
+   "sha256": "4908a7e3342d7f3232ea449644afa668d3c817b9a51e62f4431981ac4229c499",
+   "source": "https://codeload.github.com/ry-ops/proxmox-mcp-server/tar.gz/HEAD",
+   "seconds": 56.6,
+   "at": "2026-12-25T12:10:24"
+  },
+  "lucianodiisouza/flecha-browser": {
+   "num": 167,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\lucianodiisouza__flecha-browser.tar.gz",
+   "bytes": 4692674,
+   "sha256": "f923be6298fc3f62cd09be29199a74ef65370f02635fcd00b49bb822721184c0",
+   "source": "https://codeload.github.com/lucianodiisouza/flecha-browser/tar.gz/HEAD",
+   "seconds": 91.3,
+   "at": "2026-12-25T12:10:59"
+  },
+  "ambient-code/agentready": {
+   "num": 130,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ambient-code__agentready.tar.gz",
+   "bytes": 4140180,
+   "sha256": "2581b77830c968ab86dd4d022057b9701fb88488a0ca85c0a1e1a86f52bfae80",
+   "source": "https://codeload.github.com/ambient-code/agentready/tar.gz/HEAD",
+   "seconds": 116.0,
+   "at": "2026-12-25T12:11:24"
+  },
+  "zaixizhang/stella": {
+   "num": 101,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\zaixizhang__STELLA.tar.gz",
+   "bytes": 2778721,
+   "sha256": "46de5e2b40e26811c9784449aa5f9b7e1469781a599bfbd444d8df82cc53d530",
+   "source": "https://codeload.github.com/zaixizhang/STELLA/tar.gz/HEAD",
+   "seconds": 40.2,
+   "at": "2026-12-25T12:16:16"
+  },
+  "mars-eai/robofactory": {
+   "num": 274,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\MARS-EAI__RoboFactory.tar.gz",
+   "bytes": 4944726,
+   "sha256": "e8bbf3bd9325948779699338969cbb95e9645887d43a7b192c37763947e69e9f",
+   "source": "https://codeload.github.com/MARS-EAI/RoboFactory/tar.gz/HEAD",
+   "seconds": 53.2,
+   "at": "2026-12-25T12:16:29"
+  },
+  "mrphrazer/binary-cartography": {
+   "num": 288,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\mrphrazer__binary-cartography.tar.gz",
+   "bytes": 8045617,
+   "sha256": "809ca7d2899be41639f915cdafb82d8153d0c34a8fb6bd6b3cb8d08352a69271",
+   "source": "https://codeload.github.com/mrphrazer/binary-cartography/tar.gz/HEAD",
+   "seconds": 88.9,
+   "at": "2026-12-25T12:17:05"
+  },
+  "chinmayshringi/microfish-en": {
+   "num": 389,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ChinmayShringi__MicroFish-En.tar.gz",
+   "bytes": 7094945,
+   "sha256": "72e4fdf0deb96ec55b6ac17dc4f4b4a69705526c8032a303447ec7cb31754f65",
+   "source": "https://codeload.github.com/ChinmayShringi/MicroFish-En/tar.gz/HEAD",
+   "seconds": 63.0,
+   "at": "2026-12-25T12:17:36"
+  },
+  "eugenepyvovarov/codeagentsmobile": {
+   "num": 32,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\eugenepyvovarov__CodeAgentsMobile.tar.gz",
+   "bytes": 3619639,
+   "sha256": "887d101a4805aedf922f610377ea99f36578dfdd4541c5a17fc26d3b3211c56d",
+   "source": "https://codeload.github.com/eugenepyvovarov/CodeAgentsMobile/tar.gz/HEAD",
+   "seconds": 113.4,
+   "at": "2026-12-25T12:18:09"
+  },
+  "touchdesigner/tdmcp": {
+   "num": 91,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\TouchDesigner__TDMCP.tar.gz",
+   "bytes": 261589,
+   "sha256": "67da1cd2f314ee65aeab7c9952507bac423fe671191950f6216178ae5bc879d8",
+   "source": "https://codeload.github.com/TouchDesigner/TDMCP/tar.gz/HEAD",
+   "seconds": 101.7,
+   "at": "2026-12-25T12:18:46"
+  },
+  "youngz365/sod": {
+   "num": 384,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\YoungZ365__SOD.tar.gz",
+   "bytes": 6393283,
+   "sha256": "762e5f5212fba6f1572386865679fde7db77cee73928920042615f75d0a478af",
+   "source": "https://codeload.github.com/YoungZ365/SOD/tar.gz/HEAD",
+   "seconds": 104.0,
+   "at": "2026-12-25T12:19:20"
+  },
+  "romarayt/raytsystem-public-os": {
+   "num": 335,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\romarayt__raytsystem-public-os.tar.gz",
+   "bytes": 7300741,
+   "sha256": "dc39aa36435c3540f5fb873f36603a6c91bb2938c48d57064a4e40251e2c14f2",
+   "source": "https://codeload.github.com/romarayt/raytsystem-public-os/tar.gz/HEAD",
+   "seconds": 150.9,
+   "at": "2026-12-25T12:20:41"
+  },
+  "flonat/flonat-research": {
+   "num": 163,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\flonat__flonat-research.tar.gz",
+   "bytes": 5787087,
+   "sha256": "977e727f6eb62a07264174b28158d5bad94b3e1f88017dd3dd4e1666472d4836",
+   "source": "https://codeload.github.com/flonat/flonat-research/tar.gz/HEAD",
+   "seconds": 157.2,
+   "at": "2026-12-25T12:21:32"
+  },
+  "junghoonghae/openkakao-cli": {
+   "num": 42,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\JungHoonGhae__openkakao-cli.tar.gz",
+   "bytes": 3658070,
+   "sha256": "b2d17f61fb5bd18438aabb22ef8785288fe566143e119e33d6124c0e5321015e",
+   "source": "https://codeload.github.com/JungHoonGhae/openkakao-cli/tar.gz/HEAD",
+   "seconds": 309.4,
+   "at": "2026-12-25T12:33:45"
+  },
+  "leepokai/jev-guard": {
+   "num": 17,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\leepokai__jev-guard.tar.gz",
+   "bytes": 4887867,
+   "sha256": "e3a65cd58b858e5117ca5335a7759b64591945cdd417bd24c1d6f99dc75933aa",
+   "source": "https://codeload.github.com/leepokai/jev-guard/tar.gz/HEAD",
+   "seconds": 114.3,
+   "at": "2026-12-25T13:04:42"
+  },
+  "forefy/.context": {
+   "num": 36,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\forefy__.context.tar.gz",
+   "bytes": 5019615,
+   "sha256": "8643d1aba57fbf097634dfb7b5ddb943f2444a544ef319bb7a06b27ccbf9667e",
+   "source": "https://codeload.github.com/forefy/.context/tar.gz/HEAD",
+   "seconds": 639.2,
+   "at": "2026-12-25T12:46:40"
+  },
+  "pkufudawei/dsh-capability-menu": {
+   "num": 239,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\PKUfudawei__dsh-capability-menu.tar.gz",
+   "bytes": 3284956,
+   "sha256": "1050ec1e77c4d3cc8f592ddb82977ae050fbda1926865ba24e4f2337728d660e",
+   "source": "https://codeload.github.com/PKUfudawei/dsh-capability-menu/tar.gz/HEAD",
+   "seconds": 79.7,
+   "at": "2026-12-25T13:04:07"
+  },
+  "atmirrr/persian-motion-director": {
+   "num": 350,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\atmirrr__persian-motion-director.tar.gz",
+   "bytes": 7799997,
+   "sha256": "bb5aefbd84ef57f2be2849fcf09d12cc9c400345edf4326bee855dfd46151d1c",
+   "source": "https://codeload.github.com/atmirrr/persian-motion-director/tar.gz/HEAD",
+   "seconds": 149.4,
+   "at": "2026-12-25T13:05:17"
+  },
+  "fengleo666/boss_react": {
+   "num": 379,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\FengLeo666__boss_react.tar.gz",
+   "bytes": 7656084,
+   "sha256": "0d27ab53103e7cc211bb6cf1dcd9de0b5d1bfd57c8a4f775f642909fb7fa2337",
+   "source": "https://codeload.github.com/FengLeo666/boss_react/tar.gz/HEAD",
+   "seconds": 338.5,
+   "at": "2026-12-25T13:09:46"
+  },
+  "ruvnet/midstream": {
+   "num": 393,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ruvnet__midstream.tar.gz",
+   "bytes": 1707519,
+   "sha256": "201d88082a3ac3598fbd84c05cbf29011103e0a528ecacbacebb9ef8f1408371",
+   "source": "https://codeload.github.com/ruvnet/midstream/tar.gz/HEAD",
+   "seconds": 516.3,
+   "at": "2026-12-25T13:13:23"
+  },
+  "clawmobile/clawmobile": {
+   "num": 435,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ClawMobile__ClawMobile.tar.gz",
+   "bytes": 6894887,
+   "sha256": "f61a372a2522354c770668097f97a77e2183f1b59fdaca7f4f3a2504b920bf89",
+   "source": "https://codeload.github.com/ClawMobile/ClawMobile/tar.gz/HEAD",
+   "seconds": 594.6,
+   "at": "2026-12-25T13:15:15"
+  },
+  "galiprandi/job-seeker": {
+   "num": 111,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\galiprandi__job-seeker.tar.gz",
+   "bytes": 1393564,
+   "sha256": "6608b8095b15ede7d32758f5606acbc76e698555e2d38a85d5fedb3f4dd697b2",
+   "source": "https://codeload.github.com/galiprandi/job-seeker/tar.gz/HEAD",
+   "seconds": 38.5,
+   "at": "2026-12-25T14:27:30"
+  },
+  "jtaroreh/agystack": {
+   "num": 269,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\jtaroreh__agystack.tar.gz",
+   "bytes": 3267742,
+   "sha256": "ffb35947520e396afc9dc91b83cb3d877c29486add99e67894f5b68aff7e604e",
+   "source": "https://codeload.github.com/jtaroreh/agystack/tar.gz/HEAD",
+   "seconds": 69.1,
+   "at": "2026-12-25T14:28:00"
+  },
+  "jesther-ai/open-u60-pro": {
+   "num": 439,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\jesther-ai__open-u60-pro.tar.gz",
+   "bytes": 7768623,
+   "sha256": "94276e832561b5f9f5b0da8091eee8696cea17eeb986c145b780c4468d2ca0f3",
+   "source": "https://codeload.github.com/jesther-ai/open-u60-pro/tar.gz/HEAD",
+   "seconds": 110.1,
+   "at": "2026-12-25T14:28:41"
+  },
+  "thebigseadev/shanflow": {
+   "num": 129,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\thebigseadev__shanflow.tar.gz",
+   "bytes": 4292362,
+   "sha256": "6077f44b6020ef83671551981ea39b5c81d5ca55638563049abf75b9841eae05",
+   "source": "https://codeload.github.com/thebigseadev/shanflow/tar.gz/HEAD",
+   "seconds": 95.9,
+   "at": "2026-12-25T14:29:09"
+  },
+  "op7418/guizang-sports-skill": {
+   "num": 124,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\op7418__guizang-sports-skill.tar.gz",
+   "bytes": 9323475,
+   "sha256": "089cf5f0578a1bac0bed2018e0bc3499ce9d8f1dc602b9b1e0949c7003801924",
+   "source": "https://codeload.github.com/op7418/guizang-sports-skill/tar.gz/HEAD",
+   "seconds": 130.3,
+   "at": "2026-12-25T14:30:10"
+  },
+  "migsilva89/imark": {
+   "num": 340,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\migsilva89__imark.tar.gz",
+   "bytes": 8170016,
+   "sha256": "b82c179275d89126a9754faada0d19b0b5e3c049a4d5ca72487db647234cda82",
+   "source": "https://codeload.github.com/migsilva89/imark/tar.gz/HEAD",
+   "seconds": 143.9,
+   "at": "2026-12-25T14:31:10"
+  },
+  "gaoyuan-0423/biomedical-paper-reader": {
+   "num": 351,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Gaoyuan-0423__biomedical-paper-reader.tar.gz",
+   "bytes": 9536364,
+   "sha256": "ca00683fac73f4c13a403522b4092f6d111a51bd78acaca53f8b59b772bf089d",
+   "source": "https://codeload.github.com/Gaoyuan-0423/biomedical-paper-reader/tar.gz/HEAD",
+   "seconds": 161.1,
+   "at": "2026-12-25T14:31:58"
+  },
+  "wxxshirley/gnn4taskplan": {
+   "num": 153,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\WxxShirley__GNN4TaskPlan.tar.gz",
+   "bytes": 9636910,
+   "sha256": "cf3be984114daea1299ecd276cf4c3bbec40c59b075c0088f5e49c178b1d5c3f",
+   "source": "https://codeload.github.com/WxxShirley/GNN4TaskPlan/tar.gz/HEAD",
+   "seconds": 156.6,
+   "at": "2026-12-25T14:32:48"
+  },
+  "cbeeswax/karkhana": {
+   "num": 343,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\cbeeswax__karkhana.tar.gz",
+   "bytes": 2666114,
+   "sha256": "604ae2f8b679f93976155b310ad7d890a662af481f45f6bb94791a6abafc9c0a",
+   "source": "https://codeload.github.com/cbeeswax/karkhana/tar.gz/HEAD",
+   "seconds": 504.2,
+   "at": "2026-12-25T14:15:46"
+  },
+  "jianwang97/jubensha-ai": {
+   "num": 457,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\JianWang97__jubensha-ai.tar.gz",
+   "bytes": 7544951,
+   "sha256": "f64c042c2aa8489bb65867e7969bc26a404dfdc9e13d23ce30d277c449dbc8dd",
+   "source": "https://codeload.github.com/JianWang97/jubensha-ai/tar.gz/HEAD",
+   "seconds": 544.4,
+   "at": "2026-12-25T14:16:26"
+  },
+  "scisharp/botsharp-ui": {
+   "num": 30,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\SciSharp__BotSharp-UI.tar.gz",
+   "bytes": 8078072,
+   "sha256": "3a087fdfb92c6f5fd749a6d7a912ad44b99472858cc498e4dc967d2145bb0fa3",
+   "source": "https://codeload.github.com/SciSharp/BotSharp-UI/tar.gz/HEAD",
+   "seconds": 114.5,
+   "at": "2026-12-25T14:17:00"
+  },
+  "chongdashu/vibejam-starter-pack": {
+   "num": 220,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\chongdashu__vibejam-starter-pack.tar.gz",
+   "bytes": 10832230,
+   "sha256": "5b8dc6e7f754ab37c6c3046e9fb25a8f957f9b28da37da5d803d3cdfc11f1d8a",
+   "source": "https://codeload.github.com/chongdashu/vibejam-starter-pack/tar.gz/HEAD",
+   "seconds": 146.3,
+   "at": "2026-12-25T14:18:17"
+  },
+  "liyupi/yu-ai-learn": {
+   "num": 136,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\liyupi__yu-ai-learn.tar.gz",
+   "bytes": 10259366,
+   "sha256": "c074dc7bd3c8e2d53e2fc854f57744947c8cce53fd8656af8a693dbee3ec4f03",
+   "source": "https://codeload.github.com/liyupi/yu-ai-learn/tar.gz/HEAD",
+   "seconds": 149.8,
+   "at": "2026-12-25T14:18:56"
+  },
+  "hezkvectory/hermes-edu-skills": {
+   "num": 113,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\hezkvectory__hermes-edu-skills.tar.gz",
+   "bytes": 156661,
+   "sha256": "aa2b4b4ea5020e30effdb4b9c50ddd313c5feeb82f9f11fcd5682e340d339ae7",
+   "source": "https://codeload.github.com/hezkvectory/hermes-edu-skills/tar.gz/HEAD",
+   "seconds": 142.4,
+   "at": "2026-12-25T14:19:22"
+  },
+  "michengai/dsh-im-connect": {
+   "num": 15,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\MichengAI__dsh-im-connect.tar.gz",
+   "bytes": 4037882,
+   "sha256": "663a9ab21205919154c7711edbf9915584101a4f446c9c591de0ebe45073e324",
+   "source": "https://codeload.github.com/MichengAI/dsh-im-connect/tar.gz/HEAD",
+   "seconds": 101.1,
+   "at": "2026-12-25T14:20:00"
+  },
+  "seehiong/blender-mcp-bridge": {
+   "num": 123,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\seehiong__blender-mcp-bridge.tar.gz",
+   "bytes": 9166676,
+   "sha256": "3438dcde692f19376401b21d0d604320c43051e2ca3cd3c7da390dabf81858de",
+   "source": "https://codeload.github.com/seehiong/blender-mcp-bridge/tar.gz/HEAD",
+   "seconds": 106.8,
+   "at": "2026-12-25T14:20:51"
+  },
+  "infixai/infigui-g1": {
+   "num": 444,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\InfiXAI__InfiGUI-G1.tar.gz",
+   "bytes": 8558265,
+   "sha256": "f74f0235ba7efb024481cbddaa7d01e96de9a51d5e50d035a80acff8f6af7b5c",
+   "source": "https://codeload.github.com/InfiXAI/InfiGUI-G1/tar.gz/HEAD",
+   "seconds": 135.2,
+   "at": "2026-12-25T14:21:38"
+  },
+  "prime-radiant-inc/superpowers-evals": {
+   "num": 164,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\prime-radiant-inc__superpowers-evals.tar.gz",
+   "bytes": 4879431,
+   "sha256": "b478df0a190753b67c0241c8c65575a5e066e755d3a3b2e118094dfc43c5a211",
+   "source": "https://codeload.github.com/prime-radiant-inc/superpowers-evals/tar.gz/HEAD",
+   "seconds": 142.2,
+   "at": "2026-12-25T14:22:27"
+  },
+  "patdolitse/piia-engram": {
+   "num": 70,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Patdolitse__piia-engram.tar.gz",
+   "bytes": 5778862,
+   "sha256": "c2fb26dca4d509c6c355962fae59187e4d5597a08d06ad90da1d8522e01461b7",
+   "source": "https://codeload.github.com/Patdolitse/piia-engram/tar.gz/HEAD",
+   "seconds": 135.7,
+   "at": "2026-12-25T14:33:26"
+  },
+  "teunlao/swift-ai-sdk": {
+   "num": 28,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\teunlao__swift-ai-sdk.tar.gz",
+   "bytes": 4954642,
+   "sha256": "eec9e5b72846473e3bf864bfef93fba1d4bec3802c32f3b54151d0bb17f45edb",
+   "source": "https://codeload.github.com/teunlao/swift-ai-sdk/tar.gz/HEAD",
+   "seconds": 294.1,
+   "at": "2026-12-25T14:26:38"
+  },
+  "tg-prplx/vellium": {
+   "num": 348,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\tg-prplx__vellium.tar.gz",
+   "bytes": 5104572,
+   "sha256": "8f069a9f42225cc98f4acbff06be1eb16343adb54649856e6c9c84cee22a4028",
+   "source": "https://codeload.github.com/tg-prplx/vellium/tar.gz/HEAD",
+   "seconds": 150.6,
+   "at": "2026-12-25T14:34:40"
+  },
+  "djangopeng/agentic-ai": {
+   "num": 240,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\DjangoPeng__agentic-ai.tar.gz",
+   "bytes": 11644416,
+   "sha256": "89deaff7d0cbba174be4f98b1036067ae411127144bf9cd3872d33090e3700de",
+   "source": "https://codeload.github.com/DjangoPeng/agentic-ai/tar.gz/HEAD",
+   "seconds": 146.6,
+   "at": "2026-12-25T14:35:17"
+  },
+  "liuyueyi/spring-ai-demo": {
+   "num": 187,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\liuyueyi__spring-ai-demo.tar.gz",
+   "bytes": 11822533,
+   "sha256": "8ceb23549d35d5f4bd02b2a4999fac36cc06a042330ee1603d44bae3eded9d9b",
+   "source": "https://codeload.github.com/liuyueyi/spring-ai-demo/tar.gz/HEAD",
+   "seconds": 165.8,
+   "at": "2026-12-25T14:36:12"
+  },
+  "windgraham/autopku": {
+   "num": 226,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\WindGraham__AutoPku.tar.gz",
+   "bytes": 546058,
+   "sha256": "ff5b0de5fe6c3a91d1025e3aa962b8ff2e1d037680a7f799afca7b2ba3b9c868",
+   "source": "https://codeload.github.com/WindGraham/AutoPku/tar.gz/HEAD",
+   "seconds": 134.5,
+   "at": "2026-12-25T14:36:54"
+  },
+  "jyyang26/terminal-rsi": {
+   "num": 112,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\jyyang26__Terminal-RSI.tar.gz",
+   "bytes": 10336356,
+   "sha256": "a96f4bf1ac1a4250c230de01b89e2ae07a5ed04296b94b8fad7e6535f9408fb7",
+   "source": "https://codeload.github.com/jyyang26/Terminal-RSI/tar.gz/HEAD",
+   "seconds": 158.1,
+   "at": "2026-12-25T14:37:55"
+  },
+  "lvyizhuo/myproject-sdagent": {
+   "num": 411,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Lvyizhuo__MyProject-SDAgent.tar.gz",
+   "bytes": 10199066,
+   "sha256": "7b50c112cc6e8d49b8d47659bad5a2a39f13bb5b5639ef5d3c769b9be7e3d55d",
+   "source": "https://codeload.github.com/Lvyizhuo/MyProject-SDAgent/tar.gz/HEAD",
+   "seconds": 156.4,
+   "at": "2026-12-25T14:38:57"
+  },
+  "open-compass/gta": {
+   "num": 334,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\open-compass__GTA.tar.gz",
+   "bytes": 11462999,
+   "sha256": "33a092f0ea7a7f82f0b07331a27134be36b5afcb3c2d322a327ee1dc0a78677a",
+   "source": "https://codeload.github.com/open-compass/GTA/tar.gz/HEAD",
+   "seconds": 218.7,
+   "at": "2026-12-25T14:40:47"
+  },
+  "danielslater/pygameplayer": {
+   "num": 157,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\DanielSlater__PyGamePlayer.tar.gz",
+   "bytes": 12646486,
+   "sha256": "6d84bcbc332134dd61b3e1ea52294a8686629c100398e8f64e3e88d421707f52",
+   "source": "https://codeload.github.com/DanielSlater/PyGamePlayer/tar.gz/HEAD",
+   "seconds": 243.7,
+   "at": "2026-12-25T14:42:05"
+  },
+  "agentcommercekit/ack": {
+   "num": 154,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\agentcommercekit__ack.tar.gz",
+   "bytes": 11564449,
+   "sha256": "f80cd7d0d8dc53496a7e9dfb9a3a56bad5d56a3ed8bf761e2ed549664f080f0b",
+   "source": "https://codeload.github.com/agentcommercekit/ack/tar.gz/HEAD",
+   "seconds": 237.4,
+   "at": "2026-12-25T14:42:57"
+  },
+  "pen9un/cursor-auto-helper": {
+   "num": 232,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\pen9un__cursor-auto-helper.tar.gz",
+   "bytes": 10426707,
+   "sha256": "a52eef05ac799e9fedf7902bb1a509e52d34d87dda232aa5aa2048fef20a9122",
+   "source": "https://codeload.github.com/pen9un/cursor-auto-helper/tar.gz/HEAD",
+   "seconds": 172.0,
+   "at": "2026-12-25T14:43:40"
+  },
+  "godelcomplete9/open-deepthink": {
+   "num": 336,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\godelcomplete9__open-deepthink.tar.gz",
+   "bytes": 8894012,
+   "sha256": "84b9cb4261673a01a048a00611160ca77912382e05fe1d320316e992ad89c18f",
+   "source": "https://codeload.github.com/godelcomplete9/open-deepthink/tar.gz/HEAD",
+   "seconds": 303.1,
+   "at": "2026-12-25T14:47:08"
+  },
+  "rudy-io/moli-os": {
+   "num": 419,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\rudy-io__moli-os.tar.gz",
+   "bytes": 9219744,
+   "sha256": "7e804f01a53058f50370218318db25b2a708fd0cb072dbcfef0429d25e05d79c",
+   "source": "https://codeload.github.com/rudy-io/moli-os/tar.gz/HEAD",
+   "seconds": 315.6,
+   "at": "2026-12-25T14:48:19"
+  },
+  "adam0307a/freemux": {
+   "num": 175,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\adam0307a__freemux.tar.gz",
+   "bytes": 705191,
+   "sha256": "defe20355a3c9ac620263c9a3f52c49c63950599aeb4a3c384dbb92244b334fd",
+   "source": "https://codeload.github.com/adam0307a/freemux/tar.gz/HEAD",
+   "seconds": 313.0,
+   "at": "2026-12-25T14:49:04"
+  },
+  "akari-sora/synology-nas-cli": {
+   "num": 265,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\akari-sora__synology-nas-cli.tar.gz",
+   "bytes": 9445456,
+   "sha256": "ddbcb9a420dd7fe7fd759766f1b47700b1b5051ba47509bc88a902ea755657a7",
+   "source": "https://codeload.github.com/akari-sora/synology-nas-cli/tar.gz/HEAD",
+   "seconds": 168.8,
+   "at": "2026-12-25T14:49:57"
+  },
+  "hmmgotit/ruocun": {
+   "num": 388,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\hmmgotit__RuoCun.tar.gz",
+   "bytes": 12901031,
+   "sha256": "6a83ce7105802154d1fed6dcf2274c14e6b76831841d03bf4a70dc9ed009386a",
+   "source": "https://codeload.github.com/hmmgotit/RuoCun/tar.gz/HEAD",
+   "seconds": 147.1,
+   "at": "2026-12-25T14:50:53"
+  },
+  "tykimos/agent-native-agent": {
+   "num": 102,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\tykimos__agent-native-agent.tar.gz",
+   "bytes": 1789905,
+   "sha256": "9d46b4d7c5d07d026e7d7f6ff22dfd5b2dd704c71f6a2921bdbcb33df9da8279",
+   "source": "https://codeload.github.com/tykimos/agent-native-agent/tar.gz/HEAD",
+   "seconds": 128.6,
+   "at": "2026-12-25T14:51:13"
+  },
+  "pymodel/antigravity-mcp": {
+   "num": 392,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\PyModel__antigravity-mcp.tar.gz",
+   "bytes": 10430649,
+   "sha256": "e7161e28f549a4d9103f8c788c7a3f61dff756301011ac124208e1f80adfcaf1",
+   "source": "https://codeload.github.com/PyModel/antigravity-mcp/tar.gz/HEAD",
+   "seconds": 133.5,
+   "at": "2026-12-25T14:52:21"
+  },
+  "chatfaq/chatfaq": {
+   "num": 361,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ChatFAQ__ChatFAQ.tar.gz",
+   "bytes": 2403926,
+   "sha256": "45f1ed97313fc8ecf155abf0621811abe49679b4bb396d6a58b60bc0ead36a33",
+   "source": "https://codeload.github.com/ChatFAQ/ChatFAQ/tar.gz/HEAD",
+   "seconds": 110.4,
+   "at": "2026-12-25T14:52:48"
+  },
+  "ruvnet/rvm": {
+   "num": 106,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ruvnet__rvm.tar.gz",
+   "bytes": 2024338,
+   "sha256": "23a94a418055d4c21c8e537ad8faa41b9d5851fc349efc252516c77ba74a2754",
+   "source": "https://codeload.github.com/ruvnet/rvm/tar.gz/HEAD",
+   "seconds": 126.4,
+   "at": "2026-12-25T14:53:26"
+  },
+  "mtwn105/decipher-research-agent": {
+   "num": 353,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\mtwn105__decipher-research-agent.tar.gz",
+   "bytes": 519166,
+   "sha256": "d6ca3200834ec4df27ad98c83f5c872aea0f794d42fed5ded4c54ce2bd04e397",
+   "source": "https://codeload.github.com/mtwn105/decipher-research-agent/tar.gz/HEAD",
+   "seconds": 97.1,
+   "at": "2026-12-25T14:54:01"
+  },
+  "dogxii/iface": {
+   "num": 93,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\dogxii__iFace.tar.gz",
+   "bytes": 3747111,
+   "sha256": "1959b17f6921c5144dc51e4697608bc9c04b5f6e9be671248dc2d88fe1a3e409",
+   "source": "https://codeload.github.com/dogxii/iFace/tar.gz/HEAD",
+   "seconds": 100.0,
+   "at": "2026-12-25T14:54:37"
+  },
+  "bjornmelin/docmind-ai-llm": {
+   "num": 285,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\BjornMelin__docmind-ai-llm.tar.gz",
+   "bytes": 1377468,
+   "sha256": "9fc5651d8f9e8b7b38d7e6705b423823776487d3263363235fdb750083a18fc4",
+   "source": "https://codeload.github.com/BjornMelin/docmind-ai-llm/tar.gz/HEAD",
+   "seconds": 108.5,
+   "at": "2026-12-25T14:55:21"
+  },
+  "poliucode/antigravity-codex-mcp": {
+   "num": 80,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\poliucode__antigravity-codex-mcp.tar.gz",
+   "bytes": 2855685,
+   "sha256": "2de025a9b78cb80f4748a7742c98128ff96c6177d64edff9029ce67bd6032654",
+   "source": "https://codeload.github.com/poliucode/antigravity-codex-mcp/tar.gz/HEAD",
+   "seconds": 120.9,
+   "at": "2026-12-25T14:56:10"
+  },
+  "xingwudao/open-xquant": {
+   "num": 406,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\xingwudao__open-xquant.tar.gz",
+   "bytes": 10562797,
+   "sha256": "4cd0c1260a0f9bd8baeef97b142bc1fdac6a3658b78c48bf8818228a3c8fd250",
+   "source": "https://codeload.github.com/xingwudao/open-xquant/tar.gz/HEAD",
+   "seconds": 226.4,
+   "at": "2026-12-25T23:18:45"
+  },
+  "kar2phi/video-lens": {
+   "num": 60,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\kar2phi__video-lens.tar.gz",
+   "bytes": 697082,
+   "sha256": "2434013b28e14111120cfcf4d4dde90583958c1a350943d4f4165e7469fa10ca",
+   "source": "https://codeload.github.com/kar2phi/video-lens/tar.gz/HEAD",
+   "seconds": 218.2,
+   "at": "2026-12-25T17:01:44"
+  },
+  "cocode-agency/cocode": {
+   "num": 82,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\cocode-agency__cocode.tar.gz",
+   "bytes": 1604008,
+   "sha256": "0487b6b84698a72855bb328dd5d02cccf26fba2807c54abf810825c79a253376",
+   "source": "https://codeload.github.com/cocode-agency/cocode/tar.gz/HEAD",
+   "seconds": 240.9,
+   "at": "2026-12-25T17:02:06"
+  },
+  "teichai/teich": {
+   "num": 376,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\TeichAI__teich.tar.gz",
+   "bytes": 2544872,
+   "sha256": "74eb08035a9a81f5172d7904fe7f07a41ea028593d3006f66833795835124695",
+   "source": "https://codeload.github.com/TeichAI/teich/tar.gz/HEAD",
+   "seconds": 55.3,
+   "at": "2026-12-25T15:22:31"
+  },
+  "fancydirty/subtitle-scout": {
+   "num": 372,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\fancydirty__subtitle-scout.tar.gz",
+   "bytes": 6455313,
+   "sha256": "0bcba5764b6d512bfdacb95112132777b726f639cb321f836821d2911874d338",
+   "source": "https://codeload.github.com/fancydirty/subtitle-scout/tar.gz/HEAD",
+   "seconds": 121.1,
+   "at": "2026-12-25T15:23:37"
+  },
+  "the-aios/aios": {
+   "num": 287,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\The-AIOS__aios.tar.gz",
+   "bytes": 3976169,
+   "sha256": "f5fc8932c02824b6f43e01a5f19e78bd28ca44257efeb6dabd3ecadc95493c42",
+   "source": "https://codeload.github.com/The-AIOS/aios/tar.gz/HEAD",
+   "seconds": 95.6,
+   "at": "2026-12-25T15:24:16"
+  },
+  "eli-labz/godcoder": {
+   "num": 255,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\eli-labz__Godcoder.tar.gz",
+   "bytes": 18472320,
+   "sha256": "5419d0e10f9c1db8d0804b5e8588c7ce1309618d70610451f5fdd828fb5be3ef",
+   "source": "https://codeload.github.com/eli-labz/Godcoder/tar.gz/HEAD",
+   "seconds": 287.6,
+   "at": "2026-12-25T15:26:23"
+  },
+  "liangdabiao/llm-wiki": {
+   "num": 48,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\liangdabiao__llm-wiki.tar.gz",
+   "bytes": 16720049,
+   "sha256": "873a6f0597d6633d0659df6c4a143140f5c99372ac9a0a8701d93373b297b438",
+   "source": "https://codeload.github.com/liangdabiao/llm-wiki/tar.gz/HEAD",
+   "seconds": 252.7,
+   "at": "2026-12-25T15:27:58"
+  },
+  "gophersecurity/gopher-mcp": {
+   "num": 77,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\GopherSecurity__gopher-mcp.tar.gz",
+   "bytes": 2898459,
+   "sha256": "28ede8ae4a7e8d79c523d3b37a438c0b4426837dd2b32bbe2ab8052587aa551f",
+   "source": "https://codeload.github.com/GopherSecurity/gopher-mcp/tar.gz/HEAD",
+   "seconds": 248.9,
+   "at": "2026-12-25T15:28:36"
+  },
+  "hebbian-robotics/rua": {
+   "num": 7,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Hebbian-Robotics__rua.tar.gz",
+   "bytes": 8301765,
+   "sha256": "5e7efc134289cfee2f0fde66554cb754af6fc4c3e8fee425ccc64e82b11e713e",
+   "source": "https://codeload.github.com/Hebbian-Robotics/rua/tar.gz/HEAD",
+   "seconds": 181.3,
+   "at": "2026-12-25T15:29:31"
+  },
+  "hwfengcs/patchproof": {
+   "num": 489,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\hwfengcs__PatchProof.tar.gz",
+   "bytes": 13861411,
+   "sha256": "dd298d37a4fb686a7d39e4830844423fa94e7ebf0bfa1dbecc6057832d83fef4",
+   "source": "https://codeload.github.com/hwfengcs/PatchProof/tar.gz/HEAD",
+   "seconds": 149.8,
+   "at": "2026-12-25T15:30:39"
+  },
+  "serpro69/agentstakk": {
+   "num": 268,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\serpro69__agentstakk.tar.gz",
+   "bytes": 3925377,
+   "sha256": "ec3159eaaad0342f358c20685baeb3e41c8bc083c1708dfd50c8f5fdbbcb3678",
+   "source": "https://codeload.github.com/serpro69/agentstakk/tar.gz/HEAD",
+   "seconds": 173.4,
+   "at": "2026-12-25T15:31:31"
+  },
+  "tsubaki-01/iris": {
+   "num": 442,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Tsubaki-01__Iris.tar.gz",
+   "bytes": 9793445,
+   "sha256": "da954bbe4d7e85812bea9db63d479eb04d4428e910410dcdec51cf8a0192b833",
+   "source": "https://codeload.github.com/Tsubaki-01/Iris/tar.gz/HEAD",
+   "seconds": 170.9,
+   "at": "2026-12-25T15:32:23"
+  },
+  "nexxeln/torrential": {
+   "num": 69,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\nexxeln__torrential.tar.gz",
+   "bytes": 3903693,
+   "sha256": "455c36528cc527bf5583da21273eecba0d83c61e978b426068af9ba35f07e2b6",
+   "source": "https://codeload.github.com/nexxeln/torrential/tar.gz/HEAD",
+   "seconds": 162.5,
+   "at": "2026-12-25T15:33:28"
+  },
+  "anima-research/connectome-host": {
+   "num": 210,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\anima-research__connectome-host.tar.gz",
+   "bytes": 2845333,
+   "sha256": "2bd953a814cd12744c07d658d48978b1047e5ad9a94411133f4ddc1b7e794c5d",
+   "source": "https://codeload.github.com/anima-research/connectome-host/tar.gz/HEAD",
+   "seconds": 159.5,
+   "at": "2026-12-25T15:34:11"
+  },
+  "unicodeveloper/consultralph": {
+   "num": 286,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\unicodeveloper__consultralph.tar.gz",
+   "bytes": 25038760,
+   "sha256": "e973364efb400d851b44f4ad2806941c18f2cc035e2dca96ad67073d5e95c054",
+   "source": "https://codeload.github.com/unicodeveloper/consultralph/tar.gz/HEAD",
+   "seconds": 373.0,
+   "at": "2026-12-25T15:38:40"
+  },
+  "jetxu-llm/docmason": {
+   "num": 316,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\JetXu-LLM__DocMason.tar.gz",
+   "bytes": 18419141,
+   "sha256": "66b2f3d14adcc95b26c0af172332b1d466644c407f5a4f5c7965110d9714b906",
+   "source": "https://codeload.github.com/JetXu-LLM/DocMason/tar.gz/HEAD",
+   "seconds": 390.7,
+   "at": "2026-12-25T15:40:07"
+  },
+  "cyanheads/mcp-ts-core": {
+   "num": 359,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\cyanheads__mcp-ts-core.tar.gz",
+   "bytes": 1614135,
+   "sha256": "43d0e6fb03e77146b5548a0f4fce730c6ab77bd5c702ad52e2ee45bd1f2675d4",
+   "source": "https://codeload.github.com/cyanheads/mcp-ts-core/tar.gz/HEAD",
+   "seconds": 391.1,
+   "at": "2026-12-25T15:40:49"
+  },
+  "elfonie/typepatchllm": {
+   "num": 315,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Elfonie__TypePatchLLM.tar.gz",
+   "bytes": 9082165,
+   "sha256": "5123f8514481df3a28ccbeddd8fab4889610944713a245fe0d6eaab23d36a6bc",
+   "source": "https://codeload.github.com/Elfonie/TypePatchLLM/tar.gz/HEAD",
+   "seconds": 157.9,
+   "at": "2026-12-25T15:41:26"
+  },
+  "ztratar/openhistory": {
+   "num": 405,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ztratar__openhistory.tar.gz",
+   "bytes": 19778662,
+   "sha256": "83a967287ff15b55caf54b68c8f17bfb1d7ea5ff787cdeda4b086866a589b2b2",
+   "source": "https://codeload.github.com/ztratar/openhistory/tar.gz/HEAD",
+   "seconds": 162.7,
+   "at": "2026-12-25T15:42:50"
+  },
+  "aws-samples/sample_agentic_ai_strands": {
+   "num": 131,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\aws-samples__sample_agentic_ai_strands.tar.gz",
+   "bytes": 7712506,
+   "sha256": "d6948e4e232becdc422351c6a10be6f3e3ad9688239edabc54fc69f5ab44580c",
+   "source": "https://codeload.github.com/aws-samples/sample_agentic_ai_strands/tar.gz/HEAD",
+   "seconds": 144.2,
+   "at": "2026-12-25T15:43:16"
+  },
+  "zmy15/deepseek-for-visualstudio": {
+   "num": 95,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\zmy15__DeepSeek-for-VisualStudio.tar.gz",
+   "bytes": 5612330,
+   "sha256": "3e7e3de4c635b842fc66e70688e894c5cf2ca5f08dd2ec51e35a94a0094ce53d",
+   "source": "https://codeload.github.com/zmy15/DeepSeek-for-VisualStudio/tar.gz/HEAD",
+   "seconds": 135.5,
+   "at": "2026-12-25T15:43:46"
+  },
+  "cheeseburgertony/evoke": {
+   "num": 122,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\cheeseburgertony__evoke.tar.gz",
+   "bytes": 11401209,
+   "sha256": "7264bb4e3f38b96ba4ce2caacd338dc3cd0d6d9cbd107812a8b3b34181598ced",
+   "source": "https://codeload.github.com/cheeseburgertony/evoke/tar.gz/HEAD",
+   "seconds": 102.6,
+   "at": "2026-12-25T15:44:32"
+  },
+  "amoabakelvin/logdeck": {
+   "num": 292,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\AmoabaKelvin__logdeck.tar.gz",
+   "bytes": 5932065,
+   "sha256": "8c7e58a304da277a8ea51aa468afadd93e7642c1d24ec9b5cac8cf3ec02bb94c",
+   "source": "https://codeload.github.com/AmoabaKelvin/logdeck/tar.gz/HEAD",
+   "seconds": 149.2,
+   "at": "2026-12-25T15:45:48"
+  },
+  "wangnov/gpt-image-2-skill": {
+   "num": 499,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Wangnov__gpt-image-2-skill.tar.gz",
+   "bytes": 10510365,
+   "sha256": "8a9b849509d10c35ddd5163d1c464b3f273eac72d1e7aa8a0ca552dd2e5d6c5a",
+   "source": "https://codeload.github.com/Wangnov/gpt-image-2-skill/tar.gz/HEAD",
+   "seconds": 186.6,
+   "at": "2026-12-25T15:46:52"
+  },
+  "navikt/cplt": {
+   "num": 264,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\navikt__cplt.tar.gz",
+   "bytes": 9780639,
+   "sha256": "4c88eeea437539b36063e661e6dcec1bf0ba8cf109fe14c27b524ec13ecfd462",
+   "source": "https://codeload.github.com/navikt/cplt/tar.gz/HEAD",
+   "seconds": 216.6,
+   "at": "2026-12-25T15:48:09"
+  },
+  "opentracy/opentracy": {
+   "num": 38,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\OpenTracy__OpenTracy.tar.gz",
+   "bytes": 1054677,
+   "sha256": "c80385bccc86fae103398d1f026dc44d4f442b6f34d2519af368c61fce2837eb",
+   "source": "https://codeload.github.com/OpenTracy/OpenTracy/tar.gz/HEAD",
+   "seconds": 161.7,
+   "at": "2026-12-25T15:48:30"
+  },
+  "jawond/bird": {
+   "num": 108,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\jawond__bird.tar.gz",
+   "bytes": 46505,
+   "sha256": "68d3f27d0e1d08b8fdd1435753fe4f41fd9d54daf9458d53fc66016ed43f364e",
+   "source": "https://codeload.github.com/jawond/bird/tar.gz/HEAD",
+   "seconds": 141.9,
+   "at": "2026-12-25T15:49:14"
+  },
+  "wpsec/artex-pro": {
+   "num": 201,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\wpsec__ARTEX-Pro.tar.gz",
+   "bytes": 9233221,
+   "sha256": "9b341b37365648b10f26c3be09f5f51af2952458dce94bff39f90bdc55778663",
+   "source": "https://codeload.github.com/wpsec/ARTEX-Pro/tar.gz/HEAD",
+   "seconds": 85.9,
+   "at": "2026-12-25T15:49:42"
+  },
+  "sac-y/match-cut": {
+   "num": 495,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Sac-Y__match-cut.tar.gz",
+   "bytes": 19462675,
+   "sha256": "8485ded917ec1b280d700bd171887163b3f1bc6caf791909f5f8d1f9fe3b72d4",
+   "source": "https://codeload.github.com/Sac-Y/match-cut/tar.gz/HEAD",
+   "seconds": 382.2,
+   "at": "2026-12-25T23:21:21"
+  },
+  "camel-ai/seta-env": {
+   "num": 329,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\camel-ai__seta-env.tar.gz",
+   "bytes": 32263207,
+   "sha256": "8d97d4388bddd06f02efbd3e54e7431941aaa7ac31bbb5bf712bbd517cc0eb25",
+   "source": "https://codeload.github.com/camel-ai/seta-env/tar.gz/HEAD",
+   "seconds": 411.9,
+   "at": "2026-12-26T07:30:08"
+  },
+  "specstoryai/specflow": {
+   "num": 225,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\specstoryai__specflow.tar.gz",
+   "bytes": 22034519,
+   "sha256": "5f9e515e04d63d9473f671470c0021c5df23d36dff980e6bd6c4412b8166c845",
+   "source": "https://codeload.github.com/specstoryai/specflow/tar.gz/HEAD",
+   "seconds": 432.1,
+   "at": "2026-12-26T00:11:47"
+  },
+  "krakonjac300-pixel/podcast-shorts-factory": {
+   "num": 462,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\krakonjac300-pixel__podcast-shorts-factory.tar.gz",
+   "bytes": 205264,
+   "sha256": "17d1204561084c9aae436578c7edac2311ae6525b8d3f5a05221d8958d208118",
+   "source": "https://codeload.github.com/krakonjac300-pixel/podcast-shorts-factory/tar.gz/HEAD",
+   "seconds": 588.0,
+   "at": "2026-12-25T16:07:32"
+  },
+  "dafthunk-com/dafthunk": {
+   "num": 390,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\dafthunk-com__dafthunk.tar.gz",
+   "bytes": 6552985,
+   "sha256": "1913efef42167548fe730946d1c0f4f4b423676e6a9c90a58559c48a5e998902",
+   "source": "https://codeload.github.com/dafthunk-com/dafthunk/tar.gz/HEAD",
+   "seconds": 305.4,
+   "at": "2026-12-25T16:08:43"
+  },
+  "newrelic/infrastructure-agent": {
+   "num": 481,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\newrelic__infrastructure-agent.tar.gz",
+   "bytes": 1766012,
+   "sha256": "d1e592802893f7ce25eca9c56a266abacdc88c3102d227935dd1126f84a8e308",
+   "source": "https://codeload.github.com/newrelic/infrastructure-agent/tar.gz/HEAD",
+   "seconds": 31.5,
+   "at": "2026-12-26T00:12:27"
+  },
+  "huihuilikaile/ctf-btfly": {
+   "num": 159,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\huihuilikaile__CTF-BTFly.tar.gz",
+   "bytes": 20082581,
+   "sha256": "247c40a195512c9ff7245d38ce620b142f01a1acefae826fa96e441cbca4e979",
+   "source": "https://codeload.github.com/huihuilikaile/CTF-BTFly/tar.gz/HEAD",
+   "seconds": 172.2,
+   "at": "2026-12-26T07:26:08"
+  },
+  "nkapila6/mcpsurfr": {
+   "num": 448,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\nkapila6__mcpsurfr.tar.gz",
+   "bytes": 21176315,
+   "sha256": "fe2cc40945d5eab0673974543b283181ab352529720ed0d2860a01926c2a795e",
+   "source": "https://codeload.github.com/nkapila6/mcpsurfr/tar.gz/HEAD",
+   "seconds": 277.7,
+   "at": "2026-12-26T07:34:50"
+  },
+  "eiondb/eion": {
+   "num": 39,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\eiondb__eion.tar.gz",
+   "bytes": 6408006,
+   "sha256": "c9151e27f42ad9266cb5076de10339b81b2c3ad7782c81982a9decb6593075ea",
+   "source": "https://codeload.github.com/eiondb/eion/tar.gz/HEAD",
+   "seconds": 233.7,
+   "at": "2026-12-26T07:34:05"
+  },
+  "githits-com/githits-cli": {
+   "num": 195,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\githits-com__githits-cli.tar.gz",
+   "bytes": 4247476,
+   "sha256": "dd06ea0a7d4b3810a715cdf0072ff8882c34b58506d7185b159aead7b62c05e3",
+   "source": "https://codeload.github.com/githits-com/githits-cli/tar.gz/HEAD",
+   "seconds": 578.7,
+   "at": "2026-12-26T01:04:28"
+  },
+  "mamawai/wtfibought": {
+   "num": 479,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\mamawai__wtfibought.tar.gz",
+   "bytes": 6142348,
+   "sha256": "bedb45d42f3f0141fa5b28bcc6f1328a768ce0b2af6345032b8e9fc91bb7f16f",
+   "source": "https://codeload.github.com/mamawai/wtfibought/tar.gz/HEAD",
+   "seconds": 170.1,
+   "at": "2026-12-26T07:33:02"
+  },
+  "ayushozha/adobepremierepromcp": {
+   "num": 293,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\ayushozha__AdobePremiereProMCP.tar.gz",
+   "bytes": 1009651,
+   "sha256": "755618e627237b24afc6cc3703aacdbd8c7ceab84f72e110985069e6f95c7906",
+   "source": "https://codeload.github.com/ayushozha/AdobePremiereProMCP/tar.gz/HEAD",
+   "seconds": 479.2,
+   "at": "2026-12-26T01:10:15"
+  },
+  "senpi-ai/senpi-skills": {
+   "num": 465,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Senpi-ai__senpi-skills.tar.gz",
+   "bytes": 5658768,
+   "sha256": "09268322cf3568f3b45cdeec6f12b87a0688dc80380216f6733293bc95511504",
+   "source": "https://codeload.github.com/Senpi-ai/senpi-skills/tar.gz/HEAD",
+   "seconds": 100.7,
+   "at": "2026-12-26T07:34:43"
+  },
+  "stencil-hq/slab": {
+   "num": 326,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\stencil-hq__slab.tar.gz",
+   "bytes": 5505856,
+   "sha256": "0367378cbec77f1d70df7ba94d0591f6e195a4b731c9b59cb6cc918594074837",
+   "source": "https://codeload.github.com/stencil-hq/slab/tar.gz/HEAD",
+   "seconds": 104.4,
+   "at": "2026-12-26T07:35:50"
+  },
+  "deepset-ai/hayhooks": {
+   "num": 127,
+   "status": "failed",
+   "error": "write: file not visible/size mismatch after write",
+   "at": "2026-12-26T01:55:15"
+  },
+  "os-factory/har": {
+   "num": 483,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\os-factory__har.tar.gz",
+   "bytes": 11043413,
+   "sha256": "8b9693c882c397021858aaa05de2438a87ad9e9efb0368f487255fae7d5d0616",
+   "source": "https://codeload.github.com/os-factory/har/tar.gz/HEAD",
+   "seconds": 87.1,
+   "at": "2026-12-26T07:36:10"
+  },
+  "likhithsai2580/jarvis": {
+   "num": 407,
+   "status": "failed",
+   "error": "write: TimeoutError: write timeout",
+   "at": "2026-12-26T02:02:15"
+  },
+  "sheawinkler/contextlattice": {
+   "num": 142,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\sheawinkler__ContextLattice.tar.gz",
+   "bytes": 13859449,
+   "sha256": "b286279dfeae7768f21b13915c26066f26f912d533386ac7fdd6469ac32ff528",
+   "source": "https://codeload.github.com/sheawinkler/ContextLattice/tar.gz/HEAD",
+   "seconds": 494.8,
+   "at": "2026-12-26T02:03:32"
+  },
+  "balena-os/balena-supervisor": {
+   "num": 211,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\balena-os__balena-supervisor.tar.gz",
+   "bytes": 1423161,
+   "sha256": "9d11289ce526850533cfd87fcc9f248fb9ea7a55c2d578bb39ceda22575d4019",
+   "source": "https://codeload.github.com/balena-os/balena-supervisor/tar.gz/HEAD",
+   "seconds": 474.2,
+   "at": "2026-12-26T02:04:08"
+  },
+  "snowbanksdk/foundationdb-dotnet-client": {
+   "num": 128,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\SnowBankSDK__foundationdb-dotnet-client.tar.gz",
+   "bytes": 6498723,
+   "sha256": "25c401d2c072f1c83d93e1c4a75b83654e4cec9857cb3e737e7e7e0887b006c2",
+   "source": "https://codeload.github.com/SnowBankSDK/foundationdb-dotnet-client/tar.gz/HEAD",
+   "seconds": 194.9,
+   "at": "2026-12-26T02:05:32"
+  },
+  "hide-techno-tips/blackeye-for-windows": {
+   "num": 387,
+   "status": "failed",
+   "error": "write: PermissionError: [Errno 13] Permission denied",
+   "at": "2026-12-26T02:08:02"
+  },
+  "agent-passport-system/agent-passport-system": {
+   "num": 85,
+   "status": "failed",
+   "error": "write: file not visible/size mismatch after write",
+   "at": "2026-12-26T02:16:14"
+  },
+  "dicklesworthstone/skillranker": {
+   "num": 414,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\Dicklesworthstone__skillranker.tar.gz",
+   "bytes": 3768905,
+   "sha256": "f0c5622c4856b0a21019b42b3670737b53492aca34fbae240164cf31f7e4bfcc",
+   "source": "https://codeload.github.com/Dicklesworthstone/skillranker/tar.gz/HEAD",
+   "seconds": 776.4,
+   "at": "2026-12-26T02:18:34"
+  },
+  "flamegpu/flamegpu2": {
+   "num": 224,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\FLAMEGPU__FLAMEGPU2.tar.gz",
+   "bytes": 1122171,
+   "sha256": "bba4dc05bde1e9b39470003900ac8c6927994aa04e95e70b3aa8cdeac188dd3d",
+   "source": "https://codeload.github.com/FLAMEGPU/FLAMEGPU2/tar.gz/HEAD",
+   "seconds": 631.7,
+   "at": "2026-12-26T02:19:03"
+  },
+  "guruvaidev/avaloka": {
+   "num": 229,
+   "status": "failed",
+   "error": "write: OSError: [Errno 22] Invalid argument: 'T:\\\\OKTIMAS_REPOS_500_1224_9a52\\\\guruvaidev__avaloka.tar.gz'",
+   "at": "2026-12-26T02:22:55"
+  },
+  "amurgola/lumabrowser": {
+   "num": 147,
+   "status": "failed",
+   "error": "write: file not visible/size mismatch after write",
+   "at": "2026-12-26T02:31:06"
+  },
+  "andrew-yangy/gru-ai": {
+   "num": 193,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T02:34:05"
+  },
+  "dentalpin/dentalpin": {
+   "num": 188,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T02:38:21"
+  },
+  "supercompress/supercompress": {
+   "num": 415,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T02:46:07"
+  },
+  "holistics/anfra": {
+   "num": 491,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T02:49:10"
+  },
+  "andreashappe/cochise": {
+   "num": 74,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T02:53:21"
+  },
+  "sakanaai/autosim": {
+   "num": 216,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T03:01:12"
+  },
+  "areibman/bottleneck": {
+   "num": 44,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T03:04:13"
+  },
+  "hoppinzq/hoppinai-agent": {
+   "num": 189,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\HOPPINZQ__hoppinai-agent.tar.gz",
+   "bytes": 1550281,
+   "sha256": "d6df5ee8567ae805f0a698ff3715f8813f4bdc891b4da4ead9653e4890d5d514",
+   "source": "https://codeload.github.com/HOPPINZQ/hoppinai-agent/tar.gz/HEAD",
+   "seconds": 708.5,
+   "at": "2026-12-26T03:05:10"
+  },
+  "shuxinyang111/oysterworkflow": {
+   "num": 263,
+   "status": "failed",
+   "error": "write: OSError: [Errno 22] Invalid argument",
+   "at": "2026-12-26T03:11:26"
+  },
+  "gokayfem/video-to-blender": {
+   "num": 61,
+   "status": "failed",
+   "error": "write: OSError: [Errno 22] Invalid argument",
+   "at": "2026-12-26T03:17:30"
+  },
+  "a1exsun/dsh-council": {
+   "num": 172,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T03:20:27"
+  },
+  "westfox-awa/dsh-wish-specializer": {
+   "num": 480,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T03:26:29"
+  },
+  "huggingface/screensuite": {
+   "num": 487,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T03:32:54"
+  },
+  "skyfireitdiy/jarvis": {
+   "num": 190,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T03:35:32"
+  },
+  "usmansayed/scubiee": {
+   "num": 309,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T03:41:36"
+  },
+  "unclecatvn/agent-skills": {
+   "num": 294,
+   "status": "stored",
+   "file": "T:\\OKTIMAS_REPOS_500_1224_9a52\\unclecatvn__agent-skills.tar.gz",
+   "bytes": 23246720,
+   "sha256": "a355e2786c604aa1070d9478ed7b09c0918f2071690a4af22ad8cc26bf6acd6c",
+   "source": "https://codeload.github.com/unclecatvn/agent-skills/tar.gz/HEAD",
+   "seconds": 866.8,
+   "at": "2026-12-26T03:47:21"
+  },
+  "shanghua-gao/rsi-jev": {
+   "num": 412,
+   "status": "failed",
+   "error": "write: TimeoutError: write timeout",
+   "at": "2026-12-26T03:51:21"
+  },
+  "pilot-protocol/pilotprotocol": {
+   "num": 214,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T03:56:37"
+  },
+  "amirmushichge/video-states-website": {
+   "num": 497,
+   "status": "failed",
+   "error": "write: TimeoutError: write timeout",
+   "at": "2026-12-26T04:03:07"
+  },
+  "9600dev/llmvm": {
+   "num": 313,
+   "status": "failed",
+   "error": "write: T: mount unavailable",
+   "at": "2026-12-26T07:22:42"
+  },
+  "miosa-osa/businessos": {
+   "num": 408,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T07:22:44"
+  },
+  "mpieniak01/venom": {
+   "num": 262,
+   "status": "failed",
+   "error": "write: write timeout",
+   "at": "2026-12-26T07:22:44"
+  }
+ },
+ "started": "2026-12-25T10:47:06",
+ "updated": "2026-12-26T07:36:10",
+ "counts": {
+  "stored": 363,
+  "failed": 32
+ }
+}

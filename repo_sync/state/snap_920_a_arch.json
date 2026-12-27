@@ -1,0 +1,2175 @@
+{
+ "updated": "2026-12-23T11:43:27+00:00",
+ "dest": "F:\\OKTIMAS_REPOS",
+ "repos": {
+  "open-mpi/ompi": {
+   "n": "1",
+   "slug": "open-mpi/ompi",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\open-mpi__ompi.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 14.44,
+   "url": "https://codeload.github.com/open-mpi/ompi/tar.gz/refs/heads/main",
+   "license": "BSD-3-Clause",
+   "license_file": "COPYING"
+  },
+  "MVAPICH/mvapich2": {
+   "n": "3",
+   "slug": "MVAPICH/mvapich2",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\MVAPICH__mvapich2.tar.gz",
+   "status": "present"
+  },
+  "slepc/slepc": {
+   "n": "5",
+   "slug": "slepc/slepc",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\slepc__slepc.tar.gz",
+   "status": "present"
+  },
+  "petsc/tao": {
+   "n": "6",
+   "slug": "petsc/tao",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\petsc__tao.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "petsc/petsc": {
+   "n": "4",
+   "slug": "petsc/petsc",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\petsc__petsc.tar.gz",
+   "status": "present"
+  },
+  "LLNL/Umpire": {
+   "n": "9",
+   "slug": "LLNL/Umpire",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\LLNL__Umpire.tar.gz",
+   "status": "present"
+  },
+  "LLNL/Caliper": {
+   "n": "10",
+   "slug": "LLNL/Caliper",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\LLNL__Caliper.tar.gz",
+   "status": "present"
+  },
+  "ParaTools/tau2": {
+   "n": "12",
+   "slug": "ParaTools/tau2",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\ParaTools__tau2.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "HPCToolkit/hpctoolkit": {
+   "n": "11",
+   "slug": "HPCToolkit/hpctoolkit",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\HPCToolkit__hpctoolkit.tar.gz",
+   "status": "present"
+  },
+  "Scalasca/scalasca": {
+   "n": "13",
+   "slug": "Scalasca/scalasca",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Scalasca__scalasca.tar.gz",
+   "status": "present"
+  },
+  "Score-P/vampir": {
+   "n": "14",
+   "slug": "Score-P/vampir",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Score-P__vampir.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "RRZE-HPC/likwid": {
+   "n": "15",
+   "slug": "RRZE-HPC/likwid",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\RRZE-HPC__likwid.tar.gz",
+   "status": "present"
+  },
+  "xiaoyeli/superlu": {
+   "n": "16",
+   "slug": "xiaoyeli/superlu",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\xiaoyeli__superlu.tar.gz",
+   "status": "present"
+  },
+  "ScilabConsortium/mumps": {
+   "n": "17",
+   "slug": "ScilabConsortium/mumps",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\ScilabConsortium__mumps.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "KarypisLab/ParMETIS": {
+   "n": "19",
+   "slug": "KarypisLab/ParMETIS",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\KarypisLab__ParMETIS.tar.gz",
+   "status": "present"
+  },
+  "scotch/scotch": {
+   "n": "20",
+   "slug": "scotch/scotch",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\scotch__scotch.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "KarypisLab/METIS": {
+   "n": "18",
+   "slug": "KarypisLab/METIS",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\KarypisLab__METIS.tar.gz",
+   "status": "present"
+  },
+  "sandialabs/Zoltan": {
+   "n": "21",
+   "slug": "sandialabs/Zoltan",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\sandialabs__Zoltan.tar.gz",
+   "status": "present"
+  },
+  "OpenFOAM/OpenFOAM-dev": {
+   "n": "22",
+   "slug": "OpenFOAM/OpenFOAM-dev",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\OpenFOAM__OpenFOAM-dev.tar.gz",
+   "status": "present"
+  },
+  "nektar/nektar": {
+   "n": "24",
+   "slug": "nektar/nektar",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nektar__nektar.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "palabos/palabos": {
+   "n": "25",
+   "slug": "palabos/palabos",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\palabos__palabos.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "su2code/SU2": {
+   "n": "23",
+   "slug": "su2code/SU2",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\su2code__SU2.tar.gz",
+   "status": "present"
+  },
+  "OpenLB/OpenLB": {
+   "n": "26",
+   "slug": "OpenLB/OpenLB",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\OpenLB__OpenLB.tar.gz",
+   "status": "present"
+  },
+  "SCHISM-DEV/SCHISM": {
+   "n": "30",
+   "slug": "SCHISM-DEV/SCHISM",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\SCHISM-DEV__SCHISM.tar.gz",
+   "status": "failed",
+   "note": "over cap (100663296 bytes)",
+   "url": "https://codeload.github.com/SCHISM-DEV/SCHISM/tar.gz/refs/heads/master"
+  },
+  "FVCOM-GitHub/FVCOM": {
+   "n": "29",
+   "slug": "FVCOM-GitHub/FVCOM",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\FVCOM-GitHub__FVCOM.tar.gz",
+   "status": "present"
+  },
+  "Deltares/hydromt": {
+   "n": "34",
+   "slug": "Deltares/hydromt",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Deltares__hydromt.tar.gz",
+   "status": "present"
+  },
+  "openearth/xbeach": {
+   "n": "32",
+   "slug": "openearth/xbeach",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\openearth__xbeach.tar.gz",
+   "status": "present"
+  },
+  "DualSPHysics/DualSPHysics": {
+   "n": "37",
+   "slug": "DualSPHysics/DualSPHysics",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\DualSPHysics__DualSPHysics.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 54.76,
+   "url": "https://codeload.github.com/DualSPHysics/DualSPHysics/tar.gz/refs/heads/master",
+   "license": "LGPL-2.1",
+   "license_file": "LICENSE"
+  },
+  "kvos/CoastSat": {
+   "n": "35",
+   "slug": "kvos/CoastSat",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\kvos__CoastSat.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 83.48,
+   "url": "https://codeload.github.com/kvos/CoastSat/tar.gz/refs/heads/master",
+   "license": "AGPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "espressomd/espresso": {
+   "n": "38",
+   "slug": "espressomd/espresso",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\espressomd__espresso.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "glotzerlab/hoomd-blue": {
+   "n": "39",
+   "slug": "glotzerlab/hoomd-blue",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\glotzerlab__hoomd-blue.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "wrf-model/WRF": {
+   "n": "41",
+   "slug": "wrf-model/WRF",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\wrf-model__WRF.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.0,
+   "url": "https://codeload.github.com/wrf-model/WRF/tar.gz/refs/heads/master",
+   "license": "unverified",
+   "license_file": ""
+  },
+  "microsoft/autogen": {
+   "n": "256",
+   "slug": "microsoft/autogen",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\microsoft__autogen.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/microsoft/autogen/tar.gz/refs/heads/main"
+  },
+  "biobakery/phylophlan": {
+   "n": "101",
+   "slug": "biobakery/phylophlan",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\biobakery__phylophlan.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/biobakery/phylophlan/tar.gz/refs/heads/main"
+  },
+  "zillow/luminaire": {
+   "n": "195",
+   "slug": "zillow/luminaire",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\zillow__luminaire.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/zillow/luminaire/tar.gz/refs/heads/main"
+  },
+  "geekan/MetaGPT": {
+   "n": "257",
+   "slug": "geekan/MetaGPT",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\geekan__MetaGPT.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/geekan/MetaGPT/tar.gz/refs/heads/main"
+  },
+  "jeetsukumaran/DendroPy": {
+   "n": "99",
+   "slug": "jeetsukumaran/DendroPy",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\jeetsukumaran__DendroPy.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/jeetsukumaran/DendroPy/tar.gz/refs/heads/main"
+  },
+  "facebookresearch/Kats": {
+   "n": "192",
+   "slug": "facebookresearch/Kats",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\facebookresearch__Kats.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/facebookresearch/Kats/tar.gz/refs/heads/main"
+  },
+  "danny-avila/LibreChat": {
+   "n": "253",
+   "slug": "danny-avila/LibreChat",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\danny-avila__LibreChat.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/danny-avila/LibreChat/tar.gz/refs/heads/main"
+  },
+  "eaton-lab/toytree": {
+   "n": "100",
+   "slug": "eaton-lab/toytree",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\eaton-lab__toytree.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/eaton-lab/toytree/tar.gz/refs/heads/main"
+  },
+  "etetoolkit/ete": {
+   "n": "98",
+   "slug": "etetoolkit/ete",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\etetoolkit__ete.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/etetoolkit/ete/tar.gz/refs/heads/main"
+  },
+  "awslabs/gluonts": {
+   "n": "190",
+   "slug": "awslabs/gluonts",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\awslabs__gluonts.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/awslabs/gluonts/tar.gz/refs/heads/main"
+  },
+  "crewAIInc/crewAI": {
+   "n": "255",
+   "slug": "crewAIInc/crewAI",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\crewAIInc__crewAI.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/crewAIInc/crewAI/tar.gz/refs/heads/main"
+  },
+  "MyersResearchGroup/relate": {
+   "n": "96",
+   "slug": "MyersResearchGroup/relate",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\MyersResearchGroup__relate.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/MyersResearchGroup/relate/tar.gz/refs/heads/main"
+  },
+  "khundman/telemanom": {
+   "n": "194",
+   "slug": "khundman/telemanom",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\khundman__telemanom.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/khundman/telemanom/tar.gz/refs/heads/main"
+  },
+  "open-webui/open-webui": {
+   "n": "252",
+   "slug": "open-webui/open-webui",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\open-webui__open-webui.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/open-webui/open-webui/tar.gz/refs/heads/main"
+  },
+  "Z3Prover/z3": {
+   "n": "188",
+   "slug": "Z3Prover/z3",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Z3Prover__z3.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Z3Prover/z3/tar.gz/refs/heads/main"
+  },
+  "jina-ai/jina": {
+   "n": "251",
+   "slug": "jina-ai/jina",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\jina-ai__jina.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/jina-ai/jina/tar.gz/refs/heads/main"
+  },
+  "popsim-consortium/stdpopsim": {
+   "n": "95",
+   "slug": "popsim-consortium/stdpopsim",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\popsim-consortium__stdpopsim.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/popsim-consortium/stdpopsim/tar.gz/refs/heads/main"
+  },
+  "python-constraint/python-constraint": {
+   "n": "187",
+   "slug": "python-constraint/python-constraint",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\python-constraint__python-constraint.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/python-constraint/python-constraint/tar.gz/refs/heads/main"
+  },
+  "biocore/biom-format": {
+   "n": "97",
+   "slug": "biocore/biom-format",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\biocore__biom-format.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/biocore/biom-format/tar.gz/refs/heads/main"
+  },
+  "python-control/python-control": {
+   "n": "186",
+   "slug": "python-control/python-control",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\python-control__python-control.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/python-control/python-control/tar.gz/refs/heads/main"
+  },
+  "deepset-ai/haystack": {
+   "n": "250",
+   "slug": "deepset-ai/haystack",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\deepset-ai__haystack.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/deepset-ai/haystack/tar.gz/refs/heads/main"
+  },
+  "tskit-dev/tskit": {
+   "n": "93",
+   "slug": "tskit-dev/tskit",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\tskit-dev__tskit.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/tskit-dev/tskit/tar.gz/refs/heads/main"
+  },
+  "neuml/txtai": {
+   "n": "249",
+   "slug": "neuml/txtai",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\neuml__txtai.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/neuml/txtai/tar.gz/refs/heads/main"
+  },
+  "tskit-dev/msprime": {
+   "n": "94",
+   "slug": "tskit-dev/msprime",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\tskit-dev__msprime.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/tskit-dev/msprime/tar.gz/refs/heads/main"
+  },
+  "eleurent/highway-env": {
+   "n": "180",
+   "slug": "eleurent/highway-env",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\eleurent__highway-env.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/eleurent/highway-env/tar.gz/refs/heads/main"
+  },
+  "danswer-ai/danswer": {
+   "n": "248",
+   "slug": "danswer-ai/danswer",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\danswer-ai__danswer.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/danswer-ai/danswer/tar.gz/refs/heads/main"
+  },
+  "cggh/scikit-allel": {
+   "n": "92",
+   "slug": "cggh/scikit-allel",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\cggh__scikit-allel.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/cggh/scikit-allel/tar.gz/refs/heads/main"
+  },
+  "proroklab/VMAS": {
+   "n": "177",
+   "slug": "proroklab/VMAS",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\proroklab__VMAS.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/proroklab/VectorizedMultiAgentSimulator/tar.gz/refs/heads/main"
+  },
+  "brentp/cyvcf2": {
+   "n": "91",
+   "slug": "brentp/cyvcf2",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\brentp__cyvcf2.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/brentp/cyvcf2/tar.gz/refs/heads/main"
+  },
+  "Farama-Foundation/MAgent2": {
+   "n": "176",
+   "slug": "Farama-Foundation/MAgent2",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Farama-Foundation__MAgent2.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Farama-Foundation/MAgent2/tar.gz/refs/heads/main"
+  },
+  "weaviate/Verba": {
+   "n": "247",
+   "slug": "weaviate/Verba",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\weaviate__Verba.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/weaviate/Verba/tar.gz/refs/heads/main"
+  },
+  "brentp/mosdepth": {
+   "n": "89",
+   "slug": "brentp/mosdepth",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\brentp__mosdepth.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/brentp/mosdepth/tar.gz/refs/heads/main"
+  },
+  "HumanCompatibleAI/imitation": {
+   "n": "174",
+   "slug": "HumanCompatibleAI/imitation",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\HumanCompatibleAI__imitation.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/HumanCompatibleAI/imitation/tar.gz/refs/heads/main"
+  },
+  "langgenius/dify": {
+   "n": "245",
+   "slug": "langgenius/dify",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\langgenius__dify.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/langgenius/dify/tar.gz/refs/heads/main"
+  },
+  "broadinstitute/picard": {
+   "n": "87",
+   "slug": "broadinstitute/picard",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\broadinstitute__picard.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/broadinstitute/picard/tar.gz/refs/heads/main"
+  },
+  "ompl/ompl": {
+   "n": "184",
+   "slug": "ompl/ompl",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ompl__ompl.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ompl/ompl/tar.gz/refs/heads/main"
+  },
+  "Mintplex-Labs/anything-llm": {
+   "n": "246",
+   "slug": "Mintplex-Labs/anything-llm",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Mintplex-Labs__anything-llm.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Mintplex-Labs/anything-llm/tar.gz/refs/heads/main"
+  },
+  "MonashBioinformaticsPlatform/RSeQC": {
+   "n": "86",
+   "slug": "MonashBioinformaticsPlatform/RSeQC",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\MonashBioinformaticsPlatform__RSeQC.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/MonashBioinformaticsPlatform/RSeQC/tar.gz/refs/heads/main"
+  },
+  "rlworkgroup/garage": {
+   "n": "171",
+   "slug": "rlworkgroup/garage",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\rlworkgroup__garage.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/rlworkgroup/garage/tar.gz/refs/heads/main"
+  },
+  "HKU-BAL/Clair3": {
+   "n": "85",
+   "slug": "HKU-BAL/Clair3",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\HKU-BAL__Clair3.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/HKU-BAL/Clair3/tar.gz/refs/heads/main"
+  },
+  "Stable-Baselines-Team/sb3-contrib": {
+   "n": "166",
+   "slug": "Stable-Baselines-Team/sb3-contrib",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Stable-Baselines-Team__sb3-contrib.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Stable-Baselines-Team/stable-baselines3-contrib/tar.gz/refs/heads/main"
+  },
+  "infiniflow/ragflow": {
+   "n": "244",
+   "slug": "infiniflow/ragflow",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\infiniflow__ragflow.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/infiniflow/ragflow/tar.gz/refs/heads/main"
+  },
+  "skypjack/entt": {
+   "n": "164",
+   "slug": "skypjack/entt",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\skypjack__entt.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/skypjack/entt/tar.gz/refs/heads/main"
+  },
+  "bwa-mem2/bwa-mem2": {
+   "n": "80",
+   "slug": "bwa-mem2/bwa-mem2",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\bwa-mem2__bwa-mem2.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/bwa-mem2/bwa-mem2/tar.gz/refs/heads/main"
+  },
+  "run-llama/llama_index": {
+   "n": "243",
+   "slug": "run-llama/llama_index",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\run-llama__llama_index.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/run-llama/llama_index/tar.gz/refs/heads/main"
+  },
+  "freebayes/freebayes": {
+   "n": "83",
+   "slug": "freebayes/freebayes",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\freebayes__freebayes.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/freebayes/freebayes/tar.gz/refs/heads/main"
+  },
+  "SanderMertens/flecs": {
+   "n": "163",
+   "slug": "SanderMertens/flecs",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\SanderMertens__flecs.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/SanderMertens/flecs/tar.gz/refs/heads/main"
+  },
+  "run-llama/llama_parse": {
+   "n": "234",
+   "slug": "run-llama/llama_parse",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\run-llama__llama_parse.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/run-llama/llama_parse/tar.gz/refs/heads/main"
+  },
+  "marcelm/cutadapt": {
+   "n": "72",
+   "slug": "marcelm/cutadapt",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\marcelm__cutadapt.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/marcelm/cutadapt/tar.gz/refs/heads/main"
+  },
+  "google-deepmind/mujoco_mjx": {
+   "n": "162",
+   "slug": "google-deepmind/mujoco_mjx",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\google-deepmind__mujoco_mjx.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/google-deepmind/mujoco/tar.gz/refs/heads/main"
+  },
+  "microsoft/Florence-2": {
+   "n": "242",
+   "slug": "microsoft/Florence-2",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\microsoft__Florence-2.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/microsoft/Florence-2/tar.gz/refs/heads/main"
+  },
+  "DaehwanKimLab/hisat2": {
+   "n": "75",
+   "slug": "DaehwanKimLab/hisat2",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\DaehwanKimLab__hisat2.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/DaehwanKimLab/hisat2/tar.gz/refs/heads/main"
+  },
+  "Genesis-EmbodiedAI/Genesis": {
+   "n": "161",
+   "slug": "Genesis-EmbodiedAI/Genesis",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Genesis-EmbodiedAI__Genesis.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Genesis-Embodied-AI/Genesis/tar.gz/refs/heads/main"
+  },
+  "camelot-dev/camelot": {
+   "n": "236",
+   "slug": "camelot-dev/camelot",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\camelot-dev__camelot.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/camelot-dev/camelot/tar.gz/refs/heads/main"
+  },
+  "benjjneb/dada2": {
+   "n": "71",
+   "slug": "benjjneb/dada2",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\benjjneb__dada2.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/benjjneb/dada2/tar.gz/refs/heads/main"
+  },
+  "taichi-dev/taichi": {
+   "n": "159",
+   "slug": "taichi-dev/taichi",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\taichi-dev__taichi.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/taichi-dev/taichi/tar.gz/refs/heads/main"
+  },
+  "Unstructured-IO/unstructured": {
+   "n": "233",
+   "slug": "Unstructured-IO/unstructured",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Unstructured-IO__unstructured.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Unstructured-IO/unstructured/tar.gz/refs/heads/main"
+  },
+  "BenLangmead/bowtie2": {
+   "n": "78",
+   "slug": "BenLangmead/bowtie2",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\BenLangmead__bowtie2.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/BenLangmead/bowtie2/tar.gz/refs/heads/main"
+  },
+  "madmaze/pytesseract": {
+   "n": "232",
+   "slug": "madmaze/pytesseract",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\madmaze__pytesseract.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/madmaze/pytesseract/tar.gz/refs/heads/main"
+  },
+  "mothur/mothur": {
+   "n": "69",
+   "slug": "mothur/mothur",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\mothur__mothur.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/mothur/mothur/tar.gz/refs/heads/main"
+  },
+  "google/liquidfun": {
+   "n": "153",
+   "slug": "google/liquidfun",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\google__liquidfun.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/google/liquidfun/tar.gz/refs/heads/main"
+  },
+  "sirfz/tesserocr": {
+   "n": "231",
+   "slug": "sirfz/tesserocr",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\sirfz__tesserocr.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/sirfz/tesserocr/tar.gz/refs/heads/main"
+  },
+  "torognes/vsearch": {
+   "n": "70",
+   "slug": "torognes/vsearch",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\torognes__vsearch.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/torognes/vsearch/tar.gz/refs/heads/main"
+  },
+  "dartsim/dart": {
+   "n": "157",
+   "slug": "dartsim/dart",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\dartsim__dart.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/dartsim/dart/tar.gz/refs/heads/main"
+  },
+  "faustomorales/keras-ocr": {
+   "n": "230",
+   "slug": "faustomorales/keras-ocr",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\faustomorales__keras-ocr.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/faustomorales/keras-ocr/tar.gz/refs/heads/main"
+  },
+  "gnss-sdr/gnss-sdr": {
+   "n": "67",
+   "slug": "gnss-sdr/gnss-sdr",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\gnss-sdr__gnss-sdr.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/gnss-sdr/gnss-sdr/tar.gz/refs/heads/main"
+  },
+  "slembcke/Chipmunk2D": {
+   "n": "151",
+   "slug": "slembcke/Chipmunk2D",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\slembcke__Chipmunk2D.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/slembcke/Chipmunk2D/tar.gz/refs/heads/main"
+  },
+  "RapidAI/RapidOCR": {
+   "n": "229",
+   "slug": "RapidAI/RapidOCR",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\RapidAI__RapidOCR.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/RapidAI/RapidOCR/tar.gz/refs/heads/main"
+  },
+  "qiime2/qiime2": {
+   "n": "68",
+   "slug": "qiime2/qiime2",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\qiime2__qiime2.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/qiime2/qiime2/tar.gz/refs/heads/main"
+  },
+  "facebookresearch/nougat": {
+   "n": "227",
+   "slug": "facebookresearch/nougat",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\facebookresearch__nougat.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/facebookresearch/nougat/tar.gz/refs/heads/main"
+  },
+  "ejeschke/ginga": {
+   "n": "65",
+   "slug": "ejeschke/ginga",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ejeschke__ginga.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ejeschke/ginga/tar.gz/refs/heads/main"
+  },
+  "ttadano/alamode": {
+   "n": "146",
+   "slug": "ttadano/alamode",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ttadano__alamode.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ttadano/alamode/tar.gz/refs/heads/main"
+  },
+  "dstndstn/astrometry.net": {
+   "n": "66",
+   "slug": "dstndstn/astrometry.net",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\dstndstn__astrometry.net.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/dstndstn/astrometry.net/tar.gz/refs/heads/main"
+  },
+  "OpenMolcas/OpenMolcas": {
+   "n": "144",
+   "slug": "OpenMolcas/OpenMolcas",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\OpenMolcas__OpenMolcas.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Molcas/OpenMolcas/tar.gz/refs/heads/main"
+  },
+  "VikParuchuri/surya": {
+   "n": "226",
+   "slug": "VikParuchuri/surya",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\VikParuchuri__surya.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/VikParuchuri/surya/tar.gz/refs/heads/main"
+  },
+  "glue-viz/glue": {
+   "n": "64",
+   "slug": "glue-viz/glue",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\glue-viz__glue.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/glue-viz/glue/tar.gz/refs/heads/main"
+  },
+  "phonopy/phonopy": {
+   "n": "145",
+   "slug": "phonopy/phonopy",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\phonopy__phonopy.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/phonopy/phonopy/tar.gz/refs/heads/main"
+  },
+  "sml2h3/ddddocr": {
+   "n": "225",
+   "slug": "sml2h3/ddddocr",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\sml2h3__ddddocr.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/sml2h3/ddddocr/tar.gz/refs/heads/main"
+  },
+  "aplpy/aplpy": {
+   "n": "63",
+   "slug": "aplpy/aplpy",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\aplpy__aplpy.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/aplpy/aplpy/tar.gz/refs/heads/main"
+  },
+  "wannier-berri/wannier-berri": {
+   "n": "149",
+   "slug": "wannier-berri/wannier-berri",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\wannier-berri__wannier-berri.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/wannier-berri/wannier-berri/tar.gz/refs/heads/main"
+  },
+  "astropy/photutils": {
+   "n": "61",
+   "slug": "astropy/photutils",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\astropy__photutils.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/astropy/photutils/tar.gz/refs/heads/main"
+  },
+  "daltonproject/dalton": {
+   "n": "143",
+   "slug": "daltonproject/dalton",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\daltonproject__dalton.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/daltonproject/dalton/tar.gz/refs/heads/main"
+  },
+  "filyp/autocorrect": {
+   "n": "223",
+   "slug": "filyp/autocorrect",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\filyp__autocorrect.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/filyp/autocorrect/tar.gz/refs/heads/main"
+  },
+  "astropy/reproject": {
+   "n": "62",
+   "slug": "astropy/reproject",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\astropy__reproject.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/astropy/reproject/tar.gz/refs/heads/main"
+  },
+  "evaleev/libint": {
+   "n": "141",
+   "slug": "evaleev/libint",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\evaleev__libint.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/evaleev/libint/tar.gz/refs/heads/main"
+  },
+  "lukas-blecher/LaTeX-OCR": {
+   "n": "224",
+   "slug": "lukas-blecher/LaTeX-OCR",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\lukas-blecher__LaTeX-OCR.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/lukas-blecher/LaTeX-OCR/tar.gz/refs/heads/main"
+  },
+  "astropy/specutils": {
+   "n": "60",
+   "slug": "astropy/specutils",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\astropy__specutils.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/astropy/specutils/tar.gz/refs/heads/main"
+  },
+  "libxc/libxc": {
+   "n": "140",
+   "slug": "libxc/libxc",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\libxc__libxc.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/libxc/libxc/tar.gz/refs/heads/main"
+  },
+  "barrust/pyspellchecker": {
+   "n": "221",
+   "slug": "barrust/pyspellchecker",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\barrust__pyspellchecker.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/barrust/pyspellchecker/tar.gz/refs/heads/main"
+  },
+  "astropy/astroplan": {
+   "n": "58",
+   "slug": "astropy/astroplan",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\astropy__astroplan.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/astropy/astroplan/tar.gz/refs/heads/main"
+  },
+  "gpaw/gpaw": {
+   "n": "137",
+   "slug": "gpaw/gpaw",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\gpaw__gpaw.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/gpaw/gpaw/tar.gz/refs/heads/main"
+  },
+  "languagetool-org/languagetool": {
+   "n": "220",
+   "slug": "languagetool-org/languagetool",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\languagetool-org__languagetool.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/languagetool-org/languagetool/tar.gz/refs/heads/main"
+  },
+  "lightkurve/lightkurve": {
+   "n": "57",
+   "slug": "lightkurve/lightkurve",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\lightkurve__lightkurve.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/lightkurve/lightkurve/tar.gz/refs/heads/main"
+  },
+  "unitaryai/toxic-bert": {
+   "n": "219",
+   "slug": "unitaryai/toxic-bert",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\unitaryai__toxic-bert.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/unitaryai/toxic-bert/tar.gz/refs/heads/main"
+  },
+  "deGrootLab/pmx": {
+   "n": "130",
+   "slug": "deGrootLab/pmx",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\deGrootLab__pmx.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/deGrootLab/pmx/tar.gz/refs/heads/main"
+  },
+  "poliastro/pyorbital": {
+   "n": "55",
+   "slug": "poliastro/pyorbital",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\poliastro__pyorbital.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.17,
+   "url": "https://codeload.github.com/pytroll/pyorbital/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE.txt"
+  },
+  "choderalab/yank": {
+   "n": "129",
+   "slug": "choderalab/yank",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\choderalab__yank.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/choderalab/yank/tar.gz/refs/heads/main"
+  },
+  "pytroll/pyresample": {
+   "n": "53",
+   "slug": "pytroll/pyresample",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\pytroll__pyresample.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 5.99,
+   "url": "https://codeload.github.com/pytroll/pyresample/tar.gz/refs/heads/main",
+   "license": "LGPL-3.0",
+   "license_file": "LICENSE.txt"
+  },
+  "gromacs/gromacs": {
+   "n": "131",
+   "slug": "gromacs/gromacs",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\gromacs__gromacs.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/gromacs/gromacs/tar.gz/refs/heads/main"
+  },
+  "sloria/TextBlob": {
+   "n": "217",
+   "slug": "sloria/TextBlob",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\sloria__TextBlob.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/sloria/TextBlob/tar.gz/refs/heads/main"
+  },
+  "westpa/westpa": {
+   "n": "128",
+   "slug": "westpa/westpa",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\westpa__westpa.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/westpa/westpa/tar.gz/refs/heads/main"
+  },
+  "cjhutto/vaderSentiment": {
+   "n": "216",
+   "slug": "cjhutto/vaderSentiment",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\cjhutto__vaderSentiment.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/cjhutto/vaderSentiment/tar.gz/refs/heads/main"
+  },
+  "pytroll/satpy": {
+   "n": "52",
+   "slug": "pytroll/satpy",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\pytroll__satpy.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 1.76,
+   "url": "https://codeload.github.com/pytroll/satpy/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE.txt"
+  },
+  "openpathsampling/openpathsampling": {
+   "n": "127",
+   "slug": "openpathsampling/openpathsampling",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\openpathsampling__openpathsampling.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/openpathsampling/openpathsampling/tar.gz/refs/heads/main"
+  },
+  "unitaryai/detoxify": {
+   "n": "218",
+   "slug": "unitaryai/detoxify",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\unitaryai__detoxify.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/unitaryai/detoxify/tar.gz/refs/heads/main"
+  },
+  "msmbuilder/msmbuilder": {
+   "n": "126",
+   "slug": "msmbuilder/msmbuilder",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\msmbuilder__msmbuilder.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/msmbuilder/msmbuilder/tar.gz/refs/heads/main"
+  },
+  "leondz/scrubadub": {
+   "n": "215",
+   "slug": "leondz/scrubadub",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\leondz__scrubadub.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/LeapBeyond/scrubadub/tar.gz/refs/heads/main"
+  },
+  "JCSDA/jedi": {
+   "n": "50",
+   "slug": "JCSDA/jedi",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\JCSDA__jedi.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.01,
+   "url": "https://codeload.github.com/JCSDA/jedi-bundle/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "markovmodel/PyEMMA": {
+   "n": "125",
+   "slug": "markovmodel/PyEMMA",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\markovmodel__PyEMMA.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/markovmodel/PyEMMA/tar.gz/refs/heads/main"
+  },
+  "microsoft/presidio": {
+   "n": "214",
+   "slug": "microsoft/presidio",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\microsoft__presidio.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/microsoft/presidio/tar.gz/refs/heads/main"
+  },
+  "NCAR/DART": {
+   "n": "51",
+   "slug": "NCAR/DART",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\NCAR__DART.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/NCAR/DART/tar.gz/refs/heads/main"
+  },
+  "ChenghaoMou/text-dedup": {
+   "n": "213",
+   "slug": "ChenghaoMou/text-dedup",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ChenghaoMou__text-dedup.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ChenghaoMou/text-dedup/tar.gz/refs/heads/main"
+  },
+  "ufs-community/ufs-weather-model": {
+   "n": "49",
+   "slug": "ufs-community/ufs-weather-model",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\ufs-community__ufs-weather-model.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "OpenChemistry/avogadrolibs": {
+   "n": "121",
+   "slug": "OpenChemistry/avogadrolibs",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\OpenChemistry__avogadrolibs.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/OpenChemistry/avogadrolibs/tar.gz/refs/heads/main"
+  },
+  "dedupeio/dedupe": {
+   "n": "212",
+   "slug": "dedupeio/dedupe",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\dedupeio__dedupe.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/dedupeio/dedupe/tar.gz/refs/heads/main"
+  },
+  "FESOM/FESOM2": {
+   "n": "47",
+   "slug": "FESOM/FESOM2",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\FESOM__FESOM2.tar.gz",
+   "status": "failed",
+   "note": "IncompleteRead(65536 bytes read)",
+   "url": "https://codeload.github.com/FESOM/FESOM2/tar.gz/refs/heads/main"
+  },
+  "ekzhu/datasketch": {
+   "n": "211",
+   "slug": "ekzhu/datasketch",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ekzhu__datasketch.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ekzhu/datasketch/tar.gz/refs/heads/main"
+  },
+  "CICE-Consortium/CICE": {
+   "n": "44",
+   "slug": "CICE-Consortium/CICE",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\CICE-Consortium__CICE.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 12.48,
+   "url": "https://codeload.github.com/CICE-Consortium/CICE/tar.gz/refs/heads/main",
+   "license": "unverified",
+   "license_file": "LICENSE.pdf"
+  },
+  "GerbenJavado/LinkFinder": {
+   "n": "280",
+   "slug": "GerbenJavado/LinkFinder",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\GerbenJavado__LinkFinder.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/GerbenJavado/LinkFinder/tar.gz/refs/heads/main"
+  },
+  "cinfony/cinfony": {
+   "n": "119",
+   "slug": "cinfony/cinfony",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\cinfony__cinfony.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/cinfony/cinfony/tar.gz/refs/heads/main"
+  },
+  "life4/textdistance": {
+   "n": "210",
+   "slug": "life4/textdistance",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\life4__textdistance.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/life4/textdistance/tar.gz/refs/heads/main"
+  },
+  "MPAS-Dev/MPAS-Model": {
+   "n": "42",
+   "slug": "MPAS-Dev/MPAS-Model",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\MPAS-Dev__MPAS-Model.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 10.39,
+   "url": "https://codeload.github.com/MPAS-Dev/MPAS-Model/tar.gz/refs/heads/master",
+   "license": "BSD-2-Clause",
+   "license_file": "LICENSE"
+  },
+  "pybel/pybel": {
+   "n": "118",
+   "slug": "pybel/pybel",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\pybel__pybel.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/pybel/pybel/tar.gz/refs/heads/main"
+  },
+  "xnl-h4ck3r/xnLinkFinder": {
+   "n": "279",
+   "slug": "xnl-h4ck3r/xnLinkFinder",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\xnl-h4ck3r__xnLinkFinder.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/xnl-h4ck3r/xnLinkFinder/tar.gz/refs/heads/main"
+  },
+  "cclib/cclib": {
+   "n": "120",
+   "slug": "cclib/cclib",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\cclib__cclib.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/cclib/cclib/tar.gz/refs/heads/main"
+  },
+  "csurfer/rake-nltk": {
+   "n": "207",
+   "slug": "csurfer/rake-nltk",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\csurfer__rake-nltk.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/csurfer/rake-nltk/tar.gz/refs/heads/main"
+  },
+  "tomnomnom/unfurl": {
+   "n": "278",
+   "slug": "tomnomnom/unfurl",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\tomnomnom__unfurl.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/tomnomnom/unfurl/tar.gz/refs/heads/main"
+  },
+  "MaartenGr/KeyBERT": {
+   "n": "206",
+   "slug": "MaartenGr/KeyBERT",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\MaartenGr__KeyBERT.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/MaartenGr/KeyBERT/tar.gz/refs/heads/main"
+  },
+  "hakluke/hakrawler": {
+   "n": "275",
+   "slug": "hakluke/hakrawler",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\hakluke__hakrawler.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/hakluke/hakrawler/tar.gz/refs/heads/main"
+  },
+  "biojava/biojava": {
+   "n": "116",
+   "slug": "biojava/biojava",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\biojava__biojava.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/biojava/biojava/tar.gz/refs/heads/main"
+  },
+  "boudinfl/pke": {
+   "n": "208",
+   "slug": "boudinfl/pke",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\boudinfl__pke.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/boudinfl/pke/tar.gz/refs/heads/main"
+  },
+  "CFDEMproject/LIGGGHTS-PUBLIC": {
+   "n": "40",
+   "slug": "CFDEMproject/LIGGGHTS-PUBLIC",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\CFDEMproject__LIGGGHTS-PUBLIC.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 36.56,
+   "url": "https://codeload.github.com/CFDEMproject/LIGGGHTS-PUBLIC/tar.gz/refs/heads/master",
+   "license": "GPL-2.0",
+   "license_file": "LICENSE"
+  },
+  "MontFerret/ferret": {
+   "n": "272",
+   "slug": "MontFerret/ferret",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\MontFerret__ferret.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/MontFerret/ferret/tar.gz/refs/heads/main"
+  },
+  "LIAAD/yake": {
+   "n": "205",
+   "slug": "LIAAD/yake",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\LIAAD__yake.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/LIAAD/yake/tar.gz/refs/heads/main"
+  },
+  "jaeles-project/gospider": {
+   "n": "274",
+   "slug": "jaeles-project/gospider",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\jaeles-project__gospider.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/jaeles-project/gospider/tar.gz/refs/heads/main"
+  },
+  "rdkit/rdkit": {
+   "n": "117",
+   "slug": "rdkit/rdkit",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\rdkit__rdkit.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/rdkit/rdkit/tar.gz/refs/heads/main"
+  },
+  "ddangelov/Top2Vec": {
+   "n": "204",
+   "slug": "ddangelov/Top2Vec",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ddangelov__Top2Vec.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ddangelov/Top2Vec/tar.gz/refs/heads/main"
+  },
+  "apify/crawlee-python": {
+   "n": "270",
+   "slug": "apify/crawlee-python",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\apify__crawlee-python.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/apify/crawlee-python/tar.gz/refs/heads/main"
+  },
+  "common-workflow-language/cwltool": {
+   "n": "111",
+   "slug": "common-workflow-language/cwltool",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\common-workflow-language__cwltool.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/common-workflow-language/cwltool/tar.gz/refs/heads/main"
+  },
+  "jxnl/instructor": {
+   "n": "202",
+   "slug": "jxnl/instructor",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\jxnl__instructor.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/jxnl/instructor/tar.gz/refs/heads/main"
+  },
+  "ultrafunkamsterdam/nodriver": {
+   "n": "268",
+   "slug": "ultrafunkamsterdam/nodriver",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ultrafunkamsterdam__nodriver.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ultrafunkamsterdam/nodriver/tar.gz/refs/heads/main"
+  },
+  "DataBiosphere/toil": {
+   "n": "113",
+   "slug": "DataBiosphere/toil",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\DataBiosphere__toil.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/DataBiosphere/toil/tar.gz/refs/heads/main"
+  },
+  "MaartenGr/BERTopic": {
+   "n": "203",
+   "slug": "MaartenGr/BERTopic",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\MaartenGr__BERTopic.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/MaartenGr/BERTopic/tar.gz/refs/heads/main"
+  },
+  "scrapy/scrapy": {
+   "n": "269",
+   "slug": "scrapy/scrapy",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\scrapy__scrapy.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/scrapy/scrapy/tar.gz/refs/heads/main"
+  },
+  "veg/hyphy": {
+   "n": "109",
+   "slug": "veg/hyphy",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\veg__hyphy.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/veg/hyphy/tar.gz/refs/heads/main"
+  },
+  "MinishLab/model2vec": {
+   "n": "201",
+   "slug": "MinishLab/model2vec",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\MinishLab__model2vec.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/MinishLab/model2vec/tar.gz/refs/heads/main"
+  },
+  "daijro/camoufox": {
+   "n": "267",
+   "slug": "daijro/camoufox",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\daijro__camoufox.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/daijro/camoufox/tar.gz/refs/heads/main"
+  },
+  "abacus-gene/paml": {
+   "n": "108",
+   "slug": "abacus-gene/paml",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\abacus-gene__paml.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/abacus-gene/paml/tar.gz/refs/heads/main"
+  },
+  "rapidfuzz/RapidFuzz": {
+   "n": "209",
+   "slug": "rapidfuzz/RapidFuzz",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\rapidfuzz__RapidFuzz.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/rapidfuzz/RapidFuzz/tar.gz/refs/heads/main"
+  },
+  "ultrafunkamsterdam/undetected-chromedriver": {
+   "n": "266",
+   "slug": "ultrafunkamsterdam/undetected-chromedriver",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ultrafunkamsterdam__undetected-chromedriver.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ultrafunkamsterdam/undetected-chromedriver/tar.gz/refs/heads/main"
+  },
+  "revbayes/revbayes": {
+   "n": "107",
+   "slug": "revbayes/revbayes",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\revbayes__revbayes.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/revbayes/revbayes/tar.gz/refs/heads/main"
+  },
+  "FlagOpen/FlagEmbedding": {
+   "n": "200",
+   "slug": "FlagOpen/FlagEmbedding",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\FlagOpen__FlagEmbedding.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/FlagOpen/FlagEmbedding/tar.gz/refs/heads/main"
+  },
+  "geoschem/GCClassic": {
+   "n": "45",
+   "slug": "geoschem/GCClassic",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\geoschem__GCClassic.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.17,
+   "url": "https://codeload.github.com/geoschem/GCClassic/tar.gz/refs/heads/main",
+   "license": "AGPL-3.0",
+   "license_file": "LICENSE.txt"
+  },
+  "browser-use/browser-use": {
+   "n": "265",
+   "slug": "browser-use/browser-use",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\browser-use__browser-use.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/browser-use/browser-use/tar.gz/refs/heads/main"
+  },
+  "brettc/partitionfinder": {
+   "n": "106",
+   "slug": "brettc/partitionfinder",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\brettc__partitionfinder.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/brettc/partitionfinder/tar.gz/refs/heads/main"
+  },
+  "YingfanWang/PaCMAP": {
+   "n": "199",
+   "slug": "YingfanWang/PaCMAP",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\YingfanWang__PaCMAP.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/YingfanWang/PaCMAP/tar.gz/refs/heads/main"
+  },
+  "morgannprice/fasttree": {
+   "n": "104",
+   "slug": "morgannprice/fasttree",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\morgannprice__fasttree.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/morgannprice/fasttree/tar.gz/refs/heads/main"
+  },
+  "steel-dev/steel-browser": {
+   "n": "262",
+   "slug": "steel-dev/steel-browser",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\steel-dev__steel-browser.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/steel-dev/steel-browser/tar.gz/refs/heads/main"
+  },
+  "lmcinnes/umap": {
+   "n": "197",
+   "slug": "lmcinnes/umap",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\lmcinnes__umap.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/lmcinnes/umap/tar.gz/refs/heads/main"
+  },
+  "Skyvern-AI/skyvern": {
+   "n": "261",
+   "slug": "Skyvern-AI/skyvern",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Skyvern-AI__skyvern.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Skyvern-AI/skyvern/tar.gz/refs/heads/main"
+  },
+  "ddarriba/modeltest": {
+   "n": "105",
+   "slug": "ddarriba/modeltest",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ddarriba__modeltest.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ddarriba/modeltest/tar.gz/refs/heads/main"
+  },
+  "pavlin-policar/openTSNE": {
+   "n": "198",
+   "slug": "pavlin-policar/openTSNE",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\pavlin-policar__openTSNE.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/pavlin-policar/openTSNE/tar.gz/refs/heads/main"
+  },
+  "ESCOMP/CESM": {
+   "n": "43",
+   "slug": "ESCOMP/CESM",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\ESCOMP__CESM.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.62,
+   "url": "https://codeload.github.com/ESCOMP/CESM/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "License"
+  },
+  "camel-ai/camel": {
+   "n": "258",
+   "slug": "camel-ai/camel",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\camel-ai__camel.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/camel-ai/camel/tar.gz/refs/heads/main"
+  },
+  "amkozlov/raxml-ng": {
+   "n": "103",
+   "slug": "amkozlov/raxml-ng",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\amkozlov__raxml-ng.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/amkozlov/raxml-ng/tar.gz/refs/heads/main"
+  },
+  "scikit-learn-contrib/hdbscan": {
+   "n": "196",
+   "slug": "scikit-learn-contrib/hdbscan",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\scikit-learn-contrib__hdbscan.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/scikit-learn-contrib/hdbscan/tar.gz/refs/heads/main"
+  },
+  "iqtree/iqtree2": {
+   "n": "102",
+   "slug": "iqtree/iqtree2",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\iqtree__iqtree2.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/iqtree/iqtree2/tar.gz/refs/heads/main"
+  },
+  "Yelp/detect-secrets": {
+   "n": "282",
+   "slug": "Yelp/detect-secrets",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Yelp__detect-secrets.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Yelp/detect-secrets/tar.gz/refs/heads/main"
+  },
+  "HumanSignal/label-studio": {
+   "n": "283",
+   "slug": "HumanSignal/label-studio",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\HumanSignal__label-studio.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/HumanSignal/label-studio/tar.gz/refs/heads/main"
+  },
+  "cvat-ai/cvat": {
+   "n": "284",
+   "slug": "cvat-ai/cvat",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\cvat-ai__cvat.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/cvat-ai/cvat/tar.gz/refs/heads/main"
+  },
+  "tzutalin/labelImg": {
+   "n": "285",
+   "slug": "tzutalin/labelImg",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\tzutalin__labelImg.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/tzutalin/labelImg/tar.gz/refs/heads/main"
+  },
+  "m4ll0k/SecretFinder": {
+   "n": "281",
+   "slug": "m4ll0k/SecretFinder",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\m4ll0k__SecretFinder.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/m4ll0k/SecretFinder/tar.gz/refs/heads/main"
+  },
+  "inception-project/inception": {
+   "n": "287",
+   "slug": "inception-project/inception",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\inception-project__inception.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/inception-project/inception/tar.gz/refs/heads/main"
+  },
+  "doccano/doccano": {
+   "n": "286",
+   "slug": "doccano/doccano",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\doccano__doccano.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/doccano/doccano/tar.gz/refs/heads/main"
+  },
+  "UniversalDataTool/universal-data-tool": {
+   "n": "288",
+   "slug": "UniversalDataTool/universal-data-tool",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\UniversalDataTool__universal-data-tool.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/UniversalDataTool/universal-data-tool/tar.gz/refs/heads/main"
+  },
+  "SkalskiP/make-sense": {
+   "n": "289",
+   "slug": "SkalskiP/make-sense",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\SkalskiP__make-sense.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/SkalskiP/make-sense/tar.gz/refs/heads/main"
+  },
+  "weaviate/weaviate": {
+   "n": "294",
+   "slug": "weaviate/weaviate",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\weaviate__weaviate.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/weaviate/weaviate/tar.gz/refs/heads/main"
+  },
+  "qdrant/qdrant": {
+   "n": "295",
+   "slug": "qdrant/qdrant",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\qdrant__qdrant.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/qdrant/qdrant/tar.gz/refs/heads/main"
+  },
+  "milvus-io/milvus": {
+   "n": "296",
+   "slug": "milvus-io/milvus",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\milvus-io__milvus.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/milvus-io/milvus/tar.gz/refs/heads/main"
+  },
+  "diffgram/diffgram": {
+   "n": "290",
+   "slug": "diffgram/diffgram",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\diffgram__diffgram.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/diffgram/diffgram/tar.gz/refs/heads/main"
+  },
+  "pgvector/pgvector": {
+   "n": "299",
+   "slug": "pgvector/pgvector",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\pgvector__pgvector.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/pgvector/pgvector/tar.gz/refs/heads/main"
+  },
+  "facebookresearch/faiss": {
+   "n": "300",
+   "slug": "facebookresearch/faiss",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\facebookresearch__faiss.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/facebookresearch/faiss/tar.gz/refs/heads/main"
+  },
+  "google-research/google-research": {
+   "n": "301",
+   "slug": "google-research/google-research",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\google-research__google-research.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/google-research/google-research/tar.gz/refs/heads/main"
+  },
+  "vesoft-inc/nebula": {
+   "n": "303",
+   "slug": "vesoft-inc/nebula",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\vesoft-inc__nebula.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/vesoft-inc/nebula/tar.gz/refs/heads/main"
+  },
+  "dgraph-io/dgraph": {
+   "n": "304",
+   "slug": "dgraph-io/dgraph",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\dgraph-io__dgraph.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/dgraph-io/dgraph/tar.gz/refs/heads/main"
+  },
+  "memgraph/memgraph": {
+   "n": "306",
+   "slug": "memgraph/memgraph",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\memgraph__memgraph.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/memgraph/memgraph/tar.gz/refs/heads/main"
+  },
+  "apache/age": {
+   "n": "307",
+   "slug": "apache/age",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\apache__age.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/apache/age/tar.gz/refs/heads/main"
+  },
+  "ArcadeData/arcadedb": {
+   "n": "308",
+   "slug": "ArcadeData/arcadedb",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ArcadeData__arcadedb.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ArcadeData/arcadedb/tar.gz/refs/heads/main"
+  },
+  "lancedb/lancedb": {
+   "n": "298",
+   "slug": "lancedb/lancedb",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\lancedb__lancedb.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/lancedb/lancedb/tar.gz/refs/heads/main"
+  },
+  "surrealdb/surrealdb": {
+   "n": "309",
+   "slug": "surrealdb/surrealdb",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\surrealdb__surrealdb.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/surrealdb/surrealdb/tar.gz/refs/heads/main"
+  },
+  "VictoriaMetrics/VictoriaMetrics": {
+   "n": "310",
+   "slug": "VictoriaMetrics/VictoriaMetrics",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\VictoriaMetrics__VictoriaMetrics.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/VictoriaMetrics/VictoriaMetrics/tar.gz/refs/heads/main"
+  },
+  "m3db/m3": {
+   "n": "311",
+   "slug": "m3db/m3",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\m3db__m3.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/m3db/m3/tar.gz/refs/heads/main"
+  },
+  "griddb/griddb": {
+   "n": "313",
+   "slug": "griddb/griddb",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\griddb__griddb.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/griddb/griddb/tar.gz/refs/heads/main"
+  },
+  "apache/iotdb": {
+   "n": "314",
+   "slug": "apache/iotdb",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\apache__iotdb.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/apache/iotdb/tar.gz/refs/heads/main"
+  },
+  "beanstalkd/beanstalkd": {
+   "n": "316",
+   "slug": "beanstalkd/beanstalkd",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\beanstalkd__beanstalkd.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/beanstalkd/beanstalkd/tar.gz/refs/heads/main"
+  },
+  "nsqio/nsq": {
+   "n": "315",
+   "slug": "nsqio/nsq",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\nsqio__nsq.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/nsqio/nsq/tar.gz/refs/heads/main"
+  },
+  "eclipse/paho.mqtt.python": {
+   "n": "317",
+   "slug": "eclipse/paho.mqtt.python",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\eclipse__paho.mqtt.python.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/eclipse/paho.mqtt.python/tar.gz/refs/heads/main"
+  },
+  "vernemq/vernemq": {
+   "n": "319",
+   "slug": "vernemq/vernemq",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\vernemq__vernemq.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/vernemq/vernemq/tar.gz/refs/heads/main"
+  },
+  "sbtinlake/aiomqtt": {
+   "n": "318",
+   "slug": "sbtinlake/aiomqtt",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\sbtinlake__aiomqtt.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/empicano/aiomqtt/tar.gz/refs/heads/main"
+  },
+  "python-snap7/python-snap7": {
+   "n": "320",
+   "slug": "python-snap7/python-snap7",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\python-snap7__python-snap7.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/gijzelaerr/python-snap7/tar.gz/refs/heads/main"
+  },
+  "XKNX/xknx": {
+   "n": "321",
+   "slug": "XKNX/xknx",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\XKNX__xknx.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/XKNX/xknx/tar.gz/refs/heads/main"
+  },
+  "hbldh/bleak": {
+   "n": "322",
+   "slug": "hbldh/bleak",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\hbldh__bleak.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/hbldh/bleak/tar.gz/refs/heads/main"
+  },
+  "chrysn/aiocoap": {
+   "n": "323",
+   "slug": "chrysn/aiocoap",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\chrysn__aiocoap.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/chrysn/aiocoap/tar.gz/refs/heads/main"
+  },
+  "kpcyrd/sn0int": {
+   "n": "324",
+   "slug": "kpcyrd/sn0int",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\kpcyrd__sn0int.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/kpcyrd/sn0int/tar.gz/refs/heads/main"
+  },
+  "j3ssie/osmedeus": {
+   "n": "325",
+   "slug": "j3ssie/osmedeus",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\j3ssie__osmedeus.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/j3ssie/osmedeus/tar.gz/refs/heads/main"
+  },
+  "opsdisk/metagoofil": {
+   "n": "327",
+   "slug": "opsdisk/metagoofil",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\opsdisk__metagoofil.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/opsdisk/metagoofil/tar.gz/refs/heads/main"
+  },
+  "maurosoria/dirsearch": {
+   "n": "329",
+   "slug": "maurosoria/dirsearch",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\maurosoria__dirsearch.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/maurosoria/dirsearch/tar.gz/refs/heads/main"
+  },
+  "assetnote/kiterunner": {
+   "n": "331",
+   "slug": "assetnote/kiterunner",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\assetnote__kiterunner.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/assetnote/kiterunner/tar.gz/refs/heads/main"
+  },
+  "kubescape/kubescape": {
+   "n": "332",
+   "slug": "kubescape/kubescape",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\kubescape__kubescape.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/kubescape/kubescape/tar.gz/refs/heads/main"
+  },
+  "Shopify/kubeaudit": {
+   "n": "333",
+   "slug": "Shopify/kubeaudit",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Shopify__kubeaudit.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Shopify/kubeaudit/tar.gz/refs/heads/main"
+  },
+  "i3visio/osrframework": {
+   "n": "326",
+   "slug": "i3visio/osrframework",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\i3visio__osrframework.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/lockfale/OSINT-Framework/tar.gz/refs/heads/main"
+  },
+  "open-policy-agent/conftest": {
+   "n": "334",
+   "slug": "open-policy-agent/conftest",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\open-policy-agent__conftest.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/open-policy-agent/conftest/tar.gz/refs/heads/main"
+  },
+  "open-policy-agent/opa": {
+   "n": "335",
+   "slug": "open-policy-agent/opa",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\open-policy-agent__opa.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/open-policy-agent/opa/tar.gz/refs/heads/main"
+  },
+  "kyverno/kyverno": {
+   "n": "336",
+   "slug": "kyverno/kyverno",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\kyverno__kyverno.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/kyverno/kyverno/tar.gz/refs/heads/main"
+  },
+  "Cisco-Talos/clamav-devel": {
+   "n": "342",
+   "slug": "Cisco-Talos/clamav-devel",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Cisco-Talos__clamav-devel.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Cisco-Talos/clamav-devel/tar.gz/refs/heads/main"
+  },
+  "ossec/ossec-hids": {
+   "n": "343",
+   "slug": "ossec/ossec-hids",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\ossec__ossec-hids.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/ossec/ossec-hids/tar.gz/refs/heads/main"
+  },
+  "aquasecurity/tracee": {
+   "n": "337",
+   "slug": "aquasecurity/tracee",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\aquasecurity__tracee.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/aquasecurity/tracee/tar.gz/refs/heads/main"
+  },
+  "cisagov/Malcolm": {
+   "n": "345",
+   "slug": "cisagov/Malcolm",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\cisagov__Malcolm.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/cisagov/Malcolm/tar.gz/refs/heads/main"
+  },
+  "arkime/arkime": {
+   "n": "344",
+   "slug": "arkime/arkime",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\arkime__arkime.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/arkime/arkime/tar.gz/refs/heads/main"
+  },
+  "google/stenographer": {
+   "n": "346",
+   "slug": "google/stenographer",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\google__stenographer.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/google/stenographer/tar.gz/refs/heads/main"
+  },
+  "504ensicsLabs/LiME": {
+   "n": "347",
+   "slug": "504ensicsLabs/LiME",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\504ensicsLabs__LiME.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/504ensicsLabs/LiME/tar.gz/refs/heads/main"
+  },
+  "letsencrypt/boulder": {
+   "n": "349",
+   "slug": "letsencrypt/boulder",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\letsencrypt__boulder.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/letsencrypt/boulder/tar.gz/refs/heads/main"
+  },
+  "hasherezade/pe-sieve": {
+   "n": "348",
+   "slug": "hasherezade/pe-sieve",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\hasherezade__pe-sieve.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/hasherezade/pe-sieve/tar.gz/refs/heads/main"
+  },
+  "sigstore/cosign": {
+   "n": "351",
+   "slug": "sigstore/cosign",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\sigstore__cosign.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/sigstore/cosign/tar.gz/refs/heads/main"
+  },
+  "sigstore/sigstore-python": {
+   "n": "352",
+   "slug": "sigstore/sigstore-python",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\sigstore__sigstore-python.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/sigstore/sigstore-python/tar.gz/refs/heads/main"
+  },
+  "theupdateframework/tuf": {
+   "n": "353",
+   "slug": "theupdateframework/tuf",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\theupdateframework__tuf.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/theupdateframework/tuf/tar.gz/refs/heads/main"
+  },
+  "notaryproject/notary": {
+   "n": "355",
+   "slug": "notaryproject/notary",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\notaryproject__notary.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/notaryproject/notary/tar.gz/refs/heads/main"
+  },
+  "strongswan/strongswan": {
+   "n": "356",
+   "slug": "strongswan/strongswan",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\strongswan__strongswan.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/strongswan/strongswan/tar.gz/refs/heads/main"
+  },
+  "libreswan/libreswan": {
+   "n": "357",
+   "slug": "libreswan/libreswan",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\libreswan__libreswan.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/libreswan/libreswan/tar.gz/refs/heads/main"
+  },
+  "OpenVPN/openvpn": {
+   "n": "359",
+   "slug": "OpenVPN/openvpn",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\OpenVPN__openvpn.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/OpenVPN/openvpn/tar.gz/refs/heads/main"
+  },
+  "shadowsocks/shadowsocks-libev": {
+   "n": "360",
+   "slug": "shadowsocks/shadowsocks-libev",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\shadowsocks__shadowsocks-libev.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/shadowsocks/shadowsocks-libev/tar.gz/refs/heads/main"
+  },
+  "XTLS/Xray-core": {
+   "n": "361",
+   "slug": "XTLS/Xray-core",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\XTLS__Xray-core.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/XTLS/Xray-core/tar.gz/refs/heads/main"
+  },
+  "SagerNet/sing-box": {
+   "n": "362",
+   "slug": "SagerNet/sing-box",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\SagerNet__sing-box.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/SagerNet/sing-box/tar.gz/refs/heads/main"
+  },
+  "Dreamacro/clash": {
+   "n": "363",
+   "slug": "Dreamacro/clash",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\Dreamacro__clash.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/Dreamacro/clash/tar.gz/refs/heads/main"
+  },
+  "MetaCubeX/mihomo": {
+   "n": "364",
+   "slug": "MetaCubeX/mihomo",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\MetaCubeX__mihomo.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/MetaCubeX/mihomo/tar.gz/refs/heads/main"
+  },
+  "sshuttle/sshuttle": {
+   "n": "365",
+   "slug": "sshuttle/sshuttle",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\sshuttle__sshuttle.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/sshuttle/sshuttle/tar.gz/refs/heads/main"
+  },
+  "pritunl/pritunl": {
+   "n": "367",
+   "slug": "pritunl/pritunl",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\pritunl__pritunl.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/pritunl/pritunl/tar.gz/refs/heads/main"
+  },
+  "StreisandEffect/streisand": {
+   "n": "369",
+   "slug": "StreisandEffect/streisand",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\StreisandEffect__streisand.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/StreisandEffect/streisand/tar.gz/refs/heads/main"
+  },
+  "TechnitiumSoftware/DNSServer": {
+   "n": "371",
+   "slug": "TechnitiumSoftware/DNSServer",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\TechnitiumSoftware__DNSServer.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/TechnitiumSoftware/DNSServer/tar.gz/refs/heads/main"
+  },
+  "isc-projects/kea": {
+   "n": "372",
+   "slug": "isc-projects/kea",
+   "path": "E:\\OKTIMAS_REPOS\\_archives\\isc-projects__kea.tar.gz",
+   "status": "failed",
+   "note": "<urlopen error unknown url type: https>",
+   "url": "https://codeload.github.com/isc-projects/kea/tar.gz/refs/heads/main"
+  }
+ }
+}

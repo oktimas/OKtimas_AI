@@ -1,0 +1,221 @@
+{
+ "generated_at": "2026-12-18T21:41:07+00:00",
+ "total": 17382,
+ "kinds": {
+  "ACTS": 6398,
+  "ADVISES": 9895,
+  "DATA": 1088,
+  "BROKEN": 1
+ },
+ "broken": [
+  "brain/skills/analyze-stats/tests/fixtures/gen_api_unparseable.py"
+ ],
+ "primitives": {
+  "os / filesystem": {
+   "count": 6077,
+   "examples": [
+    "brain/__init__.py",
+    "brain/a2ui_integration.py",
+    "brain/a_stock_data_integration.py",
+    "brain/aaif_goose_goose_integration.py",
+    "brain/aave_v3_core_integration.py"
+   ]
+  },
+  "filesystem": {
+   "count": 627,
+   "examples": [
+    "brain/academic_engine.py",
+    "brain/acados_layer.py",
+    "brain/act_layer.py",
+    "brain/activepieces_layer.py",
+    "brain/agent_file_layer.py"
+   ]
+  },
+  "process execution": {
+   "count": 179,
+   "examples": [
+    "brain/agent_loop.py",
+    "brain/aquacrop_integration.py",
+    "brain/autogen_layer.py",
+    "brain/autonomous_agent.py",
+    "brain/babylon_js_integration.py"
+   ]
+  },
+  "http client": {
+   "count": 96,
+   "examples": [
+    "brain/academic_engine.py",
+    "brain/actual_integration.py",
+    "brain/agent_100.py",
+    "brain/ai_engine.py",
+    "brain/aiohttp_integration.py"
+   ]
+  },
+  "numeric": {
+   "count": 27,
+   "examples": [
+    "brain/cv_layer.py",
+    "brain/mne_integration.py",
+    "brain/nilearn_integration.py",
+    "brain/numpy_integration.py",
+    "brain/pc_auto_core.py"
+   ]
+  },
+  "database": {
+   "count": 24,
+   "examples": [
+    "brain/filemind/__init__.py",
+    "brain/filemind/storage.py",
+    "brain/gptcache_layer.py",
+    "brain/langfuse_layer.py",
+    "brain/memory/storage.py"
+   ]
+  },
+  "image": {
+   "count": 23,
+   "examples": [
+    "brain/computer_use.py",
+    "brain/cu_v3.py",
+    "brain/cv_layer.py",
+    "brain/document_layer.py",
+    "brain/exiftool_integration.py"
+   ]
+  },
+  "dataframe": {
+   "count": 20,
+   "examples": [
+    "brain/aquacrop_integration.py",
+    "brain/document_layer.py",
+    "brain/pandas_2_integration.py",
+    "brain/pc_auto_core.py",
+    "brain/prophet_integration.py"
+   ]
+  },
+  "network socket": {
+   "count": 14,
+   "examples": [
+    "brain/cloud_mesh_daemon.py",
+    "brain/desktop_shell.py",
+    "brain/pc_auto_core.py",
+    "brain/pc_empire.py",
+    "brain/pc_empire3.py"
+   ]
+  },
+  "office file": {
+   "count": 14,
+   "examples": [
+    "brain/document_layer.py",
+    "brain/pc_auto_core.py",
+    "brain/pc_automation.py",
+    "brain/pc_empire2.py",
+    "brain/python_docx_2_integration.py"
+   ]
+  },
+  "desktop input": {
+   "count": 11,
+   "examples": [
+    "brain/computer_use.py",
+    "brain/cu_v3.py",
+    "brain/pc_auto_core.py",
+    "brain/pc_computer_use.py",
+    "brain/pyautogui_2_integration.py"
+   ]
+  },
+  "native call": {
+   "count": 11,
+   "examples": [
+    "brain/computer_use.py",
+    "brain/cu_v3.py",
+    "brain/desktop_app.py",
+    "brain/desktop_shell.py",
+    "brain/live_presence.py"
+   ]
+  },
+  "llm api": {
+   "count": 9,
+   "examples": [
+    "brain/anthropic_sdk_integration.py",
+    "brain/anthropic_sdk_python_integration.py",
+    "brain/anthropic_skills_integration.py",
+    "brain/claude_agent_sdk_integration.py",
+    "brain/claude_code_integration.py"
+   ]
+  },
+  "system telemetry": {
+   "count": 8,
+   "examples": [
+    "brain/cu_v3.py",
+    "brain/pc_auto_core.py",
+    "brain/pc_computer_use.py",
+    "brain/pc_empire.py",
+    "brain/pc_empire5.py"
+   ]
+  },
+  "browser automation": {
+   "count": 5,
+   "examples": [
+    "brain/browser_layer.py",
+    "brain/comm_layer.py",
+    "brain/playwright_mcp_integration.py",
+    "brain/repo123_pagedjs.py",
+    "brain/selenium_integration.py"
+   ]
+  },
+  "model runtime": {
+   "count": 5,
+   "examples": [
+    "brain/hf_transformers_runtime.py",
+    "brain/model_hub/runtime.py",
+    "brain/mt_layer.py",
+    "brain/pc_empire2.py",
+    "brain/pytorch_integration.py"
+   ]
+  },
+  "clipboard": {
+   "count": 4,
+   "examples": [
+    "brain/computer_use.py",
+    "brain/cu_v3.py",
+    "brain/pc_auto_core.py",
+    "brain/pc_computer_use.py"
+   ]
+  },
+  "pdf": {
+   "count": 4,
+   "examples": [
+    "brain/document_layer.py",
+    "brain/pymupdf_2_integration.py",
+    "brain/pymupdf_integration.py",
+    "brain/skills/peer-review/scripts/scan_pdf_layers.py"
+   ]
+  },
+  "windows api": {
+   "count": 4,
+   "examples": [
+    "brain/pc_auto_core.py",
+    "brain/pc_automation.py",
+    "brain/pc_computer_use.py",
+    "brain/pc_empire.py"
+   ]
+  },
+  "container": {
+   "count": 2,
+   "examples": [
+    "brain/docker_integration.py",
+    "brain/moby_integration.py"
+   ]
+  },
+  "email read": {
+   "count": 1,
+   "examples": [
+    "brain/pc_automation.py"
+   ]
+  },
+  "email send": {
+   "count": 1,
+   "examples": [
+    "brain/repo131_mailpit.py"
+   ]
+  }
+ }
+}

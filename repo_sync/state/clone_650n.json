@@ -1,0 +1,3244 @@
+{
+ "batch": "650n",
+ "rows": {
+  "zhaoyingjun/chatbot": {
+   "phase_meta": "ok",
+   "head": "90635f0eaf9bc28a8fb1afa9054807338b130b8b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\zhaoyingjun__chatbot",
+   "error": ""
+  },
+  "skyworkai/deepresearchagent": {
+   "phase_meta": "ok",
+   "head": "5e3c95d14266f8c4aa6a5deae1fe165c7cd1b87b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\SkyworkAI__DeepResearchAgent",
+   "error": ""
+  },
+  "matomo-org/device-detector": {
+   "phase_meta": "ok",
+   "head": "9652679d585beadb9dd0bd65f5b2e547e10dcd39",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\matomo-org__device-detector",
+   "error": ""
+  },
+  "farama-foundation/pettingzoo": {
+   "phase_meta": "ok",
+   "head": "9c1418963397d6113b245e79b10c6ad86d9191b0",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Farama-Foundation__PettingZoo",
+   "error": ""
+  },
+  "millionco/expect": {
+   "phase_meta": "ok",
+   "head": "5986607b0c3e5095c45ea1ed32f21c2d77689994",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\millionco__expect",
+   "error": ""
+  },
+  "trustgraph-ai/trustgraph": {
+   "phase_meta": "ok",
+   "head": "3981899fd2b08b69b630890c532931da4d269227",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\trustgraph-ai__trustgraph",
+   "error": ""
+  },
+  "tursodatabase/agentfs": {
+   "phase_meta": "ok",
+   "head": "0a014ebd4918615baff589ed17486e557e7c6a23",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\tursodatabase__agentfs",
+   "error": ""
+  },
+  "crystaldba/postgres-mcp": {
+   "phase_meta": "ok",
+   "head": "03c9b31684c178dff0a4139811626411083cebf6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\crystaldba__postgres-mcp",
+   "error": ""
+  },
+  "armur-ai/pentest-swarm-ai": {
+   "phase_meta": "ok",
+   "head": "8d83bc95b36c165e9fac1985b9ffd74fa56482f0",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Armur-Ai__Pentest-Swarm-AI",
+   "error": ""
+  },
+  "sugarforever/chat-ollama": {
+   "phase_meta": "ok",
+   "head": "a650ecb8d3507b2037b3594c7ef3bcd95bcd3702",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sugarforever__chat-ollama",
+   "error": ""
+  },
+  "openclaw/acpx": {
+   "phase_meta": "ok",
+   "head": "efc2088abc49b0cb4fb867b4df9707b5ce90f72e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\openclaw__acpx",
+   "error": ""
+  },
+  "larashero3-dotcom/writing-dna-skill": {
+   "phase_meta": "ok",
+   "head": "1335568bfd1141fc8447caaa812e6119e2d2fbbf",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\larashero3-dotcom__writing-dna-skill",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\larashero3-dotcom__writing-dna-skill",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.2,
+   "src_head": "1335568bfd1141fc8447caaa812e6119e2d2fbbf",
+   "src_error": ""
+  },
+  "natively-ai-assistant/natively-cluely-ai-assistant": {
+   "phase_meta": "ok",
+   "head": "f8352001d5521b4a49190778e1c51727aa277f02",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Natively-AI-assistant__natively-cluely-ai-assistant",
+   "error": ""
+  },
+  "mirix-ai/mirix": {
+   "phase_meta": "ok",
+   "head": "df4dacd7f8f5f27404da806c9aadbb5bd3514454",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Mirix-AI__MIRIX",
+   "error": ""
+  },
+  "superagent-ai/grok-cli": {
+   "phase_meta": "ok",
+   "head": "fb97af83f06dca873281d60168430f06c8de6324",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\superagent-ai__grok-cli",
+   "error": ""
+  },
+  "coleam00/ai-agents-masterclass": {
+   "phase_meta": "ok",
+   "head": "1879176f4a000026786185841800fe404b9c12cb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\coleam00__ai-agents-masterclass",
+   "error": ""
+  },
+  "jjyaoao/helloagents": {
+   "phase_meta": "ok",
+   "head": "c597a7ca46ea9969e5b21d9e130549ab69626ff9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\jjyaoao__HelloAgents",
+   "error": ""
+  },
+  "swarmpit/swarmpit": {
+   "phase_meta": "ok",
+   "head": "3a4a7b925da4427be380b3c3cc65c6cafc189289",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\swarmpit__swarmpit",
+   "error": ""
+  },
+  "flydelabs/flyde": {
+   "phase_meta": "ok",
+   "head": "913ff75c6781259da35c32fd001a90607756cb24",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\flydelabs__flyde",
+   "error": ""
+  },
+  "github/squad": {
+   "phase_meta": "ok",
+   "head": "1c70b12d564d8cb318389ac825cdbf893b9faa9d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\github__squad",
+   "error": ""
+  },
+  "ciembor/agent-rules-books": {
+   "phase_meta": "ok",
+   "head": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ciembor__agent-rules-books",
+   "error": ""
+  },
+  "vybenetwork/solana-mcp-vybe": {
+   "phase_meta": "ok",
+   "head": "95bcd4f037ec9d88d52431ce08012e78b6ddb176",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\vybenetwork__solana-mcp-vybe",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\vybenetwork__solana-mcp-vybe",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.3,
+   "src_head": "95bcd4f037ec9d88d52431ce08012e78b6ddb176",
+   "src_error": ""
+  },
+  "narratorai-studio/narrator-ai-cli-skill": {
+   "phase_meta": "ok",
+   "head": "4b17c6f2175bd532c92db778a847f8fb6bdd3177",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\NarratorAI-Studio__narrator-ai-cli-skill",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\NarratorAI-Studio__narrator-ai-cli-skill",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.2,
+   "src_head": "4b17c6f2175bd532c92db778a847f8fb6bdd3177",
+   "src_error": ""
+  },
+  "modernrelay/omnigraph": {
+   "phase_meta": "ok",
+   "head": "d1e6a73e87a51541ea66d56c0f51b3242ac753f9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ModernRelay__omnigraph",
+   "error": ""
+  },
+  "omnara-ai/omnara": {
+   "phase_meta": "ok",
+   "head": "469ccf5b8d652d2a1fba59f3b100a5f96391d48a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\omnara-ai__omnara",
+   "error": ""
+  },
+  "underleveledbuilder/awesome-short-drama-skills": {
+   "phase_meta": "ok",
+   "head": "21475ce7c157e496d671a1ea80467e63bb27461e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\UnderleveledBuilder__awesome-short-drama-skills",
+   "error": ""
+  },
+  "sarpstar/cinecode": {
+   "phase_meta": "ok",
+   "head": "610a8504f8348475ba788082deb576d3ea28348b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sarpstar__cinecode",
+   "error": ""
+  },
+  "wondelai/skills": {
+   "phase_meta": "ok",
+   "head": "a060189f9381540537d899f44761ed08e5e7fa53",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\wondelai__skills",
+   "error": ""
+  },
+  "yb2460/harness-anything": {
+   "phase_meta": "ok",
+   "head": "e1924f8499ad6aaa11c579d5492205cfaa89c5d6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\yb2460__harness-anything",
+   "error": ""
+  },
+  "guildxyz/guild.xyz": {
+   "phase_meta": "ok",
+   "head": "23df0f9f586e5af6e9cd04a73aeeea6b213edd7e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\guildxyz__guild.xyz",
+   "error": ""
+  },
+  "codeaashu/claude-code": {
+   "phase_meta": "ok",
+   "head": "b983a3b8106bf77cbae6d439f700cc74d74ccd15",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\codeaashu__claude-code",
+   "error": ""
+  },
+  "wecomteam/wecom-cli": {
+   "phase_meta": "ok",
+   "head": "e65c6a09421a5c24d6d539f104c5ea08c229d44f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\WecomTeam__wecom-cli",
+   "error": ""
+  },
+  "noahshinn/reflexion": {
+   "phase_meta": "ok",
+   "head": "218cf0ef1df84b05ce379dd4a8e47f17766733a0",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\noahshinn__reflexion",
+   "error": ""
+  },
+  "minitap-ai/mobile-use": {
+   "phase_meta": "ok",
+   "head": "2a5d3fd9a23654bdf48ffe684410fe6be17d5187",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\minitap-ai__mobile-use",
+   "error": ""
+  },
+  "shareai-lab/claw0": {
+   "phase_meta": "ok",
+   "head": "0fbf0eb1bd6515fa5b8faf90067b47128df8f45a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\shareAI-lab__claw0",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\shareAI-lab__claw0",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 1.3,
+   "src_head": "0fbf0eb1bd6515fa5b8faf90067b47128df8f45a",
+   "src_error": ""
+  },
+  "aiming-lab/metaclaw": {
+   "phase_meta": "ok",
+   "head": "922caf3a1cd093fb316e95183a8acc8aa47b3b21",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\aiming-lab__MetaClaw",
+   "error": ""
+  },
+  "langchain-ai/langgraphjs": {
+   "phase_meta": "ok",
+   "head": "622fbe029085de5617c190ab4741455b6886131d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\langchain-ai__langgraphjs",
+   "error": ""
+  },
+  "anative-lab/evoagentx": {
+   "phase_meta": "ok",
+   "head": "e3df900662443e94dd92141be5633b040a69a70a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ANative-Lab__EvoAgentX",
+   "error": ""
+  },
+  "diygod/pinky": {
+   "phase_meta": "ok",
+   "head": "bf30802faa15a0a100ac12526e754af424b11ea7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\DIYgod__pinky",
+   "error": ""
+  },
+  "i-am-bee/beeai-framework": {
+   "phase_meta": "ok",
+   "head": "ebba5ce6e887e8f99c689b2858b873344c48cc5d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\i-am-bee__beeai-framework",
+   "error": ""
+  },
+  "qawolf/cli": {
+   "phase_meta": "ok",
+   "head": "59816682e18d80f4eb680a9d6d51c5a91984b46a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\qawolf__cli",
+   "error": ""
+  },
+  "dsxiangli/decryptprompt": {
+   "phase_meta": "ok",
+   "head": "266b98713b771af679bf973933e29feca3d79891",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\DSXiangLi__DecryptPrompt",
+   "error": ""
+  },
+  "entropy-research/devon": {
+   "phase_meta": "ok",
+   "head": "8f68f1d7467161562d64138aefee7d26c7e68130",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\entropy-research__Devon",
+   "error": ""
+  },
+  "joreilly/peopleinspace": {
+   "phase_meta": "ok",
+   "head": "cf43e8f5d972aabcf13f3853834ce4a5b568f52d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\joreilly__PeopleInSpace",
+   "error": ""
+  },
+  "gentleman-programming/gentle-shell": {
+   "phase_meta": "ok",
+   "head": "09ae5d118ab9fe01fe09fa3e7aac5b09ef268c5c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Gentleman-Programming__gentle-shell",
+   "error": ""
+  },
+  "vuejs-ai/skills": {
+   "phase_meta": "ok",
+   "head": "198f0cd8f7f9c0a3d9b566ccc16de6677519ee78",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\vuejs-ai__skills",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\vuejs-ai__skills",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 1.3,
+   "src_head": "198f0cd8f7f9c0a3d9b566ccc16de6677519ee78",
+   "src_error": ""
+  },
+  "vibheksoni/stealth-browser-mcp": {
+   "phase_meta": "ok",
+   "head": "d07f7b62ea33df5c2da333b00525f919e6b583ee",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\vibheksoni__stealth-browser-mcp",
+   "error": ""
+  },
+  "markdown-viewer/skills": {
+   "phase_meta": "ok",
+   "head": "2672b6920f6c055caf72a916b414ede62ecbfc2e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\markdown-viewer__skills",
+   "error": ""
+  },
+  "tanstack/ai": {
+   "phase_meta": "ok",
+   "head": "9be2ebd0658bb0fbc91be3b570e6e5b5851e714a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\TanStack__ai",
+   "error": ""
+  },
+  "n4darae/shrt": {
+   "phase_meta": "ok",
+   "head": "7d0ff1994962603443c5641ce3d5d50334eaff75",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\N4darae__shrt",
+   "error": ""
+  },
+  "fantastic-admin/basic": {
+   "phase_meta": "ok",
+   "head": "d5632daf0c6796681be65b1385bea20687cbca7c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\fantastic-admin__basic"
+  },
+  "taishi-i/awesome-chatgpt-repositories": {
+   "phase_meta": "ok",
+   "head": "6b4cbe11c71bc5135590a63aa9ee7c27df0a7d9c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\taishi-i__awesome-ChatGPT-repositories"
+  },
+  "misakago/langcore-live2d-studio": {
+   "phase_meta": "ok",
+   "head": "63288b6b449c8c05ec7a2e6d9cca4c686eb9cb93",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Misakago__langcore-live2d-studio"
+  },
+  "alphagbm/skills": {
+   "phase_meta": "ok",
+   "head": "db3e1026f9d37098fdd5a6488ab0709509c59a7a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\AlphaGBM__skills"
+  },
+  "xpf0000/flyenv": {
+   "phase_meta": "ok",
+   "head": "c39c72dfa6bbfcd61c65fae29231b99460e8bc7c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\xpf0000__FlyEnv"
+  },
+  "qianyiai/kurocat": {
+   "phase_meta": "ok",
+   "head": "e5e0f0bbcac49f5d5733c0ea94e7cff86f804915",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\qianyiai__KuroCat"
+  },
+  "haydenbleasel/ultracite": {
+   "phase_meta": "ok",
+   "head": "5403bb9514e0acd001c8c760f7c96bc3a2d87ad4",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\haydenbleasel__ultracite"
+  },
+  "cirosantilli/china-dictatorship": {
+   "phase_meta": "ok",
+   "head": "dc9884711356ebfe3da729c516dd7e2e555b4419",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\cirosantilli__china-dictatorship"
+  },
+  "giancarloerra/socraticode": {
+   "phase_meta": "ok",
+   "head": "5bca5be756459e3c19bfa7d454aa77ef2ee19a7e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\giancarloerra__SocratiCode"
+  },
+  "intelligent-internet/ii-agent": {
+   "phase_meta": "ok",
+   "head": "28563d6b738ac24df2c52048bd950afd7db4f4b7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Intelligent-Internet__ii-agent"
+  },
+  "sybil-solutions/inference-optimisation-skill": {
+   "phase_meta": "ok",
+   "head": "fda968e7fc1996aa23c67139c755fe541c9d4be0",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sybil-solutions__inference-optimisation-skill",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\sybil-solutions__inference-optimisation-skill",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "fda968e7fc1996aa23c67139c755fe541c9d4be0",
+   "src_error": ""
+  },
+  "qwenaudio/qwen-audio-agent": {
+   "phase_meta": "ok",
+   "head": "cafb2c577e6637d37197e70cf0e727b9ed55e652",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\QwenAudio__qwen-audio-agent"
+  },
+  "liaohch3/claude-tap": {
+   "phase_meta": "ok",
+   "head": "9c62dc0f25cf8cdcf46eb858e9310cd57414ddd3",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\liaohch3__claude-tap"
+  },
+  "metorial/metorial": {
+   "phase_meta": "ok",
+   "head": "19e8f2c46e06a78d8b22aeecadbb188aa423c397",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\metorial__metorial"
+  },
+  "gh05tcrew/pentestagent": {
+   "phase_meta": "ok",
+   "head": "5bcf872186c12583cb4295b3f6e7cda80e92b59a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\GH05TCREW__pentestagent"
+  },
+  "croffasia/itsaplan": {
+   "phase_meta": "ok",
+   "head": "7ce90e38fc37a0c5d6c59c32d77e39db7b2f38b5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\croffasia__itsaplan"
+  },
+  "dzhng/jevgrep": {
+   "phase_meta": "ok",
+   "head": "52a499c628ca64a159f7b6166c52fcfa51e9e1ec",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\dzhng__jevgrep"
+  },
+  "llm-as-a-verifier/llm-as-a-verifier": {
+   "phase_meta": "ok",
+   "head": "90e8fc215606447d6d31e9e24bff7200fb0c0994",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\llm-as-a-verifier__llm-as-a-verifier"
+  },
+  "software-mansion/argent": {
+   "phase_meta": "ok",
+   "head": "214f6ad351c06c7fe95dee64cffd03e12f335977",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\software-mansion__argent"
+  },
+  "maxrave-dev/kotlin-footguns": {
+   "phase_meta": "ok",
+   "head": "2c391bc9c9f873580aa855d7a7b1c3a2ed9e68ae",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\maxrave-dev__kotlin-footguns"
+  },
+  "lackeyjb/playwright-skill": {
+   "phase_meta": "ok",
+   "head": "HEAD",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\lackeyjb__playwright-skill",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\lackeyjb__playwright-skill",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "dd47a6a023e249eb1b36e9e943eab89d0900865d",
+   "src_error": ""
+  },
+  "sentrux/sentrux": {
+   "phase_meta": "ok",
+   "head": "HEAD",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sentrux__sentrux"
+  },
+  "snyk/agent-scan": {
+   "phase_meta": "ok",
+   "head": "HEAD",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\snyk__agent-scan"
+  },
+  "project-n-e-k-o/n.e.k.o": {
+   "phase_meta": "ok",
+   "head": "HEAD",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Project-N-E-K-O__N.E.K.O"
+  },
+  "naalytics/assemblies-of-putative-sars-cov2-spike-encoding-mrna-sequences-for-vaccines-bnt-162b2-and-mrna-1273": {
+   "phase_meta": "ok",
+   "head": "HEAD",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\NAalytics__Assemblies-of-putative-SARS-CoV2-spike-encoding-mRNA-sequences-for-vaccines-BNT-162b2-and-mRNA-1273",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\NAalytics__Assemblies-of-putative-SARS-CoV2-spike-encoding-mRNA-sequences-for-vaccines-BNT-162b2-and-mRNA-1273",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.3,
+   "src_head": "21fac9b29bb8a69c1a82a8f322bb11124d65cd0b",
+   "src_error": ""
+  },
+  "oil-oil/oil-motion": {
+   "phase_meta": "ok",
+   "head": "e89f2344c6f532d3da2c71e66ddf84c801cc1662",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\oil-oil__oil-motion",
+   "error": ""
+  },
+  "meirtz/awesome-context-engineering": {
+   "phase_meta": "ok",
+   "head": "8b6ede2b5e610774e01d74902d65a51000d671a4",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Meirtz__Awesome-Context-Engineering",
+   "error": ""
+  },
+  "rpamis/comet": {
+   "phase_meta": "ok",
+   "head": "65756a0a0a6342585e879cc0eff5da4e9bcc803a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\rpamis__comet",
+   "error": ""
+  },
+  "agentheroes/agentheroes": {
+   "phase_meta": "ok",
+   "head": "dd6ba3d2c7070a77fc8f1dbb190560e77dfbef5e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\agentheroes__agentheroes",
+   "error": ""
+  },
+  "nanmicoder/dsh-agent-teams": {
+   "phase_meta": "ok",
+   "head": "1a75e07e5e287632e53bfe7c2427933b441ed323",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\NanmiCoder__dsh-agent-teams",
+   "error": ""
+  },
+  "microsoft/skills": {
+   "phase_meta": "ok",
+   "head": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\microsoft__skills",
+   "error": ""
+  },
+  "blazickjp/arxiv-mcp-server": {
+   "phase_meta": "ok",
+   "head": "1ee85601ebd3f3889254cc82489e0ea1a74bf30a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\blazickjp__arxiv-mcp-server",
+   "error": ""
+  },
+  "athasdev/athas": {
+   "phase_meta": "ok",
+   "head": "33d6bc29f4bc1dfebac6efc18a338c9a1b2b5735",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\athasdev__athas",
+   "error": ""
+  },
+  "chrisryugj/kordoc": {
+   "phase_meta": "ok",
+   "head": "22eec3a534a7ce7d73910760f5bff7452643c037",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\chrisryugj__kordoc",
+   "error": ""
+  },
+  "gcui-art/suno-api": {
+   "phase_meta": "ok",
+   "head": "a2e6a823428903af715d3835d1cb44ffa336021d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\gcui-art__suno-api",
+   "error": ""
+  },
+  "aoci-spec/aoci-code": {
+   "phase_meta": "ok",
+   "head": "78f44e010003bbbed6df686d0a1a9c5889d402be",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\aoci-spec__aoci-code",
+   "error": ""
+  },
+  "johnbean393/sidekick": {
+   "phase_meta": "ok",
+   "head": "83b3e6e0d8d6831a890e4df73435a3987b086e20",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\johnbean393__Sidekick",
+   "error": ""
+  },
+  "agentchengfeng/chengfeng-videocut-skills": {
+   "phase_meta": "ok",
+   "head": "a33b43e08c34fa8beeb5e78498e852f4e80975a5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Agentchengfeng__chengfeng-videocut-skills",
+   "error": ""
+  },
+  "stellar/stellar-core": {
+   "phase_meta": "ok",
+   "head": "c4e35bff4335adde8cffa817db2cce77d7e9319a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\stellar__stellar-core",
+   "error": ""
+  },
+  "open-policy-agent/conftest": {
+   "phase_meta": "ok",
+   "head": "c53335ef1ee32d02301f1d5f716cd2807ae5f24d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\open-policy-agent__conftest",
+   "error": ""
+  },
+  "plugin87/ux-ui-agent-skills": {
+   "phase_meta": "ok",
+   "head": "d0ee2fa38edea5eba0b3d3a4a43f6b7e9ab923a6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\plugin87__ux-ui-agent-skills",
+   "error": ""
+  },
+  "arcboxlabs/arcbox": {
+   "phase_meta": "ok",
+   "head": "31419ccf96e624f9e40724c936c86147e1ca92bc",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\arcboxlabs__arcbox",
+   "error": ""
+  },
+  "xlang-ai/osworld": {
+   "phase_meta": "ok",
+   "head": "ecd798ee4e88f66c1ed6e9fe73b885b05aaf3a42",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\xlang-ai__OSWorld",
+   "error": ""
+  },
+  "addyosmani/web-quality-skills": {
+   "phase_meta": "ok",
+   "head": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\addyosmani__web-quality-skills",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\addyosmani__web-quality-skills",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.3,
+   "src_head": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+   "src_error": ""
+  },
+  "khazp/vibe-coding-prompt-template": {
+   "phase_meta": "ok",
+   "head": "b008bc86a156d7c2129418f254aa2f645af162df",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\KhazP__vibe-coding-prompt-template",
+   "error": ""
+  },
+  "av/harbor": {
+   "phase_meta": "ok",
+   "head": "3ab3ee4a393f840459b2d1bb11abf610da22af32",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\av__harbor",
+   "error": ""
+  },
+  "llmquant/quant-mind": {
+   "phase_meta": "ok",
+   "head": "10e9dbd0c7254edc5a091b852122ebe72e06092a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\LLMQuant__quant-mind",
+   "error": ""
+  },
+  "signerlabs/shipswift": {
+   "phase_meta": "ok",
+   "head": "d05d75e74ee59a6928d7432f432d7016508010bb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\signerlabs__ShipSwift",
+   "error": ""
+  },
+  "wquguru/harness-books": {
+   "phase_meta": "ok",
+   "head": "fbf2b43e352443eea00eb9e4a32709a9f2c11a76",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\wquguru__harness-books",
+   "error": ""
+  },
+  "hello245m/free-stockdb": {
+   "phase_meta": "ok",
+   "head": "f763be478eaa68557e16cfd1d15f49bb73e2c944",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\hello245m__free-stockdb",
+   "error": ""
+  },
+  "punkpeye/fastmcp": {
+   "phase_meta": "ok",
+   "head": "80cf4221755fdaec3cd4f690420cd6c3f2663fa4",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\punkpeye__fastmcp",
+   "error": ""
+  },
+  "wzyn20051216/solidworks-automation-skill": {
+   "phase_meta": "ok",
+   "head": "07704974cbff9ce2714df031b9f19054a069ebea",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\wzyn20051216__solidworks-automation-skill",
+   "error": ""
+  },
+  "forward-future/loopy": {
+   "phase_meta": "ok",
+   "head": "75966cbd572a4185064971c9fe5e9c52e8f8456d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Forward-Future__loopy",
+   "error": ""
+  },
+  "visa/visa-vulnerability-agentic-harness": {
+   "phase_meta": "ok",
+   "head": "12fbbf6c28ee5126db09c5ad0a84fdf4ca6d7993",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\visa__visa-vulnerability-agentic-harness",
+   "error": ""
+  },
+  "pasky/chrome-cdp-skill": {
+   "phase_meta": "ok",
+   "head": "ffea76a24b0471663ddd9d9f24335bbc442b6266",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\pasky__chrome-cdp-skill",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\pasky__chrome-cdp-skill",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "ffea76a24b0471663ddd9d9f24335bbc442b6266",
+   "src_error": ""
+  },
+  "caru-ini/stack-diagram": {
+   "phase_meta": "ok",
+   "head": "26a1b747afa04571d7a58e15d769a09b90cf92b3",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\caru-ini__stack-diagram",
+   "error": ""
+  },
+  "ibelick/skills": {
+   "phase_meta": "ok",
+   "head": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ibelick__skills",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\ibelick__skills",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.7,
+   "src_head": "9cbc21ecaadc099e4ba6478b051b615cbe9d066a",
+   "src_error": ""
+  },
+  "cortex-docs/cortex": {
+   "phase_meta": "ok",
+   "head": "db50bf4e30efe3442cf248be5f46bc496a741ced",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\cortex-docs__cortex",
+   "error": ""
+  },
+  "oceanbase/seekdb": {
+   "phase_meta": "ok",
+   "head": "c9961c8ba1a0c0af8af30fd53215555876f1f970",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\oceanbase__seekdb",
+   "error": ""
+  },
+  "aaron-he-zhu/aaron-marketing-skills": {
+   "phase_meta": "ok",
+   "head": "7a0b676941065c778b4d2e9d14cff7ad4fd33838",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\aaron-he-zhu__aaron-marketing-skills",
+   "error": ""
+  },
+  "ephemeral-ai-lab/layerfs": {
+   "phase_meta": "ok",
+   "head": "cda7174188937dad68acc8f396cb45f17266e822",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Ephemeral-AI-Lab__layerfs",
+   "error": ""
+  },
+  "lakesoul-io/lakesoul": {
+   "phase_meta": "ok",
+   "head": "a33b2c922b7954161a310ea5bdca3c37924533c8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\lakesoul-io__LakeSoul",
+   "error": ""
+  },
+  "dosco/deeporg": {
+   "phase_meta": "ok",
+   "head": "609d5f20d7657536472f7c898c2d0a6365a6f424",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\dosco__deeporg",
+   "error": ""
+  },
+  "ifuryst/open-computer-use": {
+   "phase_meta": "ok",
+   "head": "9cd68cdb86abdf65b547783f0c4255f154ea5d45",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\iFurySt__open-computer-use",
+   "error": ""
+  },
+  "poco-ai/agentero": {
+   "phase_meta": "ok",
+   "head": "77f9dd8f0b31dab345ad312584219652adc0eed5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\poco-ai__Agentero",
+   "error": ""
+  },
+  "kite-org/kite": {
+   "phase_meta": "ok",
+   "head": "a877f5b38532ff88dd9845eafeb55d0a3ff215e2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\kite-org__kite",
+   "error": ""
+  },
+  "openocta/openocta": {
+   "phase_meta": "ok",
+   "head": "0c7dac2284211facdfc813166fe648d093153bb6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\openocta__openocta",
+   "error": ""
+  },
+  "mitsuhiko/agent-stuff": {
+   "phase_meta": "ok",
+   "head": "0865c849befd2021490679f96a8dee58c84ac857",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\mitsuhiko__agent-stuff",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\mitsuhiko__agent-stuff",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 1.5,
+   "src_head": "0865c849befd2021490679f96a8dee58c84ac857",
+   "src_error": ""
+  },
+  "aprilnea/achat": {
+   "phase_meta": "ok",
+   "head": "cac4e4a580cb6e0383ce3c3963fead6d284a5f86",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\AprilNEA__AChat",
+   "error": ""
+  },
+  "modelcontextprotocol/ext-apps": {
+   "phase_meta": "ok",
+   "head": "28501ce9f6db6f3adf170915ebdbb2dac6915da3",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\modelcontextprotocol__ext-apps",
+   "error": ""
+  },
+  "fabio-rovai/open-ontologies": {
+   "phase_meta": "ok",
+   "head": "fa0a10f2f8bdbd0d1d1b0f8863907576abe2a24c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\fabio-rovai__open-ontologies",
+   "error": ""
+  },
+  "supabase/agent-skills": {
+   "phase_meta": "ok",
+   "head": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\supabase__agent-skills",
+   "error": ""
+  },
+  "qwenlm/qwen-mm-plugins": {
+   "phase_meta": "ok",
+   "head": "c7f2c01b77dffe99368eb521deb932624186d9aa",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\QwenLM__Qwen-MM-Plugins",
+   "error": ""
+  },
+  "maxmiksa/autonomous-company": {
+   "phase_meta": "ok",
+   "head": "0ace207cec069ab1d52e2c2761afcab50fa285f4",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\MaxMiksa__Autonomous-Company",
+   "error": ""
+  },
+  "mikeyobrien/ralph-orchestrator": {
+   "phase_meta": "ok",
+   "head": "a253cd1bd6fc80d02df51ff1fcfc86fc875967fb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\mikeyobrien__ralph-orchestrator",
+   "error": ""
+  },
+  "mayneyao/eidos": {
+   "phase_meta": "ok",
+   "head": "ad39e68feecf2f5c07f7dd8fed668594c9ef8165",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\mayneyao__eidos",
+   "error": ""
+  },
+  "josh-xt/agixt": {
+   "phase_meta": "ok",
+   "head": "3a3202419a962aa815d139849d6f218d3f81c998",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Josh-XT__AGiXT",
+   "error": ""
+  },
+  "facebookresearch/habitat-lab": {
+   "phase_meta": "ok",
+   "head": "0fb6f43ffe806a8088a171b036336c093bcf604e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\facebookresearch__habitat-lab",
+   "error": ""
+  },
+  "google-labs-code/jules-awesome-list": {
+   "phase_meta": "ok",
+   "head": "0118486377fdb4cf20432b2c3e85a18aa01f984d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\google-labs-code__jules-awesome-list",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\google-labs-code__jules-awesome-list",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 1.5,
+   "src_head": "0118486377fdb4cf20432b2c3e85a18aa01f984d",
+   "src_error": ""
+  },
+  "dozentwelve/papermorph": {
+   "phase_meta": "ok",
+   "head": "7ccacb929cc2f17868aa71e9d4f8dba087cf6bf4",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\DozenTwelve__Papermorph",
+   "error": ""
+  },
+  "alexgreensh/anidoodle": {
+   "phase_meta": "ok",
+   "head": "4c782c89199ed27ab6394b9b1a744eb61e9fc159",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\alexgreensh__anidoodle",
+   "error": ""
+  },
+  "open-gitagent/opengap": {
+   "phase_meta": "ok",
+   "head": "d7a8e2edb54b942d6b4635cdd8b919ebd23e5da5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\open-gitagent__opengap",
+   "error": ""
+  },
+  "ligphidonk/academic-figure-generator": {
+   "phase_meta": "ok",
+   "head": "0a2bec6bb56d6b47143a81909f8d818716bdcbab",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\LigphiDonk__academic-figure-generator",
+   "error": ""
+  },
+  "neavo/linguagacha": {
+   "phase_meta": "ok",
+   "head": "6b66313dbf08a731320c4eb8c226daa022e4b2da",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\neavo__LinguaGacha",
+   "error": ""
+  },
+  "sopaco/deepwiki-rs": {
+   "phase_meta": "ok",
+   "head": "0935056cf5fe881f55474450f86876b71f61249a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sopaco__deepwiki-rs",
+   "error": ""
+  },
+  "alsk1992/cloddsbot": {
+   "phase_meta": "ok",
+   "head": "c930628c47a4a745f497e29035a3b64622f97cc7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\alsk1992__CloddsBot",
+   "error": ""
+  },
+  "turixai/turix-cua": {
+   "phase_meta": "ok",
+   "head": "88c777bddfec9796667445873886a3563aa27246",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\TurixAI__TuriX-CUA",
+   "error": ""
+  },
+  "rkiding/awesome-finance-skills": {
+   "phase_meta": "ok",
+   "head": "853f09b4d0baae747759ed31e21ed5c5b2316a5f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\RKiding__Awesome-finance-skills",
+   "error": ""
+  },
+  "miromindai/miroflow": {
+   "phase_meta": "ok",
+   "head": "fca7b4a7fda30e5a17b5c7b73d780738a925869f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\MiroMindAI__MiroFlow",
+   "error": ""
+  },
+  "sharpai/deepcamera": {
+   "phase_meta": "ok",
+   "head": "933dcc7c90226cd1f92dc6ea7cee3b3c94790ad0",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\SharpAI__DeepCamera",
+   "error": ""
+  },
+  "keon/browser-control": {
+   "phase_meta": "ok",
+   "head": "47ee0aa05627d8666a212d4878ebe2229bfb4879",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\keon__browser-control",
+   "error": ""
+  },
+  "iart-ai/motion-skills": {
+   "phase_meta": "ok",
+   "head": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\iart-ai__motion-skills",
+   "error": ""
+  },
+  "openlit/openlit": {
+   "phase_meta": "ok",
+   "head": "c5e46fec20e33741b143ff0399962fb752729bc2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\openlit__openlit",
+   "error": ""
+  },
+  "itsdecodingai/second-brain-ai-assistant-course": {
+   "phase_meta": "ok",
+   "head": "17ccef571db3e4b563826dab83ecc9298a54ede1",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\itsdecodingai__second-brain-ai-assistant-course",
+   "error": ""
+  },
+  "marketcalls/openalgo": {
+   "phase_meta": "ok",
+   "head": "f3615814febb71b345bac8c6b2e1f640afb995af",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\marketcalls__openalgo",
+   "error": ""
+  },
+  "zjunlp/llmagentpapers": {
+   "phase_meta": "ok",
+   "head": "e548b68e90a5f3b063318c91e2765bfff0e7a937",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\zjunlp__LLMAgentPapers",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\zjunlp__LLMAgentPapers",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "e548b68e90a5f3b063318c91e2765bfff0e7a937",
+   "src_error": ""
+  },
+  "synkraai/aiox-core": {
+   "phase_meta": "ok",
+   "head": "4ef6530ff03b83aea953e4a426f95e012b8b70c5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\SynkraAI__aiox-core",
+   "error": ""
+  },
+  "confident-ai/deepteam": {
+   "phase_meta": "ok",
+   "head": "6c46c260803cc3e258bbccc0740f57c852dcd47b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\confident-ai__deepteam",
+   "error": ""
+  },
+  "twostraws/swift-agent-skills": {
+   "phase_meta": "ok",
+   "head": "8d77b240351348f9e406eea4a51d093294a4a03f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\twostraws__Swift-Agent-Skills",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\twostraws__Swift-Agent-Skills",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "8d77b240351348f9e406eea4a51d093294a4a03f",
+   "src_error": ""
+  },
+  "spiceai/spiceai": {
+   "phase_meta": "ok",
+   "head": "a397675c9e925a2dfca0ca3279ce81e3d78387ed",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\spiceai__spiceai",
+   "error": ""
+  },
+  "zhizhuodemao/js-reverse-mcp": {
+   "phase_meta": "ok",
+   "head": "0076c14f369a5210aeaec4ab3b2080672b389a49",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\zhizhuodemao__js-reverse-mcp",
+   "error": ""
+  },
+  "mrnote-ai/mrnote": {
+   "phase_meta": "ok",
+   "head": "a4ef585a36a6202d58df2c18b45dac88ee457944",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\mrnote-ai__MRNote",
+   "error": ""
+  },
+  "stravu/crystal": {
+   "phase_meta": "ok",
+   "head": "1e18e0bc981225f75b5226f82a300fa741970c6f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\stravu__crystal",
+   "error": ""
+  },
+  "deedy5/ddgs": {
+   "phase_meta": "ok",
+   "head": "8e74959141106702645020dcb853c6453b5e5195",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\deedy5__ddgs",
+   "error": ""
+  },
+  "zleap-ai/sag": {
+   "phase_meta": "ok",
+   "head": "cc784f54203b6b2e169cf4c3100a4f158712a888",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Zleap-AI__SAG",
+   "error": ""
+  },
+  "jpisnice/shadcn-ui-mcp-server": {
+   "phase_meta": "ok",
+   "head": "30efb8a0bf8d968e4c6635e4491c20da96e49d20",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Jpisnice__shadcn-ui-mcp-server",
+   "error": ""
+  },
+  "scisharp/botsharp": {
+   "phase_meta": "ok",
+   "head": "b45ef0f5982def65738b465863f89a29db194601",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\SciSharp__BotSharp",
+   "error": ""
+  },
+  "agricidaniel/claude-blog": {
+   "phase_meta": "ok",
+   "head": "c513e548d083446c50807536ca6bdf907c127ce1",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\AgriciDaniel__claude-blog",
+   "error": ""
+  },
+  "nicolepcx/ai-agents-the-definitive-guide": {
+   "phase_meta": "ok",
+   "head": "a1ff481c87cc3784c9c920c8e315b3341f57e563",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Nicolepcx__ai-agents-the-definitive-guide",
+   "error": ""
+  },
+  "chaterm/chaterm": {
+   "phase_meta": "ok",
+   "head": "ac8113ee626fb52022f5889a58ae8233843e19c7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\chaterm__Chaterm",
+   "error": ""
+  },
+  "huggingface/tau": {
+   "phase_meta": "ok",
+   "head": "0fb7f9ca2f9d41262bba6c9872fe14af9b4b5aa9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\huggingface__tau",
+   "error": ""
+  },
+  "dnote/dnote": {
+   "phase_meta": "ok",
+   "head": "c92135b98cbd49609f0cab0a568c7f35930e7618",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\dnote__dnote",
+   "error": ""
+  },
+  "memmachine/memmachine": {
+   "phase_meta": "ok",
+   "head": "9018b6bc615f01a2ef1b6a2ff2124f1f89c635f8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\MemMachine__MemMachine",
+   "error": ""
+  },
+  "zinja-coder/jadx-ai-mcp": {
+   "phase_meta": "ok",
+   "head": "e2275bfb47afbc9e6b7022a19e78456b1ff7f078",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\zinja-coder__jadx-ai-mcp",
+   "error": ""
+  },
+  "slavakurilyak/awesome-ai-agents": {
+   "phase_meta": "ok",
+   "head": "6330552cb52a774e7588a4b0d625df75e4a1dbf6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\slavakurilyak__awesome-ai-agents",
+   "error": ""
+  },
+  "datawhalechina/deepagents-in-action": {
+   "phase_meta": "ok",
+   "head": "48842e29c698561ba2acaac0f5bc085e24a66cef",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\datawhalechina__deepagents-in-action",
+   "error": ""
+  },
+  "cheshire-cat-ai/core": {
+   "phase_meta": "ok",
+   "head": "1493ce31301c4e6f14008d5e410ff7dcc3654eb7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\cheshire-cat-ai__core",
+   "error": ""
+  },
+  "academa-labs/manimgx": {
+   "phase_meta": "ok",
+   "head": "1fb4dd7327bf5ed7d0c40d022c05cb816455ae1d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\academa-labs__manimgx",
+   "error": ""
+  },
+  "minimax-ai/mini-agent": {
+   "phase_meta": "ok",
+   "head": "d76a4f6389688cabda39c224a6cdfa274215d47c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\MiniMax-AI__Mini-Agent",
+   "error": ""
+  },
+  "collabs-inc/collab-public": {
+   "phase_meta": "ok",
+   "head": "476b8efc942ee5f430a9b8bf832b8560a8cf76c2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\collabs-inc__collab-public",
+   "error": ""
+  },
+  "denissergeevitch/ex-ussr-kinship-research": {
+   "phase_meta": "ok",
+   "head": "a64270f6ca46157d9c3cbe10f95fc19648761dde",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\DenisSergeevitch__ex-ussr-kinship-research",
+   "error": ""
+  },
+  "vexa-ai/vexa": {
+   "phase_meta": "ok",
+   "head": "6b26f7b921756d6db128d42cd70b4b7046381407",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Vexa-ai__vexa",
+   "error": ""
+  },
+  "fuxicodex/fuxi": {
+   "phase_meta": "ok",
+   "head": "2e0dec694010ec49db66dd5b2c181f3922966264",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\fuxicodex__Fuxi",
+   "error": ""
+  },
+  "liangdabiao/seedance2-storyboard-generator": {
+   "phase_meta": "ok",
+   "head": "72bf8e6532850891c4d89fa27ed992efc21ad740",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\liangdabiao__Seedance2-Storyboard-Generator",
+   "error": ""
+  },
+  "jackwener/twitter-cli": {
+   "phase_meta": "ok",
+   "head": "ce9670b1a2ddc83a8a4625c55f13b2841f789167",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\jackwener__twitter-cli",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\jackwener__twitter-cli",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 1.0,
+   "src_head": "ce9670b1a2ddc83a8a4625c55f13b2841f789167",
+   "src_error": ""
+  },
+  "tigerless-labs/agent-memory": {
+   "phase_meta": "ok",
+   "head": "fedeb53f9539b2c57f4143d0aaf55cff843b7355",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\tigerless-labs__agent-memory",
+   "error": ""
+  },
+  "sai2fast/zword": {
+   "phase_meta": "ok",
+   "head": "1d2f55fbc66bf86f6896452122d0f94e26955190",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sai2fast__zword",
+   "error": ""
+  },
+  "tnt-likely/beecount": {
+   "phase_meta": "ok",
+   "head": "636cc7229b28f808da51fdeb6fe602cc9d1dc9e7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\TNT-Likely__BeeCount",
+   "error": ""
+  },
+  "ytwsy/opensurge-for-mac": {
+   "phase_meta": "ok",
+   "head": "6506a1030da3bc00d02795a2083f2923fc7abccf",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\YTwsy__OpenSurge-for-Mac",
+   "error": ""
+  },
+  "silexlabs/silex": {
+   "phase_meta": "ok",
+   "head": "7907abd59f0340bf0cef2ecbb1fd6fc69d0190c9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\silexlabs__Silex",
+   "error": ""
+  },
+  "zilliztech/memsearch": {
+   "phase_meta": "ok",
+   "head": "125f4a4f6fc00b850d441efec37b070fe7ec6a8c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\zilliztech__memsearch",
+   "error": ""
+  },
+  "vercel-labs/opensrc": {
+   "phase_meta": "ok",
+   "head": "b51de60867e806da1839b33dd29c29424f12521b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\vercel-labs__opensrc",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\vercel-labs__opensrc",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 1.0,
+   "src_head": "b51de60867e806da1839b33dd29c29424f12521b",
+   "src_error": ""
+  },
+  "n1neman/sapper-v2": {
+   "phase_meta": "ok",
+   "head": "d6641ea5720e80b302d3224f8ece11e3c0a067af",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\N1nEmAn__sapper-v2",
+   "error": ""
+  },
+  "kyrolabs/awesome-agents": {
+   "phase_meta": "ok",
+   "head": "0b1e8ba4b02026cab896a279304e241e547630ed",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\kyrolabs__awesome-agents",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\kyrolabs__awesome-agents",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "0b1e8ba4b02026cab896a279304e241e547630ed",
+   "src_error": ""
+  },
+  "alpha-dojo/dojoagents": {
+   "phase_meta": "ok",
+   "head": "ebdcb4dc694c419b0edd5a32c3bf0c8f88e38a9e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Alpha-Dojo__DojoAgents",
+   "error": ""
+  },
+  "chengyi-ai/native-subtitle-quote-image": {
+   "phase_meta": "ok",
+   "head": "95e9637001b7f200677e3d9b55c08457fabc89a2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\chengyi-ai__native-subtitle-quote-image",
+   "error": ""
+  },
+  "facebookresearch/pearl": {
+   "phase_meta": "ok",
+   "head": "4234b1bca3e30d8b1e032878412535765e10c423",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\facebookresearch__Pearl",
+   "error": ""
+  },
+  "digitalsamba/agent-video-toolkit": {
+   "phase_meta": "ok",
+   "head": "ca7d4e61003cf182565fdb27feec42443ae3a2fb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\digitalsamba__agent-video-toolkit",
+   "error": ""
+  },
+  "deepnote/deepnote": {
+   "phase_meta": "ok",
+   "head": "16b07ab7f36292aa36c82dd7676d1f712ebd3890",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\deepnote__deepnote",
+   "error": ""
+  },
+  "tensorflow/agents": {
+   "phase_meta": "ok",
+   "head": "eb24cf5f93f99ed78261975cc61a7fc648febcd5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\tensorflow__agents",
+   "error": ""
+  },
+  "xikhar/pixelcore": {
+   "phase_meta": "ok",
+   "head": "8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\xikhar__pixelcore",
+   "error": ""
+  },
+  "rilldata/rill": {
+   "phase_meta": "ok",
+   "head": "8e8751bd73d945f36e0aae5d77a39f7359706eac",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\rilldata__rill",
+   "error": ""
+  },
+  "alejandrobalderas/claude-code-from-source": {
+   "phase_meta": "ok",
+   "head": "a6d5e452a8e0dd925c22c407c84611b1994562eb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\alejandrobalderas__claude-code-from-source",
+   "error": ""
+  },
+  "intellectronica/ruler": {
+   "phase_meta": "ok",
+   "head": "1897a4c0081174e830f0a17d56ca6e1a2e8e3020",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\intellectronica__ruler",
+   "error": ""
+  },
+  "event-catalog/eventcatalog": {
+   "phase_meta": "ok",
+   "head": "eb272a6b723b1d32c114aa59f053c170bb19acd5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\event-catalog__eventcatalog",
+   "error": ""
+  },
+  "eli64s/readme-ai": {
+   "phase_meta": "ok",
+   "head": "6f507b5f87795799649cfe5eb78d8644f8c2eac8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\eli64s__readme-ai",
+   "error": ""
+  },
+  "cocoindex-io/cocoindex-code": {
+   "phase_meta": "ok",
+   "head": "a552c3975b6fe611b96f275959cf255320980f99",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\cocoindex-io__cocoindex-code",
+   "error": ""
+  },
+  "moltis-org/moltis": {
+   "phase_meta": "ok",
+   "head": "653f3f372e2abc63c214522a84781532a9fa01d8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\moltis-org__moltis",
+   "error": ""
+  },
+  "zcaceres/markdownify-mcp": {
+   "phase_meta": "ok",
+   "head": "3e4f4d0520b217985a1b4059a058612f832f4998",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\zcaceres__markdownify-mcp",
+   "error": ""
+  },
+  "chrisryugj/korean-law-mcp": {
+   "phase_meta": "ok",
+   "head": "258bfd4695278d0edbc68b5d497c3e8e2f0f1a26",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\chrisryugj__korean-law-mcp",
+   "error": ""
+  },
+  "ax-llm/ax": {
+   "phase_meta": "ok",
+   "head": "21205f98be12ed598c68c00337fcf92cf984c93a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ax-llm__ax",
+   "error": ""
+  },
+  "togethercomputer/moa": {
+   "phase_meta": "ok",
+   "head": "1b5cab0f0905d9da821e37322ac6df96ba65e1a7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\togethercomputer__MoA",
+   "error": ""
+  },
+  "google/mantis": {
+   "phase_meta": "ok",
+   "head": "2834a5f5a578e83c678f5a7527000449a083a07a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\google__mantis",
+   "error": ""
+  },
+  "elricliu/autogpt-next-web": {
+   "phase_meta": "ok",
+   "head": "93c325afd54a255e60762b27f77763fc5631b23d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ElricLiu__AutoGPT-Next-Web",
+   "error": ""
+  },
+  "opennswm-lab/faros": {
+   "phase_meta": "ok",
+   "head": "60ce4bc235f169d71f2d11dbe37445b4e402b528",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\OpenNSWM-Lab__FAROS",
+   "error": ""
+  },
+  "jeremylongshore/tons-of-skills-marketplace": {
+   "phase_meta": "ok",
+   "head": "6f3dc8f2b71f9ad3ff27f3c5312a568ecdd36c8e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\jeremylongshore__tons-of-skills-marketplace",
+   "error": ""
+  },
+  "duty1g/x64dbg-mcp-server": {
+   "phase_meta": "ok",
+   "head": "cdca5f0364f059bbb0617afcc126439867a5ffa3",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\duty1g__x64dbg-mcp-server",
+   "error": ""
+  },
+  "rohitg00/pro-workflow": {
+   "phase_meta": "ok",
+   "head": "489c5ed6b14264380a767b550bad2664ad864014",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\rohitg00__pro-workflow",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\rohitg00__pro-workflow",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 1.2,
+   "src_head": "489c5ed6b14264380a767b550bad2664ad864014",
+   "src_error": ""
+  },
+  "facebookresearch/hyperagents": {
+   "phase_meta": "ok",
+   "head": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\facebookresearch__HyperAgents",
+   "error": ""
+  },
+  "pinvou/pinvou-agent": {
+   "phase_meta": "ok",
+   "head": "265001dde7668b14bdaa71fd93c9ab046df8d802",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Pinvou__pinvou-agent",
+   "error": ""
+  },
+  "nvlabs/longlive": {
+   "phase_meta": "ok",
+   "head": "f17d764fa477d70f1f2b36ac3716110112541254",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\NVlabs__LongLive",
+   "error": ""
+  },
+  "phyagentos/phyagentos-core": {
+   "phase_meta": "ok",
+   "head": "35d9c6de1b5208533a969dcce0ae763a86561c0c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\PhyAgentOS__PhyAgentOS-core",
+   "error": ""
+  },
+  "vibiumdev/vibium": {
+   "phase_meta": "ok",
+   "head": "8a960fc034cbad6e1bdded6ab24fdcdc8f692a36",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\VibiumDev__vibium",
+   "error": ""
+  },
+  "atomicbot-ai/atomic-chat": {
+   "phase_meta": "ok",
+   "head": "d9887c30df89eecce409c4aa7509bf3bc2c4a3b3",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\AtomicBot-ai__Atomic-Chat",
+   "error": ""
+  },
+  "tiger3807861189/j-space-cognition-suite": {
+   "phase_meta": "ok",
+   "head": "b2023124a1fa08278e3ee82aefa8ed9faeade995",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Tiger3807861189__J-Space-Cognition-Suite",
+   "error": ""
+  },
+  "marktechpost-ai-media-inc/ai-agents-projects-tutorials": {
+   "phase_meta": "ok",
+   "head": "3267c780255742c310a31f195a12522f7d5b6ea2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\MARKTECHPOST-AI-MEDIA-INC__AI-Agents-Projects-Tutorials",
+   "error": ""
+  },
+  "sahibzada-allahyar/formal-verification-rsi": {
+   "phase_meta": "ok",
+   "head": "7e6239114e8f26f489109dbaf05b4ff3e2665fe2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sahibzada-allahyar__Formal-Verification-RSI",
+   "error": ""
+  },
+  "gmpetrov/databerry": {
+   "phase_meta": "ok",
+   "head": "8e3667b0b2805d76ec9ea8590a0706920e8a7b99",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\gmpetrov__databerry",
+   "error": ""
+  },
+  "typesafe-ai/skills": {
+   "phase_meta": "ok",
+   "head": "302eea662c54bca6730873fe245bec1d69ebc23d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\typesafe-ai__skills",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\typesafe-ai__skills",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "302eea662c54bca6730873fe245bec1d69ebc23d",
+   "src_error": ""
+  },
+  "glanderness/beeftv": {
+   "phase_meta": "ok",
+   "head": "12bb7afd0b61c4ebf1a165c4a7606360674d1c7c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\glanderness__BeefTV",
+   "error": ""
+  },
+  "compozy/compozy": {
+   "phase_meta": "ok",
+   "head": "24f782f417847734f3515cf13d5bb46aaed7b73f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\compozy__compozy",
+   "error": ""
+  },
+  "zzet/gortex": {
+   "phase_meta": "ok",
+   "head": "07e9fb0dd9a99849505ba4d57d4e70829221f21f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\zzet__gortex",
+   "error": ""
+  },
+  "filosottile/yubikey-agent": {
+   "phase_meta": "ok",
+   "head": "2e5376c5ec006250c12c1b6de65fa91de9afe687",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\FiloSottile__yubikey-agent",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\FiloSottile__yubikey-agent",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "2e5376c5ec006250c12c1b6de65fa91de9afe687",
+   "src_error": ""
+  },
+  "muellerberndt/mini-agi": {
+   "phase_meta": "ok",
+   "head": "f012aa41e46a7b7dea99d1358305f2fb605a6599",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\muellerberndt__mini-agi",
+   "error": ""
+  },
+  "qingchencloud/clawpanel": {
+   "phase_meta": "ok",
+   "head": "5e6391449fede2c5f39f3a1c80ee8731d0ec6d74",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\qingchencloud__clawpanel",
+   "error": ""
+  },
+  "astro-han/karpathy-llm-wiki": {
+   "phase_meta": "ok",
+   "head": "eafcc77001e496cc43499e4923b663aec722c813",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Astro-Han__karpathy-llm-wiki",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\Astro-Han__karpathy-llm-wiki",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.7,
+   "src_head": "eafcc77001e496cc43499e4923b663aec722c813",
+   "src_error": ""
+  },
+  "spring-ai-alibaba/dataagent": {
+   "phase_meta": "ok",
+   "head": "27e7baa85db868a7364a977031f8f705d5988f1c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\spring-ai-alibaba__DataAgent",
+   "error": ""
+  },
+  "dlr-rm/rl-baselines3-zoo": {
+   "phase_meta": "ok",
+   "head": "d802099afb5ad62f75a0336e922416316162c07c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\DLR-RM__rl-baselines3-zoo",
+   "error": ""
+  },
+  "y-research-sbu/quantharness": {
+   "phase_meta": "ok",
+   "head": "2e64c7befa75a88d254a426f5f29fa61b0b56732",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Y-Research-SBU__QuantHarness",
+   "error": ""
+  },
+  "rohitg00/awesome-claude-code-toolkit": {
+   "phase_meta": "ok",
+   "head": "ebdf1d596d2cde5c5cceb32177e8d1cf4829e7d9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\rohitg00__awesome-claude-code-toolkit",
+   "error": ""
+  },
+  "paitesanshi/llm-agent-survey": {
+   "phase_meta": "ok",
+   "head": "c6503602926a11131d1bd5947b2a1612982e4e4e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Paitesanshi__LLM-Agent-Survey",
+   "error": ""
+  },
+  "op7418/claude-to-im-skill": {
+   "phase_meta": "ok",
+   "head": "536908f5e9bd65a151ca4cb4b08d3fedc1a43b4d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\op7418__Claude-to-IM-skill",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\op7418__Claude-to-IM-skill",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.5,
+   "src_head": "536908f5e9bd65a151ca4cb4b08d3fedc1a43b4d",
+   "src_error": ""
+  },
+  "jgravelle/jcodemunch-mcp": {
+   "phase_meta": "ok",
+   "head": "7a0ba244b1c25c2a1303394dc488e3301366752c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\jgravelle__jcodemunch-mcp",
+   "error": ""
+  },
+  "samanhappy/mcphub": {
+   "phase_meta": "ok",
+   "head": "e8d8bbdb82e34291b83eefb96d97ad41e951305c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\samanhappy__mcphub",
+   "error": ""
+  },
+  "i365dev/awesome-seo": {
+   "phase_meta": "ok",
+   "head": "475199f37393be50ce735aba109d0d817f31afd0",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\i365dev__awesome-seo",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\i365dev__awesome-seo",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "475199f37393be50ce735aba109d0d817f31afd0",
+   "src_error": ""
+  },
+  "crbnos/carbon": {
+   "phase_meta": "ok",
+   "head": "e59e1765dd16b58b9f2cb0ce2285fd98889137c4",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\crbnos__carbon",
+   "error": ""
+  },
+  "spider-rs/spider": {
+   "phase_meta": "ok",
+   "head": "3466a3900a4acb33d695d3c49d0f12e629586701",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\spider-rs__spider",
+   "error": ""
+  },
+  "ddalcu/mlx-serve": {
+   "phase_meta": "ok",
+   "head": "1cec878c8b65f4062a5fee51d8a0a826e9f3726e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ddalcu__mlx-serve",
+   "error": ""
+  },
+  "quantskills/quantskills": {
+   "phase_meta": "ok",
+   "head": "3a848aabee5761b7b4a84f573155774c5450d535",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\quantskills__quantskills",
+   "error": ""
+  },
+  "luo-junyu/awesome-agent-papers": {
+   "phase_meta": "ok",
+   "head": "55afd290783f7e96b3e7d1d66b528fb9e0d8df4c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\luo-junyu__Awesome-Agent-Papers",
+   "error": ""
+  },
+  "loveunk/deep-learning-llm-agent-notes": {
+   "phase_meta": "ok",
+   "head": "0d031a8d87698092b07c948c9bdbbddadaed096f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\loveunk__deep-learning-llm-agent-notes",
+   "error": ""
+  },
+  "heshengtao/super-agent-party": {
+   "phase_meta": "ok",
+   "head": "3aac964122415fe289a1b8af1000474b397c916b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\heshengtao__super-agent-party",
+   "error": ""
+  },
+  "yaklang/hack-skills": {
+   "phase_meta": "ok",
+   "head": "b10dc8f87bfa323278bceb0260093ffbf819bf3b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\yaklang__hack-skills",
+   "error": ""
+  },
+  "arcsin1/oh-my-ppt": {
+   "phase_meta": "ok",
+   "head": "006e617929890321ce00b1948ef1ccd138a93e43",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\arcsin1__oh-my-ppt",
+   "error": ""
+  },
+  "cloudflare/kitesurf": {
+   "phase_meta": "ok",
+   "head": "8ff319c88fac563716dd1acfcff75d340fb8e750",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\cloudflare__kitesurf",
+   "error": ""
+  },
+  "allenpeng0705/envoymesh": {
+   "phase_meta": "ok",
+   "head": "bd9b4161cd216f1073b389902ad921d55fc19424",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\allenpeng0705__EnvoyMesh",
+   "error": ""
+  },
+  "windy3f3f3f3f/claude-code-from-scratch": {
+   "phase_meta": "ok",
+   "head": "97839a11cb07f684dadb58f2627ea7cf0a8c107b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Windy3f3f3f3f__claude-code-from-scratch",
+   "error": ""
+  },
+  "vuesion/vuesion": {
+   "phase_meta": "ok",
+   "head": "db9789acecd539bf4363f015ea8037b9d69a7147",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\vuesion__vuesion",
+   "error": ""
+  },
+  "agentclientprotocol/claude-agent-acp": {
+   "phase_meta": "ok",
+   "head": "37be4f3713172c663ab048485f34e683e117bdc7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\agentclientprotocol__claude-agent-acp",
+   "error": ""
+  },
+  "mll-lab-nu/ragen": {
+   "phase_meta": "ok",
+   "head": "9d021fc782a4a9e8e047f13c1cd706b32f16d8f2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\mll-lab-nu__RAGEN",
+   "error": ""
+  },
+  "sparfenyuk/mcp-proxy": {
+   "phase_meta": "ok",
+   "head": "b669f07818d45166004a62f4dd0854ca44d945c5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sparfenyuk__mcp-proxy",
+   "error": ""
+  },
+  "minglink/dsh-jailbreak-workflow": {
+   "phase_meta": "ok",
+   "head": "b76bc5324722ff1de305b02da5336b931267f7b8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Minglink__dsh-jailbreak-workflow",
+   "error": ""
+  },
+  "ace-trump-tech/mindpaw": {
+   "phase_meta": "ok",
+   "head": "21c549252a60126a80874738626f1b8c36efc38c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ace-trump-tech__MindPaw",
+   "error": ""
+  },
+  "mininglamp-ai/mano-p": {
+   "phase_meta": "ok",
+   "head": "87673eff8cf882c3547c8e45da145a4d5acf9c05",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Mininglamp-AI__Mano-P",
+   "error": ""
+  },
+  "future-agi/future-agi": {
+   "phase_meta": "ok",
+   "head": "b3bd5403426b21f808efee6eaf65b8e034c4b75a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\future-agi__future-agi",
+   "error": ""
+  },
+  "beilunyang/moemail": {
+   "phase_meta": "ok",
+   "head": "5722ceb2fca1d4f7a957ba09e93492d1c7b5d02f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\beilunyang__moemail",
+   "error": ""
+  },
+  "freestylefly/wechatbridge": {
+   "phase_meta": "ok",
+   "head": "b41a6f70aa2d38b5bc02948b46d7ba8aaf5944ac",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\freestylefly__WeChatBridge",
+   "error": ""
+  },
+  "vincentwei1021/video-talkcraft": {
+   "phase_meta": "ok",
+   "head": "d50f9f955e4df975ddff9e26345011bc3acc9e4d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Vincentwei1021__video-talkcraft",
+   "error": ""
+  },
+  "angusdevgo/seep-reverse-lab": {
+   "phase_meta": "ok",
+   "head": "8d28320793ed566b04634259217769cb9d5945de",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\angusdevgo__Seep-Reverse-Lab",
+   "error": ""
+  },
+  "felinics/memoh": {
+   "phase_meta": "ok",
+   "head": "cf00437571918804e736046597489c1fa6841f34",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\felinics__Memoh",
+   "error": ""
+  },
+  "cisco-ai-defense/skill-scanner": {
+   "phase_meta": "ok",
+   "head": "b43a4eb546cc56bf5ea5a3bfee7308a71c1ee24b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\cisco-ai-defense__skill-scanner",
+   "error": ""
+  },
+  "filip-michalsky/salesgpt": {
+   "phase_meta": "ok",
+   "head": "7cd1d4f9fae2a5610fac76e1c0edc38a2fafd388",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\filip-michalsky__SalesGPT",
+   "error": ""
+  },
+  "opendcai/paper2any": {
+   "phase_meta": "ok",
+   "head": "b538531e25798d9b9d41afd5fa93c9222949b5a5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\OpenDCAI__Paper2Any",
+   "error": ""
+  },
+  "mahanaicoach/google-maps-scraper-kit": {
+   "phase_meta": "ok",
+   "head": "afd698eb24e510a1a07accaf6fd42fb9a9d78b6c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Mahanaicoach__google-maps-scraper-kit",
+   "error": ""
+  },
+  "vibe-motion/skills": {
+   "phase_meta": "ok",
+   "head": "f558ec411484b7b20893dff0a1d4408dd386044c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\vibe-motion__skills",
+   "error": ""
+  },
+  "datachain-ai/datachain": {
+   "phase_meta": "ok",
+   "head": "ef9c797077e88ee581fa4990b3b0de712b4f8393",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\datachain-ai__datachain",
+   "error": ""
+  },
+  "liyupi/yu-ai-agent": {
+   "phase_meta": "ok",
+   "head": "8b08b4bd51ecaf99ff201561192d37e47ad083a5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\liyupi__yu-ai-agent",
+   "error": ""
+  },
+  "teaql/teaql-agent-kit": {
+   "phase_meta": "ok",
+   "head": "77093b5fb9113ef869a129ffc6e67c4765000864",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\teaql__teaql-agent-kit",
+   "error": ""
+  },
+  "slowmist/openclaw-security-practice-guide": {
+   "phase_meta": "ok",
+   "head": "42c0d6d6a41e9835f418698161fbbe35f2eac83a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\slowmist__openclaw-security-practice-guide",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\slowmist__openclaw-security-practice-guide",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.3,
+   "src_head": "42c0d6d6a41e9835f418698161fbbe35f2eac83a",
+   "src_error": ""
+  },
+  "amap-ml/skillclaw": {
+   "phase_meta": "ok",
+   "head": "334ddf82856826b7a259470c6670fb0ef5ce2dc4",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\AMAP-ML__SkillClaw",
+   "error": ""
+  },
+  "udhaykumarbala/cleanyourtv-app": {
+   "phase_meta": "ok",
+   "head": "03ad20ebec68284a362b9d90690876c18e212286",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\udhaykumarbala__cleanyourtv-app",
+   "error": ""
+  },
+  "postgres-ai/database-lab-engine": {
+   "phase_meta": "ok",
+   "head": "5c0b4ae98757ad9ad81e208dff0070cd7ed349c6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\postgres-ai__database-lab-engine",
+   "error": ""
+  },
+  "agentrhq/webcmd": {
+   "phase_meta": "ok",
+   "head": "0493346cf3ca98d850479de92de0a90d6dc9bb25",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\agentrhq__webcmd",
+   "error": ""
+  },
+  "xzf-thu/voicemem": {
+   "phase_meta": "ok",
+   "head": "6cacb3c1e7fca2679f3bf95451f6b480efd9a783",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\xzf-thu__VoiceMem",
+   "error": ""
+  },
+  "nikmcfly/mirofish-offline": {
+   "phase_meta": "ok",
+   "head": "313fe642853ff9fff05e3ecae2e439886c2d29f4",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\nikmcfly__MiroFish-Offline",
+   "error": ""
+  },
+  "achimala/dream-loop": {
+   "phase_meta": "ok",
+   "head": "9bddb901f7d071cfefdd21e264267c757177a9df",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\achimala__dream-loop",
+   "error": ""
+  },
+  "amelnagdy/delegate-skills": {
+   "phase_meta": "ok",
+   "head": "b61f641b8a84a8be7659de9818cabefbb0e2eefb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\amElnagdy__delegate-skills",
+   "error": ""
+  },
+  "brightdata/brightdata-mcp": {
+   "phase_meta": "ok",
+   "head": "52c7641a537dfbfc86d63d542d1da56ab4b53a88",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\brightdata__brightdata-mcp",
+   "error": ""
+  },
+  "learnprompt/learnprompt": {
+   "phase_meta": "ok",
+   "head": "47b12b1ccf101b05780bafd0171397589413e85c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\LearnPrompt__LearnPrompt",
+   "error": ""
+  },
+  "sheeki03/tirith": {
+   "phase_meta": "ok",
+   "head": "6f406e88267e0b658eae5820fcc6a7bd73b6a6ee",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sheeki03__tirith",
+   "error": ""
+  },
+  "victortaelin/optmem": {
+   "phase_meta": "ok",
+   "head": "1fb164cf39028047781f72ac3bb1e5a691c1dcb0",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\VictorTaelin__OptMem",
+   "error": ""
+  },
+  "lopopolo/harness-engineering": {
+   "phase_meta": "ok",
+   "head": "226c8d35fb6ea3ed55467753dba6dea2b5fd5778",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\lopopolo__harness-engineering",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\lopopolo__harness-engineering",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 2.0,
+   "src_head": "226c8d35fb6ea3ed55467753dba6dea2b5fd5778",
+   "src_error": ""
+  },
+  "jackwener/xiaohongshu-cli": {
+   "phase_meta": "ok",
+   "head": "1a4b365d43b2873b77ba731f6d98068dc0da3469",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\jackwener__xiaohongshu-cli",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\jackwener__xiaohongshu-cli",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.8,
+   "src_head": "1a4b365d43b2873b77ba731f6d98068dc0da3469",
+   "src_error": ""
+  },
+  "crosspaste/crosspaste-desktop": {
+   "phase_meta": "ok",
+   "head": "1188381cb05e59d4a8ca275f0749a255ff7913ee",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\CrossPaste__crosspaste-desktop",
+   "error": ""
+  },
+  "wassim249/fastapi-langgraph-agent-production-ready-template": {
+   "phase_meta": "ok",
+   "head": "fe052a7c6acf692c05ca0e0a50c0ff2ffba448b7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\wassim249__fastapi-langgraph-agent-production-ready-template",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\wassim249__fastapi-langgraph-agent-production-ready-template",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 1.3,
+   "src_head": "fe052a7c6acf692c05ca0e0a50c0ff2ffba448b7",
+   "src_error": ""
+  },
+  "happier-dev/happier": {
+   "phase_meta": "ok",
+   "head": "3c0dd26ee5d396607101325806c5b23e5ef9230e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\happier-dev__happier",
+   "error": ""
+  },
+  "softaworks/agent-toolkit": {
+   "phase_meta": "ok",
+   "head": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\softaworks__agent-toolkit",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\softaworks__agent-toolkit",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 4.5,
+   "src_head": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+   "src_error": ""
+  },
+  "hkuds/autoswarm": {
+   "phase_meta": "ok",
+   "head": "0a0eefc7958554a989f39d7c9b4816409cf354e2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\HKUDS__AutoSwarm",
+   "error": ""
+  },
+  "boxlite-ai/boxlite": {
+   "phase_meta": "ok",
+   "head": "9201d268571eb71edc7e15063ec0a913f5ff9540",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\boxlite-ai__boxlite",
+   "error": ""
+  },
+  "butterbase-ai/butterbase": {
+   "phase_meta": "ok",
+   "head": "0fe811b8d4acf495f34adc642f867f5441290a91",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\butterbase-ai__butterbase",
+   "error": ""
+  },
+  "doop-design/doop": {
+   "phase_meta": "ok",
+   "head": "2f34f91c81dbf63f0a1ba8ce8e4c0ceeb34ac89b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\doop-design__doop",
+   "error": ""
+  },
+  "refraction-ray/xalpha": {
+   "phase_meta": "ok",
+   "head": "f24a9a3a1fe6a7efafb26c9b152dd64851547642",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\refraction-ray__xalpha",
+   "error": ""
+  },
+  "itayinbarr/little-coder": {
+   "phase_meta": "ok",
+   "head": "89d4fa0af864230527ab75d12604ed0eb320e6df",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\itayinbarr__little-coder",
+   "error": ""
+  },
+  "wquguru/nof0": {
+   "phase_meta": "ok",
+   "head": "fe40d850bc47b0941ca215deac65e0c97d8ecd90",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\wquguru__nof0",
+   "error": ""
+  },
+  "jamailar/beav": {
+   "phase_meta": "ok",
+   "head": "76da0ad4955b5842d234262a7f0f0bab7405e8b8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Jamailar__Beav",
+   "error": ""
+  },
+  "yctimlin/mcp_excalidraw": {
+   "phase_meta": "ok",
+   "head": "4104b33b0c8b97d7a30fafa88b378fe47616969b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\yctimlin__mcp_excalidraw",
+   "error": ""
+  },
+  "stellarlinkco/myclaude": {
+   "phase_meta": "ok",
+   "head": "f2e75c1263a2d5f09cdc4bb3dfe3635c635ff296",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\stellarlinkco__myclaude",
+   "error": ""
+  },
+  "mg1937/asc": {
+   "phase_meta": "ok",
+   "head": "7f25520ee8b3ff9b089d881b1e2d01480910e97b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\MG1937__ASC",
+   "error": ""
+  },
+  "srbhptl39/mcp-superassistant": {
+   "phase_meta": "ok",
+   "head": "30bb2045e630d7db3547179f374c15af6f308924",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\srbhptl39__MCP-SuperAssistant",
+   "error": ""
+  },
+  "codeany-ai/open-agent-sdk-typescript": {
+   "phase_meta": "ok",
+   "head": "a9ade5fdaefb0fb5cffdddeed93b3bc81feb7734",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\codeany-ai__open-agent-sdk-typescript",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\codeany-ai__open-agent-sdk-typescript",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.5,
+   "src_head": "a9ade5fdaefb0fb5cffdddeed93b3bc81feb7734",
+   "src_error": ""
+  },
+  "yaojingang/yao-meta-skill": {
+   "phase_meta": "ok",
+   "head": "49ce5f23269a1ca14009cc1baac0b3cc6d5787ea",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\yaojingang__yao-meta-skill",
+   "error": ""
+  },
+  "liyupi/code-nav": {
+   "phase_meta": "ok",
+   "head": "52369e6a0abbf4a67d6b8a5220ea075e0d3732ec",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\liyupi__code-nav",
+   "error": ""
+  },
+  "whitecircle/halo": {
+   "phase_meta": "ok",
+   "head": "11aeb280acfaed37a9a1ddaa6879f684c900b1c9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\whitecircle__halo",
+   "error": ""
+  },
+  "papersgpt/papersgpt-for-zotero": {
+   "phase_meta": "ok",
+   "head": "a2da5b7b4606afe585fde1e0ee864824c0eba136",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\papersgpt__papersgpt-for-zotero",
+   "error": ""
+  },
+  "helvesec/rmux": {
+   "phase_meta": "ok",
+   "head": "fc86c4b76b62dcb1065d4a94d6d7ac19e71fbf47",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Helvesec__rmux",
+   "error": ""
+  },
+  "codeboarding/codeboarding": {
+   "phase_meta": "ok",
+   "head": "80f3fa449bda7f21d82ffa8bdadccd648b29dd08",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\CodeBoarding__CodeBoarding",
+   "error": ""
+  },
+  "video-db/call.md": {
+   "phase_meta": "ok",
+   "head": "ed91e6509ab1ae7446e85d2d14fd10eb7bc726df",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\video-db__call.md",
+   "error": ""
+  },
+  "memento-teams/memento": {
+   "phase_meta": "ok",
+   "head": "42fbbcac63dd58ed6856c0761357345a58e4f032",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Memento-Teams__Memento",
+   "error": ""
+  },
+  "wanikua/danghuangshang": {
+   "phase_meta": "ok",
+   "head": "acea185a9a1abb1788206fddc9c52a2693afaa39",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\wanikua__danghuangshang",
+   "error": ""
+  },
+  "weizhena/deep-research-skills": {
+   "phase_meta": "ok",
+   "head": "6ce38f60e3f8b22502c29873f96503a4e0c5addb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Weizhena__Deep-Research-skills",
+   "error": ""
+  },
+  "spring-projects/spring-loaded": {
+   "phase_meta": "ok",
+   "head": "d1c4385aba630d73630219b08af276db15f156c7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\spring-projects__spring-loaded",
+   "error": ""
+  },
+  "agent-field/agentfield": {
+   "phase_meta": "ok",
+   "head": "b71a1d6ec86abe575253fe66f775ce4e10177181",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Agent-Field__agentfield",
+   "error": ""
+  },
+  "kritt-ai/open-kritt": {
+   "phase_meta": "ok",
+   "head": "ab240adc8d5731a45f8a8218ff03a6a3ac382e6e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Kritt-ai__open-kritt",
+   "error": ""
+  },
+  "leepokai/codync": {
+   "phase_meta": "ok",
+   "head": "34daa9c40752b839b3aaf1b5d930c03b557e457e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\leepokai__Codync",
+   "error": ""
+  },
+  "shinshin86/mesh-avatar-studio": {
+   "phase_meta": "ok",
+   "head": "239565b3b81d4d28ef4f25e720e54d01cdd2d946",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\shinshin86__mesh-avatar-studio",
+   "error": ""
+  },
+  "atuizz/posewear": {
+   "phase_meta": "ok",
+   "head": "069d3946634be6a128dcb85970e3f7ee24ea1a7b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\atuizz__posewear",
+   "error": ""
+  },
+  "badlogic/pi-skills": {
+   "phase_meta": "ok",
+   "head": "90bb51cae36515a648515b633a81c0c6efc8c74d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\badlogic__pi-skills",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\badlogic__pi-skills",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.2,
+   "src_head": "90bb51cae36515a648515b633a81c0c6efc8c74d",
+   "src_error": ""
+  },
+  "shepherd-agents/shepherd": {
+   "phase_meta": "ok",
+   "head": "d34d5ca334871dfcb5a3dc76dd78045829fa4e56",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\shepherd-agents__shepherd",
+   "error": ""
+  },
+  "coderluii/holyclaude": {
+   "phase_meta": "ok",
+   "head": "c55d08a5cc7730f0ac7884e6f206d2b0db556a5f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\CoderLuii__HolyClaude",
+   "error": ""
+  },
+  "genieincodebottle/generative-ai": {
+   "phase_meta": "ok",
+   "head": "231809154efc99bfb9b1b4970a0386507bf3ef3a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\genieincodebottle__generative-ai",
+   "error": ""
+  },
+  "tnt-likely/panwatch": {
+   "phase_meta": "ok",
+   "head": "588d4825c68da9d32da8c7eeecfd144b5c0574f6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\TNT-Likely__PanWatch",
+   "error": ""
+  },
+  "xuanyustudio/localminidrama": {
+   "phase_meta": "ok",
+   "head": "41f1b6efc8d99d44a487ee02852cebf8c41a4428",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\xuanyustudio__LocalMiniDrama",
+   "error": ""
+  },
+  "neuralnomadsai/codenomad": {
+   "phase_meta": "ok",
+   "head": "fc6b265d7c1ce1ba573d81de06a446ec39e3a5e3",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\NeuralNomadsAI__CodeNomad",
+   "error": ""
+  },
+  "firecrawl/open-agent-builder": {
+   "phase_meta": "ok",
+   "head": "be856e57f8126e90915c898f473dc94fbaefc945",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\firecrawl__open-agent-builder",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\firecrawl__open-agent-builder",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 4.4,
+   "src_head": "be856e57f8126e90915c898f473dc94fbaefc945",
+   "src_error": ""
+  },
+  "intent-lab/visionclaw": {
+   "phase_meta": "ok",
+   "head": "3f39807058c5ddf9faf763de3cbc70aa0b5f6fad",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Intent-Lab__VisionClaw",
+   "error": ""
+  },
+  "nicepkg/aide": {
+   "phase_meta": "ok",
+   "head": "1331e73a46a7b0c058c5699ed10d7ef5c8841d31",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\nicepkg__aide",
+   "error": ""
+  },
+  "om-ai-lab/omagent": {
+   "phase_meta": "ok",
+   "head": "3073b634c58ff2e63e8ec41be00a6d2a65e66420",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\om-ai-lab__OmAgent",
+   "error": ""
+  },
+  "soumatheusgomes/vibe-coding-toolkit": {
+   "phase_meta": "ok",
+   "head": "7ef68dd7b00ddfc5cd464458855e4ab66dd2128f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\soumatheusgomes__vibe-coding-toolkit",
+   "error": ""
+  },
+  "romainsimon/paperasse": {
+   "phase_meta": "ok",
+   "head": "6fd0981cf677ae8304589f09ab4601b6c1c3eddd",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\romainsimon__paperasse",
+   "error": ""
+  },
+  "voyager-so/vork": {
+   "phase_meta": "ok",
+   "head": "508df3acb9e09daa1af1a865504edabb45315bbd",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\voyager-so__vork",
+   "error": ""
+  },
+  "kingjulio8238/memary": {
+   "phase_meta": "ok",
+   "head": "b2331a2c0844d66f69acd607b9e4dbaba56552c1",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\kingjulio8238__Memary",
+   "error": ""
+  },
+  "777genius/agent-teams-ai": {
+   "phase_meta": "ok",
+   "head": "3a7a630f80fe106122b615466192a871165a87fb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\777genius__agent-teams-ai",
+   "error": ""
+  },
+  "zafer-liu/data-analysis-agent": {
+   "phase_meta": "ok",
+   "head": "8205cce70631faac8c7ed3f5b0cbe88ae263a6b5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Zafer-Liu__Data-Analysis-Agent",
+   "error": ""
+  },
+  "plexe-ai/plexe": {
+   "phase_meta": "ok",
+   "head": "a1e05f6dc4c0875e0075f3b6f020fbecef57a699",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\plexe-ai__plexe",
+   "error": ""
+  },
+  "k-dense-ai/claude-scientific-writer": {
+   "phase_meta": "ok",
+   "head": "9820740d252800ecf0b8fc066ffb5bf9659f4a51",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\K-Dense-AI__claude-scientific-writer",
+   "error": ""
+  },
+  "zichuanlan/agent-purge": {
+   "phase_meta": "ok",
+   "head": "cf4cdfec171d944532388e76173844c2afa3a9c3",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ZiChuanLan__agent-purge",
+   "error": ""
+  },
+  "cortexkit/magic-context": {
+   "phase_meta": "ok",
+   "head": "ec7fe262dc84877347901f7fadec445434a5c879",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\cortexkit__magic-context",
+   "error": ""
+  },
+  "andrew-babo/muse4ai": {
+   "phase_meta": "ok",
+   "head": "72546abc478582c5ec9e9e126c8181fe308442b3",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\andrew-babo__muse4ai",
+   "error": ""
+  },
+  "helixdb/helix-foundry": {
+   "phase_meta": "ok",
+   "head": "2ce3eb91049a1480a017a5c4408a3eb5a00e693f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\HelixDB__helix-foundry",
+   "error": ""
+  },
+  "infisical/agent-vault": {
+   "phase_meta": "ok",
+   "head": "d88065eb7a5b7ed3ce36b0beb19803a714ef5c3a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Infisical__agent-vault",
+   "error": ""
+  },
+  "dsphper/lanhu-mcp": {
+   "phase_meta": "ok",
+   "head": "216414e6e9e7111e3c47a39950cc00f3f53db4ba",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\dsphper__lanhu-mcp",
+   "error": ""
+  },
+  "kevinluosl/deepbot": {
+   "phase_meta": "ok",
+   "head": "027fd7016b14e5dbc13e74952d7caf1a4cce3538",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\kevinluosl__deepbot",
+   "error": ""
+  },
+  "amontlabs/lcu": {
+   "phase_meta": "ok",
+   "head": "7dfb3822514b49ef7dfff5ce7c1c2b9fe8c9105e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\amontlabs__lcu",
+   "error": ""
+  },
+  "zennotes/zennotes": {
+   "phase_meta": "ok",
+   "head": "262b776d8fbc947f95ec0da0ab24bcd78b84e859",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ZenNotes__zennotes",
+   "error": ""
+  },
+  "yyjeqhc/webcodex": {
+   "phase_meta": "ok",
+   "head": "f202bc7f7912f30751df352e9278b089c54e082d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\yyjeqhc__webcodex",
+   "error": ""
+  },
+  "wxtsky/codeisland": {
+   "phase_meta": "ok",
+   "head": "cf5b429ca715d9240ca5fea9839d375c991733fb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\wxtsky__CodeIsland",
+   "error": ""
+  },
+  "software-mansion-labs/goldie": {
+   "phase_meta": "ok",
+   "head": "699578cefe908141433489125599d12a29a9f8db",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\software-mansion-labs__goldie",
+   "error": ""
+  },
+  "cbrock84/headcount": {
+   "phase_meta": "ok",
+   "head": "1e1ce20a397a2f051d705cc75bd37a807682d8f8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\cbrock84__headcount",
+   "error": ""
+  },
+  "piebald-ai/tweakcc": {
+   "phase_meta": "ok",
+   "head": "bfb37d913fd0568d2d7073f7cc452c83a92691d6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Piebald-AI__tweakcc",
+   "error": ""
+  },
+  "wuyoscar/internal-safety-collapse": {
+   "phase_meta": "ok",
+   "head": "a019351d694afb0bc558001591494f2997de0186",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\wuyoscar__Internal-Safety-Collapse",
+   "error": ""
+  },
+  "webfuse-com/awesome-autoresearch": {
+   "phase_meta": "ok",
+   "head": "473fe708322e96f379316fc8e15cbee1da985e62",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\webfuse-com__awesome-autoresearch",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\webfuse-com__awesome-autoresearch",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "473fe708322e96f379316fc8e15cbee1da985e62",
+   "src_error": ""
+  },
+  "sierra-research/tau2-bench": {
+   "phase_meta": "ok",
+   "head": "9daa383b5fe51615248e320759c86a9e100ba5fa",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sierra-research__tau2-bench",
+   "error": ""
+  },
+  "googlecloudplatform/asl-ml-immersion": {
+   "phase_meta": "ok",
+   "head": "43e18f90f6e6cd8b947dba0f95b951faf1056bd5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\GoogleCloudPlatform__asl-ml-immersion",
+   "error": ""
+  },
+  "cogwheel0/conduit": {
+   "phase_meta": "ok",
+   "head": "7f93daa2c665bd25d7ed2db6e4f5e69cd0d81d24",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\cogwheel0__conduit",
+   "error": ""
+  },
+  "kayba-ai/agentic-context-engine": {
+   "phase_meta": "ok",
+   "head": "3a319831785ede6ba4a3a4002756233095c59e17",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\kayba-ai__agentic-context-engine",
+   "error": ""
+  },
+  "study8677/awesome-architecture": {
+   "phase_meta": "ok",
+   "head": "40c711a138afc17a7b4eb802fbac38fc3877a523",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\study8677__awesome-architecture",
+   "error": ""
+  },
+  "jennyzzt/dgm": {
+   "phase_meta": "ok",
+   "head": "a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\jennyzzt__dgm",
+   "error": ""
+  },
+  "gnipbao/story-to-handdrawn-video": {
+   "phase_meta": "ok",
+   "head": "198aefa9b298af3a20d3bd757c93433623d38ccd",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\gnipbao__story-to-handdrawn-video",
+   "error": ""
+  },
+  "baai-agents/cradle": {
+   "phase_meta": "ok",
+   "head": "d7752fccf890d8d3818cd1d435f3705f604a1339",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\BAAI-Agents__Cradle",
+   "error": ""
+  },
+  "apache/burr": {
+   "phase_meta": "ok",
+   "head": "ab3a8f24f21d914008db7b28ae3a8a18e4b2cb7d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\apache__burr",
+   "error": ""
+  },
+  "eneskirca/nodeterm": {
+   "phase_meta": "ok",
+   "head": "21e96a23c97566e5a09bcb3369e999f69506a4e2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\eneskirca__nodeterm",
+   "error": ""
+  },
+  "redhat-et/ripwire": {
+   "phase_meta": "ok",
+   "head": "d189e51d963d9e1d9250460f94f3b007a01e7105",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\redhat-et__ripwire",
+   "error": ""
+  },
+  "go-nunu/nunu": {
+   "phase_meta": "ok",
+   "head": "f20c775987517384ad2c931222a4bbd7b2dffbdb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\go-nunu__nunu",
+   "error": ""
+  },
+  "nano-collective/nanocoder": {
+   "phase_meta": "ok",
+   "head": "49d7f43c39a753663c42109c049aff203f347dda",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Nano-Collective__nanocoder",
+   "error": ""
+  },
+  "qin2dim/hcaptcha-challenger": {
+   "phase_meta": "ok",
+   "head": "28ee79b80bad2e5a7d713acdf2d9376e3a46e73e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\QIN2DIM__hcaptcha-challenger",
+   "error": ""
+  },
+  "miantiao-me/hacker-podcast": {
+   "phase_meta": "ok",
+   "head": "0aec5c62e72a7dc5172c5b68bf19caa98120c5e7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\miantiao-me__hacker-podcast",
+   "error": ""
+  },
+  "minimax-ai/minimax-m2": {
+   "phase_meta": "ok",
+   "head": "e2592b4fd06313ee524dc18a2f1bb72d128a5db6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\MiniMax-AI__MiniMax-M2",
+   "error": ""
+  },
+  "metapriseai/orgkernel": {
+   "phase_meta": "ok",
+   "head": "b5a92dc25338a4f888cebab91db66c62c3e1f62d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\MetapriseAI__OrgKernel",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\MetapriseAI__OrgKernel",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.3,
+   "src_head": "b5a92dc25338a4f888cebab91db66c62c3e1f62d",
+   "src_error": ""
+  },
+  "parseablehq/parseable": {
+   "phase_meta": "ok",
+   "head": "2c640c8fe853654b9ac4b5813aef5953c24bd387",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\parseablehq__parseable",
+   "error": ""
+  },
+  "yeqing17-2026/omniagent": {
+   "phase_meta": "ok",
+   "head": "12b98c520959eff88a6cfa3dd233497084360ab0",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\YeQing17-2026__OmniAgent",
+   "error": ""
+  },
+  "griptape-ai/griptape": {
+   "phase_meta": "ok",
+   "head": "7c5b639931c71414db55e5dfdc8e062205f15866",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\griptape-ai__griptape",
+   "error": ""
+  },
+  "josssphzhou/poki": {
+   "phase_meta": "ok",
+   "head": "977f7497cb2b6a4e01dcf1029bdb5d1bdb099131",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\JosssphZhou__poki",
+   "error": ""
+  },
+  "illyism/seo-skills": {
+   "phase_meta": "ok",
+   "head": "2a9cbc690e88c286841500484602b854fc593de1",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Illyism__seo-skills",
+   "error": ""
+  },
+  "docmd-io/docmd": {
+   "phase_meta": "ok",
+   "head": "be4a8f5ba06adbd58f4cd307e9d29778d02ef667",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\docmd-io__docmd",
+   "error": ""
+  },
+  "ibm-foundation/assetopsbench": {
+   "phase_meta": "ok",
+   "head": "b63a5bc2bd426aedfb0b5e2fd8da6dd0327b2108",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ibm-foundation__AssetOpsBench",
+   "error": ""
+  },
+  "sallowayma-git/ielts-practice": {
+   "phase_meta": "ok",
+   "head": "9387dc44dec805248d4762fef5470fd6a51f8e57",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sallowayma-git__IELTS-practice",
+   "error": ""
+  },
+  "ericjujianzou/rederive": {
+   "phase_meta": "ok",
+   "head": "f8f4629de73a04ba23f40fe4659b629364fa47e9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\EricJujianZou__rederive",
+   "error": ""
+  },
+  "lealone/lealone": {
+   "phase_meta": "ok",
+   "head": "d4a75e7d3dec6f6ac8a731677d92de7bcd9a58f9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\lealone__Lealone",
+   "error": ""
+  },
+  "andyrewlee/awesome-agent-orchestrators": {
+   "phase_meta": "ok",
+   "head": "b01515a378bcd994098f03129630793b9b0123dd",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\andyrewlee__awesome-agent-orchestrators",
+   "error": ""
+  },
+  "ahmedeltaher/agnentic-voice-ai-sdk": {
+   "phase_meta": "ok",
+   "head": "d8f37973715e9b19e4e0124dcecd6d0528e77750",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ahmedeltaher__Agnentic-Voice-AI-SDK",
+   "error": ""
+  },
+  "deusyu/translate-book": {
+   "phase_meta": "ok",
+   "head": "edf30bf749a18412e1ad7c6d0c860a0eb3d17e9b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\deusyu__translate-book",
+   "error": ""
+  },
+  "morluto/awesome-reverse-engineering": {
+   "phase_meta": "ok",
+   "head": "dddb526592d6b77bc5a2fb002e2ac19aa3cb06ee",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\morluto__awesome-reverse-engineering",
+   "error": ""
+  },
+  "leonxlnx/agentic-ai-prompt-research": {
+   "phase_meta": "ok",
+   "head": "538de1dc92079a0a33a359ab2110d21c4c8cd782",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Leonxlnx__agentic-ai-prompt-research",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\Leonxlnx__agentic-ai-prompt-research",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.2,
+   "src_head": "538de1dc92079a0a33a359ab2110d21c4c8cd782",
+   "src_error": ""
+  },
+  "datawhalechina/handy-ollama": {
+   "phase_meta": "ok",
+   "head": "8993b28f69a48541bf22d09dda4169fb409294aa",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\datawhalechina__handy-ollama",
+   "error": ""
+  },
+  "vercel/workflow": {
+   "phase_meta": "ok",
+   "head": "d48c135d2cfd1d2f7e5adb34f72994f145d34708",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\vercel__workflow",
+   "error": ""
+  },
+  "davidondrej/cloudroom": {
+   "phase_meta": "ok",
+   "head": "91d488e0c73bd79b0905c68619ab2907ad85e825",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\davidondrej__cloudroom",
+   "error": ""
+  },
+  "joooook/12306-mcp": {
+   "phase_meta": "ok",
+   "head": "05625e46d4def49276adfb3a640fc567b5f79864",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Joooook__12306-mcp",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\Joooook__12306-mcp",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.6,
+   "src_head": "05625e46d4def49276adfb3a640fc567b5f79864",
+   "src_error": ""
+  },
+  "nitrocloudofficial/nitrostack": {
+   "phase_meta": "ok",
+   "head": "df62000fdaa942e36053a0ec6d3edae244faf3cb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\nitrocloudofficial__nitrostack",
+   "error": ""
+  },
+  "fogsightai/fogsight": {
+   "phase_meta": "ok",
+   "head": "0dd9373078493fb55e37f4771c19fe746ed12515",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\fogsightai__fogsight",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\fogsightai__fogsight",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 1.4,
+   "src_head": "0dd9373078493fb55e37f4771c19fe746ed12515",
+   "src_error": ""
+  },
+  "leemysw/yovoice": {
+   "phase_meta": "ok",
+   "head": "c8896eb678aad812ae0f9c39353c14a038181fde",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\leemysw__yovoice",
+   "error": ""
+  },
+  "0xsteph/pentest-ai-agents": {
+   "phase_meta": "ok",
+   "head": "e5d7aa02c4c0c29a90e4789034b45e0cb7488e89",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\0xSteph__pentest-ai-agents",
+   "error": ""
+  },
+  "evomap/autoresearch": {
+   "phase_meta": "ok",
+   "head": "21f591298aca78690722686c38984ac2b7d6f7e6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\EvoMap__AutoResearch",
+   "error": ""
+  },
+  "jnmetacode/agency-orchestrator": {
+   "phase_meta": "ok",
+   "head": "dbda047e420d05ecc1f0b8d00b7bfda7aac727f3",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\jnMetaCode__agency-orchestrator",
+   "error": ""
+  },
+  "earendil-works/gondolin": {
+   "phase_meta": "ok",
+   "head": "311181cb7a6eaeffdd7d50e508d3379fce19d8d6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\earendil-works__gondolin",
+   "error": ""
+  },
+  "apify/agent-skills": {
+   "phase_meta": "ok",
+   "head": "64aa987a6c6d1609a09aa6ed717c5ba8687e1392",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\apify__agent-skills",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\apify__agent-skills",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.7,
+   "src_head": "64aa987a6c6d1609a09aa6ed717c5ba8687e1392",
+   "src_error": ""
+  },
+  "showlab/code2video": {
+   "phase_meta": "ok",
+   "head": "637509294e936b231d220bb555cf74eeedcb9dfd",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\showlab__Code2Video",
+   "error": ""
+  },
+  "antonbabenko/terraform-skill": {
+   "phase_meta": "ok",
+   "head": "f5a195992d84c8fb075b0176d666967cd07d2081",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\antonbabenko__terraform-skill",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\antonbabenko__terraform-skill",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.6,
+   "src_head": "f5a195992d84c8fb075b0176d666967cd07d2081",
+   "src_error": ""
+  },
+  "anative-lab/awesome-self-evolving-agents": {
+   "phase_meta": "ok",
+   "head": "ab0c0118e81775bc9a364ad4bbbfd3856063af93",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ANative-Lab__Awesome-Self-Evolving-Agents",
+   "error": ""
+  },
+  "mattzcarey/shippie": {
+   "phase_meta": "ok",
+   "head": "23e91d0c3ed12950c5de591e9e11d9b0c6dbf3f8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\mattzcarey__shippie",
+   "error": ""
+  },
+  "llmsresearch/paperbanana": {
+   "phase_meta": "ok",
+   "head": "87e01fd8aba2b3bc55abbe9b8826ff73f5696797",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\llmsresearch__paperbanana",
+   "error": ""
+  },
+  "lexifina/global-law": {
+   "phase_meta": "ok",
+   "head": "ea52cbbbdf5d3bf77ba4c53905579aeae96d0265",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\lexifina__global-law",
+   "error": ""
+  },
+  "penecho/penecho": {
+   "phase_meta": "ok",
+   "head": "170bd6591209a2b3d58dee3ad4a376d355b0f615",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\penecho__penecho",
+   "error": ""
+  },
+  "claude-guardian/claude-guardian": {
+   "phase_meta": "ok",
+   "head": "cc04a81c6d270851cd1ab800f8e9881228a27f51",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Claude-Guardian__Claude-Guardian",
+   "error": ""
+  },
+  "moorcheh-ai/memanto": {
+   "phase_meta": "ok",
+   "head": "6e4e657e145ef44a8727f8fd1389e5cb142c243e",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\moorcheh-ai__memanto",
+   "error": ""
+  },
+  "aingdesk/aingdesk": {
+   "phase_meta": "ok",
+   "head": "40b1be5119cfb77cf8c5e5131288992e32d26c68",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\aingdesk__AingDesk",
+   "error": ""
+  },
+  "zhaoyang97/paper-notes": {
+   "phase_meta": "ok",
+   "head": "f05025ecffdc51c069411f272a1541537cdcdacc",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\zhaoyang97__Paper-Notes",
+   "error": ""
+  },
+  "saleem-hadad/larecipe": {
+   "phase_meta": "ok",
+   "head": "c9da4fb0eee43e99d483c904510c1a2c8b64ae65",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\saleem-hadad__larecipe",
+   "error": ""
+  },
+  "vercel/chat": {
+   "phase_meta": "ok",
+   "head": "89bb2b84531ada4a1d4d16fd839d917b188f6b53",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\vercel__chat",
+   "error": ""
+  },
+  "ksanadock/microverse": {
+   "phase_meta": "ok",
+   "head": "7a061d41ed67825496588e39ca37b0b2b7465fb2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\KsanaDock__Microverse",
+   "error": ""
+  },
+  "theagentrouter/agent-router": {
+   "phase_meta": "ok",
+   "head": "2901924239d2fb63620467c3bed399485787c4b5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\theagentrouter__agent-router",
+   "error": ""
+  },
+  "sixtysevenlf/dsh-blender-plugin": {
+   "phase_meta": "ok",
+   "head": "c8d2475ddd301deaa9a3ec14a40f4b26d1f0069a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sixtysevenlf__dsh-blender-plugin",
+   "error": ""
+  },
+  "intelligenzaartificiale/free-auto-gpt": {
+   "phase_meta": "ok",
+   "head": "095e9916213a8fe93566146d9da20df49fa7be04",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\IntelligenzaArtificiale__Free-Auto-GPT",
+   "error": ""
+  },
+  "moazbuilds/codemachine-cli": {
+   "phase_meta": "ok",
+   "head": "572def63eb808e95b18ccf6c69a13d7a13fe06fd",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\moazbuilds__CodeMachine-CLI",
+   "error": ""
+  },
+  "roboflow/inference": {
+   "phase_meta": "ok",
+   "head": "21e50e548581c73a9cd8c956ce9e63d29b82ef42",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\roboflow__inference",
+   "error": ""
+  },
+  "elevenlabs/ui": {
+   "phase_meta": "ok",
+   "head": "ab51fc716103525ec3746b4ec70cd868aae3a34c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\elevenlabs__ui",
+   "error": ""
+  },
+  "itmeo/webgradients": {
+   "phase_meta": "ok",
+   "head": "0157829a0069756083abd3bfa81bef7117e14dfd",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\itmeo__webgradients",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\itmeo__webgradients",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.2,
+   "src_head": "0157829a0069756083abd3bfa81bef7117e14dfd",
+   "src_error": ""
+  },
+  "shichun-liu/agent-memory-paper-list": {
+   "phase_meta": "ok",
+   "head": "4b451283144ef66150273b51e7702de79a9239f3",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Shichun-Liu__Agent-Memory-Paper-List",
+   "error": ""
+  },
+  "rait-09/obsidian-agent-client": {
+   "phase_meta": "ok",
+   "head": "d0895500c20bf08d5715a87b0340b0c64251eb68",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\RAIT-09__obsidian-agent-client",
+   "error": ""
+  },
+  "freeu-group/freetodo": {
+   "phase_meta": "ok",
+   "head": "800cd27344fe1eb99f429d0aec22e99ed189d921",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\FreeU-group__FreeTodo",
+   "error": ""
+  },
+  "qoderai/better-harness": {
+   "phase_meta": "ok",
+   "head": "c6240a808923630db9d6397ced789eab509f0f66",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\QoderAI__better-harness",
+   "error": ""
+  },
+  "snarktank/antfarm": {
+   "phase_meta": "ok",
+   "head": "a442ad7dcb8cf8746175cc4a2e2dcafd501156cf",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\snarktank__antfarm",
+   "error": ""
+  },
+  "zerobootdev/zeroboot": {
+   "phase_meta": "ok",
+   "head": "d97720e32e320d37b04e268fdfb53bbaf8a8366f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\zerobootdev__zeroboot",
+   "error": ""
+  },
+  "isair/jarvis": {
+   "phase_meta": "ok",
+   "head": "9d902577fd7c8d4fe05df7e19c81aaec36c79902",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\isair__jarvis",
+   "error": ""
+  },
+  "dryxio/reagent": {
+   "phase_meta": "ok",
+   "head": "d12cea338c61898b06a86fe8adb25275fa9d5615",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Dryxio__reagent",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\Dryxio__reagent",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.7,
+   "src_head": "d12cea338c61898b06a86fe8adb25275fa9d5615",
+   "src_error": ""
+  },
+  "kokonut-labs/kokonutui": {
+   "phase_meta": "ok",
+   "head": "1c6d951ab51a1404ce5fc2d5aacc557eec13a5f6",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\kokonut-labs__kokonutui",
+   "error": ""
+  },
+  "0xmassi/webclaw": {
+   "phase_meta": "ok",
+   "head": "0af17bee1b61d4ad685a5fa88971db6476b5864c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\0xMassi__webclaw",
+   "error": ""
+  },
+  "zebbern/no-cost-ai": {
+   "phase_meta": "ok",
+   "head": "a1e44647ac7cc17f9ae46963640d401503e3210c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\zebbern__no-cost-ai",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\zebbern__no-cost-ai",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "a1e44647ac7cc17f9ae46963640d401503e3210c",
+   "src_error": ""
+  },
+  "lioensky/vcptoolbox": {
+   "phase_meta": "ok",
+   "head": "bae89ecff6acfd685bff1cf332e961c3c1bb9f8c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\lioensky__VCPToolBox",
+   "error": ""
+  },
+  "coldteadotai/pr-lens": {
+   "phase_meta": "ok",
+   "head": "a4ca37731ed80a3fbb2a57144c6417eef7239e79",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\coldteadotai__pr-lens",
+   "error": ""
+  },
+  "bitterbot-ai/bitterbot-desktop": {
+   "phase_meta": "ok",
+   "head": "e7cac06eb6dff290dfab1bd22e6333c661427ce7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Bitterbot-AI__bitterbot-desktop",
+   "error": ""
+  },
+  "org2ai/org2": {
+   "phase_meta": "ok",
+   "head": "c3480fcf3f430f9dc17c56e6c0f56fad2802c4cb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\org2AI__ORG2",
+   "error": ""
+  },
+  "semanser/codel": {
+   "phase_meta": "ok",
+   "head": "fe1e846c9e04f41209498ed0d88e92b15dcdfad2",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\semanser__codel",
+   "error": ""
+  },
+  "langfengq/verl-agent": {
+   "phase_meta": "ok",
+   "head": "20bd331bdbc9026a5668e11362178e10ab7400c8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\langfengQ__verl-agent",
+   "error": ""
+  },
+  "dpro-at/girru": {
+   "phase_meta": "ok",
+   "head": "d4d9bf3340c85c773abbe0da517692d3904cefb1",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Dpro-at__Girru",
+   "error": ""
+  },
+  "langchain-ai/agents-from-scratch": {
+   "phase_meta": "ok",
+   "head": "20e94486a11e1dd94ddc601d63b0395a275fc592",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\langchain-ai__agents-from-scratch",
+   "error": ""
+  },
+  "chrisworsey55/atlas-gic": {
+   "phase_meta": "ok",
+   "head": "cf4349f15c9d68a67042f792973372f2e0231088",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\chrisworsey55__atlas-gic",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\chrisworsey55__atlas-gic",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.4,
+   "src_head": "cf4349f15c9d68a67042f792973372f2e0231088",
+   "src_error": ""
+  },
+  "voocel/ainovel-cli": {
+   "phase_meta": "ok",
+   "head": "25bd75ccf9a413c86d8ee853a6406ff7914d7b51",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\voocel__ainovel-cli",
+   "error": ""
+  },
+  "danielwh2/ply2d": {
+   "phase_meta": "ok",
+   "head": "d375859b6950fd9b33c91dbf69a991bbf1e4a784",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\danielwh2__ply2d",
+   "error": ""
+  },
+  "nvidia-nemo/datadesigner": {
+   "phase_meta": "ok",
+   "head": "49ec4763673b4aadd5766b60d43f7dc4184cdf2f",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\NVIDIA-NeMo__DataDesigner",
+   "error": ""
+  },
+  "sol1560/captae": {
+   "phase_meta": "ok",
+   "head": "8da32cc16738da78ce08ca816ea35561cfcc07b7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sol1560__Captae",
+   "error": ""
+  },
+  "sdi2200262/agentic-project-management": {
+   "phase_meta": "ok",
+   "head": "603ddc826711db9666a9a45f1b10d5f1a90b204c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sdi2200262__agentic-project-management",
+   "error": ""
+  },
+  "denissergeevitch/agents-best-practices": {
+   "phase_meta": "ok",
+   "head": "da245f8cbfc4c358e8c3cde61dbb703bd40292bc",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\DenisSergeevitch__agents-best-practices",
+   "error": ""
+  },
+  "farama-foundation/arcade-learning-environment": {
+   "phase_meta": "ok",
+   "head": "399af95a78c1fa2baf7c32f6ec7b9d2e8ed113f9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Farama-Foundation__Arcade-Learning-Environment",
+   "error": ""
+  },
+  "espressif/esp-claw": {
+   "phase_meta": "ok",
+   "head": "e246b9692743dc8da28da9d97bb7b8bbde521844",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\espressif__esp-claw",
+   "error": ""
+  },
+  "knowsuchagency/mcp2cli": {
+   "phase_meta": "ok",
+   "head": "6e625cfd33f13709a59073cedb422fcf083a89e0",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\knowsuchagency__mcp2cli",
+   "error": ""
+  },
+  "wordpress/agent-skills": {
+   "phase_meta": "ok",
+   "head": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\WordPress__agent-skills",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\WordPress__agent-skills",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 1.0,
+   "src_head": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+   "src_error": ""
+  },
+  "spacedriveapp/spacebot": {
+   "phase_meta": "ok",
+   "head": "5c2ee47b397e09c956dc15000ea576ecd28e92bb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\spacedriveapp__spacebot",
+   "error": ""
+  },
+  "ggozad/oterm": {
+   "phase_meta": "ok",
+   "head": "ce0508c801acd310c7b3017307994f171446c981",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ggozad__oterm",
+   "error": ""
+  },
+  "nvidia-nemo/labs-oo-agents": {
+   "phase_meta": "ok",
+   "head": "f10659470525a21188e16500f3b7017a92d82920",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\NVIDIA-NeMo__labs-OO-Agents",
+   "error": ""
+  },
+  "tourmind-com/tourmind-booking-skills": {
+   "phase_meta": "ok",
+   "head": "e9a5bbf81b63c8760a2eb013ceb095d18d8d48a9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\tourmind-com__Tourmind-Booking-Skills",
+   "error": ""
+  },
+  "fullagent/fulling": {
+   "phase_meta": "ok",
+   "head": "f48efced082a7de3517816267481c04e058672cb",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\FullAgent__fulling",
+   "error": ""
+  },
+  "tongyi-mai/mai-ui": {
+   "phase_meta": "ok",
+   "head": "3deabf1d1fcf31964511929938b7c9485589b29c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Tongyi-MAI__MAI-UI",
+   "error": ""
+  },
+  "iniwap/aiwritex": {
+   "phase_meta": "ok",
+   "head": "19548cd056433f3738b5a3b4736e35e35b796c86",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\iniwap__AIWriteX",
+   "error": ""
+  },
+  "hitsz-ids/synthetic-data-generator": {
+   "phase_meta": "ok",
+   "head": "f3684582b2f490f50f85f8ffc8d619a7777aed67",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\hitsz-ids__synthetic-data-generator",
+   "error": ""
+  },
+  "sheprd-labs/sheprd": {
+   "phase_meta": "ok",
+   "head": "a06d23ddcedaa31d11ba6864f1225ac947c85c83",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\sheprd-labs__sheprd",
+   "error": ""
+  },
+  "agentuniverse-ai/agentuniverse": {
+   "phase_meta": "ok",
+   "head": "f69b130bacaa784289ec8dc2a9798d122cd8fe5a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\agentuniverse-ai__agentUniverse",
+   "error": ""
+  },
+  "shenseanchen/waku-agent": {
+   "phase_meta": "ok",
+   "head": "0cc6303311491a36f84a662304b30acfcf658c51",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ShenSeanChen__waku-agent",
+   "error": ""
+  },
+  "alchaincyf/huashu-skills": {
+   "phase_meta": "ok",
+   "head": "5e7d943630c19dcd04ef19e243efcd5980c09e0b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\alchaincyf__huashu-skills",
+   "error": ""
+  },
+  "huangchihhungleo/claude-real-video": {
+   "phase_meta": "ok",
+   "head": "531ec42393901bf3ab14dfee31e3b55c2215ec65",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\HUANGCHIHHUNGLeo__claude-real-video",
+   "error": ""
+  },
+  "landing-ai/ade-cli": {
+   "phase_meta": "ok",
+   "head": "d1995ffef4e63a2a1c2774d9add93368889353c5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\landing-ai__ade-cli",
+   "error": ""
+  },
+  "jo-duchan/tapflow": {
+   "phase_meta": "ok",
+   "head": "34b1ef93312b2ef30ef311dac62520dda4aeb115",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\jo-duchan__tapflow",
+   "error": ""
+  },
+  "phronesis-io/eigenflux": {
+   "phase_meta": "ok",
+   "head": "eebc22620e0539e37b46efe1ce54de33e8a5ed26",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\phronesis-io__eigenflux",
+   "error": ""
+  },
+  "turbo1123/roubao": {
+   "phase_meta": "ok",
+   "head": "fba7a07f6c183e4eac141303bb62dff370b60010",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Turbo1123__roubao",
+   "error": ""
+  },
+  "e2b-dev/open-computer-use": {
+   "phase_meta": "ok",
+   "head": "ee1025911c36e1f28bb3400c7d81170a8482f35d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\e2b-dev__open-computer-use",
+   "error": ""
+  },
+  "jackmpcollins/magentic": {
+   "phase_meta": "ok",
+   "head": "58b72cf58134b9b888a9518932465d7187448e92",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\jackmpcollins__magentic",
+   "error": ""
+  },
+  "nexting-ai/nexting": {
+   "phase_meta": "ok",
+   "head": "3fdde696df81512db43c0b3696a7c2d3917ab24a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Nexting-ai__nexting",
+   "error": ""
+  },
+  "feigecode/navop": {
+   "phase_meta": "ok",
+   "head": "bd9eb31c02615965f66aaa7d7ce02469376bcc88",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\feigeCode__navop",
+   "error": ""
+  },
+  "lorexxar/kunlun-m": {
+   "phase_meta": "ok",
+   "head": "43b903c57a5e9bc1ed4abf60994535d579b12f30",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\LoRexxar__Kunlun-M",
+   "error": ""
+  },
+  "francyjglisboa/agent-skills-platform": {
+   "phase_meta": "ok",
+   "head": "0c6900a0597622791d1daaafc1c19b2fead0e8d4",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\FrancyJGLisboa__agent-skills-platform",
+   "error": ""
+  },
+  "krishmunot/awesome-startup": {
+   "phase_meta": "ok",
+   "head": "7fdaf73d280ecc5d001ef152107600b6f6f4d4a9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\KrishMunot__awesome-startup",
+   "error": "",
+   "phase_src": "ok",
+   "src_dir": "C:\\OKTIMAS_REPOS_650n_SRC\\KrishMunot__awesome-startup",
+   "src_root": "C:\\OKTIMAS_REPOS_650n_SRC",
+   "src_mb": 0.1,
+   "src_head": "7fdaf73d280ecc5d001ef152107600b6f6f4d4a9",
+   "src_error": ""
+  },
+  "appeeky/aso-skills": {
+   "phase_meta": "ok",
+   "head": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\appeeky__aso-skills",
+   "error": ""
+  },
+  "bionic-gpt/bionic-gpt": {
+   "phase_meta": "ok",
+   "head": "48e1c1ba4b68f8f29e33a267b5538f485b17b919",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\bionic-gpt__bionic-gpt",
+   "error": ""
+  },
+  "jaybizzle/crawler-detect": {
+   "phase_meta": "ok",
+   "head": "0a5100bf3044993b6c754675269dab4fa5be8dc9",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\JayBizzle__Crawler-Detect",
+   "error": ""
+  },
+  "ovis-sh/ovis": {
+   "phase_meta": "ok",
+   "head": "a0f8175d724a97ec7ec733511a4ee2a92a6e3a62",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ovis-sh__ovis",
+   "error": ""
+  },
+  "github/app": {
+   "phase_meta": "ok",
+   "head": "de4f5d66eddef8d65eb4969ca0444d28fca5cc49",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\github__app",
+   "error": ""
+  },
+  "aminforou/mcp-gsc": {
+   "phase_meta": "ok",
+   "head": "c14acf58e8e6cf7b825995ede92f95533864e50c",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\AminForou__mcp-gsc",
+   "error": ""
+  },
+  "ginlix-ai/langalpha": {
+   "phase_meta": "ok",
+   "head": "247f64ce074236a78a4121e5fe415712ed5032a8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\ginlix-ai__LangAlpha",
+   "error": ""
+  },
+  "tanbiralam/claude-code": {
+   "phase_meta": "ok",
+   "head": "6f6f12b37f529488b10e53928dd5508bb93535c7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\tanbiralam__claude-code",
+   "error": ""
+  },
+  "numtide/llm-agents.nix": {
+   "phase_meta": "ok",
+   "head": "413e23fe4d8be2d4316dfb80a2049beefc77c26a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\numtide__llm-agents.nix",
+   "error": ""
+  },
+  "supabitapp/supacode": {
+   "phase_meta": "ok",
+   "head": "2ad98d3afd509b0fbf098059f63f5208678e6063",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\supabitapp__supacode",
+   "error": ""
+  },
+  "jesseovo/last30days-skill-cn": {
+   "phase_meta": "ok",
+   "head": "b25467906a772e61d699690b3ceaf1c15f3dd1a4",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Jesseovo__last30days-skill-cn",
+   "error": ""
+  },
+  "heshengtao/comfyui_llm_party": {
+   "phase_meta": "ok",
+   "head": "3790b26a438bb8e77c1ad24d93870f710cc8ae41",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\heshengtao__comfyui_LLM_party",
+   "error": ""
+  },
+  "unicomai/wanwu": {
+   "phase_meta": "ok",
+   "head": "c36dfcf14d4177a53297211e642279b5f42d0a5b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\UnicomAI__wanwu",
+   "error": ""
+  },
+  "memtensor/memmy-agent": {
+   "phase_meta": "ok",
+   "head": "a83299816e277ed10bc19becf0b4b44f9bbc2c29",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\MemTensor__memmy-agent",
+   "error": ""
+  },
+  "stacklok/toolhive": {
+   "phase_meta": "ok",
+   "head": "35f5686df8a069c7b6e33308ee88848a269567d7",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\stacklok__toolhive",
+   "error": ""
+  },
+  "kevrojo/dulus": {
+   "phase_meta": "ok",
+   "head": "20537ebe529d7174838dfbf22380b6271fa416be",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\KevRojo__Dulus",
+   "error": ""
+  },
+  "flyerhq/flutter_chat_ui": {
+   "phase_meta": "ok",
+   "head": "ba7b2ebc886fb6b3ec6345ab7e0c6dd470035e65",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\flyerhq__flutter_chat_ui",
+   "error": ""
+  },
+  "the-open-engine/zeroshot": {
+   "phase_meta": "ok",
+   "head": "267b53e8e2e7f545099c63d44ac32e59817dab1d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\the-open-engine__zeroshot",
+   "error": ""
+  },
+  "mcpjam/inspector": {
+   "phase_meta": "ok",
+   "head": "6cae8fbf43386d3215a53e5ef6d5689b2a617dc1",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\MCPJam__inspector",
+   "error": ""
+  },
+  "datopian/portaljs": {
+   "phase_meta": "ok",
+   "head": "fc7ccd651459549a962c8b7aa08f60f8849fd9a5",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\datopian__portaljs",
+   "error": ""
+  },
+  "open-curiosity/gini-agent": {
+   "phase_meta": "ok",
+   "head": "6c5d85ed0ecd7fe8567124bd4890b16c329970d8",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Open-Curiosity__gini-agent",
+   "error": ""
+  },
+  "microsoft/intelligent-terminal": {
+   "phase_meta": "ok",
+   "head": "155fdc806d67cdde480c29eeb1daabf08c5e0c4a",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\microsoft__intelligent-terminal",
+   "error": ""
+  },
+  "can4hou6joeng4/boss-agent-cli": {
+   "phase_meta": "ok",
+   "head": "e616129dd21f051a536f77f713e4d4df37b0d096",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\can4hou6joeng4__boss-agent-cli",
+   "error": ""
+  },
+  "tinyfish-io/tinyfish-cookbook": {
+   "phase_meta": "ok",
+   "head": "a193812258c59ceccba85cecf7f1fa643e78841d",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\tinyfish-io__tinyfish-cookbook",
+   "error": ""
+  },
+  "1517005260/graph-rag-agent": {
+   "phase_meta": "ok",
+   "head": "4296b7c66307a856d0467c6ca635534c447c976b",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\1517005260__graph-rag-agent",
+   "error": ""
+  },
+  "kunchenguid/axi": {
+   "phase_meta": "ok",
+   "head": "afbd4f612a40bb764e2d83158a60edee3bd38f02",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\kunchenguid__axi",
+   "error": ""
+  },
+  "andyhuo520/digital-human-koubo": {
+   "phase_meta": "ok",
+   "head": "f661a6c047bb74ea306ef58aeb1d461a52c01871",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\andyhuo520__digital-human-koubo",
+   "error": ""
+  },
+  "agi-edgerunners/llm-agents-papers": {
+   "phase_meta": "ok",
+   "head": "aa40b1276fd08ae95fa936d8a1dfb97db59188c1",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\AGI-Edgerunners__LLM-Agents-Papers",
+   "error": ""
+  },
+  "kocoro-lab/shannon": {
+   "phase_meta": "ok",
+   "head": "391b619130281502d227a53dd97238c9791bf174",
+   "dir": "C:\\OKTIMAS_REPOS_650n\\Kocoro-lab__Shannon",
+   "error": ""
+  }
+ }
+}

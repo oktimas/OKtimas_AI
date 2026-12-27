@@ -1,0 +1,511 @@
+# License Ledger — cloned upstream repos
+
+Har repo ka original license us ke clone ke andar waisa hi rakha gaya hai.
+OKTIMAS code in repos ko vendor karke apna nahi banata; attribution neeche
+hai. Integration modules sirf adapter ke tor par kaam karte hain.
+
+| repo | url | HEAD | license file | license first line |
+|---|---|---|---|---|
+| `phaserjs/phaser` | https://github.com/phaserjs/phaser | `6ec1b74c19b9` | LICENSE.md | The MIT License (MIT) |
+| `kaldi-asr/kaldi` | https://github.com/kaldi-asr/kaldi | `e02e35f0254b` | - | - |
+| `coqui-ai/STT` | https://github.com/coqui-ai/STT | `a562b9405019` | - | - |
+| `facebookresearch/fairseq` | https://github.com/facebookresearch/fairseq | `3d262bb25690` | - | - |
+| `microsoft/unilm` | https://github.com/microsoft/unilm | `31c5b904ca1b` | - | - |
+| `kahst/BirdNET-Analyzer` | https://github.com/kahst/BirdNET-Analyzer | `5e0df21cbba5` | - | - |
+| `pixijs/pixijs` | https://github.com/pixijs/pixijs | `5e6694b9b23b` | LICENSE | The MIT License |
+| `mozilla/hubs` | https://github.com/mozilla/hubs | `986d07a758e9` | - | - |
+| `mozilla/Spoke` | https://github.com/mozilla/Spoke | `6a198071cf3f` | - | - |
+| `lynckia/licode` | https://github.com/lynckia/licode | `ae6fbc79fe35` | - | - |
+| `pion/ion-sfu` | https://github.com/pion/ion-sfu | `daf197ada794` | - | - |
+| `pion/ion` | https://github.com/pion/ion | `0ed890feeb1b` | - | - |
+| `livekit/livekit` | https://github.com/livekit/livekit | `d9e5f945b954` | - | - |
+| `coturn/coturn` | https://github.com/coturn/coturn | `29a7779bf415` | - | - |
+| `baresip/restund` | https://github.com/baresip/restund | `14f9688aa495` | - | - |
+| `processone/eturnal` | https://github.com/processone/eturnal | `c59e3c770286` | - | - |
+| `cloudflare/quiche` | https://github.com/cloudflare/quiche | `4fe4a711e1e5` | - | - |
+| `aiortc/aioquic` | https://github.com/aiortc/aioquic | `41bffc579169` | - | - |
+| `ngtcp2/ngtcp2` | https://github.com/ngtcp2/ngtcp2 | `aabb7915d0b8` | - | - |
+| `quinn-rs/quinn` | https://github.com/quinn-rs/quinn | `cd6da6251fff` | - | - |
+| `moq-wg/moq-transport` | https://github.com/moq-wg/moq-transport | `0ed3fe2ff4a5` | - | - |
+| `ietf-wg-masque/draft-ietf-masque-connect-udp` | https://github.com/ietf-wg-masque/draft-ietf-masque-connect-udp | `815f5f3a9ff3` | - | - |
+| `w3c/webcodecs` | https://github.com/w3c/webcodecs | `e3e611cc4f68` | - | - |
+| `cocos2d/cocos2d-x` | https://github.com/cocos2d/cocos2d-x | `7a5282a301a1` | - | - |
+| `w3c/media-source` | https://github.com/w3c/media-source | `5ab8ec0480c4` | - | - |
+| `w3c/encrypted-media` | https://github.com/w3c/encrypted-media | `7621cbe3792f` | - | - |
+| `webrtc/samples` | https://github.com/webrtc/samples | `6bd116932df2` | - | - |
+| `w3c/webrtc-pc` | https://github.com/w3c/webrtc-pc | `65be6fa54aa8` | - | - |
+| `w3c/mediacapture-main` | https://github.com/w3c/mediacapture-main | `1eacad84e736` | - | - |
+| `w3c/mediacapture-screen-share` | https://github.com/w3c/mediacapture-screen-share | `6c933dd2ccd9` | - | - |
+| `w3c/webrtc-encoded-transform` | https://github.com/w3c/webrtc-encoded-transform | `775e18ac1cb2` | - | - |
+| `w3c/webtransport` | https://github.com/w3c/webtransport | `52f63bba7b9e` | - | - |
+| `mozilla/aom` | https://github.com/mozilla/aom | `46b7bb243b39` | - | - |
+| `AOMediaCodec/SVT-AV1` | https://github.com/AOMediaCodec/SVT-AV1 | `6e501d7c7e97` | - | - |
+| `urho3d/Urho3D` | https://github.com/urho3d/Urho3D | `e0ce107356b2` | - | - |
+| `videolan/dav1d` | https://github.com/videolan/dav1d | `12da134eb39c` | - | - |
+| `xiph/rav1e` | https://github.com/xiph/rav1e | `31435de9d76f` | - | - |
+| `webmproject/libvpx` | https://github.com/webmproject/libvpx | `ae5ba64a703f` | - | - |
+| `xiph/opus` | https://github.com/xiph/opus | `2afd66161819` | - | - |
+| `xiph/vorbis` | https://github.com/xiph/vorbis | `1b75110b5a27` | - | - |
+| `xiph/flac` | https://github.com/xiph/flac | `59fa3402cb19` | - | - |
+| `xiph/theora` | https://github.com/xiph/theora | `28fd5ec77f0a` | - | - |
+| `xiph/speex` | https://github.com/xiph/speex | `09b569d1b437` | - | - |
+| `xiph/ogg` | https://github.com/xiph/ogg | `06a5e0262cdc` | - | - |
+| `Qiskit/qiskit` | https://github.com/Qiskit/qiskit | `62f025150f3c` | - | - |
+| `Qiskit/qiskit-aer` | https://github.com/Qiskit/qiskit-aer | `cb25c0586c2f` | - | - |
+| `Qiskit/qiskit-ibm-runtime` | https://github.com/Qiskit/qiskit-ibm-runtime | `38f0653890df` | - | - |
+| `Qiskit/qiskit-nature` | https://github.com/Qiskit/qiskit-nature | `5944cdb3b4f6` | - | - |
+| `Qiskit/qiskit-finance` | https://github.com/Qiskit/qiskit-finance | `45dc4e39eab1` | - | - |
+| `Qiskit/qiskit-optimization` | https://github.com/Qiskit/qiskit-optimization | `bf415b50d0ce` | - | - |
+| `Qiskit/qiskit-machine-learning` | https://github.com/Qiskit/qiskit-machine-learning | `684a86e3166d` | - | - |
+| `quantumlib/Cirq` | https://github.com/quantumlib/Cirq | `e53305fa86f8` | - | - |
+| `PennyLaneAI/pennylane` | https://github.com/PennyLaneAI/pennylane | `5cf365763377` | - | - |
+| `PennyLaneAI/pennylane-lightning` | https://github.com/PennyLaneAI/pennylane-lightning | `570d6e18e915` | - | - |
+| `FNA-XNA/FNA` | https://github.com/FNA-XNA/FNA | `ee5f78df57d5` | - | - |
+| `XanaduAI/strawberryfields` | https://github.com/XanaduAI/strawberryfields | `162125d8ad5f` | - | - |
+| `aws/amazon-braket-sdk-python` | https://github.com/aws/amazon-braket-sdk-python | `772c43404e5e` | - | - |
+| `microsoft/qdk-python` | https://github.com/microsoft/qdk-python | `ae150927acb1` | - | - |
+| `dwavesystems/dwave-system` | https://github.com/dwavesystems/dwave-system | `a22f5c9460f0` | - | - |
+| `dwavesystems/dwave-ocean-sdk` | https://github.com/dwavesystems/dwave-ocean-sdk | `fea3b049c485` | - | - |
+| `dwavesystems/dwave-neal` | https://github.com/dwavesystems/dwave-neal | `0457d05e32a9` | - | - |
+| `dwavesystems/dimod` | https://github.com/dwavesystems/dimod | `03d094ce442b` | - | - |
+| `rigetti/pyquil` | https://github.com/rigetti/pyquil | `053d0c89beb1` | - | - |
+| `prime31/Nez` | https://github.com/prime31/Nez | `f7018c6c1c18` | LICENSE | The MIT License (MIT) |
+| `rigetti/quilc` | https://github.com/rigetti/quilc | `3d83b665b3ad` | - | - |
+| `rigetti/qvm` | https://github.com/rigetti/qvm | `94d3cb79b459` | - | - |
+| `quantumlib/OpenFermion` | https://github.com/quantumlib/OpenFermion | `34adf3196cd5` | - | - |
+| `weinbe58/QuSpin` | https://github.com/weinbe58/QuSpin | `c19e0c507b62` | - | - |
+| `liballeg/allegro5` | https://github.com/liballeg/allegro5 | `c728a469532e` | LICENSE.txt | This software is provided 'as-is', without any express or implied |
+| `ALPSCore/ALPSCore` | https://github.com/ALPSCore/ALPSCore | `7146b9e1f017` | - | - |
+| `block-hczhai/block2-preview` | https://github.com/block-hczhai/block2-preview | `f38caa156e53` | - | - |
+| `ITensor/ITensor` | https://github.com/ITensor/ITensor | `ea88f512d258` | - | - |
+| `issp-center-dev/HPhi` | https://github.com/issp-center-dev/HPhi | `ec3238856f6a` | - | - |
+| `TRIQS/triqs` | https://github.com/TRIQS/triqs | `1bf7660fb1cc` | - | - |
+| `w2dynamics/w2dynamics` | https://github.com/w2dynamics/w2dynamics | `dba6d9686885` | - | - |
+| `SFML/SFML` | https://github.com/SFML/SFML | `dd75d3b0556c` | license.md | This software is provided 'as-is', without any express or implied warranty. In n |
+| `TREX-CoE/qmckl` | https://github.com/TREX-CoE/qmckl | `5889ab939fda` | - | - |
+| `QMCPACK/qmcpack` | https://github.com/QMCPACK/qmcpack | `285ecc1ea9a3` | - | - |
+| `Molcas/OpenMolcas` | https://github.com/Molcas/OpenMolcas | `817cfdee808b` | - | - |
+| `DIRACGrid/DIRAC` | https://github.com/DIRACGrid/DIRAC | `a12e7eca942b` | - | - |
+| `bevyengine/bevy` | https://github.com/bevyengine/bevy | `89f4851647bd` | - | - |
+| `kcat/openal-soft` | https://github.com/kcat/openal-soft | `f9745d2810f7` | COPYING | GNU LIBRARY GENERAL PUBLIC LICENSE |
+| `octopus-code/octopus` | https://github.com/octopus-code/octopus | `` | - | - |
+| `siesta-project/siesta` | https://gitlab.com/siesta-project/siesta.git | `2db5a4a94f19` | - | - |
+| `dftbplus/dftbplus` | https://github.com/dftbplus/dftbplus | `46681d774293` | - | - |
+| `exciting/exciting` | https://github.com/exciting/exciting | `49b8d08dcc9a` | - | - |
+| `yambo-code/yambo` | https://github.com/yambo-code/yambo | `31362fd39386` | - | - |
+| `wannier-developers/wannier90` | https://github.com/wannier-developers/wannier90 | `96e8ac7ff02f` | - | - |
+| `zaki/irrlicht` | https://github.com/zaki/irrlicht | `97472da9c22a` | - | - |
+| `QEF/EPW` | https://github.com/QEF/q-e.git | `61569eb48023` | - | - |
+| `quanshengwu/wannier_tools` | https://github.com/quanshengwu/wannier_tools | `362171ce3545` | - | - |
+| `hackingmaterials/amset` | https://github.com/hackingmaterials/amset | `a92333be1377` | - | - |
+| `materialsproject/pymatgen` | https://github.com/materialsproject/pymatgen | `349ab92fdd81` | - | - |
+| `materialsproject/custodian` | https://github.com/materialsproject/custodian | `1920f0f9832f` | - | - |
+| `materialsproject/fireworks` | https://github.com/materialsproject/fireworks | `eb655c8ce933` | - | - |
+| `openscenegraph/OpenSceneGraph` | https://github.com/openscenegraph/OpenSceneGraph | `8cead3e3340e` | LICENSE.txt | OpenSceneGraph Public License, Version 1.0 |
+| `materialsproject/matbench` | https://github.com/materialsproject/matbench | `7e8cb8848c86` | - | - |
+| `openkim/kim-api` | https://github.com/openkim/kim-api | `30a0ceab4cca` | - | - |
+| `unit8co/darts` |  | `bcfa7e572695` | - | - |
+| `py-why/dowhy` |  | `d6826290001c` | - | - |
+| `TinkerTools/tinker` | https://github.com/TinkerTools/tinker | `87050685eff8` | - | - |
+| `live-clones/gmsh` | https://github.com/live-clones/gmsh | `52e3042b57bb` | LICENSE.txt | Gmsh is provided under the terms of the GNU General Public License (GPL), |
+| `kubeflow/katib` |  | `40be3eeff113` | - | - |
+| `ccp5UK/dl-poly` | https://github.com/ccp5UK/dl-poly | `0babd7ea621f` | - | - |
+| `sagemath/sage` | https://github.com/sagemath/sage | `8c9249af83a5` | - | - |
+| `sympy/sympy` | https://github.com/sympy/sympy | `0252c8e48766` | - | - |
+| `fredrik-johansson/mpmath` | https://github.com/fredrik-johansson/mpmath | `fa057e620d5f` | - | - |
+| `aleaxit/gmpy` | https://github.com/aleaxit/gmpy | `2f1bda0278c6` | - | - |
+| `NGSolve/netgen` | https://github.com/NGSolve/netgen | `cf0b2238086b` | LICENSE | GNU LESSER GENERAL PUBLIC LICENSE |
+| `fredrik-johansson/python-flint` | https://github.com/fredrik-johansson/python-flint | `d097b685be38` | - | - |
+| `fredrik-johansson/arb` | https://github.com/fredrik-johansson/arb | `af15c0070a6d` | - | - |
+| `postgres/postgres` |  | `a5dafd064aab` | - | - |
+| `Singular/Singular` | https://github.com/Singular/Singular | `a3baf0312f97` | - | - |
+| `Macaulay2/M2` | https://github.com/Macaulay2/M2 | `79ddd0bd6262` | - | - |
+| `polymake/polymake` | https://github.com/polymake/polymake | `cd20bd56aade` | - | - |
+| `SalomePlatform/salome` | https://github.com/SalomePlatform/salome | `97d81d1becbc` | LICENCE | GNU LESSER GENERAL PUBLIC LICENSE |
+| `gap-system/gap` | https://github.com/gap-system/gap | `4468202ee311` | - | - |
+| `jupyter/jupyter` | https://github.com/jupyter/jupyter | `9b003dddd744` | - | - |
+| `jupyterlab/jupyterlab` | https://github.com/jupyterlab/jupyterlab | `3d1e671f4a68` | - | - |
+| `jupyter/notebook` | https://github.com/jupyter/notebook | `c6478a0fc5c6` | - | - |
+| `jupyter/nbformat` | https://github.com/jupyter/nbformat | `cfb73afdd2a7` | - | - |
+| `ipython/ipykernel` | https://github.com/ipython/ipykernel | `8767fb999eed` | - | - |
+| `vectordotdev/vector` |  | `98144c51fbef` | - | - |
+| `fluent/fluent-bit` |  | `93df95faa837` | - | - |
+| `dgud/wings` | https://github.com/dgud/wings | `db7eddfe6506` | license.terms | This software is copyrighted by Bjorn Gustavsson, and other parties. |
+| `elastic/logstash` |  | `5c82d635467b` | - | - |
+| `opensearch-project/OpenSearch-Dashboards` |  | `5189ae7ce3fd` | - | - |
+| `nteract/nteract` | https://github.com/nteract/nteract | `81094eccd063` | - | - |
+| `nteract/hydrogen` | https://github.com/nteract/hydrogen | `9f353f103312` | - | - |
+| `elyra-ai/elyra` | https://github.com/elyra-ai/elyra | `3679524f9301` | - | - |
+| `jupyterlab/jupyter-ai` | https://github.com/jupyterlab/jupyter-ai | `97f503f4b2cc` | - | - |
+| `statsmodels/statsmodels` | https://github.com/statsmodels/statsmodels | `4046a6d6b0fa` | - | - |
+| `raphaelvallat/pingouin` | https://github.com/raphaelvallat/pingouin | `45728debeabc` | - | - |
+| `maximtrp/scikit-posthocs` | https://github.com/maximtrp/scikit-posthocs | `d1f2f7779c0a` | - | - |
+| `makehumancommunity/makehuman` | https://github.com/makehumancommunity/makehuman | `a8bc2d54ff0a` | LICENSE.ASSETS.md | # Creative Commons CC0 1.0 Universal |
+| `CamDavidsonPilon/lifelines` | https://github.com/CamDavidsonPilon/lifelines | `` | - | - |
+| `dswah/pyGAM` | https://github.com/dswah/pyGAM | `b6a48ab5d1ef` | - | - |
+| `facebook/prophet` | https://github.com/facebook/prophet | `bc14ac2f7a14` | - | - |
+| `ourownstory/neural_prophet` | https://github.com/ourownstory/neural_prophet | `596849107945` | - | - |
+| `sktime/sktime` | https://github.com/sktime/sktime | `2ba15077f0f5` | - | - |
+| `blue-yonder/tsfresh` | https://github.com/blue-yonder/tsfresh | `655cddf01582` | - | - |
+| `tslearn-team/tslearn` | https://github.com/tslearn-team/tslearn | `6243c175a15d` | - | - |
+| `DynamicsAndNeuralSystems/catch22` | https://github.com/DynamicsAndNeuralSystems/catch22 | `08b4b3b40b16` | - | - |
+| `hmmlearn/hmmlearn` | https://github.com/hmmlearn/hmmlearn | `e01a10e99df1` | - | - |
+| `animate1978/MB-Lab` | https://github.com/animate1978/MB-Lab | `063bff04e60f` | license.txt | LICENSE OF THE CODE |
+| `jmschrei/pomegranate` | https://github.com/jmschrei/pomegranate | `e9162731f4f1` | - | - |
+| `pgmpy/pgmpy` | https://github.com/pgmpy/pgmpy | `31123e83926e` | - | - |
+| `erdogant/bnlearn` | https://github.com/erdogant/bnlearn | `d91ad87cd12a` | - | - |
+| `uber/causalml` | https://github.com/uber/causalml | `0840243e1dd0` | - | - |
+| `microsoft/EconML` | https://github.com/microsoft/EconML | `0a42032ece0e` | - | - |
+| `pymc-devs/pymc` | https://github.com/pymc-devs/pymc | `2175bce566b5` | - | - |
+| `stan-dev/pystan` | https://github.com/stan-dev/pystan | `40f43987fbe6` | - | - |
+| `armory3d/armorpaint` | https://github.com/armory3d/armorpaint | `fa467bc7ae1d` | license.md | # The zlib/libpng License |
+| `kubernetes/ingress-nginx` |  | `dbb11b92ddb7` | - | - |
+| `coin-or/pulp` | https://github.com/coin-or/pulp | `15ceb811e9e0` | - | - |
+| `google/or-tools` | https://github.com/google/or-tools | `270d1659bf89` | - | - |
+| `cvxpy/cvxpy` | https://github.com/cvxpy/cvxpy | `4d653247b25a` | - | - |
+| `Pyomo/pyomo` | https://github.com/Pyomo/pyomo | `f5a9400141d3` | - | - |
+| `argoproj/argo-cd` |  | `c6c16e52363b` | - | - |
+| `ERGO-Code/HiGHS` | https://github.com/ERGO-Code/HiGHS | `ae2dc9ee986a` | - | - |
+| `FyroxEngine/Fyrox` | https://github.com/FyroxEngine/Fyrox | `ae493cd16482` | LICENSE.md | Permission is hereby granted, free of charge, to any person obtaining a copy |
+| `RodZill4/material-maker` | https://github.com/RodZill4/material-maker | `8ab66fa760e2` | LICENSE.md | # MIT License |
+| `coin-or/Cbc` | https://github.com/coin-or/Cbc | `94ac1d38d5a3` | - | - |
+| `kedacore/keda` |  | `859c2195e569` | - | - |
+| `scipopt/scip` | https://github.com/scipopt/scip | `23223671e3d7` | - | - |
+| `coin-or/Ipopt` | https://github.com/coin-or/Ipopt | `cc3307136498` | - | - |
+| `casadi/casadi` | https://github.com/casadi/casadi | `c9efda4c1418` | - | - |
+| `do-mpc/do-mpc` | https://github.com/do-mpc/do-mpc | `9d5a8df0e4d6` | - | - |
+| `simpy/simpy` | https://gitlab.com/team-simpy/simpy.git | `f43816490c6f` | - | - |
+| `jaegertracing/jaeger` |  | `38abd1064c42` | - | - |
+| `open-telemetry/opentelemetry-collector` |  | `28189710bd9e` | - | - |
+| `projectmesa/mesa` | https://github.com/projectmesa/mesa | `f7a369632a0d` | - | - |
+| `projectmesa/mesa-frames` | https://github.com/projectmesa/mesa-frames | `8abb26f51d35` | - | - |
+| `KDE/krita` | https://github.com/KDE/krita | `4218867dd0fb` | COPYING | GNU GENERAL PUBLIC LICENSE |
+| `GENIVI/CANdevStudio` | https://github.com/GENIVI/CANdevStudio | `daa31cb99cbc` | - | - |
+| `GNOME/gimp` | https://github.com/GNOME/gimp | `2b4c57fcf7da` | COPYING | GNU GENERAL PUBLIC LICENSE |
+| `pylessard/python-udsoncan` | https://github.com/pylessard/python-udsoncan | `07d7be1fcfd1` | - | - |
+| `ebroecker/canmatrix` | https://github.com/ebroecker/canmatrix | `cf459c0c3f83` | - | - |
+| `pylessard/python-can-isotp` | https://github.com/pylessard/python-can-isotp | `6ee0355039ca` | - | - |
+| `christiansandberg/canopen` | https://github.com/christiansandberg/canopen | `14b3336bc973` | - | - |
+| `COVESA/vsomeip` | https://github.com/COVESA/vsomeip | `f1518b369f5e` | - | - |
+| `inkscape/inkscape` | https://github.com/inkscape/inkscape | `1232eac68aff` | - | - |
+| `ihedvall/mdflib` | https://github.com/ihedvall/mdflib | `8ef796c815c2` | - | - |
+| `linux-can/can-utils` | https://github.com/linux-can/can-utils | `8425c5389c58` | - | - |
+| `Beep6581/RawTherapee` | https://github.com/Beep6581/RawTherapee | `ed85e6628fdc` | LICENSE | GNU GENERAL PUBLIC LICENSE |
+| `AI4Finance-Foundation/FinRL-Meta` |  | `fabd0077c1b6` | - | - |
+| `KDE/digikam` | https://github.com/KDE/digikam | `33d0457e20ad` | COPYING | GNU GENERAL PUBLIC LICENSE |
+| `dynawo/dynawo` | https://github.com/dynawo/dynawo | `41c03e42ab40` | - | - |
+| `curent/andes` | https://github.com/curent/andes | `9341e6270cec` | - | - |
+| `OpenIPSL/OpenIPSL` | https://github.com/OpenIPSL/OpenIPSL | `982f5ea6b069` | - | - |
+| `Modelica/ModelicaStandardLibrary` | https://github.com/Modelica/ModelicaStandardLibrary | `7ac7a113d1dc` | - | - |
+| `LycheeOrg/Lychee` | https://github.com/LycheeOrg/Lychee | `dfa036dd83fb` | LICENSE | The MIT License (MIT) |
+| `dnp3/opendnp3` | https://github.com/dnp3/opendnp3 | `c1dc7165a79c` | - | - |
+| `mz-automation/lib60870` | https://github.com/mz-automation/lib60870 | `7a388e3e1339` | - | - |
+| `SYSTRAN/faster-whisper` |  | `6cb639e70786` | - | - |
+| `m-bain/whisperX` |  | `8d8e43bf3698` | - | - |
+| `mz-automation/libiec61850` | https://github.com/mz-automation/libiec61850 | `6e265c54af66` | - | - |
+| `rhasspy/piper` |  | `73c04d81d559` | - | - |
+| `Piwigo/Piwigo` | https://github.com/Piwigo/Piwigo | `6c2d3b27c72e` | COPYING.txt | Piwigo - a photo library manager |
+| `suno-ai/bark` |  | `f4f32d4cd480` | - | - |
+| `bacnet-stack/bacnet-stack` | https://github.com/bacnet-stack/bacnet-stack | `a476b1ba19c7` | - | - |
+| `JoelBender/BACpypes` | https://github.com/JoelBender/BACpypes | `e59ea3cc14c4` | - | - |
+| `JoelBender/BACpypes3` | https://github.com/JoelBender/BACpypes3 | `487d2b958013` | - | - |
+| `myshell-ai/OpenVoice` |  | `74a1d147b17a` | - | - |
+| `stephane/libmodbus` | https://github.com/stephane/libmodbus | `a9b025d12289` | - | - |
+| `pymodbus-dev/pymodbus` | https://github.com/pymodbus-dev/pymodbus | `89936398bf25` | - | - |
+| `frangoteam/FUXA` | https://github.com/frangoteam/FUXA | `fbbf68796e70` | - | - |
+| `RapidScada/scada` | https://github.com/RapidScada/scada | `f5a9f96beb83` | - | - |
+| `KDE/kdenlive` | https://github.com/KDE/kdenlive | `dd5a884b91f1` | COPYING | GNU GENERAL PUBLIC LICENSE |
+| `ScadaBR/ScadaBR` | https://github.com/ScadaBR/ScadaBR | `6791aeae59ac` | - | - |
+| `BrickSchema/py-brickschema` | https://github.com/BrickSchema/py-brickschema | `3026f5029cfb` | - | - |
+| `Project-Haystack/haystack-defs` | https://github.com/Project-Haystack/haystack-defs | `d042781e7031` | - | - |
+| `olive-editor/olive` | https://github.com/olive-editor/olive | `7e0e94abf661` | LICENSE | GNU GENERAL PUBLIC LICENSE |
+| `prebid/Prebid.js` | https://github.com/prebid/Prebid.js | `e8100076efc4` | - | - |
+| `prebid/prebid-server` | https://github.com/prebid/prebid-server | `4b3fd2ac66fb` | - | - |
+| `prebid/prebid-mobile-ios` | https://github.com/prebid/prebid-mobile-ios | `79a6c8228f8e` | - | - |
+| `InteractiveAdvertisingBureau/openrtb` | https://github.com/InteractiveAdvertisingBureau/openrtb | `f3fb64bb9e5f` | - | - |
+| `InteractiveAdvertisingBureau/openrtb2.x` | https://github.com/InteractiveAdvertisingBureau/openrtb2.x | `21109db5519c` | - | - |
+| `jliljebl/flowblade` | https://github.com/jliljebl/flowblade | `b0fac16b0061` | LICENSE | GNU GENERAL PUBLIC LICENSE |
+| `cinelerra-gg/cinelerra-gg` | https://github.com/cinelerra-gg/cinelerra-gg | `2f5f5847bfee` | - | - |
+| `zrythm/zrythm` | https://github.com/zrythm/zrythm | `9997895e4d5a` | COPYING | Zrythm is provided under: |
+| `godotengine/godot` |  | `300b860be5d5` | COPYRIGHT.txt | Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/ |
+| `IABTechLab/uid2docs` | https://github.com/IABTechLab/uid2docs | `2d3cae2a9308` | - | - |
+| `InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework` | https://github.com/InteractiveAdvertisingBureau/GDPR-Transparency-and-Consent-Framework | `703fc2964ba8` | - | - |
+| `varnishcache/varnish-cache` | https://github.com/varnishcache/varnish-cache | `0038dd19804f` | - | - |
+| `tedfelix/rosegarden` | https://github.com/tedfelix/rosegarden | `fafb03deb215` | COPYING | GNU GENERAL PUBLIC LICENSE |
+| `openresty/openresty` | https://github.com/openresty/openresty | `162a35ed235a` | - | - |
+| `apache/trafficserver` | https://github.com/apache/trafficserver | `88ac89c24a10` | - | - |
+| `squid-cache/squid` | https://github.com/squid-cache/squid | `76d813169215` | - | - |
+| `apache/httpd` | https://github.com/apache/httpd | `175b2a453757` | - | - |
+| `caddyserver/caddy` | https://github.com/caddyserver/caddy | `23ef0d17ecbf` | - | - |
+| `musescore/MuseScore` | https://github.com/musescore/MuseScore | `148e65b84fc9` | LICENSE.txt | MuseScore Studio, free and open source music notation software |
+| `isc-projects/bind9` | https://github.com/isc-projects/bind9 | `dcc448c32f89` | - | - |
+| `NLnetLabs/unbound` | https://github.com/NLnetLabs/unbound | `788d71a3744c` | - | - |
+| `lilypond/lilypond` | https://github.com/lilypond/lilypond | `6585b76659a4` | COPYING | GNU GENERAL PUBLIC LICENSE |
+| `PowerDNS/pdns` | https://github.com/PowerDNS/pdns | `777bfb0592c7` | - | - |
+| `CZ-NIC/knot` | https://github.com/CZ-NIC/knot | `3ff074839210` | - | - |
+| `NLnetLabs/nsd` | https://github.com/NLnetLabs/nsd | `7aa0fa79b24e` | - | - |
+| `coredns/coredns` | https://github.com/coredns/coredns | `31f8341ce9e3` | - | - |
+| `CZ-NIC/knot-resolver` | https://github.com/CZ-NIC/knot-resolver | `bc8fe574621f` | - | - |
+| `NLnetLabs/ldns` | https://github.com/NLnetLabs/ldns | `dfa7850c0bd1` | - | - |
+| `frescobaldi/frescobaldi` | https://github.com/frescobaldi/frescobaldi | `73309afed282` | LICENSE | GNU GENERAL PUBLIC LICENSE |
+| `rthalley/dnspython` | https://github.com/rthalley/dnspython | `8b9dc46a0e2c` | - | - |
+| `getdnsapi/getdns` | https://github.com/getdnsapi/getdns | `f8c95b4f150a` | - | - |
+| `curl/curl` | https://github.com/curl/curl | `47fbf875919d` | - | - |
+| `DNSCrypt/dnscrypt-proxy` | https://github.com/DNSCrypt/dnscrypt-proxy | `f427f2f27921` | - | - |
+| `AdguardTeam/AdGuardHome` | https://github.com/AdguardTeam/AdGuardHome | `ad6ad7eb6091` | - | - |
+| `sonic-visualiser/sonic-visualiser` | https://github.com/sonic-visualiser/sonic-visualiser | `a7478261264e` | - | - |
+| `Exim/exim` | https://github.com/Exim/exim | `13835a3c1e05` | - | - |
+| `haraka/Haraka` | https://github.com/haraka/Haraka | `d10a6d52ee51` | - | - |
+| `greenmail-mail-test/greenmail` | https://github.com/greenmail-mail-test/greenmail | `4768de298ae2` | - | - |
+| `apache/james-project` | https://github.com/apache/james-project | `16da670d4cd2` | - | - |
+| `dovecot/core` | https://github.com/dovecot/core | `af86855cbefd` | - | - |
+| `tenacityteam/tenacity` | https://github.com/tenacityteam/tenacity | `5433dc03945e` | LICENSE.txt | Note: Tenacity is distributed under the terms of the GNU GPL Version 2. |
+| `cyrusimap/cyrus-imapd` | https://github.com/cyrusimap/cyrus-imapd | `fb8c569b4131` | - | - |
+| `rspamd/rspamd` | https://github.com/rspamd/rspamd | `b4cff20818ac` | - | - |
+| `apache/spamassassin` | https://github.com/apache/spamassassin | `33624d91f631` | - | - |
+| `trusteddomainproject/OpenDKIM` | https://github.com/trusteddomainproject/OpenDKIM | `5c5395875617` | - | - |
+| `trusteddomainproject/OpenDMARC` | https://github.com/trusteddomainproject/OpenDMARC | `bf37d53dace4` | - | - |
+| `aio-libs/aiosmtpd` | https://github.com/aio-libs/aiosmtpd | `f8ac7f31ff70` | - | - |
+| `mjs/imapclient` | https://github.com/mjs/imapclient | `8ef261b7565f` | - | - |
+| `kootenpv/yagmail` | https://github.com/kootenpv/yagmail | `4b61297e6ec2` | - | - |
+| `ecederstrand/exchangelib` | https://github.com/ecederstrand/exchangelib | `6a25a73aaf7f` | - | - |
+| `quickfix/quickfix` | https://github.com/quickfix/quickfix | `386ce46e917a` | - | - |
+| `quickfix-j/quickfixj` | https://github.com/quickfix-j/quickfixj | `6f20b7ed1f6b` | - | - |
+| `quickfixgo/quickfix` | https://github.com/quickfixgo/quickfix | `7f9f2a18b0e0` | - | - |
+| `connamara/quickfixn` | https://github.com/connamara/quickfixn | `87a13bb25afd` | - | - |
+| `real-logic/artio` | https://github.com/real-logic/artio | `9c7c58e003dd` | - | - |
+| `real-logic/aeron` | https://github.com/real-logic/aeron | `c177abdb13d8` | - | - |
+| `real-logic/simple-binary-encoding` | https://github.com/real-logic/simple-binary-encoding | `fdfa7e2833c3` | - | - |
+| `OpenHFT/Chronicle-Queue` | https://github.com/OpenHFT/Chronicle-Queue | `27e3f8917113` | - | - |
+| `OpenHFT/Chronicle-Wire` | https://github.com/OpenHFT/Chronicle-Wire | `5a3985f01b53` | - | - |
+| `OpenHFT/Chronicle-Map` | https://github.com/OpenHFT/Chronicle-Map | `eb1f7fccec67` | - | - |
+| `LMAX-Exchange/disruptor` | https://github.com/LMAX-Exchange/disruptor | `c871ca49826a` | - | - |
+| `Tracktion/tracktion_engine` | https://github.com/Tracktion/tracktion_engine | `a0d03c5d7f2c` | - | - |
+| `KxSystems/kdb` | https://github.com/KxSystems/kdb | `1daebf733491` | - | - |
+| `man-group/arcticdb` | https://github.com/man-group/arcticdb | `0a57c2a8d14a` | - | - |
+| `iPlug2/iPlug2` | https://github.com/iPlug2/iPlug2 | `533d99def597` | - | - |
+| `robertmartin8/PyPortfolioOpt` | https://github.com/robertmartin8/PyPortfolioOpt | `a6638d2e06da` | - | - |
+| `dcajasn/Riskfolio-Lib` | https://github.com/dcajasn/Riskfolio-Lib | `344b899eb72e` | - | - |
+| `cvxgrp/cvxportfolio` | https://github.com/cvxgrp/cvxportfolio | `351c782b9b8b` | - | - |
+| `AI4Finance-Foundation/FinRL` | https://github.com/AI4Finance-Foundation/FinRL | `d08e638dc7ca` | - | - |
+| `AI4Finance-Foundation/ElegantRL` | https://github.com/AI4Finance-Foundation/ElegantRL | `24228304867b` | - | - |
+| `ranaroussi/quantstats` | https://github.com/ranaroussi/quantstats | `d1a214fb906e` | - | - |
+| `grame-cncm/faust` | https://github.com/grame-cncm/faust | `ae3f7ced44b2` | - | - |
+| `quantopian/pyfolio` | https://github.com/quantopian/pyfolio | `4b901f6d73aa` | - | - |
+| `quantopian/empyrical` | https://github.com/quantopian/empyrical | `40f61b4f229d` | - | - |
+| `quantopian/alphalens` | https://github.com/quantopian/alphalens | `77084f1e4c2c` | - | - |
+| `pmorissette/bt` | https://github.com/pmorissette/bt | `8accbbf59d3c` | - | - |
+| `ccrma/chuck` | https://github.com/ccrma/chuck | `401bbda10dc0` | - | - |
+| `instructure/canvas-lms` | https://github.com/instructure/canvas-lms | `1c9f0bb8013e` | - | - |
+| `sakaiproject/sakai` | https://github.com/sakaiproject/sakai | `f0e3a4b117ef` | - | - |
+| `pure-data/pure-data` | https://github.com/pure-data/pure-data | `35d40769d4d6` | - | - |
+| `ILIAS-eLearning/ILIAS` | https://github.com/ILIAS-eLearning/ILIAS | `e6dd16350c12` | - | - |
+| `Khan/khan-exercises` | https://github.com/Khan/khan-exercises | `9cd98eefcc89` | - | - |
+| `csound/csound` | https://github.com/csound/csound | `dba1940e1961` | - | - |
+| `google/blockly` | https://github.com/google/blockly | `163cffed6f6c` | - | - |
+| `mit-cml/appinventor-sources` | https://github.com/mit-cml/appinventor-sources | `15e25316857a` | - | - |
+| `LexPredict/lexpredict-lexnlp` | https://github.com/LexPredict/lexpredict-lexnlp | `330b4e113c9b` | - | - |
+| `LexPredict/lexpredict-legal-dictionary` | https://github.com/LexPredict/lexpredict-legal-dictionary | `ee6473abf27c` | - | - |
+| `coronalabs/corona` | https://github.com/coronalabs/corona | `1db6be123a70` | LICENSE.md | MIT License |
+| `rorywalsh/cabbage` | https://github.com/rorywalsh/cabbage | `7768db482bfb` | - | - |
+| `jhpyle/docassemble` | https://github.com/jhpyle/docassemble | `fd036801061b` | - | - |
+| `VCVRack/Rack` | https://github.com/VCVRack/Rack | `061ccf63c175` | - | - |
+| `BespokeSynth/BespokeSynth` | https://github.com/BespokeSynth/BespokeSynth | `afd68c7feaa0` | - | - |
+| `hundredrabbits/Orca` | https://github.com/hundredrabbits/Orca | `223e45c84db1` | - | - |
+| `DevExpress/testcafe` | https://github.com/DevExpress/testcafe | `7a10d5c16b8f` | - | - |
+| `tidalcycles/strudel` | https://github.com/tidalcycles/strudel | `8a8ae9ac9659` | - | - |
+| `nightwatchjs/nightwatch` | https://github.com/nightwatchjs/nightwatch | `765afc35669d` | - | - |
+| `codeceptjs/CodeceptJS` | https://github.com/codeceptjs/CodeceptJS | `838151a08410` | - | - |
+| `behave/behave` | https://github.com/behave/behave | `06ba856a933d` | - | - |
+| `pytest-dev/pytest` | https://github.com/pytest-dev/pytest | `29fb1dbcbb13` | - | - |
+| `ionelmc/pytest-benchmark` | https://github.com/ionelmc/pytest-benchmark | `97c52d8e0de0` | - | - |
+| `HypothesisWorks/hypothesis` | https://github.com/HypothesisWorks/hypothesis | `45fea12c899c` | - | - |
+| `sonic-pi-net/sonic-pi` | https://github.com/sonic-pi-net/sonic-pi | `cff3717a5c2d` | - | - |
+| `tox-dev/tox` | https://github.com/tox-dev/tox | `6054f9d4f116` | - | - |
+| `wntrblm/nox` | https://github.com/wntrblm/nox | `d58311a440cc` | - | - |
+| `nedbat/coveragepy` | https://github.com/nedbat/coveragepy | `5805676d2838` | - | - |
+| `boxed/mutmut` | https://github.com/boxed/mutmut | `7b16732c005e` | - | - |
+| `PyCQA/bandit` | https://github.com/PyCQA/bandit | `cc4f8e86a50b` | - | - |
+| `semgrep/semgrep` | https://github.com/semgrep/semgrep | `cab3591b5838` | - | - |
+| `github/codeql` | https://github.com/github/codeql | `2072a0b7806c` | - | - |
+| `SonarSource/sonarqube` | https://github.com/SonarSource/sonarqube | `6caf36906c96` | - | - |
+| `tidalcycles/Tidal` | https://github.com/tidalcycles/Tidal | `fefb1c364af4` | - | - |
+| `Qirky/FoxDot` | https://github.com/Qirky/FoxDot | `affae587ab7b` | - | - |
+| `readthedocs/readthedocs.org` | https://github.com/readthedocs/readthedocs.org | `070b9422d01c` | - | - |
+| `unicode-org/icu` | https://github.com/unicode-org/icu | `31dbdce3f5ef` | - | - |
+| `mudcube/MIDI.js` | https://github.com/mudcube/MIDI.js | `a8a84257afa7` | - | - |
+| `translate/pootle` | https://github.com/translate/pootle | `5a35cc958e9b` | - | - |
+| `translate/virtaal` | https://github.com/translate/virtaal | `3dc618ce3d73` | - | - |
+| `projectfluent/fluent` | https://github.com/projectfluent/fluent | `3dbb402ed5af` | - | - |
+| `projectfluent/fluent.js` | https://github.com/projectfluent/fluent.js | `9a925d2a38b8` | - | - |
+| `HaxeFoundation/haxe` | https://github.com/HaxeFoundation/haxe | `12831532bb78` | LICENSE | Haxe Licenses |
+| `mido/mido` | https://github.com/mido/mido | `d261ee41db32` | - | - |
+| `projectfluent/python-fluent` | https://github.com/projectfluent/python-fluent | `724a6cf0cba0` | - | - |
+| `izimobil/polib` | https://github.com/izimobil/polib | `ee20308aa6cd` | - | - |
+| `stub42/pytz` | https://github.com/stub42/pytz | `e3c6fe223abf` | - | - |
+| `sdispater/pendulum` | https://github.com/sdispater/pendulum | `74e7b19cba01` | - | - |
+| `dateutil/dateutil` | https://github.com/dateutil/dateutil | `261e29139618` | - | - |
+| `timofurrer/maya` | https://github.com/timofurrer/maya | `5493124f46a1` | - | - |
+| `spotlightkid/python-rtmidi` | https://github.com/spotlightkid/python-rtmidi | `2640bda101aa` | - | - |
+| `myusuf3/delorean` | https://github.com/myusuf3/delorean | `55a3f9deae72` | - | - |
+| `moment/moment` | https://github.com/moment/moment | `c2a703a4d84a` | - | - |
+| `iamkun/dayjs` | https://github.com/iamkun/dayjs | `86949ca09f12` | - | - |
+| `moment/luxon` | https://github.com/moment/luxon | `f427515a38f6` | - | - |
+| `date-fns/date-fns` | https://github.com/date-fns/date-fns | `a9739fb3e538` | - | - |
+| `tc39/proposal-temporal` | https://github.com/tc39/proposal-temporal | `b038883fe9c6` | - | - |
+| `collective/icalendar` | https://github.com/collective/icalendar | `452c298ac7c8` | - | - |
+| `PyCalendar/recurring-ical-events` | https://github.com/PyCalendar/recurring-ical-events | `122bb8473446` | - | - |
+| `craffel/pretty-midi` | https://github.com/craffel/pretty-midi | `0df351ff2949` | - | - |
+| `kiorky/croniter` | https://github.com/kiorky/croniter | `d409aa546f83` | - | - |
+| `dbader/schedule` | https://github.com/dbader/schedule | `82a43db1b938` | - | - |
+| `agronholm/apscheduler` | https://github.com/agronholm/apscheduler | `a37e6c970419` | - | - |
+| `coleifer/huey` | https://github.com/coleifer/huey | `7ea73730b9b6` | - | - |
+| `Bogdanp/dramatiq` | https://github.com/Bogdanp/dramatiq | `f9fa7da72626` | - | - |
+| `rq/rq` | https://github.com/rq/rq | `b157f6d24f11` | - | - |
+| `argoproj/argo-workflows` | https://github.com/argoproj/argo-workflows | `f072da8027f8` | - | - |
+| `fluxcd/flux2` | https://github.com/fluxcd/flux2 | `6aedc27d4ce7` | - | - |
+| `rancher/rancher` | https://github.com/rancher/rancher | `dd9c6f797a5d` | - | - |
+| `Abjad/abjad` | https://github.com/Abjad/abjad | `e0b050a3b444` | - | - |
+| `k3s-io/k3s` | https://github.com/k3s-io/k3s | `729a5fc10735` | - | - |
+| `canonical/microk8s` | https://github.com/canonical/microk8s | `a3030cd06ad1` | - | - |
+| `kubernetes/kubeadm` | https://github.com/kubernetes/kubeadm | `91140353da2f` | - | - |
+| `kubernetes-sigs/kubespray` | https://github.com/kubernetes-sigs/kubespray | `a0c1a7bcd803` | - | - |
+| `openshift/origin` | https://github.com/openshift/origin | `91c8ad22acc0` | - | - |
+| `okd-project/okd` | https://github.com/okd-project/okd | `389a9fb6dcf1` | - | - |
+| `gardener/gardener` | https://github.com/gardener/gardener | `8439e812114c` | - | - |
+| `kserve/kserve` | https://github.com/kserve/kserve | `c4d7bf083dcf` | - | - |
+| `SeldonIO/seldon-core` | https://github.com/SeldonIO/seldon-core | `402619eb9064` | - | - |
+| `bentoml/BentoML` | https://github.com/bentoml/BentoML | `adb91c7c8169` | - | - |
+| `volcano-sh/volcano` | https://github.com/volcano-sh/volcano | `790960fd21bd` | - | - |
+| `karmada-io/karmada` | https://github.com/karmada-io/karmada | `9e07ca472e48` | - | - |
+| `openkruise/kruise` | https://github.com/openkruise/kruise | `4a40f56a7a74` | - | - |
+| `knative/serving` | https://github.com/knative/serving | `418a2f78ac35` | - | - |
+| `hashicorp/vault` | https://github.com/hashicorp/vault | `1dbd3f21bcec` | - | - |
+| `bitnami-labs/sealed-secrets` | https://github.com/bitnami-labs/sealed-secrets | `53625dfe02d8` | - | - |
+| `external-secrets/external-secrets` | https://github.com/external-secrets/external-secrets | `70e1d9d72aa1` | - | - |
+| `projectcontour/contour` | https://github.com/projectcontour/contour | `33ed744ca805` | - | - |
+| `ceph/ceph` | https://github.com/ceph/ceph | `18ec2864cb9e` | - | - |
+| `aubio/aubio` | https://github.com/aubio/aubio | `ad5cf975aed0` | - | - |
+| `minio/minio` | https://github.com/minio/minio | `7aac2a2c5b7c` | - | - |
+| `seaweedfs/seaweedfs` | https://github.com/seaweedfs/seaweedfs | `66f36635dc8f` | - | - |
+| `juicedata/juicefs` | https://github.com/juicedata/juicefs | `f249f157b64f` | - | - |
+| `longhorn/longhorn` | https://github.com/longhorn/longhorn | `54de4397eb02` | - | - |
+| `rook/rook` | https://github.com/rook/rook | `c75ea9a86743` | - | - |
+| `openzfs/zfs` | https://github.com/openzfs/zfs | `03a489c79c1e` | - | - |
+| `oVirt/ovirt-engine` | https://github.com/oVirt/ovirt-engine | `574fb9306976` | - | - |
+| `OpenNebula/one` | https://github.com/OpenNebula/one | `095a6c7ec06e` | - | - |
+| `ganeti/ganeti` | https://github.com/ganeti/ganeti | `aa61eef2175e` | - | - |
+| `kimchi-project/kimchi` | https://github.com/kimchi-project/kimchi | `36ed74be5d20` | - | - |
+| `virt-manager/virt-manager` | https://github.com/virt-manager/virt-manager | `bac5379d0852` | - | - |
+| `SigNoz/signoz` | https://github.com/SigNoz/signoz | `9a3653e19e7a` | - | - |
+| `sonic-visualiser/sonic-annotator` | https://github.com/sonic-visualiser/sonic-annotator | `7465f2b78389` | - | - |
+| `getsentry/sentry` | https://github.com/getsentry/sentry | `240eda73f332` | - | - |
+| `sustainable-computing-io/kepler` | https://github.com/sustainable-computing-io/kepler | `843a21617ec5` | - | - |
+| `opencost/opencost` | https://github.com/opencost/opencost | `cd3bd115dc9c` | - | - |
+| `HeapsIO/heaps` | https://github.com/HeapsIO/heaps | `4d704c0adfb5` | LICENSE | The MIT License (MIT) |
+| `MTG/essentia-models` | https://github.com/MTG/essentia-models | `c298db07de13` | - | - |
+| `grafana/beyla` | https://github.com/grafana/beyla | `355333588939` | - | - |
+| `marl/openl3` | https://github.com/marl/openl3 | `b0bf9b627ed9` | - | - |
+| `elastic/elasticsearch` | https://github.com/elastic/elasticsearch | `f2eb48e9780f` | - | - |
+| `opensearch-project/OpenSearch` | https://github.com/opensearch-project/OpenSearch | `353974dcb5d1` | - | - |
+| `elastic/kibana` | https://github.com/elastic/kibana | `bb85cedcd9dc` | - | - |
+| `Spijkervet/CLMR` | https://github.com/Spijkervet/CLMR | `423414d08635` | - | - |
+| `apache/spark` | https://github.com/apache/spark | `5c9ddef15b85` | - | - |
+| `apache/flink` | https://github.com/apache/flink | `42e4d4116c4d` | - | - |
+| `apache/beam` | https://github.com/apache/beam | `62c2beb51290` | - | - |
+| `redis/redis` | https://github.com/redis/redis | `525b19200a2a` | - | - |
+| `valkey-io/valkey` | https://github.com/valkey-io/valkey | `e0f56bca209b` | - | - |
+| `asteroid-team/asteroid` | https://github.com/asteroid-team/asteroid | `eebbc76c731b` | - | - |
+| `memcached/memcached` | https://github.com/memcached/memcached | `9169bcaacbb2` | - | - |
+| `mongodb/mongo` | https://github.com/mongodb/mongo | `9718f6606dd0` | - | - |
+| `apache/cassandra` | https://github.com/apache/cassandra | `e30baf268cbd` | - | - |
+| `scylladb/scylladb` | https://github.com/scylladb/scylladb | `f1b9c9e80f38` | - | - |
+| `neo4j/neo4j` | https://github.com/neo4j/neo4j | `60ecacb53675` | - | - |
+| `arangodb/arangodb` | https://github.com/arangodb/arangodb | `8d7f20591c77` | - | - |
+| `orientechnologies/orientdb` | https://github.com/orientechnologies/orientdb | `b2ed08ca3583` | - | - |
+| `apache/couchdb` | https://github.com/apache/couchdb | `b7306cce32d7` | - | - |
+| `rethinkdb/rethinkdb` | https://github.com/rethinkdb/rethinkdb | `d94cbeade2df` | - | - |
+| `speechbrain/speechbrain` | https://github.com/speechbrain/speechbrain | `c672b6607d19` | - | - |
+| `microsoft/playwright` |  | `2bd93655b4db` | - | - |
+| `meilisearch/meilisearch` | https://github.com/meilisearch/meilisearch | `3b5e95ef2d48` | - | - |
+| `typesense/typesense` | https://github.com/typesense/typesense | `dd7c62bbf5c8` | - | - |
+| `blevesearch/bleve` | https://github.com/blevesearch/bleve | `243598d77861` | - | - |
+| `quickwit-oss/quickwit` | https://github.com/quickwit-oss/quickwit | `7474f817c1b5` | - | - |
+| `zincsearch/zincsearch` | https://github.com/zincsearch/zincsearch | `c72e6ee64229` | - | - |
+| `coqui-ai/TTS` | https://github.com/coqui-ai/TTS | `dbf1a08a0d4e` | - | - |
+| `mysql/mysql-server` | https://github.com/mysql/mysql-server | `4573da3722ad` | - | - |
+| `MariaDB/server` | https://github.com/MariaDB/server | `45a7bdb7e3e6` | - | - |
+| `graphql/graphql-js` | https://github.com/graphql/graphql-js | `a4bf9ebf5206` | - | - |
+| `mirumee/ariadne` | https://github.com/mirumee/ariadne | `6e12ba928b9e` | - | - |
+| `tartiflette/tartiflette` | https://github.com/tartiflette/tartiflette | `421c1e937f55` | - | - |
+| `graphql-python/gql` | https://github.com/graphql-python/gql | `061629fc97c8` | - | - |
+| `graphql-python/graphene-django` | https://github.com/graphql-python/graphene-django | `0e6ef22a87df` | - | - |
+| `strawberry-graphql/strawberry-django` | https://github.com/strawberry-graphql/strawberry-django | `13ebbae3c2e7` | - | - |
+| `facebook/relay` | https://github.com/facebook/relay | `e9bd48febdf4` | - | - |
+| `urql-graphql/urql` | https://github.com/urql-graphql/urql | `69532715fdc6` | - | - |
+| `apollographql/apollo-client` | https://github.com/apollographql/apollo-client | `0790690a5d8c` | - | - |
+| `grpc/grpc-web` | https://github.com/grpc/grpc-web | `306eb6e57558` | - | - |
+| `connectrpc/connect-es` | https://github.com/connectrpc/connect-es | `acc73681608c` | - | - |
+| `trpc/trpc` | https://github.com/trpc/trpc | `bde65728fd35` | - | - |
+| `fastapi/fastapi` | https://github.com/fastapi/fastapi | `91a970723a78` | - | - |
+| `flask-restful/flask-restful` | https://github.com/flask-restful/flask-restful | `88cce53a8cd6` | - | - |
+| `encode/starlette` | https://github.com/encode/starlette | `3b1f01ec1e19` | - | - |
+| `django/django` | https://github.com/django/django | `8eda4c0463aa` | - | - |
+| `pallets/flask` | https://github.com/pallets/flask | `49943b5a9441` | - | - |
+| `aio-libs/aiohttp` | https://github.com/aio-libs/aiohttp | `719cbefb370b` | - | - |
+| `neonbjb/tortoise-tts` | https://github.com/neonbjb/tortoise-tts | `8a2563ecabe9` | - | - |
+| `bottlepy/bottle` | https://github.com/bottlepy/bottle | `4bf4816ab208` | - | - |
+| `cherrypy/cherrypy` | https://github.com/cherrypy/cherrypy | `265dad8723b9` | - | - |
+| `webpy/webpy` | https://github.com/webpy/webpy | `470d1f512f02` | - | - |
+| `Pylons/pyramid` | https://github.com/Pylons/pyramid | `dfede972d941` | - | - |
+| `TurboGears/tg2` | https://github.com/TurboGears/tg2 | `3475d0d055b0` | - | - |
+| `zopefoundation/Zope` | https://github.com/zopefoundation/Zope | `091c2f2ec8e8` | - | - |
+| `plone/plone` | https://github.com/plone/plone | `fdae4712eece` | - | - |
+| `expressjs/express` | https://github.com/expressjs/express | `43fca52d28a4` | - | - |
+| `nestjs/nest` | https://github.com/nestjs/nest | `41d2d064e13c` | - | - |
+| `Kode/Kha` | https://github.com/Kode/Kha | `d5c15d9f6291` | license.txt | This software is provided 'as-is', without any express or implied |
+| `jaywalnut310/vits` | https://github.com/jaywalnut310/vits | `2e561ba58618` | - | - |
+| `hapijs/hapi` | https://github.com/hapijs/hapi | `849671300603` | - | - |
+| `fastify/fastify` | https://github.com/fastify/fastify | `ac21a4c86d3c` | - | - |
+| `honojs/hono` | https://github.com/honojs/hono | `4768f6665e5f` | - | - |
+| `remix-run/remix` | https://github.com/remix-run/remix | `d0a8767aa0ee` | - | - |
+| `vercel/next.js` | https://github.com/vercel/next.js | `f5914ad61ab6` | - | - |
+| `nuxt/nuxt` | https://github.com/nuxt/nuxt | `512bf99c3e8e` | - | - |
+| `sveltejs/kit` | https://github.com/sveltejs/kit | `e87580147c8a` | - | - |
+| `NVIDIA/DeepLearningExamples` | https://github.com/NVIDIA/DeepLearningExamples | `729963dd47e7` | - | - |
+| `vitejs/vite` | https://github.com/vitejs/vite | `38cc8c97838c` | - | - |
+| `webpack/webpack` | https://github.com/webpack/webpack | `0983856e1377` | - | - |
+| `rollup/rollup` | https://github.com/rollup/rollup | `992939dc212a` | - | - |
+| `evanw/esbuild` | https://github.com/evanw/esbuild | `f6058f8364fe` | - | - |
+| `swc-project/swc` | https://github.com/swc-project/swc | `55b46566fe4e` | - | - |
+| `babel/babel` | https://github.com/babel/babel | `8a69905c195e` | - | - |
+| `parcel-bundler/parcel` | https://github.com/parcel-bundler/parcel | `8965c1fd229f` | - | - |
+| `web-infra-dev/rsbuild` | https://github.com/web-infra-dev/rsbuild | `60b8656dcef0` | - | - |
+| `NVIDIA/tacotron2` | https://github.com/NVIDIA/tacotron2 | `185cd24e046c` | - | - |
+| `web-infra-dev/rslib` | https://github.com/web-infra-dev/rslib | `1a85b025e35a` | - | - |
+| `storybookjs/storybook` | https://github.com/storybookjs/storybook | `6c5772317fb3` | - | - |
+| `vitest-dev/vitest` | https://github.com/vitest-dev/vitest | `f0852171ed0a` | - | - |
+| `jestjs/jest` | https://github.com/jestjs/jest | `a47fa649a8f2` | - | - |
+| `mochajs/mocha` | https://github.com/mochajs/mocha | `2bf2b2c2a388` | - | - |
+| `jasmine/jasmine` | https://github.com/jasmine/jasmine | `69d3743e6476` | - | - |
+| `karma-runner/karma` | https://github.com/karma-runner/karma | `84f85e7016ef` | - | - |
+| `avajs/ava` | https://github.com/avajs/ava | `9ea5e5e18d75` | - | - |
+| `substack/tape` | https://github.com/substack/tape | `2848128095a4` | - | - |
+| `jaywalnut310/glow-tts` | https://github.com/jaywalnut310/glow-tts | `13e997689d64` | - | - |
+| `chaijs/chai` | https://github.com/chaijs/chai | `3e74f885ed25` | - | - |
+| `sinonjs/sinon` | https://github.com/sinonjs/sinon | `c7b9529e6b2d` | - | - |
+| `mswjs/msw` | https://github.com/mswjs/msw | `26cdf01f17eb` | - | - |
+| `w3c/webdriver` | https://github.com/w3c/webdriver | `af8e2d9b57fc` | - | - |
+| `Edresson/YourTTS` | https://github.com/Edresson/YourTTS | `23904e6b7158` | - | - |
+| `json-schema-org/json-schema-spec` | https://github.com/json-schema-org/json-schema-spec | `4fba701f73ea` | - | - |
+| `ajv-validator/ajv` | https://github.com/ajv-validator/ajv | `f177fe323420` | - | - |
+| `colinhacks/zod` | https://github.com/colinhacks/zod | `9758cb66f47e` | - | - |
+| `jquense/yup` | https://github.com/jquense/yup | `ff31eee8a2b1` | - | - |
+| `typestack/class-validator` | https://github.com/typestack/class-validator | `2e1a5c27dbd6` | - | - |
+| `pydantic/pydantic` | https://github.com/pydantic/pydantic | `af63680dc603` | - | - |
+| `marshmallow-code/marshmallow` | https://github.com/marshmallow-code/marshmallow | `567dfde1763c` | - | - |
+| `python-attrs/attrs` | https://github.com/python-attrs/attrs | `024bf0140284` | - | - |
+| `RVC-Project/Retrieval-based-Voice-Conversion-WebUI` | https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI | `81eed5e8f68b` | - | - |
+| `svc-develop-team/so-vits-svc` | https://github.com/svc-develop-team/so-vits-svc | `730930d337d1` | - | - |
+| `yl4579/StyleTTS2` | https://github.com/yl4579/StyleTTS2 | `5cedc71c333f` | - | - |
+| `myshell-ai/MeloTTS` | https://github.com/myshell-ai/MeloTTS | `209145371cff` | - | - |

@@ -1,0 +1,83 @@
+"""future-agi integration for OKTIMAS.
+
+future-agi (Apache-2.0) [63] — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/future-agi/future-agi
+
+License: Apache-2.0. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ('FUTURE_AGI_URL',)
+_FUTURE_AGI_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _FUTURE_AGI_ENDPOINT = _val
+        break
+_FUTURE_AGI_AVAILABLE = bool(_FUTURE_AGI_ENDPOINT)
+_FUTURE_AGI_IMPORT_ERROR = None if _FUTURE_AGI_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the future-agi adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.future_agi")
+
+
+def is_future_agi_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _FUTURE_AGI_AVAILABLE
+
+
+def future_agi_memory_add(text: str, namespace: str = "future_agi") -> str:
+    """Store a note in the OKTIMAS memory layer under the future-agi namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def future_agi_memory_search(query: str, namespace: str = "future_agi", k: int = 3) -> list:
+    """Search OKTIMAS memory for future-agi notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def future_agi_get_info() -> dict:
+    """Return future-agi integration info for discovery/registry."""
+    return {
+        "name": "future-agi",
+        "repo": "https://github.com/future-agi/future-agi",
+        "license": "Apache-2.0",
+        "kind": "adapter",
+        "available": _FUTURE_AGI_AVAILABLE,
+        "load_error": _FUTURE_AGI_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_future_agi_available",
+            "future_agi_memory_add",
+            "future_agi_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_future_agi_available",
+    "future_agi_memory_add",
+    "future_agi_memory_search",
+    "future_agi_get_info",
+]
+
+if _FUTURE_AGI_AVAILABLE:
+    _logger.info("future-agi adapter configured")
+else:
+    _logger.debug("future-agi adapter not configured")

@@ -1,0 +1,591 @@
+[
+ {
+  "slug": "Scalasca/scalasca",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/Scalasca/scalasca",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/Scalasca/scalasca",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/Scalasca/scalasca",
+    404
+   ]
+  ],
+  "num": 13
+ },
+ {
+  "slug": "MVAPICH/mvapich2",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/MVAPICH/mvapich2",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/MVAPICH/mvapich2",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/MVAPICH/mvapich2",
+    404
+   ]
+  ],
+  "num": 3
+ },
+ {
+  "slug": "Score-P/vampir",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/Score-P/vampir",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/Score-P/vampir",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/Score-P/vampir",
+    404
+   ]
+  ],
+  "num": 14
+ },
+ {
+  "slug": "ParaTools/tau2",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/ParaTools/tau2",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/ParaTools/tau2",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/ParaTools/tau2",
+    404
+   ]
+  ],
+  "num": 12
+ },
+ {
+  "slug": "ScilabConsortium/mumps",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/ScilabConsortium/mumps",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/ScilabConsortium/mumps",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/ScilabConsortium/mumps",
+    404
+   ]
+  ],
+  "num": 17
+ },
+ {
+  "slug": "palabos/palabos",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/palabos/palabos",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/palabos/palabos",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/palabos/palabos",
+    404
+   ]
+  ],
+  "num": 25
+ },
+ {
+  "slug": "poliastro/pyorbital",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/poliastro/pyorbital",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/poliastro/pyorbital",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/poliastro/pyorbital",
+    404
+   ]
+  ],
+  "num": 55
+ },
+ {
+  "slug": "JCSDA/jedi",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/JCSDA/jedi",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/JCSDA/jedi",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/JCSDA/jedi",
+    404
+   ]
+  ],
+  "num": 50
+ },
+ {
+  "slug": "MyersResearchGroup/relate",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/MyersResearchGroup/relate",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/MyersResearchGroup/relate",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/MyersResearchGroup/relate",
+    404
+   ]
+  ],
+  "num": 96
+ },
+ {
+  "slug": "siesta-project/siesta",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/siesta-project/siesta",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/siesta-project/siesta",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/siesta-project/siesta",
+    404
+   ]
+  ],
+  "num": 134
+ },
+ {
+  "slug": "UIUC-PPL/namd",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/UIUC-PPL/namd",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/UIUC-PPL/namd",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/UIUC-PPL/namd",
+    404
+   ]
+  ],
+  "num": 132
+ },
+ {
+  "slug": "BerkeleyGW/BerkeleyGW",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/BerkeleyGW/BerkeleyGW",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/BerkeleyGW/BerkeleyGW",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/BerkeleyGW/BerkeleyGW",
+    404
+   ]
+  ],
+  "num": 138
+ },
+ {
+  "slug": "daltonproject/dalton",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/daltonproject/dalton",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/daltonproject/dalton",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/daltonproject/dalton",
+    404
+   ]
+  ],
+  "num": 143
+ },
+ {
+  "slug": "Genesis-EmbodiedAI/Genesis",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/Genesis-EmbodiedAI/Genesis",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/Genesis-EmbodiedAI/Genesis",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/Genesis-EmbodiedAI/Genesis",
+    404
+   ]
+  ],
+  "num": 161
+ },
+ {
+  "slug": "OpenMolcas/OpenMolcas",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/OpenMolcas/OpenMolcas",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/OpenMolcas/OpenMolcas",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/OpenMolcas/OpenMolcas",
+    404
+   ]
+  ],
+  "num": 144
+ },
+ {
+  "slug": "google-deepmind/mujoco_mjx",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/google-deepmind/mujoco_mjx",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/google-deepmind/mujoco_mjx",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/google-deepmind/mujoco_mjx",
+    404
+   ]
+  ],
+  "num": 162
+ },
+ {
+  "slug": "Stable-Baselines-Team/sb3-contrib",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/Stable-Baselines-Team/sb3-contrib",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/Stable-Baselines-Team/sb3-contrib",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/Stable-Baselines-Team/sb3-contrib",
+    404
+   ]
+  ],
+  "num": 166
+ },
+ {
+  "slug": "proroklab/VMAS",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/proroklab/VMAS",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/proroklab/VMAS",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/proroklab/VMAS",
+    404
+   ]
+  ],
+  "num": 177
+ },
+ {
+  "slug": "leondz/scrubadub",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/leondz/scrubadub",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/leondz/scrubadub",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/leondz/scrubadub",
+    404
+   ]
+  ],
+  "num": 215
+ },
+ {
+  "slug": "unitaryai/toxic-bert",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/unitaryai/toxic-bert",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/unitaryai/toxic-bert",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/unitaryai/toxic-bert",
+    404
+   ]
+  ],
+  "num": 219
+ },
+ {
+  "slug": "microsoft/Florence-2",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/microsoft/Florence-2",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/microsoft/Florence-2",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/microsoft/Florence-2",
+    404
+   ]
+  ],
+  "num": 242
+ },
+ {
+  "slug": "sbtinlake/aiomqtt",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/sbtinlake/aiomqtt",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/sbtinlake/aiomqtt",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/sbtinlake/aiomqtt",
+    404
+   ]
+  ],
+  "num": 318
+ },
+ {
+  "slug": "i3visio/osrframework",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/i3visio/osrframework",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/i3visio/osrframework",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/i3visio/osrframework",
+    404
+   ]
+  ],
+  "num": 326
+ },
+ {
+  "slug": "python-snap7/python-snap7",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/python-snap7/python-snap7",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/python-snap7/python-snap7",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/python-snap7/python-snap7",
+    404
+   ]
+  ],
+  "num": 320
+ },
+ {
+  "slug": "Dreamacro/clash",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/Dreamacro/clash",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/Dreamacro/clash",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/Dreamacro/clash",
+    410
+   ]
+  ],
+  "num": 363
+ },
+ {
+  "slug": "BeeGFS/beegfs",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/BeeGFS/beegfs",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/BeeGFS/beegfs",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/BeeGFS/beegfs",
+    404
+   ]
+  ],
+  "num": 404
+ },
+ {
+  "slug": "asv-runner/asv",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/asv-runner/asv",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/asv-runner/asv",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/asv-runner/asv",
+    404
+   ]
+  ],
+  "num": 559
+ },
+ {
+  "slug": "funkwhale/funkwhale",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/funkwhale/funkwhale",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/funkwhale/funkwhale",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/funkwhale/funkwhale",
+    404
+   ]
+  ],
+  "num": 617
+ },
+ {
+  "slug": "automatisch-io/automatisch",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/automatisch-io/automatisch",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/automatisch-io/automatisch",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/automatisch-io/automatisch",
+    404
+   ]
+  ],
+  "num": 751
+ },
+ {
+  "slug": "achillean/shodan",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/achillean/shodan",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/achillean/shodan",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/achillean/shodan",
+    404
+   ]
+  ],
+  "num": 766
+ },
+ {
+  "slug": "FusionAuth/fusionauth",
+  "status": "not-found",
+  "tried": [
+   [
+    "https://gitlab.com/FusionAuth/fusionauth",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://gitlab.inria.fr/FusionAuth/fusionauth",
+    "host-not-trustworthy"
+   ],
+   [
+    "https://bitbucket.org/FusionAuth/fusionauth",
+    404
+   ]
+  ],
+  "num": 899
+ }
+]

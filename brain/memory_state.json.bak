@@ -1,0 +1,1874 @@
+{
+  "memories": [
+    {
+      "id": 1,
+      "ns": "a2a",
+      "text": "A2A test memory entry",
+      "salience": 0.55,
+      "t": "2026-12-07 18:16:17"
+    },
+    {
+      "id": 2,
+      "ns": "aftest",
+      "text": "Agent Framework test entry 1796649379.153807",
+      "salience": 1.25,
+      "t": "2026-12-07 18:16:19"
+    },
+    {
+      "id": 3,
+      "ns": "agentgpt",
+      "text": "AgentGPT test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:16:23"
+    },
+    {
+      "id": 4,
+      "ns": "agno",
+      "text": "Agno test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:16:24"
+    },
+    {
+      "id": 5,
+      "ns": "ac_test",
+      "text": "[anthropic_cookbook] Anthropic Cookbook test entry 1796649385.973193",
+      "salience": 1.25,
+      "t": "2026-12-07 18:16:25"
+    },
+    {
+      "id": 6,
+      "ns": "ap_test",
+      "text": "[arize_phoenix] Arize Phoenix test entry 1796649417.8548994",
+      "salience": 1.25,
+      "t": "2026-12-07 18:16:57"
+    },
+    {
+      "id": 7,
+      "ns": "agtest",
+      "text": "[autogen] AutoGen test entry 1796649418.062731",
+      "salience": 1.12,
+      "t": "2026-12-07 18:16:58"
+    },
+    {
+      "id": 8,
+      "ns": "ag_test",
+      "text": "AutoGPT test entry 1796649427.048675",
+      "salience": 1.12,
+      "t": "2026-12-07 18:17:07"
+    },
+    {
+      "id": 9,
+      "ns": "aw_test",
+      "text": "Awesome AI Agents test 1796649427.2813878",
+      "salience": 1.35,
+      "t": "2026-12-07 18:17:07"
+    },
+    {
+      "id": 10,
+      "ns": "awl_test",
+      "text": "Awesome LangChain test 1796649427.3007774",
+      "salience": 1.12,
+      "t": "2026-12-07 18:17:07"
+    },
+    {
+      "id": 11,
+      "ns": "awla_test",
+      "text": "Awesome LLM Apps test 1796649427.319879",
+      "salience": 1.35,
+      "t": "2026-12-07 18:17:07"
+    },
+    {
+      "id": 12,
+      "ns": "alr_test",
+      "text": "ref note",
+      "salience": 0.25,
+      "t": "2026-12-07 18:17:07"
+    },
+    {
+      "id": 13,
+      "ns": "awm_test",
+      "text": "Awesome MCP test 1796649427.3534324",
+      "salience": 1.23,
+      "t": "2026-12-07 18:17:07"
+    },
+    {
+      "id": 14,
+      "ns": "babyagi",
+      "text": "BabyAGI test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:17:07"
+    },
+    {
+      "id": 15,
+      "ns": "browser_use",
+      "text": "browser-use test memory entry",
+      "salience": 0.62,
+      "t": "2026-12-07 18:17:31"
+    },
+    {
+      "id": 16,
+      "ns": "camel_ai",
+      "text": "CAMEL-AI test memory entry",
+      "salience": 0.82,
+      "t": "2026-12-07 18:17:31"
+    },
+    {
+      "id": 17,
+      "ns": "cb_test",
+      "text": "[casbin] Casbin test entry 1796649452.0114794",
+      "salience": 1.12,
+      "t": "2026-12-07 18:17:32"
+    },
+    {
+      "id": 18,
+      "ns": "ce_test",
+      "text": "Celery test entry 1796649452.8051693",
+      "salience": 1.12,
+      "t": "2026-12-07 18:17:32"
+    },
+    {
+      "id": 19,
+      "ns": "ch_test",
+      "text": "[chroma] Chroma test entry 1796649453.1439168",
+      "salience": 1.12,
+      "t": "2026-12-07 18:17:33"
+    },
+    {
+      "id": 20,
+      "ns": "composio",
+      "text": "Composio test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:17:57"
+    },
+    {
+      "id": 21,
+      "ns": "crtest",
+      "text": "CrewAI test entry 1796649532.2982001",
+      "salience": 1.12,
+      "t": "2026-12-07 18:18:52"
+    },
+    {
+      "id": 22,
+      "ns": "crm_test",
+      "text": "Frappe CRM test record 1796649538.2094517",
+      "salience": 1.35,
+      "t": "2026-12-07 18:18:58"
+    },
+    {
+      "id": 23,
+      "ns": "deepeval_test",
+      "text": "eval note",
+      "salience": 0.25,
+      "t": "2026-12-07 18:20:38"
+    },
+    {
+      "id": 24,
+      "ns": "dy_test",
+      "text": "Dify test entry 1796649687.0681508",
+      "salience": 1.12,
+      "t": "2026-12-07 18:21:27"
+    },
+    {
+      "id": 25,
+      "ns": "dspy",
+      "text": "DSPy test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:22:28"
+    },
+    {
+      "id": 26,
+      "ns": "espocrm_test",
+      "text": "EspoCRM test record 1796650076.7778943",
+      "salience": 1.12,
+      "t": "2026-12-07 18:27:56"
+    },
+    {
+      "id": 27,
+      "ns": "fa_test",
+      "text": "FastAPI test entry 1796650082.4712179",
+      "salience": 1.12,
+      "t": "2026-12-07 18:28:02"
+    },
+    {
+      "id": 28,
+      "ns": "flowise",
+      "text": "Flowise test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:28:10"
+    },
+    {
+      "id": 29,
+      "ns": "gk_test",
+      "text": "[garak] Garak test entry 1796650103.3119485",
+      "salience": 1.12,
+      "t": "2026-12-07 18:28:23"
+    },
+    {
+      "id": 30,
+      "ns": "google_adk",
+      "text": "ADK test memory entry",
+      "salience": 0.6,
+      "t": "2026-12-07 18:28:23"
+    },
+    {
+      "id": 31,
+      "ns": "gapc_test",
+      "text": "drive note",
+      "salience": 0.25,
+      "t": "2026-12-07 18:28:24"
+    },
+    {
+      "id": 32,
+      "ns": "gr_test",
+      "text": "Guardrails AI test entry 1796650117.2244387",
+      "salience": 1.35,
+      "t": "2026-12-07 18:28:37"
+    },
+    {
+      "id": 33,
+      "ns": "hs_test",
+      "text": "Haystack test entry 1796650117.342407",
+      "salience": 1.12,
+      "t": "2026-12-07 18:28:37"
+    },
+    {
+      "id": 34,
+      "ns": "hfc_test",
+      "text": "HF Agents Course test entry 1796650117.4520926",
+      "salience": 1.48,
+      "t": "2026-12-07 18:28:37"
+    },
+    {
+      "id": 35,
+      "ns": "hl_test",
+      "text": "HumanLayer test entry a63b569b",
+      "salience": 0.75,
+      "t": "2026-12-07 18:28:39"
+    },
+    {
+      "id": 36,
+      "ns": "instructor",
+      "text": "[instructor] Instructor test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:28:40"
+    },
+    {
+      "id": 37,
+      "ns": "kc_test",
+      "text": "[keycloak] Keycloak test entry 1796650120.7575762",
+      "salience": 1.12,
+      "t": "2026-12-07 18:28:40"
+    },
+    {
+      "id": 38,
+      "ns": "lctest",
+      "text": "LangChain test entry 1796650141.0873876",
+      "salience": 1.12,
+      "t": "2026-12-07 18:29:01"
+    },
+    {
+      "id": 39,
+      "ns": "lf_test",
+      "text": "[langfuse] Langfuse test entry 1796650158.9169085",
+      "salience": 1.12,
+      "t": "2026-12-07 18:29:18"
+    },
+    {
+      "id": 40,
+      "ns": "lgtest",
+      "text": "LangGraph test entry 1796650167.9690502",
+      "salience": 1.12,
+      "t": "2026-12-07 18:29:27"
+    },
+    {
+      "id": 41,
+      "ns": "test_ns",
+      "text": "test content",
+      "salience": 0.25,
+      "t": "2026-12-07 18:29:30"
+    },
+    {
+      "id": 42,
+      "ns": "litellm",
+      "text": "LiteLLM test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:31:58"
+    },
+    {
+      "id": 43,
+      "ns": "li_test",
+      "text": "[llamaindex] LlamaIndex test entry 1796650352.7569237",
+      "salience": 1.12,
+      "t": "2026-12-07 18:32:32"
+    },
+    {
+      "id": 44,
+      "ns": "mcp_test",
+      "text": "MCP test entry 1796650366.0977771",
+      "salience": 1.23,
+      "t": "2026-12-07 18:32:46"
+    },
+    {
+      "id": 45,
+      "ns": "mcp_sdk_test",
+      "text": "MCP Python SDK test entry 1796650367.3576298",
+      "salience": 1.57,
+      "t": "2026-12-07 18:32:47"
+    },
+    {
+      "id": 46,
+      "ns": "mem0",
+      "text": "[mem0] Mem0 test memory entry",
+      "salience": 0.6,
+      "t": "2026-12-07 18:32:47"
+    },
+    {
+      "id": 47,
+      "ns": "metagpt",
+      "text": "MetaGPT test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:33:01"
+    },
+    {
+      "id": 48,
+      "ns": "aci",
+      "text": "wave J bridge test note",
+      "salience": 0.62,
+      "t": "2026-12-07 18:41:14"
+    },
+    {
+      "id": 49,
+      "ns": "msab_test",
+      "text": "MS AI Agents Beginners test entry 1796650897.9052563",
+      "salience": 1.7,
+      "t": "2026-12-07 18:41:37"
+    },
+    {
+      "id": 50,
+      "ns": "n8_test",
+      "text": "n8n test entry 1796650900.473837",
+      "salience": 1.12,
+      "t": "2026-12-07 18:41:40"
+    },
+    {
+      "id": 51,
+      "ns": "ng_test",
+      "text": "NeMo Guardrails test entry 1796650901.5059395",
+      "salience": 1.25,
+      "t": "2026-12-07 18:41:41"
+    },
+    {
+      "id": 52,
+      "ns": "odoo_test",
+      "text": "Odoo test record 1796650908.1171606",
+      "salience": 1.12,
+      "t": "2026-12-07 18:41:48"
+    },
+    {
+      "id": 53,
+      "ns": "ol_test",
+      "text": "Ollama test entry 1796650908.146545",
+      "salience": 1.12,
+      "t": "2026-12-07 18:41:48"
+    },
+    {
+      "id": 54,
+      "ns": "opa_test",
+      "text": "[opa] OPA test entry 1796650909.4417646",
+      "salience": 1.23,
+      "t": "2026-12-07 18:41:49"
+    },
+    {
+      "id": 55,
+      "ns": "open_hands",
+      "text": "OpenHands test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:41:49"
+    },
+    {
+      "id": 56,
+      "ns": "open_interpreter",
+      "text": "Open Interpreter test memory entry",
+      "salience": 0.62,
+      "t": "2026-12-07 18:41:49"
+    },
+    {
+      "id": 57,
+      "ns": "ow_test",
+      "text": "[open_webui] Open WebUI test entry 1796650909.5653005",
+      "salience": 1.25,
+      "t": "2026-12-07 18:41:49"
+    },
+    {
+      "id": 58,
+      "ns": "oa_test",
+      "text": "OpenAI Agents SDK test entry 1796650909.62831",
+      "salience": 1.48,
+      "t": "2026-12-07 18:41:49"
+    },
+    {
+      "id": 59,
+      "ns": "oc_test",
+      "text": "[openai_cookbook] OpenAI Cookbook test entry 1796650909.702724",
+      "salience": 1.25,
+      "t": "2026-12-07 18:41:49"
+    },
+    {
+      "id": 60,
+      "ns": "openai_swarm",
+      "text": "Swarm test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:41:49"
+    },
+    {
+      "id": 61,
+      "ns": "oh_test",
+      "text": "OpenHands test entry 1796650911.591286",
+      "salience": 1.12,
+      "t": "2026-12-07 18:41:51"
+    },
+    {
+      "id": 62,
+      "ns": "pv_test",
+      "text": "[pgvector] pgvector test entry 1796650939.9883194",
+      "salience": 1.12,
+      "t": "2026-12-07 18:42:19"
+    },
+    {
+      "id": 63,
+      "ns": "pai_test",
+      "text": "Pydantic AI test entry 1796651019.5912127",
+      "salience": 1.35,
+      "t": "2026-12-07 18:43:39"
+    },
+    {
+      "id": 64,
+      "ns": "pytrec_eval_test",
+      "text": "pytrec_eval test record 1796651020.1871383",
+      "salience": 1.25,
+      "t": "2026-12-07 18:43:40"
+    },
+    {
+      "id": 65,
+      "ns": "qd_test",
+      "text": "Qdrant test entry 1796651020.2467241",
+      "salience": 1.12,
+      "t": "2026-12-07 18:43:40"
+    },
+    {
+      "id": 66,
+      "ns": "ragflow",
+      "text": "RAGFlow test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:43:56"
+    },
+    {
+      "id": 67,
+      "ns": "ranx_test",
+      "text": "ranx test record 1796651036.3110583",
+      "salience": 1.12,
+      "t": "2026-12-07 18:43:56"
+    },
+    {
+      "id": 68,
+      "ns": "test_ns",
+      "text": "Test memory content",
+      "salience": 0.38,
+      "t": "2026-12-07 18:47:51"
+    },
+    {
+      "id": 69,
+      "ns": "sm_test",
+      "text": "smolagents test entry 1796651316.5672743",
+      "salience": 1.12,
+      "t": "2026-12-07 18:48:36"
+    },
+    {
+      "id": 70,
+      "ns": "strands",
+      "text": "Strands test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:48:37"
+    },
+    {
+      "id": 71,
+      "ns": "suitecrm_test",
+      "text": "SuiteCRM test record 1796651317.1645858",
+      "salience": 1.12,
+      "t": "2026-12-07 18:48:37"
+    },
+    {
+      "id": 72,
+      "ns": "aftest",
+      "text": "Agent Framework test entry 1796651482.4558454",
+      "salience": 1.25,
+      "t": "2026-12-07 18:51:22"
+    },
+    {
+      "id": 73,
+      "ns": "ac_test",
+      "text": "[anthropic_cookbook] Anthropic Cookbook test entry 1796651506.1695476",
+      "salience": 1.25,
+      "t": "2026-12-07 18:51:46"
+    },
+    {
+      "id": 74,
+      "ns": "ap_test",
+      "text": "[arize_phoenix] Arize Phoenix test entry 1796651562.6048036",
+      "salience": 1.25,
+      "t": "2026-12-07 18:52:42"
+    },
+    {
+      "id": 75,
+      "ns": "agtest",
+      "text": "[autogen] AutoGen test entry 1796651562.8412354",
+      "salience": 1.12,
+      "t": "2026-12-07 18:52:42"
+    },
+    {
+      "id": 76,
+      "ns": "ag_test",
+      "text": "AutoGPT test entry 1796651575.5205433",
+      "salience": 1.12,
+      "t": "2026-12-07 18:52:55"
+    },
+    {
+      "id": 77,
+      "ns": "aw_test",
+      "text": "Awesome AI Agents test 1796651576.5864468",
+      "salience": 1.35,
+      "t": "2026-12-07 18:52:56"
+    },
+    {
+      "id": 78,
+      "ns": "awl_test",
+      "text": "Awesome LangChain test 1796651576.6073546",
+      "salience": 1.12,
+      "t": "2026-12-07 18:52:56"
+    },
+    {
+      "id": 79,
+      "ns": "awla_test",
+      "text": "Awesome LLM Apps test 1796651576.6360095",
+      "salience": 1.35,
+      "t": "2026-12-07 18:52:56"
+    },
+    {
+      "id": 80,
+      "ns": "awm_test",
+      "text": "Awesome MCP test 1796651576.6583517",
+      "salience": 1.23,
+      "t": "2026-12-07 18:52:56"
+    },
+    {
+      "id": 81,
+      "ns": "cb_test",
+      "text": "[casbin] Casbin test entry 1796651622.5670788",
+      "salience": 1.12,
+      "t": "2026-12-07 18:53:42"
+    },
+    {
+      "id": 82,
+      "ns": "taskweaver",
+      "text": "TaskWeaver test memory entry",
+      "salience": 0.5,
+      "t": "2026-12-07 18:53:43"
+    },
+    {
+      "id": 83,
+      "ns": "tm_test",
+      "text": "[temporal] Temporal test entry 1796651623.1067693",
+      "salience": 1.12,
+      "t": "2026-12-07 18:53:43"
+    },
+    {
+      "id": 84,
+      "ns": "ce_test",
+      "text": "Celery test entry 1796651624.8815157",
+      "salience": 1.12,
+      "t": "2026-12-07 18:53:44"
+    },
+    {
+      "id": 85,
+      "ns": "ch_test",
+      "text": "[chroma] Chroma test entry 1796651625.5272558",
+      "salience": 1.12,
+      "t": "2026-12-07 18:53:45"
+    },
+    {
+      "id": 86,
+      "ns": "tot_test",
+      "text": "tot trace",
+      "salience": 0.25,
+      "t": "2026-12-07 18:53:57"
+    },
+    {
+      "id": 87,
+      "ns": "hindsight",
+      "text": "HS-retain: wave5 test memory",
+      "salience": 0.78,
+      "t": "2026-12-07 18:54:38"
+    },
+    {
+      "id": 88,
+      "ns": "repo-intake",
+      "text": "INTAKE #1: vectorize-io__hindsight",
+      "salience": 0.78,
+      "t": "2026-12-07 18:54:38"
+    },
+    {
+      "id": 89,
+      "ns": "skills",
+      "text": "skill load: claude-legal-skill (7781 chars)",
+      "salience": 0.95,
+      "t": "2026-12-07 18:54:39"
+    },
+    {
+      "id": 90,
+      "ns": "chatarena",
+      "text": "wave H bridge test note",
+      "salience": 0.62,
+      "t": "2026-12-07 18:54:42"
+    },
+    {
+      "id": 91,
+      "ns": "ag2_i",
+      "text": "wave I bridge test note",
+      "salience": 0.62,
+      "t": "2026-12-07 18:54:49"
+    },
+    {
+      "id": 92,
+      "ns": "crtest",
+      "text": "CrewAI test entry 1796651750.7516067",
+      "salience": 1.12,
+      "t": "2026-12-07 18:55:50"
+    },
+    {
+      "id": 93,
+      "ns": "crm_test",
+      "text": "Frappe CRM test record 1796651761.9135444",
+      "salience": 1.35,
+      "t": "2026-12-07 18:56:01"
+    },
+    {
+      "id": 94,
+      "ns": "dy_test",
+      "text": "Dify test entry 1796651847.4633193",
+      "salience": 1.12,
+      "t": "2026-12-07 18:57:27"
+    },
+    {
+      "id": 95,
+      "ns": "agent-teams",
+      "text": "[team:t1] researcher->plan: {\"plan\": {\"goal\": \"ship a feature\"}, \"goal\": \"ship a feature\", \"steps\": [\"scan\", \"draft\", \"verify\", \"ship\"], \"risks\": [\"",
+      "salience": 1.55,
+      "t": "2026-12-07 18:58:23"
+    },
+    {
+      "id": 96,
+      "ns": "agent-teams",
+      "text": "[team:t1] builder->research: {\"plan\": \"refined\", \"sources\": [\"seed-1\"], \"confidence\": 0.7}",
+      "salience": 1.7,
+      "t": "2026-12-07 18:58:23"
+    },
+    {
+      "id": 97,
+      "ns": "agent-teams",
+      "text": "[team:t1] critic->build: {\"build\": \"v1\", \"artifacts\": [\"draft.md\"], \"tests_passed\": true}",
+      "salience": 1.48,
+      "t": "2026-12-07 18:58:23"
+    },
+    {
+      "id": 98,
+      "ns": "agent-teams",
+      "text": "[team:t1] publisher->review: {\"review\": \"done\", \"score\": 8.5, \"issues\": []}",
+      "salience": 1.27,
+      "t": "2026-12-07 18:58:23"
+    },
+    {
+      "id": 99,
+      "ns": "agent-teams",
+      "text": "[team:t1] publisher->decision: {\"question\": \"publish 'ship a feature'?\", \"approved\": true, \"ballots\": {\"critic\": true, \"planner\": true, \"publisher\": tr",
+      "salience": 1.55,
+      "t": "2026-12-07 18:58:23"
+    },
+    {
+      "id": 100,
+      "ns": "agent-teams",
+      "text": "[team:t1] pipeline 'ship a feature' complete",
+      "salience": 0.8,
+      "t": "2026-12-07 18:58:23"
+    },
+    {
+      "id": 101,
+      "ns": "agent-teams",
+      "text": "[team:t3] publisher->decision: {\"question\": \"risky?\", \"approved\": false, \"ballots\": {\"critic\": false, \"planner\": false, \"publisher\": false}}",
+      "salience": 1.43,
+      "t": "2026-12-07 18:58:23"
+    },
+    {
+      "id": 102,
+      "ns": "daily-expenses",
+      "text": "E51903908|120|food|chai",
+      "salience": 1.0,
+      "t": "2026-12-07 18:58:23"
+    },
+    {
+      "id": 103,
+      "ns": "daily-life",
+      "text": "meal plan 3d saved",
+      "salience": 0.55,
+      "t": "2026-12-07 18:58:23"
+    },
+    {
+      "id": 104,
+      "ns": "daily-life",
+      "text": "travel Murree 4d",
+      "salience": 0.42,
+      "t": "2026-12-07 18:58:23"
+    },
+    {
+      "id": 105,
+      "ns": "study-quiz",
+      "text": "{\"topic\": \"algebra\", \"seed\": 5, \"qs\": [[\"Q1. algebra: 'algebra' ki definition kya hai?\", [\"correct concept\", \"opposite concept\", \"unrelated\", \"partial\"], 1], [\"Q2. algebra: 'algebra' ki definition kya hai?\", [\"correct concept\", \"opposite concept\", \"unrelated\", \"partial\"], 1], [\"Q3. algebra: 'algebra' ki definition kya hai?\", [\"correct concept\", \"opposite concept\", \"unrelated\", \"partial\"], 1]]}",
+      "salience": 1.85,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 106,
+      "ns": "study-log",
+      "text": "Photosynthesis converts sunlight into chemical energy in green plants every day. Chlorophyll absorbs the light energy during daylight hours inside the",
+      "salience": 1.5,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 107,
+      "ns": "study-log",
+      "text": "Basically this is very good and it was made by the team which was selected yesterday by them",
+      "salience": 1.12,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 108,
+      "ns": "cu-macros",
+      "text": "M-904366|t|START",
+      "salience": 0.9,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 109,
+      "ns": "cu-log",
+      "text": "PLAN screenshot for: take screenshot",
+      "salience": 0.47,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 110,
+      "ns": "creative",
+      "text": "logo brief acme fun",
+      "salience": 0.5,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 111,
+      "ns": "creative",
+      "text": "cuesheet epic 2m",
+      "salience": 0.42,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 112,
+      "ns": "creative",
+      "text": "shotlist demo",
+      "salience": 0.25,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 113,
+      "ns": "news-translate",
+      "text": "translate en2ur: hello",
+      "salience": 0.42,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 114,
+      "ns": "news-translate",
+      "text": "translate ur2en: shukriya",
+      "salience": 0.42,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 115,
+      "ns": "a2a-peers",
+      "text": "d32e0f7c|{\"env\": {\"name\": \"peer-x\", \"caps\": [\"search\", \"calc\"], \"ts\": \"18:58:24\"}, \"sig\": \"9b8a9b6ddc5844e2\"}",
+      "salience": 2.0,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 116,
+      "ns": "a2a-peers",
+      "text": "DELEGATE {\"env\": {\"peer\": \"d32e0f7c\", \"task\": {\"desc\": \"fetch\"}, \"expires\": \"2026-12-07 19:28\", \"ticket\": \"28b41875\"}, \"sig\": \"918e60a9d97ed979\"}",
+      "salience": 2.1,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 117,
+      "ns": "enterprise",
+      "text": "[gov] core amended by hassan: {\"a\": false}",
+      "salience": 0.62,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 118,
+      "ns": "domains",
+      "text": "triage: chest pain → 🚨 EMERGENCY",
+      "salience": 0.6,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 119,
+      "ns": "domains",
+      "text": "triage: mild cough → 🟢 ROUTINE",
+      "salience": 0.6,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 120,
+      "ns": "domains",
+      "text": "contract review: 0 categories flagged",
+      "salience": 0.68,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 121,
+      "ns": "domains",
+      "text": "campaign x 100000",
+      "salience": 0.68,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 122,
+      "ns": "domains",
+      "text": "email seq prod",
+      "salience": 0.38,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 123,
+      "ns": "rag-store",
+      "text": "DOC1C1|inline|PSEB registration gives 0.25 percent final tax on freelance IT exports in Pakistan.",
+      "salience": 2.05,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 124,
+      "ns": "enterprise",
+      "text": "[supervisor] task one → alpha",
+      "salience": 0.5,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 125,
+      "ns": "enterprise",
+      "text": "[ws] a wrote s1: {\"k\": 1}",
+      "salience": 0.72,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 126,
+      "ns": "ai-lab",
+      "text": "converted → json (4 chars)",
+      "salience": 0.55,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 127,
+      "ns": "ai-lab",
+      "text": "converted → outline (8 chars)",
+      "salience": 0.55,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 128,
+      "ns": "ai-lab",
+      "text": "ft split: 4/1",
+      "salience": 0.6,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 129,
+      "ns": "ai-lab",
+      "text": "ft dataset: 1 ok, 1 bad",
+      "salience": 0.72,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 130,
+      "ns": "calendar",
+      "text": "EVENT|day651904|540|600|alpha",
+      "salience": 1.23,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 131,
+      "ns": "ai-lab",
+      "text": "triaged 3 mails",
+      "salience": 0.42,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 132,
+      "ns": "ai-lab",
+      "text": "watchtower reviewed",
+      "salience": 0.25,
+      "t": "2026-12-07 18:58:24"
+    },
+    {
+      "id": 133,
+      "ns": "espocrm_test",
+      "text": "EspoCRM test record 1796652559.854914",
+      "salience": 1.12,
+      "t": "2026-12-07 19:09:19"
+    },
+    {
+      "id": 134,
+      "ns": "fa_test",
+      "text": "FastAPI test entry 1796652571.6422963",
+      "salience": 1.12,
+      "t": "2026-12-07 19:09:31"
+    },
+    {
+      "id": 135,
+      "ns": "gk_test",
+      "text": "[garak] Garak test entry 1796652597.7449055",
+      "salience": 1.12,
+      "t": "2026-12-07 19:09:57"
+    },
+    {
+      "id": 136,
+      "ns": "gr_test",
+      "text": "Guardrails AI test entry 1796652626.2543895",
+      "salience": 1.35,
+      "t": "2026-12-07 19:10:26"
+    },
+    {
+      "id": 137,
+      "ns": "hs_test",
+      "text": "Haystack test entry 1796652626.7721832",
+      "salience": 1.12,
+      "t": "2026-12-07 19:10:26"
+    },
+    {
+      "id": 138,
+      "ns": "hfc_test",
+      "text": "HF Agents Course test entry 1796652627.1861727",
+      "salience": 1.48,
+      "t": "2026-12-07 19:10:27"
+    },
+    {
+      "id": 139,
+      "ns": "hl_test",
+      "text": "HumanLayer test entry 91df2c68",
+      "salience": 0.75,
+      "t": "2026-12-07 19:10:33"
+    },
+    {
+      "id": 140,
+      "ns": "kc_test",
+      "text": "[keycloak] Keycloak test entry 1796652638.4516904",
+      "salience": 1.12,
+      "t": "2026-12-07 19:10:38"
+    },
+    {
+      "id": 141,
+      "ns": "lctest",
+      "text": "LangChain test entry 1796652720.0409682",
+      "salience": 1.12,
+      "t": "2026-12-07 19:12:00"
+    },
+    {
+      "id": 142,
+      "ns": "lf_test",
+      "text": "[langfuse] Langfuse test entry 1796652726.5836792",
+      "salience": 1.12,
+      "t": "2026-12-07 19:12:06"
+    },
+    {
+      "id": 143,
+      "ns": "lgtest",
+      "text": "LangGraph test entry 1796652760.042788",
+      "salience": 1.12,
+      "t": "2026-12-07 19:12:40"
+    },
+    {
+      "id": 144,
+      "ns": "li_test",
+      "text": "[llamaindex] LlamaIndex test entry 1796653182.6458414",
+      "salience": 1.12,
+      "t": "2026-12-07 19:19:42"
+    },
+    {
+      "id": 145,
+      "ns": "mcp_test",
+      "text": "MCP test entry 1796653236.8913043",
+      "salience": 1.23,
+      "t": "2026-12-07 19:20:36"
+    },
+    {
+      "id": 146,
+      "ns": "mcp_sdk_test",
+      "text": "MCP Python SDK test entry 1796653239.1440957",
+      "salience": 1.57,
+      "t": "2026-12-07 19:20:39"
+    },
+    {
+      "id": 147,
+      "ns": "msab_test",
+      "text": "MS AI Agents Beginners test entry 1796653479.2009385",
+      "salience": 1.7,
+      "t": "2026-12-07 19:24:39"
+    },
+    {
+      "id": 148,
+      "ns": "n8_test",
+      "text": "n8n test entry 1796653483.4172142",
+      "salience": 1.12,
+      "t": "2026-12-07 19:24:43"
+    },
+    {
+      "id": 149,
+      "ns": "ng_test",
+      "text": "NeMo Guardrails test entry 1796653484.855923",
+      "salience": 1.25,
+      "t": "2026-12-07 19:24:44"
+    },
+    {
+      "id": 150,
+      "ns": "odoo_test",
+      "text": "Odoo test record 1796653496.11193",
+      "salience": 1.12,
+      "t": "2026-12-07 19:24:56"
+    },
+    {
+      "id": 151,
+      "ns": "ol_test",
+      "text": "Ollama test entry 1796653496.4146085",
+      "salience": 1.12,
+      "t": "2026-12-07 19:24:56"
+    },
+    {
+      "id": 152,
+      "ns": "opa_test",
+      "text": "[opa] OPA test entry 1796653498.4818864",
+      "salience": 1.23,
+      "t": "2026-12-07 19:24:58"
+    },
+    {
+      "id": 153,
+      "ns": "ow_test",
+      "text": "[open_webui] Open WebUI test entry 1796653499.1053867",
+      "salience": 1.25,
+      "t": "2026-12-07 19:24:59"
+    },
+    {
+      "id": 154,
+      "ns": "oa_test",
+      "text": "OpenAI Agents SDK test entry 1796653499.4590588",
+      "salience": 1.48,
+      "t": "2026-12-07 19:24:59"
+    },
+    {
+      "id": 155,
+      "ns": "oc_test",
+      "text": "[openai_cookbook] OpenAI Cookbook test entry 1796653500.3942442",
+      "salience": 1.25,
+      "t": "2026-12-07 19:25:00"
+    },
+    {
+      "id": 156,
+      "ns": "oh_test",
+      "text": "OpenHands test entry 1796653507.0782847",
+      "salience": 1.12,
+      "t": "2026-12-07 19:25:07"
+    },
+    {
+      "id": 157,
+      "ns": "pv_test",
+      "text": "[pgvector] pgvector test entry 1796653539.7185073",
+      "salience": 1.12,
+      "t": "2026-12-07 19:25:39"
+    },
+    {
+      "id": 158,
+      "ns": "pai_test",
+      "text": "Pydantic AI test entry 1796653685.7057183",
+      "salience": 1.35,
+      "t": "2026-12-07 19:28:05"
+    },
+    {
+      "id": 159,
+      "ns": "pytrec_eval_test",
+      "text": "pytrec_eval test record 1796653686.5937405",
+      "salience": 1.25,
+      "t": "2026-12-07 19:28:06"
+    },
+    {
+      "id": 160,
+      "ns": "qd_test",
+      "text": "Qdrant test entry 1796653686.633866",
+      "salience": 1.12,
+      "t": "2026-12-07 19:28:06"
+    },
+    {
+      "id": 161,
+      "ns": "ranx_test",
+      "text": "ranx test record 1796653718.049393",
+      "salience": 1.12,
+      "t": "2026-12-07 19:28:38"
+    },
+    {
+      "id": 162,
+      "ns": "sm_test",
+      "text": "smolagents test entry 1796654339.2328248",
+      "salience": 1.12,
+      "t": "2026-12-07 19:38:59"
+    },
+    {
+      "id": 163,
+      "ns": "suitecrm_test",
+      "text": "SuiteCRM test record 1796654340.4872482",
+      "salience": 1.12,
+      "t": "2026-12-07 19:39:00"
+    },
+    {
+      "id": 164,
+      "ns": "aftest",
+      "text": "Agent Framework test entry 1796654358.2312992",
+      "salience": 1.25,
+      "t": "2026-12-07 19:39:18"
+    },
+    {
+      "id": 165,
+      "ns": "ac_test",
+      "text": "[anthropic_cookbook] Anthropic Cookbook test entry 1796654398.0397239",
+      "salience": 1.25,
+      "t": "2026-12-07 19:39:58"
+    },
+    {
+      "id": 166,
+      "ns": "ap_test",
+      "text": "[arize_phoenix] Arize Phoenix test entry 1796654651.8371453",
+      "salience": 1.25,
+      "t": "2026-12-07 19:44:11"
+    },
+    {
+      "id": 167,
+      "ns": "agtest",
+      "text": "[autogen] AutoGen test entry 1796654652.031868",
+      "salience": 1.12,
+      "t": "2026-12-07 19:44:12"
+    },
+    {
+      "id": 168,
+      "ns": "ag_test",
+      "text": "AutoGPT test entry 1796654661.0937665",
+      "salience": 1.12,
+      "t": "2026-12-07 19:44:21"
+    },
+    {
+      "id": 169,
+      "ns": "aw_test",
+      "text": "Awesome AI Agents test 1796654661.1695576",
+      "salience": 1.35,
+      "t": "2026-12-07 19:44:21"
+    },
+    {
+      "id": 170,
+      "ns": "awl_test",
+      "text": "Awesome LangChain test 1796654661.1959746",
+      "salience": 1.12,
+      "t": "2026-12-07 19:44:21"
+    },
+    {
+      "id": 171,
+      "ns": "awla_test",
+      "text": "Awesome LLM Apps test 1796654661.2201986",
+      "salience": 1.35,
+      "t": "2026-12-07 19:44:21"
+    },
+    {
+      "id": 172,
+      "ns": "awm_test",
+      "text": "Awesome MCP test 1796654661.2505972",
+      "salience": 1.23,
+      "t": "2026-12-07 19:44:21"
+    },
+    {
+      "id": 173,
+      "ns": "cb_test",
+      "text": "[casbin] Casbin test entry 1796654700.144245",
+      "salience": 1.12,
+      "t": "2026-12-07 19:45:00"
+    },
+    {
+      "id": 174,
+      "ns": "ce_test",
+      "text": "Celery test entry 1796654703.336603",
+      "salience": 1.12,
+      "t": "2026-12-07 19:45:03"
+    },
+    {
+      "id": 175,
+      "ns": "ch_test",
+      "text": "[chroma] Chroma test entry 1796654704.0473864",
+      "salience": 1.12,
+      "t": "2026-12-07 19:45:04"
+    },
+    {
+      "id": 176,
+      "ns": "crtest",
+      "text": "CrewAI test entry 1796654815.162871",
+      "salience": 1.12,
+      "t": "2026-12-07 19:46:55"
+    },
+    {
+      "id": 177,
+      "ns": "crm_test",
+      "text": "Frappe CRM test record 1796654820.7625458",
+      "salience": 1.35,
+      "t": "2026-12-07 19:47:00"
+    },
+    {
+      "id": 178,
+      "ns": "dy_test",
+      "text": "Dify test entry 1796655038.9853563",
+      "salience": 1.12,
+      "t": "2026-12-07 19:50:39"
+    },
+    {
+      "id": 179,
+      "ns": "espocrm_test",
+      "text": "EspoCRM test record 1796655530.3238044",
+      "salience": 1.12,
+      "t": "2026-12-07 19:58:50"
+    },
+    {
+      "id": 180,
+      "ns": "fa_test",
+      "text": "FastAPI test entry 1796655536.5374475",
+      "salience": 1.12,
+      "t": "2026-12-07 19:58:56"
+    },
+    {
+      "id": 181,
+      "ns": "gk_test",
+      "text": "[garak] Garak test entry 1796655552.9680846",
+      "salience": 1.12,
+      "t": "2026-12-07 19:59:12"
+    },
+    {
+      "id": 182,
+      "ns": "gr_test",
+      "text": "Guardrails AI test entry 1796655569.692457",
+      "salience": 1.35,
+      "t": "2026-12-07 19:59:29"
+    },
+    {
+      "id": 183,
+      "ns": "hs_test",
+      "text": "Haystack test entry 1796655569.9559484",
+      "salience": 1.12,
+      "t": "2026-12-07 19:59:29"
+    },
+    {
+      "id": 184,
+      "ns": "hfc_test",
+      "text": "HF Agents Course test entry 1796655570.10954",
+      "salience": 1.48,
+      "t": "2026-12-07 19:59:30"
+    },
+    {
+      "id": 185,
+      "ns": "hl_test",
+      "text": "HumanLayer test entry 1b1facf0",
+      "salience": 0.65,
+      "t": "2026-12-07 19:59:32"
+    },
+    {
+      "id": 186,
+      "ns": "kc_test",
+      "text": "[keycloak] Keycloak test entry 1796655574.4119823",
+      "salience": 1.12,
+      "t": "2026-12-07 19:59:34"
+    },
+    {
+      "id": 187,
+      "ns": "lctest",
+      "text": "LangChain test entry 1796655622.328475",
+      "salience": 1.12,
+      "t": "2026-12-07 20:00:22"
+    },
+    {
+      "id": 188,
+      "ns": "lf_test",
+      "text": "[langfuse] Langfuse test entry 1796655640.0520942",
+      "salience": 1.12,
+      "t": "2026-12-07 20:00:40"
+    },
+    {
+      "id": 189,
+      "ns": "lgtest",
+      "text": "LangGraph test entry 1796655649.2404072",
+      "salience": 1.12,
+      "t": "2026-12-07 20:00:49"
+    },
+    {
+      "id": 190,
+      "ns": "li_test",
+      "text": "[llamaindex] LlamaIndex test entry 1796655838.312156",
+      "salience": 1.12,
+      "t": "2026-12-07 20:03:58"
+    },
+    {
+      "id": 191,
+      "ns": "mcp_test",
+      "text": "MCP test entry 1796655855.8833106",
+      "salience": 1.23,
+      "t": "2026-12-07 20:04:15"
+    },
+    {
+      "id": 192,
+      "ns": "mcp_sdk_test",
+      "text": "MCP Python SDK test entry 1796655857.919677",
+      "salience": 1.57,
+      "t": "2026-12-07 20:04:17"
+    },
+    {
+      "id": 193,
+      "ns": "msab_test",
+      "text": "MS AI Agents Beginners test entry 1796656196.7462592",
+      "salience": 1.7,
+      "t": "2026-12-07 20:09:56"
+    },
+    {
+      "id": 194,
+      "ns": "n8_test",
+      "text": "n8n test entry 1796656197.7138271",
+      "salience": 1.12,
+      "t": "2026-12-07 20:09:57"
+    },
+    {
+      "id": 195,
+      "ns": "ng_test",
+      "text": "NeMo Guardrails test entry 1796656198.4649372",
+      "salience": 1.25,
+      "t": "2026-12-07 20:09:58"
+    },
+    {
+      "id": 196,
+      "ns": "odoo_test",
+      "text": "Odoo test record 1796656205.398368",
+      "salience": 1.12,
+      "t": "2026-12-07 20:10:05"
+    },
+    {
+      "id": 197,
+      "ns": "ol_test",
+      "text": "Ollama test entry 1796656205.43948",
+      "salience": 1.12,
+      "t": "2026-12-07 20:10:05"
+    },
+    {
+      "id": 198,
+      "ns": "opa_test",
+      "text": "[opa] OPA test entry 1796656206.1566775",
+      "salience": 1.23,
+      "t": "2026-12-07 20:10:06"
+    },
+    {
+      "id": 199,
+      "ns": "ow_test",
+      "text": "[open_webui] Open WebUI test entry 1796656206.2738888",
+      "salience": 1.25,
+      "t": "2026-12-07 20:10:06"
+    },
+    {
+      "id": 200,
+      "ns": "oa_test",
+      "text": "OpenAI Agents SDK test entry 1796656206.3978448",
+      "salience": 1.48,
+      "t": "2026-12-07 20:10:06"
+    },
+    {
+      "id": 201,
+      "ns": "oc_test",
+      "text": "[openai_cookbook] OpenAI Cookbook test entry 1796656206.5094223",
+      "salience": 1.25,
+      "t": "2026-12-07 20:10:06"
+    },
+    {
+      "id": 202,
+      "ns": "oh_test",
+      "text": "OpenHands test entry 1796656214.145702",
+      "salience": 1.12,
+      "t": "2026-12-07 20:10:14"
+    },
+    {
+      "id": 203,
+      "ns": "pv_test",
+      "text": "[pgvector] pgvector test entry 1796656227.411114",
+      "salience": 1.12,
+      "t": "2026-12-07 20:10:27"
+    },
+    {
+      "id": 204,
+      "ns": "pai_test",
+      "text": "Pydantic AI test entry 1796656303.928711",
+      "salience": 1.35,
+      "t": "2026-12-07 20:11:43"
+    },
+    {
+      "id": 205,
+      "ns": "pytrec_eval_test",
+      "text": "pytrec_eval test record 1796656304.2778902",
+      "salience": 1.25,
+      "t": "2026-12-07 20:11:44"
+    },
+    {
+      "id": 206,
+      "ns": "qd_test",
+      "text": "Qdrant test entry 1796656304.3110223",
+      "salience": 1.12,
+      "t": "2026-12-07 20:11:44"
+    },
+    {
+      "id": 207,
+      "ns": "ranx_test",
+      "text": "ranx test record 1796656312.2619183",
+      "salience": 1.12,
+      "t": "2026-12-07 20:11:52"
+    },
+    {
+      "id": 208,
+      "ns": "sm_test",
+      "text": "smolagents test entry 1796656460.771374",
+      "salience": 1.12,
+      "t": "2026-12-07 20:14:20"
+    },
+    {
+      "id": 209,
+      "ns": "suitecrm_test",
+      "text": "SuiteCRM test record 1796656461.1289618",
+      "salience": 1.12,
+      "t": "2026-12-07 20:14:21"
+    },
+    {
+      "id": 210,
+      "ns": "aftest",
+      "text": "Agent Framework test entry 1796656652.9493372",
+      "salience": 1.25,
+      "t": "2026-12-07 20:17:32"
+    },
+    {
+      "id": 211,
+      "ns": "ac_test",
+      "text": "[anthropic_cookbook] Anthropic Cookbook test entry 1796656658.4800355",
+      "salience": 1.25,
+      "t": "2026-12-07 20:17:38"
+    },
+    {
+      "id": 212,
+      "ns": "tm_test",
+      "text": "[temporal] Temporal test entry 1796656681.6560774",
+      "salience": 1.12,
+      "t": "2026-12-07 20:18:01"
+    },
+    {
+      "id": 213,
+      "ns": "ap_test",
+      "text": "[arize_phoenix] Arize Phoenix test entry 1796656710.6476803",
+      "salience": 1.25,
+      "t": "2026-12-07 20:18:30"
+    },
+    {
+      "id": 214,
+      "ns": "agtest",
+      "text": "[autogen] AutoGen test entry 1796656710.737952",
+      "salience": 1.12,
+      "t": "2026-12-07 20:18:30"
+    },
+    {
+      "id": 215,
+      "ns": "ag_test",
+      "text": "AutoGPT test entry 1796656718.3689888",
+      "salience": 1.12,
+      "t": "2026-12-07 20:18:38"
+    },
+    {
+      "id": 216,
+      "ns": "aw_test",
+      "text": "Awesome AI Agents test 1796656718.6448011",
+      "salience": 1.35,
+      "t": "2026-12-07 20:18:38"
+    },
+    {
+      "id": 217,
+      "ns": "awl_test",
+      "text": "Awesome LangChain test 1796656718.684181",
+      "salience": 1.12,
+      "t": "2026-12-07 20:18:38"
+    },
+    {
+      "id": 218,
+      "ns": "awla_test",
+      "text": "Awesome LLM Apps test 1796656718.78621",
+      "salience": 1.35,
+      "t": "2026-12-07 20:18:38"
+    },
+    {
+      "id": 219,
+      "ns": "awm_test",
+      "text": "Awesome MCP test 1796656718.8989289",
+      "salience": 1.23,
+      "t": "2026-12-07 20:18:38"
+    },
+    {
+      "id": 220,
+      "ns": "cb_test",
+      "text": "[casbin] Casbin test entry 1796656743.6806302",
+      "salience": 1.12,
+      "t": "2026-12-07 20:19:03"
+    },
+    {
+      "id": 221,
+      "ns": "ce_test",
+      "text": "Celery test entry 1796656744.7264493",
+      "salience": 1.12,
+      "t": "2026-12-07 20:19:04"
+    },
+    {
+      "id": 222,
+      "ns": "ch_test",
+      "text": "[chroma] Chroma test entry 1796656745.163624",
+      "salience": 1.12,
+      "t": "2026-12-07 20:19:05"
+    },
+    {
+      "id": 223,
+      "ns": "daily-expenses",
+      "text": "E56800781|120|food|chai",
+      "salience": 1.0,
+      "t": "2026-12-07 20:20:00"
+    },
+    {
+      "id": 224,
+      "ns": "cu-macros",
+      "text": "M-800809|t|START",
+      "salience": 0.9,
+      "t": "2026-12-07 20:20:00"
+    },
+    {
+      "id": 225,
+      "ns": "a2a-peers",
+      "text": "ddda9cde|{\"env\": {\"name\": \"peer-x\", \"caps\": [\"search\", \"calc\"], \"ts\": \"20:20:00\"}, \"sig\": \"5abef33370a27c6f\"}",
+      "salience": 2.0,
+      "t": "2026-12-07 20:20:00"
+    },
+    {
+      "id": 226,
+      "ns": "a2a-peers",
+      "text": "DELEGATE {\"env\": {\"peer\": \"ddda9cde\", \"task\": {\"desc\": \"fetch\"}, \"expires\": \"2026-12-07 20:50\", \"ticket\": \"e13cbeb1\"}, \"sig\": \"a3b93c9adca4f552\"}",
+      "salience": 2.1,
+      "t": "2026-12-07 20:20:00"
+    },
+    {
+      "id": 227,
+      "ns": "calendar",
+      "text": "EVENT|day656800|540|600|alpha",
+      "salience": 1.23,
+      "t": "2026-12-07 20:20:00"
+    },
+    {
+      "id": 228,
+      "ns": "crtest",
+      "text": "CrewAI test entry 1796656812.6753495",
+      "salience": 1.12,
+      "t": "2026-12-07 20:20:12"
+    },
+    {
+      "id": 229,
+      "ns": "crm_test",
+      "text": "Frappe CRM test record 1796656816.1690738",
+      "salience": 1.35,
+      "t": "2026-12-07 20:20:16"
+    },
+    {
+      "id": 230,
+      "ns": "dy_test",
+      "text": "Dify test entry 1796656862.6010768",
+      "salience": 1.12,
+      "t": "2026-12-07 20:21:02"
+    },
+    {
+      "id": 231,
+      "ns": "espocrm_test",
+      "text": "EspoCRM test record 1796657054.4531019",
+      "salience": 1.12,
+      "t": "2026-12-07 20:24:14"
+    },
+    {
+      "id": 232,
+      "ns": "fa_test",
+      "text": "FastAPI test entry 1796657058.642894",
+      "salience": 1.12,
+      "t": "2026-12-07 20:24:18"
+    },
+    {
+      "id": 233,
+      "ns": "gk_test",
+      "text": "[garak] Garak test entry 1796657071.5648918",
+      "salience": 1.12,
+      "t": "2026-12-07 20:24:31"
+    },
+    {
+      "id": 234,
+      "ns": "gr_test",
+      "text": "Guardrails AI test entry 1796657080.7628891",
+      "salience": 1.35,
+      "t": "2026-12-07 20:24:40"
+    },
+    {
+      "id": 235,
+      "ns": "hs_test",
+      "text": "Haystack test entry 1796657080.9471452",
+      "salience": 1.12,
+      "t": "2026-12-07 20:24:40"
+    },
+    {
+      "id": 236,
+      "ns": "hfc_test",
+      "text": "HF Agents Course test entry 1796657081.0428822",
+      "salience": 1.48,
+      "t": "2026-12-07 20:24:41"
+    },
+    {
+      "id": 237,
+      "ns": "hl_test",
+      "text": "HumanLayer test entry ea19b161",
+      "salience": 0.75,
+      "t": "2026-12-07 20:24:42"
+    },
+    {
+      "id": 238,
+      "ns": "kc_test",
+      "text": "[keycloak] Keycloak test entry 1796657083.5452979",
+      "salience": 1.12,
+      "t": "2026-12-07 20:24:43"
+    },
+    {
+      "id": 239,
+      "ns": "lctest",
+      "text": "LangChain test entry 1796657097.7313614",
+      "salience": 1.12,
+      "t": "2026-12-07 20:24:57"
+    },
+    {
+      "id": 240,
+      "ns": "lf_test",
+      "text": "[langfuse] Langfuse test entry 1796657098.5187302",
+      "salience": 1.12,
+      "t": "2026-12-07 20:24:58"
+    },
+    {
+      "id": 241,
+      "ns": "lgtest",
+      "text": "LangGraph test entry 1796657106.4928012",
+      "salience": 1.12,
+      "t": "2026-12-07 20:25:06"
+    },
+    {
+      "id": 242,
+      "ns": "li_test",
+      "text": "[llamaindex] LlamaIndex test entry 1796657214.6907694",
+      "salience": 1.12,
+      "t": "2026-12-07 20:26:54"
+    },
+    {
+      "id": 243,
+      "ns": "mcp_test",
+      "text": "MCP test entry 1796657218.6116939",
+      "salience": 1.23,
+      "t": "2026-12-07 20:26:58"
+    },
+    {
+      "id": 244,
+      "ns": "mcp_sdk_test",
+      "text": "MCP Python SDK test entry 1796657219.2335835",
+      "salience": 1.57,
+      "t": "2026-12-07 20:26:59"
+    },
+    {
+      "id": 245,
+      "ns": "msab_test",
+      "text": "MS AI Agents Beginners test entry 1796657240.6188514",
+      "salience": 1.7,
+      "t": "2026-12-07 20:27:20"
+    },
+    {
+      "id": 246,
+      "ns": "n8_test",
+      "text": "n8n test entry 1796657241.177134",
+      "salience": 1.12,
+      "t": "2026-12-07 20:27:21"
+    },
+    {
+      "id": 247,
+      "ns": "ng_test",
+      "text": "NeMo Guardrails test entry 1796657241.4134371",
+      "salience": 1.25,
+      "t": "2026-12-07 20:27:21"
+    },
+    {
+      "id": 248,
+      "ns": "odoo_test",
+      "text": "Odoo test record 1796657244.47897",
+      "salience": 1.12,
+      "t": "2026-12-07 20:27:24"
+    },
+    {
+      "id": 249,
+      "ns": "ol_test",
+      "text": "Ollama test entry 1796657244.5177045",
+      "salience": 1.12,
+      "t": "2026-12-07 20:27:24"
+    },
+    {
+      "id": 250,
+      "ns": "opa_test",
+      "text": "[opa] OPA test entry 1796657244.9445388",
+      "salience": 1.23,
+      "t": "2026-12-07 20:27:24"
+    },
+    {
+      "id": 251,
+      "ns": "ow_test",
+      "text": "[open_webui] Open WebUI test entry 1796657244.9868424",
+      "salience": 1.25,
+      "t": "2026-12-07 20:27:24"
+    },
+    {
+      "id": 252,
+      "ns": "oa_test",
+      "text": "OpenAI Agents SDK test entry 1796657245.0276067",
+      "salience": 1.48,
+      "t": "2026-12-07 20:27:25"
+    },
+    {
+      "id": 253,
+      "ns": "oc_test",
+      "text": "[openai_cookbook] OpenAI Cookbook test entry 1796657245.068965",
+      "salience": 1.25,
+      "t": "2026-12-07 20:27:25"
+    },
+    {
+      "id": 254,
+      "ns": "oh_test",
+      "text": "OpenHands test entry 1796657250.2330122",
+      "salience": 1.12,
+      "t": "2026-12-07 20:27:30"
+    },
+    {
+      "id": 255,
+      "ns": "pv_test",
+      "text": "[pgvector] pgvector test entry 1796657257.040646",
+      "salience": 1.12,
+      "t": "2026-12-07 20:27:37"
+    },
+    {
+      "id": 256,
+      "ns": "pai_test",
+      "text": "Pydantic AI test entry 1796657261.6017768",
+      "salience": 1.35,
+      "t": "2026-12-07 20:27:41"
+    },
+    {
+      "id": 257,
+      "ns": "pytrec_eval_test",
+      "text": "pytrec_eval test record 1796657261.804397",
+      "salience": 1.25,
+      "t": "2026-12-07 20:27:41"
+    },
+    {
+      "id": 258,
+      "ns": "qd_test",
+      "text": "Qdrant test entry 1796657261.8219748",
+      "salience": 1.12,
+      "t": "2026-12-07 20:27:41"
+    },
+    {
+      "id": 259,
+      "ns": "ranx_test",
+      "text": "ranx test record 1796657265.130846",
+      "salience": 1.12,
+      "t": "2026-12-07 20:27:45"
+    },
+    {
+      "id": 260,
+      "ns": "sm_test",
+      "text": "smolagents test entry 1796657332.5477006",
+      "salience": 1.12,
+      "t": "2026-12-07 20:28:52"
+    },
+    {
+      "id": 261,
+      "ns": "suitecrm_test",
+      "text": "SuiteCRM test record 1796657332.718153",
+      "salience": 1.12,
+      "t": "2026-12-07 20:28:52"
+    },
+    {
+      "id": 262,
+      "ns": "tm_test",
+      "text": "[temporal] Temporal test entry 1796657502.3709962",
+      "salience": 1.12,
+      "t": "2026-12-07 20:31:42"
+    },
+    {
+      "id": 263,
+      "ns": "daily-expenses",
+      "text": "E57539617|120|food|chai",
+      "salience": 1.0,
+      "t": "2026-12-07 20:32:19"
+    },
+    {
+      "id": 264,
+      "ns": "cu-macros",
+      "text": "M-539643|t|START",
+      "salience": 0.9,
+      "t": "2026-12-07 20:32:19"
+    },
+    {
+      "id": 265,
+      "ns": "a2a-peers",
+      "text": "85dc8477|{\"env\": {\"name\": \"peer-x\", \"caps\": [\"search\", \"calc\"], \"ts\": \"20:32:19\"}, \"sig\": \"9bdc135a1f0a2666\"}",
+      "salience": 2.0,
+      "t": "2026-12-07 20:32:19"
+    },
+    {
+      "id": 266,
+      "ns": "a2a-peers",
+      "text": "DELEGATE {\"env\": {\"peer\": \"85dc8477\", \"task\": {\"desc\": \"fetch\"}, \"expires\": \"2026-12-07 21:02\", \"ticket\": \"994b5da9\"}, \"sig\": \"9c0566c8680761c2\"}",
+      "salience": 2.1,
+      "t": "2026-12-07 20:32:19"
+    },
+    {
+      "id": 267,
+      "ns": "calendar",
+      "text": "EVENT|day657539|540|600|alpha",
+      "salience": 1.23,
+      "t": "2026-12-07 20:32:19"
+    }
+  ],
+  "next_id": 268
+}

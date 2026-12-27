@@ -1,0 +1,6 @@
+[
+ {
+  "test": "test_full_issue_lifecycle (tests.test_kata_integration.KataIntegrationTests.test_full_issue_lifecycle)",
+  "kind": "AssertionError: None != 'closed'"
+ }
+]

@@ -1,0 +1,548 @@
+{
+ "made": [
+  {
+   "slug": "AKMessi__rlm-paper-implementation",
+   "mod": "memrepo_akmessi_rlm_paper_implementation",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "AgentBrainHQ__agentbrain-benchmarks",
+   "mod": "memrepo_agentbrainhq_agentbrain_benchmarks",
+   "license": "MIT",
+   "style": "data"
+  },
+  {
+   "slug": "Agripp87__memoria_mcp",
+   "mod": "memrepo_agripp87_memoria_mcp",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "AlekseiMarchenko__agent-memory-benchmark",
+   "mod": "memrepo_alekseimarchenko_agent_memory_benchmark",
+   "license": "Apache-2.0",
+   "style": "data"
+  },
+  {
+   "slug": "BAI-LAB__MemoryOS",
+   "mod": "memrepo_bai_lab_memoryos",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "CaviraOSS__LongMemory",
+   "mod": "memrepo_caviraoss_longmemory",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "EfficientContext__ContextPilot",
+   "mod": "memrepo_efficientcontext_contextpilot",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "EverMind-AI__EverMemOS",
+   "mod": "memrepo_evermind_ai_evermemos",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "Felo-Inc__memclaw",
+   "mod": "memrepo_felo_inc_memclaw",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "Gentleman-Programming__engram",
+   "mod": "memrepo_gentleman_programming_engram",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "Glitch-Cat-Club__graph-memory-starter",
+   "mod": "memrepo_glitch_cat_club_graph_memory_starter",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "GuyMannDude__mnemo-cortex",
+   "mod": "memrepo_guymanndude_mnemo_cortex",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "HUST-AI-HYZ__MemoryAgentBench",
+   "mod": "memrepo_hust_ai_hyz_memoryagentbench",
+   "license": "MIT",
+   "style": "data"
+  },
+  {
+   "slug": "IAAR-Shanghai__Awesome-AI-Memory",
+   "mod": "memrepo_iaar_shanghai_awesome_ai_memory",
+   "license": "Apache-2.0",
+   "style": "data"
+  },
+  {
+   "slug": "MemMachine__MemMachine",
+   "mod": "memrepo_memmachine_memmachine",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "MemPalace__mempalace",
+   "mod": "memrepo_mempalace_mempalace",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "MemTensor__MemOS",
+   "mod": "memrepo_memtensor_memos",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "Mimir__mimir",
+   "mod": "memrepo_mimir_mimir",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "ModernRelay__omnigraph",
+   "mod": "memrepo_modernrelay_omnigraph",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "NirDiamant__Agent_Memory_Techniques",
+   "mod": "memrepo_nirdiamant_agent_memory_techniques",
+   "license": "Apache-2.0",
+   "style": "data"
+  },
+  {
+   "slug": "Open330__context-compress",
+   "mod": "memrepo_open330_context_compress",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "PFCLEEAI__efficient-context-RAG",
+   "mod": "memrepo_pfcleeai_efficient_context_rag",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "Puppyone__puppyone",
+   "mod": "memrepo_puppyone_puppyone",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "Sahil-SS9__Toolaria",
+   "mod": "memrepo_sahil_ss9_toolaria",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "SeokwonJung-Jay__MEME-public",
+   "mod": "memrepo_seokwonjung_jay_meme_public",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "SuanmoSuanyangTechnology__MemoryBear",
+   "mod": "memrepo_suanmosuanyangtechnology_memorybear",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "Taha-azizi__contextpress",
+   "mod": "memrepo_taha_azizi_contextpress",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "TeleAI-UAGI__Awesome-Agent-Memory",
+   "mod": "memrepo_teleai_uagi_awesome_agent_memory",
+   "license": "Apache-2.0",
+   "style": "data"
+  },
+  {
+   "slug": "Tencent__TencentDB-Agent-Memory",
+   "mod": "memrepo_tencent_tencentdb_agent_memory",
+   "license": "OTHER",
+   "style": "cli"
+  },
+  {
+   "slug": "Ultracontext__ultracontext",
+   "mod": "memrepo_ultracontext_ultracontext",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "Wellux__awesome-agent-memory",
+   "mod": "memrepo_wellux_awesome_agent_memory",
+   "license": "CC0-1.0",
+   "style": "data"
+  },
+  {
+   "slug": "agent-memory-atlas-archive__codexofc--kept",
+   "mod": "memrepo_agent_memory_atlas_archive_codexofc_kept",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "agentic-box__memora",
+   "mod": "memrepo_agentic_box_memora",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "agentscope-ai__ReMe",
+   "mod": "memrepo_agentscope_ai_reme",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "akitaonrails__ai-memory",
+   "mod": "memrepo_akitaonrails_ai_memory",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "backnotprop__prompt-tower",
+   "mod": "memrepo_backnotprop_prompt_tower",
+   "license": "AGPL-3.0",
+   "style": "cli"
+  },
+  {
+   "slug": "basicmachines-co__basic-memory",
+   "mod": "memrepo_basicmachines_co_basic_memory",
+   "license": "AGPL-3.0",
+   "style": "cli"
+  },
+  {
+   "slug": "cumabozkurt__super-agent-memory",
+   "mod": "memrepo_cumabozkurt_super_agent_memory",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "doobidoo__mcp-memory-service",
+   "mod": "memrepo_doobidoo_mcp_memory_service",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "garrytan__gbrain",
+   "mod": "memrepo_garrytan_gbrain",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "getzep__graphiti",
+   "mod": "memrepo_getzep_graphiti",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "getzep__zep",
+   "mod": "memrepo_getzep_zep",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "gingugu__gingugu",
+   "mod": "memrepo_gingugu_gingugu",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "hrrrb408__lm-memory",
+   "mod": "memrepo_hrrrb408_lm_memory",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "jia-gao__leanctx",
+   "mod": "memrepo_jia_gao_leanctx",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "langchain-ai__langmem",
+   "mod": "memrepo_langchain_ai_langmem",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "letta-ai__letta_fixed",
+   "mod": "memrepo_letta_ai_letta_fixed",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "liliang-cn__cortexdb",
+   "mod": "memrepo_liliang_cn_cortexdb",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "mem0ai__mem0",
+   "mod": "memrepo_mem0ai_mem0",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "mksglu__context-mode",
+   "mod": "memrepo_mksglu_context_mode",
+   "license": "OTHER",
+   "style": "cli"
+  },
+  {
+   "slug": "mnemoverse__mcp-memory-server",
+   "mod": "memrepo_mnemoverse_mcp_memory_server",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "moorcheh-ai__memanto",
+   "mod": "memrepo_moorcheh_ai_memanto",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "oceanbase__PowerMem",
+   "mod": "memrepo_oceanbase_powermem",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "omega-memory__omega-memory",
+   "mod": "memrepo_omega_memory_omega_memory",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "plastic-labs__honcho",
+   "mod": "memrepo_plastic_labs_honcho",
+   "license": "AGPL-3.0",
+   "style": "cli"
+  },
+  {
+   "slug": "plur-ai__plur",
+   "mod": "memrepo_plur_ai_plur",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "qhjqhj00__memorag",
+   "mod": "memrepo_qhjqhj00_memorag",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "qualixar__superlocalmemory",
+   "mod": "memrepo_qualixar_superlocalmemory",
+   "license": "AGPL-3.0",
+   "style": "cli"
+  },
+  {
+   "slug": "ragePolpette__llm-memory",
+   "mod": "memrepo_ragepolpette_llm_memory",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "ranxianglei__billion-context",
+   "mod": "memrepo_ranxianglei_billion_context",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "remete618__widemem-ai",
+   "mod": "memrepo_remete618_widemem_ai",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "runtimenoteslabs__memory-layer",
+   "mod": "memrepo_runtimenoteslabs_memory_layer",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "sachitrafa__cognitive-ai-memory",
+   "mod": "memrepo_sachitrafa_cognitive_ai_memory",
+   "license": "OTHER",
+   "style": "cli"
+  },
+  {
+   "slug": "shaneholloman__mcp-knowledge-graph",
+   "mod": "memrepo_shaneholloman_mcp_knowledge_graph",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "skynetcmd__m3-memory",
+   "mod": "memrepo_skynetcmd_m3_memory",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "sujingkpo__dsh-smart-compact",
+   "mod": "memrepo_sujingkpo_dsh_smart_compact",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "supermemoryai__supermemory",
+   "mod": "memrepo_supermemoryai_supermemory",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "theprodsde__agent-memory-sdk",
+   "mod": "memrepo_theprodsde_agent_memory_sdk",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "tonydzi__Awesome-Agent-Memory",
+   "mod": "memrepo_tonydzi_awesome_agent_memory",
+   "license": "Apache-2.0",
+   "style": "data"
+  },
+  {
+   "slug": "topoteretes__awesome-ai-memory",
+   "mod": "memrepo_topoteretes_awesome_ai_memory",
+   "license": "Apache-2.0",
+   "style": "data"
+  },
+  {
+   "slug": "topoteretes__cognee",
+   "mod": "memrepo_topoteretes_cognee",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "topoteretes__cognee-integrations",
+   "mod": "memrepo_topoteretes_cognee_integrations",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "trustgraph-ai__trustgraph",
+   "mod": "memrepo_trustgraph_ai_trustgraph",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "tuancookiez-hub__HyAtlas-Memory",
+   "mod": "memrepo_tuancookiez_hub_hyatlas_memory",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "vbfs__agent-memory-store",
+   "mod": "memrepo_vbfs_agent_memory_store",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "vectorize-io__hindsight",
+   "mod": "memrepo_vectorize_io_hindsight",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "volcengine__OpenViking",
+   "mod": "memrepo_volcengine_openviking",
+   "license": "AGPL-3.0",
+   "style": "cli"
+  },
+  {
+   "slug": "wangyu-ustc__MemoryLLM",
+   "mod": "memrepo_wangyu_ustc_memoryllm",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "yantrikos__yantrikdb-server",
+   "mod": "memrepo_yantrikos_yantrikdb_server",
+   "license": "Apache-2.0",
+   "style": "cli"
+  },
+  {
+   "slug": "ylc0919__graph-memory",
+   "mod": "memrepo_ylc0919_graph_memory",
+   "license": "MIT",
+   "style": "cli"
+  },
+  {
+   "slug": "zensation-ai__zenbrain",
+   "mod": "memrepo_zensation_ai_zenbrain",
+   "license": "Apache-2.0",
+   "style": "cli"
+  }
+ ],
+ "blocked": [
+  {
+   "slug": "Compartment__compartment",
+   "license": "NONE"
+  },
+  {
+   "slug": "MemTensor__memmy-agent",
+   "license": "NONE"
+  },
+  {
+   "slug": "ReinerBRO__HeLa-Mem",
+   "license": "NONE"
+  },
+  {
+   "slug": "Snseam__awesome-agent-memory",
+   "license": "NONE"
+  },
+  {
+   "slug": "ZexueHe__MemoryArena",
+   "license": "NONE"
+  },
+  {
+   "slug": "andreahaku__llm_memory_mcp",
+   "license": "NONE"
+  },
+  {
+   "slug": "danja__semem",
+   "license": "NONE"
+  },
+  {
+   "slug": "genglinliu__PMBench",
+   "license": "NONE"
+  },
+  {
+   "slug": "growth-kinetics__diffmem",
+   "license": "NONE"
+  },
+  {
+   "slug": "mem0ai__dolphinbench",
+   "license": "NONE"
+  },
+  {
+   "slug": "menik1126__ParallelComp",
+   "license": "NONE"
+  },
+  {
+   "slug": "screenpipe__screenpipe",
+   "license": "NONE"
+  },
+  {
+   "slug": "thu-coai__Glyph",
+   "license": "NONE"
+  },
+  {
+   "slug": "vectorize-io__agent-memory-benchmark",
+   "license": "NONE"
+  }
+ ]
+}

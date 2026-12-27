@@ -1,0 +1,251 @@
+[
+ {
+  "tool": "create_agent_simulation",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "agent1_role",
+   "agent2_role",
+   "task"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "camel helper: create_agent_simulation."
+ },
+ {
+  "tool": "create_babyagent_task",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "goal"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "babyagi helper: create_babyagent_task."
+ },
+ {
+  "tool": "create_software_company",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "role_assignment"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "metagpt helper: create_software_company."
+ },
+ {
+  "tool": "solve_issue",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "issue_number",
+   "repo"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "swe_agent helper: solve_issue."
+ },
+ {
+  "tool": "create_aider_session",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "repo_path",
+   "task"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "aider helper: create_aider_session."
+ },
+ {
+  "tool": "create_cline_session",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "task"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "cline helper: create_cline_session."
+ },
+ {
+  "tool": "create_stagehand_session",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "url"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "stagehand helper: create_stagehand_session."
+ },
+ {
+  "tool": "crawl4ai_crawl",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "url"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "crawl4ai helper: crawl4ai_crawl."
+ },
+ {
+  "tool": "langflow_run_flow",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "flow_id",
+   "inputs"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "langflow helper: langflow_run_flow."
+ },
+ {
+  "tool": "erpnext_get_doc",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "doctype",
+   "name"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "erpnext helper: get a document by doctype and name."
+ },
+ {
+  "tool": "erpnext_create_doc",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "doctype",
+   "data"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "erpnext helper: create a new document."
+ },
+ {
+  "tool": "erpnext_search",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "doctype",
+   "filters",
+   "fields"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "erpnext helper: search documents with filters."
+ },
+ {
+  "tool": "firefly_create_account",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "data"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "firefly helper: create an account."
+ },
+ {
+  "tool": "firefly_create_transaction",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "data"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "firefly helper: create a transaction."
+ },
+ {
+  "tool": "firefly_create_budget",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "data"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "firefly helper: create a budget."
+ },
+ {
+  "tool": "firefly_create_category",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "data"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "firefly helper: create a category."
+ },
+ {
+  "tool": "actual_create_account",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "data"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "actual helper: create an account."
+ },
+ {
+  "tool": "actual_create_transaction",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "data"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "actual helper: create a transaction."
+ },
+ {
+  "tool": "akaunting_create_invoice",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "data"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "akaunting helper: create an invoice."
+ },
+ {
+  "tool": "beancount_parse_file",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "beancount helper: parse a beancount file."
+ },
+ {
+  "tool": "beancount_query",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "query"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "beancount helper: run a bean-query."
+ },
+ {
+  "tool": "lago_create_customer",
+  "module": "brain.safe_import",
+  "qualname": "",
+  "spec_params": [
+   "data"
+  ],
+  "required_not_in_spec": [],
+  "in_spec_not_accepted": [],
+  "desc": "lago helper: create a customer."
+ }
+]

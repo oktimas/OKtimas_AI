@@ -1,0 +1,19 @@
+{
+ "gate": "GREEN",
+ "seconds": 230.0,
+ "modules": [
+  "tests/test_tool_registry_contract.py",
+  "tests/test_tool_safety.py",
+  "tests/test_backend_safety.py",
+  "tests/test_memory_layer.py",
+  "tests/test_agent_memory_layer.py",
+  "tests/test_sandbox_layer.py",
+  "tests/test_empire_550.py",
+  "tests/test_empire_batch_905.py",
+  "tests/test_empire_semantics_905.py"
+ ],
+ "missing": [],
+ "ok": true,
+ "tail": "113 passed, 3 deselected, 635 warnings, 26367 subtests passed in 146.43s (0:02:26)",
+ "generated_at": "2026-12-19T02:21:38+0500"
+}

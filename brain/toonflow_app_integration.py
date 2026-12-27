@@ -1,0 +1,83 @@
+"""Toonflow-app integration for OKTIMAS.
+
+Toonflow-app (license unverified) — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/hbai-ltd/toonflow-app
+
+License: unverified. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ('TOONFLOW_APP_URL',)
+_TOONFLOW_APP_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _TOONFLOW_APP_ENDPOINT = _val
+        break
+_TOONFLOW_APP_AVAILABLE = bool(_TOONFLOW_APP_ENDPOINT)
+_TOONFLOW_APP_IMPORT_ERROR = None if _TOONFLOW_APP_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the Toonflow-app adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.toonflow_app")
+
+
+def is_toonflow_app_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _TOONFLOW_APP_AVAILABLE
+
+
+def toonflow_app_memory_add(text: str, namespace: str = "toonflow_app") -> str:
+    """Store a note in the OKTIMAS memory layer under the Toonflow-app namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def toonflow_app_memory_search(query: str, namespace: str = "toonflow_app", k: int = 3) -> list:
+    """Search OKTIMAS memory for Toonflow-app notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def toonflow_app_get_info() -> dict:
+    """Return Toonflow-app integration info for discovery/registry."""
+    return {
+        "name": "Toonflow-app",
+        "repo": "https://github.com/hbai-ltd/toonflow-app",
+        "license": "unverified",
+        "kind": "adapter",
+        "available": _TOONFLOW_APP_AVAILABLE,
+        "load_error": _TOONFLOW_APP_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_toonflow_app_available",
+            "toonflow_app_memory_add",
+            "toonflow_app_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_toonflow_app_available",
+    "toonflow_app_memory_add",
+    "toonflow_app_memory_search",
+    "toonflow_app_get_info",
+]
+
+if _TOONFLOW_APP_AVAILABLE:
+    _logger.info("Toonflow-app adapter configured")
+else:
+    _logger.debug("Toonflow-app adapter not configured")

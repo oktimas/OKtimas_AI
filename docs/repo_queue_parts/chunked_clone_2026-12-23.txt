@@ -1,0 +1,6 @@
+== CHUNK RUN 2026-12-23T17:06:37.368836 ==
+list=docs/repo_queue_parts/cad690_remaining_2026-12-20.txt items=62 budget=15.0GB targets=T:/OKTIMAS_REPOS
+1 FAIL supermerill__superslicer rc=128 erill__superslicer'... error: chmod on //server/TeraBox Drive/OKTIMAS_REPOS/supermerill__superslicer/.git/config.lock failed: No such file or directory fatal: could not set 'core.filemode' to 'false' 
+2 FAIL softfever__orcaslicer rc=128 softfever__orcaslicer'... error: chmod on //server/TeraBox Drive/OKTIMAS_REPOS/softfever__orcaslicer/.git/config.lock failed: No such file or directory fatal: could not set 'core.filemode' to 'false' 
+3 FAIL slic3r__slic3r rc=128 OKTIMAS_REPOS\slic3r__slic3r'... error: chmod on //server/TeraBox Drive/OKTIMAS_REPOS/slic3r__slic3r/.git/config.lock failed: No such file or directory fatal: could not set 'core.filemode' to 'false' 
+4 FAIL winder__universal-g-code-sender rc=128 code-sender'... error: chmod on //server/TeraBox Drive/OKTIMAS_REPOS/winder__universal-g-code-sender/.git/config.lock failed: No such file or directory fatal: could not set 'core.filemode' to 'false' 

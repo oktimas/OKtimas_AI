@@ -1,0 +1,30 @@
+                                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Python315\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+          return hook(config_settings)
+        File "C:\Users\Ibm\AppData\Local\Temp\pip-build-env-gbuob1y2\overlay\Lib\site-packages\setuptools\build_meta.py", line 333, in get_requires_for_build_wheel
+          return self._get_build_requires(config_settings, requirements=[])
+                 ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        File "C:\Users\Ibm\AppData\Local\Temp\pip-build-env-gbuob1y2\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+          self.run_setup()
+          ~~~~~~~~~~~~~~^^
+        File "C:\Users\Ibm\AppData\Local\Temp\pip-build-env-gbuob1y2\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+          exec(code, locals())  # noqa: S102 # exec is intentional here
+          ~~~~^^^^^^^^^^^^^^^^
+        File "<string>", line 128, in <module>
+        File "C:\Users\Ibm\AppData\Local\Temp\pip-install-7noylcya\zstandard_76b35799b4484386a395f89f525b62e6\setup_zstd.py", line 67, in get_c_extension
+          compiler.initialize()
+          ~~~~~~~~~~~~~~~~~~~^^
+        File "C:\Users\Ibm\AppData\Local\Temp\pip-build-env-gbuob1y2\overlay\Lib\site-packages\setuptools\_distutils\compilers\C\msvc.py", line 354, in initialize
+          vc_env = _get_vc_env(plat_spec)
+        File "C:\Users\Ibm\AppData\Local\Temp\pip-build-env-gbuob1y2\overlay\Lib\site-packages\setuptools\_distutils\compilers\C\msvc.py", line 152, in _get_vc_env
+          raise PlatformError(
+          ...<3 lines>...
+          )
+      distutils.compilers.errors.PlatformError: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+ERROR: Failed to build 'zstandard' when getting requirements to build wheel

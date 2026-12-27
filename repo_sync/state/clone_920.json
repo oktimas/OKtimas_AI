@@ -1,0 +1,168 @@
+{
+ "updated": "2026-12-10T16:13:55+00:00",
+ "dest": "F:\\OKTIMAS_REPOS",
+ "repos": {
+  "open-mpi/ompi": {
+   "n": "1",
+   "slug": "open-mpi/ompi",
+   "url": "https://github.com/open-mpi/ompi",
+   "path": "F:\\OKTIMAS_REPOS\\open-mpi__ompi",
+   "status": "failed",
+   "message": "[metadata] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\open-mpi__ompi' already exists and is not an empty directory. | [shallow] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\open-mpi__ompi' already exists and is not an empty directory.",
+   "seconds": 6.5
+  },
+  "MVAPICH/mvapich2": {
+   "n": "3",
+   "slug": "MVAPICH/mvapich2",
+   "url": "https://github.com/MVAPICH/mvapich2",
+   "path": "F:\\OKTIMAS_REPOS\\MVAPICH__mvapich2",
+   "status": "failed",
+   "message": "[metadata] exit=128 Cloning into 'F:\\OKTIMAS_REPOS\\MVAPICH__mvapich2'...\nremote: Repository not found.\nfatal: repository 'https://github.com/MVAPICH/mvapich2/' not found | [shallow] exit=124 timeout",
+   "seconds": 1245.8
+  },
+  "petsc/petsc": {
+   "n": "4",
+   "slug": "petsc/petsc",
+   "url": "https://github.com/petsc/petsc",
+   "path": "F:\\OKTIMAS_REPOS\\petsc__petsc",
+   "status": "failed",
+   "message": "[metadata] exit=124 timeout | [shallow] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\petsc__petsc' already exists and is not an empty directory.",
+   "seconds": 1416.9
+  },
+  "slepc/slepc": {
+   "n": "5",
+   "slug": "slepc/slepc",
+   "url": "https://github.com/slepc/slepc",
+   "path": "F:\\OKTIMAS_REPOS\\slepc__slepc",
+   "status": "failed",
+   "message": "[metadata] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\slepc__slepc' already exists and is not an empty directory. | [shallow] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\slepc__slepc' already exists and is not an empty directory.",
+   "seconds": 2.1
+  },
+  "petsc/tao": {
+   "n": "6",
+   "slug": "petsc/tao",
+   "url": "https://github.com/petsc/tao",
+   "path": "F:\\OKTIMAS_REPOS\\petsc__tao",
+   "status": "failed",
+   "message": "[metadata] exit=124 timeout | [shallow] exit=124 timeout",
+   "seconds": 1315.6
+  },
+  "LLNL/Umpire": {
+   "n": "9",
+   "slug": "LLNL/Umpire",
+   "url": "https://github.com/LLNL/Umpire",
+   "path": "F:\\OKTIMAS_REPOS\\LLNL__Umpire",
+   "status": "failed",
+   "message": "[metadata] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\LLNL__Umpire' already exists and is not an empty directory. | [shallow] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\LLNL__Umpire' already exists and is not an empty directory.",
+   "seconds": 147.6
+  },
+  "LLNL/Caliper": {
+   "n": "10",
+   "slug": "LLNL/Caliper",
+   "url": "https://github.com/LLNL/Caliper",
+   "path": "F:\\OKTIMAS_REPOS\\LLNL__Caliper",
+   "status": "failed",
+   "message": "[metadata] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\LLNL__Caliper' already exists and is not an empty directory. | [shallow] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\LLNL__Caliper' already exists and is not an empty directory.",
+   "seconds": 49.5
+  },
+  "HPCToolkit/hpctoolkit": {
+   "n": "11",
+   "slug": "HPCToolkit/hpctoolkit",
+   "url": "https://github.com/HPCToolkit/hpctoolkit",
+   "path": "F:\\OKTIMAS_REPOS\\HPCToolkit__hpctoolkit",
+   "status": "present",
+   "strategy": "existing",
+   "size_mb": 0.03
+  },
+  "xiaoyeli/superlu": {
+   "n": "16",
+   "slug": "xiaoyeli/superlu",
+   "url": "https://github.com/xiaoyeli/superlu",
+   "path": "F:\\OKTIMAS_REPOS\\xiaoyeli__superlu",
+   "status": "present",
+   "strategy": "metadata-only",
+   "size_mb": 2.12
+  },
+  "KarypisLab/METIS": {
+   "n": "18",
+   "slug": "KarypisLab/METIS",
+   "url": "https://github.com/KarypisLab/METIS",
+   "path": "F:\\OKTIMAS_REPOS\\KarypisLab__METIS",
+   "status": "present",
+   "strategy": "metadata-only",
+   "size_mb": 17.28
+  },
+  "ParaTools/tau2": {
+   "n": "12",
+   "slug": "ParaTools/tau2",
+   "url": "https://github.com/ParaTools/tau2",
+   "path": "F:\\OKTIMAS_REPOS\\ParaTools__tau2",
+   "status": "failed",
+   "message": "[metadata] exit=124 timeout | [shallow] exit=124 timeout",
+   "seconds": 1042.8
+  },
+  "Score-P/vampir": {
+   "n": "14",
+   "slug": "Score-P/vampir",
+   "url": "https://github.com/Score-P/vampir",
+   "path": "F:\\OKTIMAS_REPOS\\Score-P__vampir",
+   "status": "failed",
+   "message": "[metadata] exit=124 timeout | [shallow] exit=124 timeout",
+   "seconds": 1042.0
+  },
+  "Scalasca/scalasca": {
+   "n": "13",
+   "slug": "Scalasca/scalasca",
+   "url": "https://github.com/Scalasca/scalasca",
+   "path": "F:\\OKTIMAS_REPOS\\Scalasca__scalasca",
+   "status": "failed",
+   "message": "[metadata] exit=124 timeout | [shallow] exit=124 timeout",
+   "seconds": 1042.7
+  },
+  "RRZE-HPC/likwid": {
+   "n": "15",
+   "slug": "RRZE-HPC/likwid",
+   "url": "https://github.com/RRZE-HPC/likwid",
+   "path": "F:\\OKTIMAS_REPOS\\RRZE-HPC__likwid",
+   "status": "failed",
+   "message": "[metadata] exit=124 timeout | [shallow] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\RRZE-HPC__likwid' already exists and is not an empty directory.",
+   "seconds": 1410.9
+  },
+  "ScilabConsortium/mumps": {
+   "n": "17",
+   "slug": "ScilabConsortium/mumps",
+   "url": "https://github.com/ScilabConsortium/mumps",
+   "path": "F:\\OKTIMAS_REPOS\\ScilabConsortium__mumps",
+   "status": "failed",
+   "message": "[metadata] exit=124 timeout | [shallow] exit=124 timeout",
+   "seconds": 1412.2
+  },
+  "KarypisLab/ParMETIS": {
+   "n": "19",
+   "slug": "KarypisLab/ParMETIS",
+   "url": "https://github.com/KarypisLab/ParMETIS",
+   "path": "F:\\OKTIMAS_REPOS\\KarypisLab__ParMETIS",
+   "status": "failed",
+   "message": "[metadata] exit=124 timeout | [shallow] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\KarypisLab__ParMETIS' already exists and is not an empty directory.",
+   "seconds": 1413.5
+  },
+  "sandialabs/Zoltan": {
+   "n": "21",
+   "slug": "sandialabs/Zoltan",
+   "url": "https://github.com/sandialabs/Zoltan",
+   "path": "F:\\OKTIMAS_REPOS\\sandialabs__Zoltan",
+   "status": "failed",
+   "message": "[metadata] exit=124 timeout | [shallow] exit=128 fatal: destination path 'F:\\OKTIMAS_REPOS\\sandialabs__Zoltan' already exists and is not an empty directory.",
+   "seconds": 2370.6
+  },
+  "scotch/scotch": {
+   "n": "20",
+   "slug": "scotch/scotch",
+   "url": "https://github.com/scotch/scotch",
+   "path": "F:\\OKTIMAS_REPOS\\scotch__scotch",
+   "status": "failed",
+   "message": "[metadata] exit=124 timeout | [shallow] exit=124 timeout",
+   "seconds": 2744.3
+  }
+ }
+}

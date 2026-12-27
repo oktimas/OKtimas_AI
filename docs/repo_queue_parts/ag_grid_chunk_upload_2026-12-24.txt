@@ -1,0 +1,20 @@
+[15:44:51] cloning https://github.com/ag-grid/ag-grid -> C:\Users\Ibm\AppData\Local\Temp\okt_clone_tmp\ag-grid__ag-grid
+[15:52:19] clone OK 447s files=14007
+[15:52:19] creating tar.gz ...
+[15:58:15] tar OK 1022.5MB 357s
+[15:58:37] split: 8 parts (chunk=128MB)
+[16:03:54] part00 attempt 1: not visible in 300s
+[16:04:51] part00 OK 128.0MB (attempt 2, 52s)
+[16:06:58] part01 OK 128.0MB (attempt 1, 49s)
+[16:08:03] part02 attempt 1: not visible in 300s
+[16:09:09] part02 OK 128.0MB (attempt 2, 58s)
+[16:10:45] part03 OK 128.0MB (attempt 1, 50s)
+[16:12:38] part04 OK 128.0MB (attempt 1, 50s)
+[16:14:05] part05 attempt 1: not visible in 300s
+[16:15:07] part05 OK 128.0MB (attempt 2, 53s)
+[16:16:57] part06 OK 128.0MB (attempt 1, 70s)
+[16:19:05] part07 copy err [Errno 22] Invalid argument
+[16:21:45] part07 copy err [Errno 22] Invalid argument
+[16:23:46] part07 OK 126.5MB (attempt 3, 55s)
+[16:23:46] parts uploaded: 8/8
+[16:24:06] MANIFEST OK on T

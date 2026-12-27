@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-18T16:50:34+00:00",
+ "audit": "2026-12-18",
+ "root_cause": "debris cleanup (0-byte files)",
+ "moved": [
+  {
+   "original": "visa_test_out.txt",
+   "quarantined": "_quarantine\\audit_2026-12-18\\visa_test_out.txt",
+   "sha256": "94cdb9809029965c4d2648beb4c8586eb3408b23eea902ba090d0b20511367c8",
+   "bytes": 2320,
+   "reason": "0-byte scratch output at repo root; unreferenced",
+   "reversible": true
+  },
+  {
+   "original": "_audit.err",
+   "quarantined": "_quarantine\\audit_2026-12-18\\_audit.err",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "reason": "0-byte scratch output at repo root; unreferenced",
+   "reversible": true
+  },
+  {
+   "original": "_cleanup_dry.err",
+   "quarantined": "_quarantine\\audit_2026-12-18\\_cleanup_dry.err",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "reason": "0-byte scratch output at repo root; unreferenced",
+   "reversible": true
+  },
+  {
+   "original": "_cleanup_dry.out",
+   "quarantined": "_quarantine\\audit_2026-12-18\\_cleanup_dry.out",
+   "sha256": "9b3bed5a47d989a6823fcb4d86984384da40b9d4f4816510a992a63451b84972",
+   "bytes": 1094,
+   "reason": "0-byte scratch output at repo root; unreferenced",
+   "reversible": true
+  }
+ ],
+ "restore": "move each file back to its original path"
+}

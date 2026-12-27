@@ -1,0 +1,682 @@
+wave rows: 325 | to snapshot: 325
+[1/325] present   spatie/image-optimizer                         
+[2/325] present   spatie/laravel-honeypot                        
+[3/325] present   spatie/laravel-responsecache                   
+[4/325] present   spatie/laravel-webhook-server                  
+[5/325] present   spatie/laravel-schedule-monitor                
+[6/325] present   spatie/laravel-permission                      
+[7/325] present   spatie/laravel-multitenancy                    
+[8/325] present   spatie/laravel-translatable                    
+[9/325] present   spatie/laravel-route-attributes                
+[10/325] present   spatie/laravel-query-builder                   
+[11/325] present   laravel/pint                                   
+[12/325] present   spatie/async                                   
+[13/325] present   spatie/laravel-webhook-client                  
+[14/325] present   spatie/enum                                    
+[15/325] present   spatie/image                                   
+[16/325] present   spatie/laravel-model-states                    
+[17/325] present   spatie/laravel-settings                        
+[18/325] present   spatie/data-transfer-object                    
+[19/325] present   spatie/laravel-medialibrary                    
+[20/325] present   spatie/laravel-sitemap                         
+[21/325] present   spatie/once                                    
+[22/325] present   spatie/browsershot                             
+[23/325] present   spatie/laravel-activitylog                     
+[24/325] present   spatie/valuestore                              
+[25/325] present   spatie/laravel-backup                          
+[26/325] present   spatie/laravel-data                            
+[27/325] present   spatie/laravel-feed                            
+[28/325] present   spatie/simple-excel                            
+[29/325] present   spatie/crawler                                 
+[30/325] present   spatie/laravel-tags                            
+[31/325] present   spatie/pdf-to-image                            
+[32/325] present   spatie/fork                                    
+[33/325] present   spatie/laravel-health                          
+[34/325] present   spatie/laravel-view-models                     
+[35/325] present   spatie/laravel-uptime-monitor                  
+[36/325] present   spatie/laravel-sluggable                       
+[37/325] missing   laravel/octane                                 404 on main and master
+[38/325] missing   laravel/sail                                   404 on main and master
+[39/325] present   laravel/echo                                   
+[40/325] present   laravel/vapor-cli                              
+[41/325] present   laravel/forge-sdk                              
+[42/325] missing   Maatwebsite/Laravel-Excel                      404 on main and master
+[43/325] missing   laravel/scout                                  404 on main and master
+[44/325] present   barryvdh/laravel-dompdf                        
+[45/325] present   barryvdh/laravel-debugbar                      
+[46/325] snapshot  Intervention/image                            0.13 
+[47/325] snapshot  thephpleague/csv                              0.08 
+[48/325] missing   thephpleague/flysystem                         404 on main and master
+[49/325] snapshot  brick/money                                   0.06 
+[50/325] snapshot  PHPOffice/PhpSpreadsheet                      1.09 
+[51/325] snapshot  django-extensions/django-extensions           0.47 
+[52/325] snapshot  jazzband/django-debug-toolbar                 1.27 
+[53/325] snapshot  jazzband/django-model-utils                   0.07 
+[54/325] snapshot  jazzband/django-taggit                        0.15 
+[55/325] snapshot  django-crispy-forms/crispy-bootstrap5         0.03 
+[56/325] snapshot  django-compressor/django-compressor           0.11 
+[57/325] snapshot  django-mptt/django-mptt                       0.34 
+[58/325] snapshot  django-treebeard/django-treebeard             0.25 
+[59/325] snapshot  django-guardian/django-guardian               0.33 
+[60/325] snapshot  jazzband/django-oauth-toolkit                 1.97 
+[61/325] snapshot  jazzband/django-simple-history                0.23 
+[62/325] snapshot  django-import-export/django-import-export     2.31 
+[63/325] snapshot  django-money/django-money                     0.07 
+[64/325] snapshot  stefanfoulis/django-phonenumber-field         0.04 
+[65/325] snapshot  SmileyChris/django-countries                  0.68 
+[66/325] snapshot  jazzband/django-redis                         0.06 
+[67/325] snapshot  django/channels                               0.21 
+[68/325] snapshot  Django-Q2/django-q2                           0.4 
+[69/325] missing   coleifer/django-huey                           404 on main and master
+[70/325] snapshot  django/channels_redis                         0.03 
+[71/325] snapshot  flask-admin/flask-admin                       3.27 
+[72/325] snapshot  flask-restful/flask-restful                   0.12 
+[73/325] snapshot  miguelgrinberg/Flask-Migrate                  0.03 
+[74/325] snapshot  pallets-eco/Flask-Caching                     0.23 
+[75/325] snapshot  alisaifee/flask-limiter                       0.41 
+[76/325] snapshot  GoogleCloudPlatform/flask-talisman            0.02 
+[77/325] snapshot  miguelgrinberg/Flask-SocketIO                 0.06 
+[78/325] snapshot  marshmallow-code/flask-smorest                0.08 
+wave rows: 325 | to snapshot: 325
+[1/325] present   spatie/image-optimizer                         
+[2/325] present   spatie/data-transfer-object                    
+[3/325] present   spatie/laravel-responsecache                   
+[4/325] present   spatie/laravel-webhook-server                  
+[5/325] present   spatie/enum                                    
+[6/325] present   spatie/once                                    
+[7/325] present   spatie/laravel-permission                      
+[8/325] present   spatie/valuestore                              
+[9/325] present   spatie/laravel-translatable                    
+[10/325] present   spatie/laravel-schedule-monitor                
+[11/325] present   spatie/laravel-query-builder                   
+[12/325] present   spatie/laravel-webhook-client                  
+[13/325] present   spatie/simple-excel                            
+[14/325] present   spatie/image                                   
+[15/325] present   spatie/laravel-settings                        
+[16/325] present   spatie/fork                                    
+[17/325] present   spatie/laravel-medialibrary                    
+[18/325] present   laravel/pint                                   
+[19/325] present   spatie/laravel-sitemap                         
+[20/325] present   spatie/browsershot                             
+[21/325] present   spatie/laravel-activitylog                     
+[22/325] present   spatie/laravel-sluggable                       
+[23/325] present   spatie/laravel-uptime-monitor                  
+[24/325] present   spatie/laravel-honeypot                        
+[25/325] present   spatie/laravel-backup                          
+[26/325] present   spatie/laravel-data                            
+[27/325] present   spatie/laravel-feed                            
+[28/325] present   spatie/laravel-multitenancy                    
+[29/325] present   spatie/crawler                                 
+[30/325] present   spatie/laravel-view-models                     
+[31/325] present   spatie/laravel-tags                            
+[32/325] present   spatie/async                                   
+[33/325] present   spatie/pdf-to-image                            
+[34/325] present   spatie/laravel-route-attributes                
+[35/325] present   spatie/laravel-health                          
+[36/325] present   spatie/laravel-model-states                    
+[37/325] missing   laravel/sail                                   404 on main and master
+[38/325] missing   laravel/octane                                 404 on main and master
+[39/325] present   laravel/echo                                   
+[40/325] present   laravel/vapor-cli                              
+[41/325] present   laravel/forge-sdk                              
+[42/325] missing   laravel/scout                                  404 on main and master
+[43/325] present   barryvdh/laravel-dompdf                        
+[44/325] present   barryvdh/laravel-debugbar                      
+[45/325] present   Intervention/image                             
+[46/325] present   thephpleague/csv                               
+[47/325] missing   Maatwebsite/Laravel-Excel                      404 on main and master
+[48/325] present   PHPOffice/PhpSpreadsheet                       
+[49/325] present   brick/money                                    
+[50/325] present   jazzband/django-debug-toolbar                  
+[51/325] present   django-extensions/django-extensions            
+[52/325] present   jazzband/django-taggit                         
+[53/325] present   jazzband/django-model-utils                    
+[54/325] present   django-crispy-forms/crispy-bootstrap5          
+[55/325] present   django-compressor/django-compressor            
+[56/325] present   django-treebeard/django-treebeard              
+[57/325] present   django-mptt/django-mptt                        
+[58/325] present   django-guardian/django-guardian                
+[59/325] present   jazzband/django-oauth-toolkit                  
+[60/325] present   jazzband/django-simple-history                 
+[61/325] present   django-import-export/django-import-export      
+[62/325] present   django-money/django-money                      
+[63/325] present   SmileyChris/django-countries                   
+[64/325] present   stefanfoulis/django-phonenumber-field          
+[65/325] present   jazzband/django-redis                          
+[66/325] present   django/channels                                
+[67/325] present   django/channels_redis                          
+[68/325] present   Django-Q2/django-q2                            
+[69/325] missing   coleifer/django-huey                           404 on main and master
+[70/325] present   flask-admin/flask-admin                        
+[71/325] present   flask-restful/flask-restful                    
+[72/325] present   miguelgrinberg/Flask-Migrate                   
+[73/325] present   pallets-eco/Flask-Caching                      
+[74/325] present   alisaifee/flask-limiter                        
+[75/325] present   GoogleCloudPlatform/flask-talisman             
+[76/325] present   miguelgrinberg/Flask-SocketIO                  
+[77/325] present   marshmallow-code/flask-smorest                 
+[78/325] present   tiangolo/full-stack-fastapi-template           
+[79/325] missing   thephpleague/flysystem                         404 on main and master
+[80/325] snapshot  long2ice/fastapi-limiter                      0.05 
+[81/325] failed    zhanymkanov/fastapi-best-practices             
+[82/325] snapshot  aminalaee/sqladmin                            1.51 
+[83/325] snapshot  piccolo-orm/piccolo_admin                     4.16 
+[84/325] snapshot  graphql-python/graphene                       0.11 
+[85/325] snapshot  fastapi-mvc/fastapi-mvc                       5.97 
+[86/325] snapshot  python-social-auth/social-core                0.68 
+[87/325] failed    tartiflette/tartiflette                        
+[88/325] missing   passlib/passlib                                404 on main and master
+[89/325] snapshot  alisaifee/limits                              0.28 
+[90/325] snapshot  emmett-framework/granian                      0.44 
+[91/325] missing   meinheld/meinheld                              404 on main and master
+wave rows: 325 | to snapshot: 325
+[1/325] present   spatie/image-optimizer                         
+[2/325] present   spatie/laravel-responsecache                   
+[3/325] present   spatie/laravel-webhook-server                  
+[4/325] present   spatie/async                                   
+[5/325] present   laravel/pint                                   
+[6/325] present   spatie/simple-excel                            
+[7/325] present   spatie/laravel-permission                      
+[8/325] present   spatie/laravel-sluggable                       
+[9/325] present   spatie/laravel-translatable                    
+[10/325] present   spatie/laravel-honeypot                        
+[11/325] present   spatie/fork                                    
+[12/325] present   spatie/laravel-query-builder                   
+[13/325] present   spatie/laravel-schedule-monitor                
+[14/325] present   spatie/laravel-webhook-client                  
+[15/325] present   spatie/laravel-multitenancy                    
+[16/325] present   spatie/image                                   
+[17/325] present   spatie/laravel-settings                        
+[18/325] present   spatie/laravel-medialibrary                    
+[19/325] present   spatie/browsershot                             
+[20/325] present   spatie/laravel-view-models                     
+[21/325] present   spatie/laravel-activitylog                     
+[22/325] present   spatie/laravel-route-attributes                
+[23/325] present   spatie/laravel-sitemap                         
+[24/325] present   spatie/laravel-backup                          
+[25/325] present   spatie/laravel-model-states                    
+[26/325] present   spatie/laravel-data                            
+[27/325] present   spatie/laravel-feed                            
+[28/325] present   spatie/enum                                    
+[29/325] present   spatie/laravel-uptime-monitor                  
+[30/325] present   spatie/crawler                                 
+[31/325] present   spatie/laravel-tags                            
+[32/325] present   spatie/data-transfer-object                    
+[33/325] present   spatie/pdf-to-image                            
+[34/325] present   spatie/once                                    
+[35/325] present   spatie/laravel-health                          
+[36/325] present   spatie/valuestore                              
+[37/325] missing   laravel/octane                                 404 on main and master
+[38/325] missing   laravel/sail                                   404 on main and master
+[39/325] present   laravel/echo                                   
+[40/325] present   laravel/vapor-cli                              
+[41/325] present   laravel/forge-sdk                              
+[42/325] missing   laravel/scout                                  404 on main and master
+[43/325] present   barryvdh/laravel-dompdf                        
+[44/325] present   barryvdh/laravel-debugbar                      
+[45/325] present   Intervention/image                             
+[46/325] present   thephpleague/csv                               
+[47/325] missing   Maatwebsite/Laravel-Excel                      404 on main and master
+[48/325] present   PHPOffice/PhpSpreadsheet                       
+[49/325] present   brick/money                                    
+[50/325] present   jazzband/django-debug-toolbar                  
+[51/325] present   django-extensions/django-extensions            
+[52/325] present   jazzband/django-taggit                         
+[53/325] present   jazzband/django-model-utils                    
+[54/325] present   django-crispy-forms/crispy-bootstrap5          
+[55/325] present   django-compressor/django-compressor            
+[56/325] present   django-treebeard/django-treebeard              
+[57/325] present   django-mptt/django-mptt                        
+[58/325] present   django-guardian/django-guardian                
+[59/325] present   jazzband/django-oauth-toolkit                  
+[60/325] present   jazzband/django-simple-history                 
+[61/325] present   django-import-export/django-import-export      
+[62/325] present   django-money/django-money                      
+[63/325] present   SmileyChris/django-countries                   
+[64/325] present   stefanfoulis/django-phonenumber-field          
+[65/325] present   jazzband/django-redis                          
+[66/325] present   django/channels                                
+[67/325] present   django/channels_redis                          
+[68/325] present   Django-Q2/django-q2                            
+[69/325] missing   thephpleague/flysystem                         404 on main and master
+[70/325] present   flask-admin/flask-admin                        
+[71/325] present   flask-restful/flask-restful                    
+[72/325] present   miguelgrinberg/Flask-Migrate                   
+[73/325] present   pallets-eco/Flask-Caching                      
+[74/325] present   alisaifee/flask-limiter                        
+[75/325] present   GoogleCloudPlatform/flask-talisman             
+[76/325] present   miguelgrinberg/Flask-SocketIO                  
+[77/325] present   marshmallow-code/flask-smorest                 
+[78/325] present   tiangolo/full-stack-fastapi-template           
+[79/325] missing   coleifer/django-huey                           404 on main and master
+[80/325] present   long2ice/fastapi-limiter                       
+[81/325] present   fastapi-mvc/fastapi-mvc                        
+[82/325] present   aminalaee/sqladmin                             
+[83/325] present   piccolo-orm/piccolo_admin                      
+[84/325] present   graphql-python/graphene                        
+[85/325] snapshot  zhanymkanov/fastapi-best-practices            1.5 
+[86/325] present   python-social-auth/social-core                 
+[87/325] snapshot  tartiflette/tartiflette                       4.09 
+[88/325] present   alisaifee/limits                               
+[89/325] present   emmett-framework/granian                       
+[90/325] missing   meinheld/meinheld                              404 on main and master
+[91/325] missing   passlib/passlib                                404 on main and master
+[92/325] snapshot  pgjones/hypercorn                             0.16 
+[93/325] snapshot  encode/orm                                    0.02 
+[94/325] snapshot  encode/broadcaster                            0.39 
+[95/325] snapshot  edgedb/edgedb-python                          0.6 
+[96/325] snapshot  collerek/ormar                                1.09 
+[97/325] missing   withyoyo/yoyo                                  404 on main and master
+[98/325] snapshot  amacneil/dbmate                               0.16 
+[99/325] snapshot  supabase/postgrest-py                         0.1 
+[100/325] snapshot  ariga/atlas                                   1.25 
+[101/325] snapshot  nestjs/swagger                                0.4 
+[102/325] snapshot  nestjs/mongoose                               0.13 
+[103/325] snapshot  nestjs/jwt                                    0.07 
+[104/325] snapshot  nestjs/passport                               0.06 
+[105/325] snapshot  nestjs/config                                 0.1 
+[106/325] snapshot  nestjs/schedule                               0.07 
+[107/325] snapshot  nestjs/throttler                              0.15 
+[108/325] snapshot  nestjs/event-emitter                          0.07 
+[109/325] snapshot  nestjs/cqrs                                   0.09 
+[110/325] snapshot  nestjs/terminus                               0.22 
+[111/325] missing   nestjs/apollo                                  404 on main and master
+[112/325] snapshot  nestjs/bull                                   0.16 
+[113/325] snapshot  nestjs/graphql                                0.56 
+[114/325] snapshot  nestjs/cache-manager                          0.08 
+[115/325] snapshot  nestjs/serve-static                           0.09 
+[116/325] snapshot  iamolegga/nestjs-pino                         0.17 
+[117/325] snapshot  toonvanstrijp/nestjs-i18n                     2.02 
+[118/325] missing   naskio/nestjs-typeorm-paginate                 404 on main and master
+[119/325] snapshot  notiz-dev/nestjs-prisma-starter               0.14 
+[120/325] missing   prisma/prisma-examples                         404 on main and master
+[121/325] snapshot  Papooch/nestjs-cls                            1.59 
+[122/325] snapshot  knex/knex                                     0.81 
+[123/325] snapshot  drizzle-team/drizzle-kit-mirror               6.44 
+[124/325] snapshot  typeorm/typeorm                               2.16 
+[125/325] snapshot  sequelize/sequelize                           2.6 
+[126/325] snapshot  mikro-orm/mikro-orm                           21.66 
+[127/325] missing   vercel/og                                      404 on main and master
+[128/325] snapshot  i18next/i18next                               0.71 
+[129/325] snapshot  vercel/satori                                 14.89 
+[130/325] snapshot  i18next/react-i18next                         1.49 
+[131/325] snapshot  marnusw/date-fns-tz                           1.13 
+[132/325] snapshot  gpbl/react-day-picker                         2.4 
+[133/325] snapshot  jquense/react-big-calendar                    0.87 
+[134/325] snapshot  fullcalendar/fullcalendar-react               0.08 
+[135/325] failed    fullcalendar/fullcalendar                      
+[136/325] snapshot  nhn/tui.calendar                              4.71 
+[137/325] snapshot  nhn/tui.editor                                0.91 
+[138/325] snapshot  nhn/tui.grid                                  1.08 
+[139/325] snapshot  nhn/tui.chart                                 1.71 
+[140/325] snapshot  nhn/tui.image-editor                          6.29 
+wave rows: 325 | to snapshot: 325
+[1/325] snapshot  spatie/laravel-backup                         0.06 
+[2/325] snapshot  spatie/laravel-permission                     0.03 
+[3/325] failed    spatie/laravel-medialibrary                    disk write: [Errno 22] Invalid argument: 'T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-medialibrary.json'
+[4/325] failed    spatie/laravel-activitylog                     disk write: [WinError 995] The I/O operation has been aborted because of either a thread exit or an application request: 'T:\\OKTIMAS_REPOS\\_archives\\spatie__
+[5/325] failed    spatie/laravel-query-builder                   disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[6/325] failed    spatie/laravel-data                            disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[7/325] failed    spatie/laravel-settings                        disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[8/325] failed    spatie/laravel-translatable                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[9/325] failed    spatie/laravel-tags                            disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[10/325] failed    spatie/laravel-feed                            disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[11/325] failed    spatie/laravel-webhook-client                  disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[12/325] failed    spatie/laravel-sitemap                         disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[13/325] failed    spatie/laravel-webhook-server                  disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[14/325] failed    spatie/laravel-health                          disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[15/325] failed    spatie/laravel-responsecache                   disk write: [WinError 2] The system cannot find the file specified: 'T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-responsecache.tar.gz.tmp' -> 'T:\\OKTIMAS_REP
+[16/325] snapshot  spatie/laravel-uptime-monitor                 0.6 
+[17/325] snapshot  spatie/crawler                                0.05 
+wave rows: 325 | to snapshot: 325
+[space] free 0.00 GB below floor — stopping cleanly
+[1/144] snapshot  spatie/laravel-query-builder                  0.05 
+[2/144] snapshot  spatie/laravel-activitylog                    0.49 
+[3/144] snapshot  spatie/laravel-medialibrary                   0.06 
+[4/144] present   spatie/laravel-permission                      
+[5/144] present   spatie/laravel-backup                          
+[6/144] failed    spatie/laravel-data                            disk write: [Errno 22] Invalid argument: 'T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-data.json'
+[7/144] failed    spatie/laravel-translatable                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[8/144] failed    spatie/laravel-settings                        disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[9/144] failed    spatie/laravel-tags                            disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[10/144] failed    spatie/laravel-sitemap                         disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[11/144] failed    spatie/laravel-feed                            disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[12/144] failed    spatie/laravel-webhook-client                  disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[13/144] failed    spatie/laravel-webhook-server                  disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[14/144] failed    spatie/laravel-health                          disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[15/144] failed    spatie/laravel-uptime-monitor                  disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[16/144] failed    spatie/crawler                                 disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[17/144] failed    spatie/laravel-responsecache                   disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[18/144] failed    spatie/browsershot                             disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[19/144] failed    spatie/image                                   disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[20/144] failed    spatie/image-optimizer                         disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[21/144] failed    spatie/pdf-to-image                            disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[22/144] failed    spatie/async                                   disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[23/144] failed    spatie/fork                                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[24/144] failed    spatie/simple-excel                            disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[25/144] failed    spatie/valuestore                              disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[26/144] failed    spatie/data-transfer-object                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[27/144] failed    spatie/once                                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[28/144] failed    spatie/enum                                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[29/144] failed    spatie/laravel-model-states                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[30/144] failed    spatie/laravel-view-models                     disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[31/144] failed    spatie/laravel-route-attributes                disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[32/144] failed    spatie/laravel-multitenancy                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[33/144] failed    spatie/laravel-schedule-monitor                disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[34/144] failed    spatie/laravel-honeypot                        disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[35/144] failed    spatie/laravel-sluggable                       disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[36/144] missing   laravel/sail                                   404 on main and master
+[37/144] missing   laravel/octane                                 404 on main and master
+[38/144] missing   laravel/scout                                  404 on main and master
+[39/144] failed    laravel/echo                                   disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[40/144] failed    laravel/vapor-cli                              disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[41/144] failed    laravel/forge-sdk                              disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[42/144] missing   Maatwebsite/Laravel-Excel                      404 on main and master
+[43/144] failed    barryvdh/laravel-dompdf                        disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[44/144] failed    laravel/pint                                   disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[45/144] failed    barryvdh/laravel-debugbar                      disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[46/144] failed    Intervention/image                             disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[47/144] failed    thephpleague/csv                               disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[48/144] missing   thephpleague/flysystem                         404 on main and master
+[49/144] failed    brick/money                                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[50/144] failed    jazzband/django-debug-toolbar                  disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[51/144] failed    PHPOffice/PhpSpreadsheet                       disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[52/144] failed    django-extensions/django-extensions            disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[53/144] failed    jazzband/django-taggit                         disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[54/144] failed    jazzband/django-model-utils                    disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[55/144] failed    django-crispy-forms/crispy-bootstrap5          disk write: [WinError 3] The system cannot find the path specified: 'T:\\'
+[56/144] snapshot  django-compressor/django-compressor           0.11 
+wave rows: 325 | to snapshot: 325
+[space] free 0.00 GB below floor — stopping cleanly
+summary: {}
+state: C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\repo_sync\state\snap_650f_a_arch.json
+
+=== attempt 1 (231 remaining) ===
+wave rows: 325 | to snapshot: 325
+[1/325] snapshot  spatie/laravel-query-builder                  0.05 
+[2/325] present   spatie/laravel-activitylog                     
+[3/325] present   spatie/laravel-medialibrary                    
+[4/325] present   spatie/laravel-permission                      
+[5/325] present   spatie/laravel-backup                          
+[6/325] snapshot  spatie/laravel-data                           0.2 
+[7/325] snapshot  spatie/laravel-translatable                   0.02 
+[8/325] snapshot  spatie/laravel-settings                       0.03 
+[9/325] snapshot  spatie/laravel-tags                           0.01 
+[10/325] snapshot  spatie/laravel-sitemap                        0.02 
+[11/325] snapshot  spatie/laravel-webhook-client                 0.02 
+[12/325] snapshot  spatie/laravel-feed                           0.02 
+[13/325] snapshot  spatie/laravel-webhook-server                 0.02 
+[14/325] snapshot  spatie/laravel-health                         0.07 
+[15/325] present   spatie/laravel-uptime-monitor                  
+[16/325] present   spatie/crawler                                 
+[17/325] snapshot  spatie/laravel-responsecache                  0.8 
+[18/325] snapshot  spatie/browsershot                            0.02 
+[19/325] snapshot  spatie/image                                  0.03 
+
+=== attempt 2 (217 remaining) ===
+
+=== attempt 1 (231 remaining) ===
+wave rows: 325 | to snapshot: 325
+[1/325] present   spatie/laravel-webhook-server                  
+[2/325] snapshot  spatie/pdf-to-image                           0.01 
+[3/325] snapshot  spatie/async                                  0.03 
+[4/325] present   spatie/laravel-webhook-client                  
+[5/325] present   spatie/laravel-settings                        
+[6/325] present   spatie/image                                   
+[7/325] present   laravel/pint                                   
+[8/325] snapshot  spatie/laravel-sluggable                      0.04 
+[9/325] present   spatie/laravel-permission                      
+[10/325] present   spatie/laravel-tags                            
+[11/325] snapshot  spatie/image-optimizer                        0.01 
+[12/325] snapshot  spatie/laravel-honeypot                       0.01 
+[13/325] present   spatie/browsershot                             
+[14/325] present   spatie/laravel-query-builder                   
+[15/325] snapshot  spatie/laravel-schedule-monitor               0.02 
+[16/325] snapshot  spatie/laravel-multitenancy                   0.04 
+[17/325] snapshot  spatie/laravel-view-models                    0.01 
+[18/325] present   spatie/crawler                                 
+[19/325] snapshot  spatie/laravel-route-attributes               0.01 
+[20/325] snapshot  spatie/laravel-model-states                   0.01 
+[21/325] present   spatie/laravel-activitylog                     
+[22/325] present   spatie/laravel-uptime-monitor                  
+[23/325] snapshot  spatie/enum                                   0.01 
+[24/325] present   spatie/laravel-sitemap                         
+[25/325] present   spatie/laravel-backup                          
+[26/325] present   spatie/laravel-data                            
+[27/325] snapshot  spatie/once                                   0.48 
+[28/325] present   spatie/laravel-responsecache                   
+[29/325] present   spatie/laravel-health                          
+[30/325] snapshot  spatie/valuestore                             0.01 
+[31/325] snapshot  spatie/fork                                   0.01 
+[32/325] snapshot  spatie/laravel-translatable                   0.02 
+[33/325] present   spatie/laravel-feed                            
+[34/325] present   spatie/laravel-medialibrary                    
+[35/325] snapshot  spatie/simple-excel                           0.02 
+[36/325] snapshot  spatie/data-transfer-object                   0.01 
+[37/325] missing   laravel/sail                                   404 on main and master
+[38/325] missing   laravel/octane                                 404 on main and master
+
+=== attempt 2 (312 remaining) ===
+wave rows: 325 | to snapshot: 325
+
+=== attempt 3 (312 remaining) ===
+wave rows: 325 | to snapshot: 325
+
+=== attempt 4 (214 remaining) ===
+wave rows: 325 | to snapshot: 325
+[1/325] present   spatie/valuestore                              
+[2/325] present   django-crispy-forms/crispy-bootstrap5          
+[3/325] present   laravel/echo                                   
+[4/325] snapshot  PHPOffice/PhpSpreadsheet                      1.09 
+[5/325] present   spatie/laravel-responsecache                   
+[6/325] present   spatie/laravel-settings                        
+[7/325] present   jazzband/django-model-utils                    
+[8/325] present   spatie/simple-excel                            
+[9/325] present   spatie/image                                   
+[10/325] present   spatie/laravel-permission                      
+[11/325] present   barryvdh/laravel-debugbar                      
+[12/325] present   spatie/laravel-uptime-monitor                  
+[13/325] present   spatie/laravel-webhook-server                  
+[14/325] present   Intervention/image                             
+[15/325] present   spatie/laravel-webhook-client                  
+[16/325] missing   laravel/octane                                 404 on main and master
+[17/325] present   spatie/fork                                    
+[18/325] present   jazzband/django-taggit                         
+[19/325] missing   laravel/sail                                   404 on main and master
+[20/325] present   spatie/browsershot                             
+[21/325] present   spatie/laravel-query-builder                   
+[22/325] present   spatie/enum                                    
+[23/325] present   django-money/django-money                      
+[24/325] present   django-extensions/django-extensions            
+[25/325] present   laravel/pint                                   
+[26/325] missing   laravel/scout                                  404 on main and master
+[27/325] present   spatie/laravel-sitemap                         
+[28/325] present   django-import-export/django-import-export      
+[29/325] present   barryvdh/laravel-dompdf                        
+[30/325] present   spatie/laravel-sluggable                       
+[31/325] present   spatie/laravel-health                          
+[32/325] present   jazzband/django-simple-history                 
+[33/325] present   spatie/laravel-honeypot                        
+[34/325] missing   Maatwebsite/Laravel-Excel                      404 on main and master
+[35/325] present   spatie/laravel-schedule-monitor                
+[36/325] present   spatie/laravel-feed                            
+[37/325] present   spatie/laravel-activitylog                     
+[38/325] present   jazzband/django-debug-toolbar                  
+[39/325] present   spatie/laravel-multitenancy                    
+[40/325] present   spatie/laravel-tags                            
+[41/325] present   django-compressor/django-compressor            
+[42/325] present   brick/money                                    
+[43/325] present   spatie/laravel-view-models                     
+[44/325] present   spatie/laravel-backup                          
+[45/325] present   spatie/laravel-data                            
+[46/325] snapshot  thephpleague/csv                              0.08 
+[47/325] present   jazzband/django-oauth-toolkit                  
+[48/325] present   laravel/forge-sdk                              
+[49/325] present   spatie/laravel-route-attributes                
+[50/325] present   spatie/crawler                                 
+[51/325] present   django-guardian/django-guardian                
+[52/325] missing   thephpleague/flysystem                         404 on main and master
+[53/325] present   spatie/laravel-model-states                    
+[54/325] present   spatie/image-optimizer                         
+[55/325] present   spatie/laravel-translatable                    
+[56/325] present   spatie/pdf-to-image                            
+[57/325] present   django-mptt/django-mptt                        
+[58/325] present   spatie/data-transfer-object                    
+[59/325] present   spatie/laravel-medialibrary                    
+[60/325] present   django-treebeard/django-treebeard              
+[61/325] present   laravel/vapor-cli                              
+[62/325] present   spatie/once                                    
+[63/325] present   spatie/async                                   
+[64/325] snapshot  stefanfoulis/django-phonenumber-field         0.04 
+[65/325] snapshot  SmileyChris/django-countries                  0.68 
+[66/325] present   jazzband/django-redis                          
+[67/325] present   django/channels                                
+[68/325] present   Django-Q2/django-q2                            
+[69/325] present   django/channels_redis                          
+[70/325] present   flask-admin/flask-admin                        
+[71/325] present   flask-restful/flask-restful                    
+[72/325] present   miguelgrinberg/Flask-Migrate                   
+[73/325] missing   coleifer/django-huey                           404 on main and master
+[74/325] present   alisaifee/flask-limiter                        
+[75/325] present   GoogleCloudPlatform/flask-talisman             
+[76/325] present   miguelgrinberg/Flask-SocketIO                  
+[77/325] present   marshmallow-code/flask-smorest                 
+[78/325] snapshot  pallets-eco/Flask-Caching                     0.23 
+[79/325] present   zhanymkanov/fastapi-best-practices             
+[80/325] present   long2ice/fastapi-limiter                       
+[81/325] present   fastapi-mvc/fastapi-mvc                        
+[82/325] present   aminalaee/sqladmin                             
+[83/325] snapshot  tiangolo/full-stack-fastapi-template          0.98 
+[84/325] present   graphql-python/graphene                        
+[85/325] snapshot  piccolo-orm/piccolo_admin                     4.16 
+[86/325] snapshot  python-social-auth/social-core                0.68 
+[87/325] missing   passlib/passlib                                404 on main and master
+[88/325] present   alisaifee/limits                               
+[89/325] present   emmett-framework/granian                       
+[90/325] snapshot  tartiflette/tartiflette                       4.09 
+[91/325] missing   meinheld/meinheld                              404 on main and master
+[92/325] present   encode/broadcaster                             
+[93/325] present   encode/orm                                     
+[94/325] snapshot  pgjones/hypercorn                             0.17 
+[95/325] present   edgedb/edgedb-python                           
+[96/325] snapshot  collerek/ormar                                1.11 
+[97/325] present   amacneil/dbmate                                
+[98/325] present   ariga/atlas                                    
+[99/325] missing   withyoyo/yoyo                                  404 on main and master
+[100/325] present   nestjs/swagger                                 
+[101/325] present   nestjs/mongoose                                
+[102/325] present   nestjs/jwt                                     
+[103/325] present   nestjs/passport                                
+[104/325] snapshot  nestjs/config                                 0.1 
+[105/325] present   nestjs/schedule                                
+[106/325] present   nestjs/event-emitter                           
+[107/325] present   nestjs/throttler                               
+[108/325] snapshot  supabase/postgrest-py                         0.1 
+[109/325] present   nestjs/terminus                                
+[110/325] present   nestjs/cqrs                                    
+[111/325] present   nestjs/graphql                                 
+[112/325] present   nestjs/bull                                    
+[113/325] present   nestjs/serve-static                            
+[114/325] present   nestjs/cache-manager                           
+[115/325] missing   nestjs/apollo                                  404 on main and master
+[116/325] present   iamolegga/nestjs-pino                          
+[117/325] present   notiz-dev/nestjs-prisma-starter                
+[118/325] missing   naskio/nestjs-typeorm-paginate                 404 on main and master
+[119/325] snapshot  toonvanstrijp/nestjs-i18n                     2.02 
+[120/325] snapshot  Papooch/nestjs-cls                            1.59 
+[121/325] present   drizzle-team/drizzle-kit-mirror                
+[122/325] present   knex/knex                                      
+[123/325] present   mikro-orm/mikro-orm                            
+[124/325] missing   prisma/prisma-examples                         404 on main and master
+[125/325] snapshot  sequelize/sequelize                           2.6 
+[126/325] snapshot  typeorm/typeorm                               2.16 
+[127/325] missing   vercel/og                                      404 on main and master
+[128/325] present   i18next/i18next                                
+[129/325] present   i18next/react-i18next                          
+[130/325] snapshot  vercel/satori                                 14.89 
+[131/325] present   marnusw/date-fns-tz                            
+[132/325] present   gpbl/react-day-picker                          
+[133/325] present   jquense/react-big-calendar                     
+[134/325] present   fullcalendar/fullcalendar-react                
+[135/325] snapshot  fullcalendar/fullcalendar                     1.23 
+[136/325] present   nhn/tui.calendar                               
+[137/325] present   nhn/tui.editor                                 
+[138/325] present   nhn/tui.grid                                   
+[139/325] present   nhn/tui.chart                                  
+[140/325] present   nhn/tui.image-editor                           
+[141/325] present   mdx-js/mdx                                     
+[142/325] snapshot  remarkjs/remark                               0.03 
+[143/325] snapshot  rehypejs/rehype                               0.06 
+[144/325] snapshot  unifiedjs/unified                             0.04 
+[145/325] snapshot  markedjs/marked                               0.39 
+[146/325] snapshot  markdown-it/markdown-it                       0.22 
+[147/325] snapshot  moment/moment-timezone                        38.14 
+[148/325] snapshot  kentcdodds/mdx-bundler                        0.03 
+[149/325] snapshot  showdownjs/showdown                           1.37 
+[150/325] missing   gpbl/react-day-picker-utils                    404 on main and master
+[151/325] snapshot  alecthomas/kong                               0.35 
+[152/325] snapshot  alexflint/go-arg                              0.05 
+[153/325] snapshot  alecthomas/kingpin                            0.06 
+[154/325] snapshot  gin-contrib/cors                              0.06 
+[155/325] snapshot  gin-contrib/sessions                          0.07 
+[156/325] snapshot  gin-gonic/autotls                             0.06 
+[157/325] snapshot  gofiber/contrib                               2.11 
+[158/325] snapshot  labstack/gommon                               0.02 
+[159/325] snapshot  go-chi/cors                                   0.01 
+[160/325] snapshot  go-chi/jwtauth                                0.01 
+[161/325] snapshot  urfave/cli                                    6.9 
+[162/325] snapshot  gorilla/handlers                              0.02 
+[163/325] snapshot  go-chi/httprate                               0.02 
+[164/325] snapshot  gorilla/sessions                              0.01 
+[165/325] snapshot  gorilla/schema                                0.03 
+[166/325] snapshot  gorilla/csrf                                  0.04 
+[167/325] missing   go-gorm/driver-postgres                        404 on main and master
+[168/325] snapshot  go-gorm/gen                                   0.33 
+[169/325] snapshot  ent/contrib                                   2.28 
+[170/325] snapshot  jackc/tern                                    0.06 
+[171/325] snapshot  jackc/pgx                                     0.63 
+[172/325] snapshot  rueidis/rueidis                               0.95 
+[173/325] snapshot  nats-io/nats.go                               0.85 
+[174/325] snapshot  nats-io/natscli                               0.38 
+[175/325] snapshot  redis/go-redis                                2.57 
+[176/325] snapshot  centrifugal/centrifugo                        6.25 
+[177/325] snapshot  dunglas/mercure                               2.0 
+[178/325] snapshot  hibiken/asynqmon                              2.15 
+[179/325] snapshot  riverqueue/riverui                            1.21 
+[180/325] missing   vmihailenco/taskq                              404 on main and master
+[181/325] missing   adenvt/gronx                                   404 on main and master
+[182/325] snapshot  hashicorp/raft                                0.18 
+[183/325] snapshot  hashicorp/memberlist                          0.11 
+[184/325] snapshot  hashicorp/go-memdb                            0.04 
+[185/325] snapshot  hashicorp/serf                                0.23 
+[186/325] snapshot  hashicorp/go-retryablehttp                    0.03 
+[187/325] snapshot  hashicorp/go-cleanhttp                        0.01 
+[188/325] snapshot  oapi-codegen/oapi-codegen                     3.41 
+[189/325] snapshot  connectrpc/examples-go                        0.02 
+[190/325] snapshot  segmentio/kafka-go                            0.36 
+[191/325] snapshot  IBM/sarama                                    0.6 
+[192/325] snapshot  rs/xid                                        0.01 
+[193/325] snapshot  matoous/go-nanoid                             0.01 
+[194/325] snapshot  rs/cors                                       0.04 
+[195/325] snapshot  danielgtaylor/huma                            8.51 
+[196/325] snapshot  oapi-codegen/runtime                          0.11 
+[197/325] snapshot  google/go-github                              1.2 
+[198/325] missing   go-co-op/gocron-extra                          404 on main and master
+[199/325] missing   go-playground/validator-extra                  404 on main and master
+[200/325] missing   samber/lo-extra                                404 on main and master
+[201/325] missing   tokio-rs/tokio-util                            404 on main and master
+[202/325] snapshot  tokio-rs/mio                                  0.16 
+[203/325] snapshot  tokio-rs/bytes                                0.08 
+[204/325] snapshot  askama-rs/askama                              0.42 
+[205/325] snapshot  maxcountryman/axum-login                      0.05 
+[206/325] snapshot  Keats/tera                                    0.23 
+[207/325] snapshot  rinja-rs/rinja                                0.42 
+[208/325] snapshot  sunng87/handlebars-rust                       0.17 
+[209/325] snapshot  rbatis/rbatis                                 0.36 
+[210/325] snapshot  rustgd/cgmath                                 0.07 
+[211/325] missing   fereidani/daggy                                404 on main and master
+[212/325] snapshot  bitshifter/glam-rs                            0.93 
+[213/325] snapshot  huggingface/tokenizers                        1.57 
+[214/325] snapshot  huggingface/candle                            6.27 
+[215/325] snapshot  guillaume-be/rust-bert                        0.49 
+[216/325] snapshot  sonos/tract                                   13.44 

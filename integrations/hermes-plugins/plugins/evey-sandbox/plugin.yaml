@@ -1,0 +1,8 @@
+name: evey-sandbox
+version: "1.0.2"
+description: Read and search files in operator-approved folders, with PII scrubbed from the results
+author: evey
+provides_tools:
+  - sandbox_list
+  - secure_read
+  - secure_search

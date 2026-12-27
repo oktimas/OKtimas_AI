@@ -1,0 +1,45 @@
+
+== CAD690 RUN 2026-12-07T12:19:15.734652+00:00 ==
+total_new=542
+1 STOP disk-guard D: free=160MB < 400MB
+SUMMARY ok=0 skip=0 fail=0 D_free=160MB
+
+== CAD690 RUN 2026-12-07T12:36:00.167976+00:00 ==
+total_new=542
+1 OK cadquery__cadquery
+2 OK cadquery__cq-editor
+3 OK gumyr__build123d
+4 OK gumyr__cq_warehouse
+5 OK bernhard-42__vscode-ocp-cad-viewer
+6 OK openscad__openscad
+7 OK solvespace__solvespace
+
+== POST-RUN VERDICT 2026-12-07T14:53:11.869610+00:00 ==
+8 FAIL librecad__librecad partial-checkout (C: hit 0GB mid-clone; removed, resumable) | 9 STOP disk-guard C: free<700MB
+
+== CAD690 RUN 2026-12-07T17:23:15.599367+00:00 ==
+total_new=542
+1 SKIP already-cloned cadquery__cadquery
+2 SKIP already-cloned cadquery__cq-editor
+3 SKIP already-cloned gumyr__build123d
+4 SKIP already-cloned gumyr__cq_warehouse
+5 SKIP already-cloned bernhard-42__vscode-ocp-cad-viewer
+6 SKIP already-cloned openscad__openscad
+7 SKIP already-cloned solvespace__solvespace
+8 OK librecad__librecad
+9 STOP disk-guard D: free=242MB < 400MB
+SUMMARY ok=1 skip=7 fail=0 D_free=242MB
+
+== CAD690 RUN 2026-12-09T16:30:37.426802+00:00 ==
+total_new=10
+12 OK boltsparts__bolts
+45 OK solidcode__solidpython
+85 OK arrowhead-f__core-java-spring
+87 OK eclipse__tahu
+106 OK uncomtrade__comtradeapicall
+107 OK pytmd__pytmd
+113 OK myroms__roms
+114 OK deltares__delft3d
+359 FAIL islamic-network__api.aladhan.com rc=128 fatal: repository 'https://github.com/islamic-network/api.aladhan.com/' not found
+447 OK modflow-org__modflow6
+SUMMARY ok=9 skip=0 fail=1 D_free=202MB

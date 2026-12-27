@@ -1,0 +1,294 @@
+[
+ {
+  "slug": "MVAPICH/mvapich2",
+  "num": 3,
+  "fixed": null,
+  "tried": [
+   "MVAPICH/mvapich"
+  ]
+ },
+ {
+  "slug": "ParaTools/tau2",
+  "num": 12,
+  "fixed": null,
+  "tried": [
+   "ParaToolsInc/Tau",
+   "ParaTools/TAU"
+  ]
+ },
+ {
+  "slug": "Scalasca/scalasca",
+  "num": 13,
+  "fixed": null,
+  "tried": [
+   "Score-P/scorep"
+  ]
+ },
+ {
+  "slug": "Score-P/vampir",
+  "num": 14,
+  "fixed": null,
+  "tried": []
+ },
+ {
+  "slug": "ScilabConsortium/mumps",
+  "num": 17,
+  "fixed": null,
+  "tried": [
+   "mumps-solver/mumps"
+  ]
+ },
+ {
+  "slug": "palabos/palabos",
+  "num": 25,
+  "fixed": null,
+  "tried": [
+   "gitlab:palabos/palabos"
+  ]
+ },
+ {
+  "slug": "JCSDA/jedi",
+  "num": 50,
+  "fixed": {
+   "candidate": "JCSDA/jedi-bundle",
+   "url": "https://github.com/JCSDA/jedi-bundle"
+  },
+  "tried": [
+   "JCSDA/jedi-bundle",
+   "JCSDA/jedi-stack"
+  ]
+ },
+ {
+  "slug": "poliastro/pyorbital",
+  "num": 55,
+  "fixed": {
+   "candidate": "pytroll/pyorbital",
+   "url": "https://github.com/pytroll/pyorbital"
+  },
+  "tried": [
+   "pytroll/pyorbital"
+  ]
+ },
+ {
+  "slug": "MyersResearchGroup/relate",
+  "num": 96,
+  "fixed": null,
+  "tried": []
+ },
+ {
+  "slug": "UIUC-PPL/namd",
+  "num": 224,
+  "fixed": null,
+  "tried": [
+   "UIUC-PPL/NAMD",
+   "gitlab:namd/namd"
+  ]
+ },
+ {
+  "slug": "siesta-project/siesta",
+  "num": 204,
+  "fixed": {
+   "candidate": "gitlab:siesta-project/siesta",
+   "url": "https://gitlab.com/siesta-project/siesta"
+  },
+  "tried": [
+   "gitlab:siesta-project/siesta"
+  ]
+ },
+ {
+  "slug": "BerkeleyGW/BerkeleyGW",
+  "num": 207,
+  "fixed": null,
+  "tried": [
+   "BerkeleyGW/berkeleygw"
+  ]
+ },
+ {
+  "slug": "daltonproject/dalton",
+  "num": 143,
+  "fixed": null,
+  "tried": [
+   "gitlab:daltonproject/dalton"
+  ]
+ },
+ {
+  "slug": "OpenMolcas/OpenMolcas",
+  "num": 144,
+  "fixed": {
+   "candidate": "gitlab:Molcas/OpenMolcas",
+   "url": "https://gitlab.com/Molcas/OpenMolcas"
+  },
+  "tried": [
+   "gitlab:Molcas/OpenMolcas"
+  ]
+ },
+ {
+  "slug": "Genesis-EmbodiedAI/Genesis",
+  "num": 161,
+  "fixed": {
+   "candidate": "Genesis-Embodied-AI/Genesis",
+   "url": "https://github.com/Genesis-Embodied-AI/Genesis"
+  },
+  "tried": [
+   "Genesis-Embodied-AI/Genesis"
+  ]
+ },
+ {
+  "slug": "google-deepmind/mujoco_mjx",
+  "num": 162,
+  "fixed": {
+   "candidate": "google-deepmind/mujoco",
+   "url": "https://github.com/google-deepmind/mujoco"
+  },
+  "tried": [
+   "google-deepmind/mujoco"
+  ]
+ },
+ {
+  "slug": "Stable-Baselines-Team/sb3-contrib",
+  "num": 166,
+  "fixed": {
+   "candidate": "Stable-Baselines-Team/stable-baselines3-contrib",
+   "url": "https://github.com/Stable-Baselines-Team/stable-baselines3-contrib"
+  },
+  "tried": [
+   "Stable-Baselines-Team/stable-baselines3-contrib"
+  ]
+ },
+ {
+  "slug": "proroklab/VMAS",
+  "num": 177,
+  "fixed": {
+   "candidate": "proroklab/VectorizedMultiAgentSimulator",
+   "url": "https://github.com/proroklab/VectorizedMultiAgentSimulator"
+  },
+  "tried": [
+   "proroklab/VectorizedMultiAgentSimulator"
+  ]
+ },
+ {
+  "slug": "leondz/scrubadub",
+  "num": 215,
+  "fixed": {
+   "candidate": "LeapBeyond/scrubadub",
+   "url": "https://github.com/LeapBeyond/scrubadub"
+  },
+  "tried": [
+   "LeapBeyond/scrubadub"
+  ]
+ },
+ {
+  "slug": "unitaryai/toxic-bert",
+  "num": 219,
+  "fixed": null,
+  "tried": [
+   "unitary/toxic-bert"
+  ]
+ },
+ {
+  "slug": "microsoft/Florence-2",
+  "num": 242,
+  "fixed": null,
+  "tried": [
+   "microsoft/Florence-2-large",
+   "microsoft/Florence-2-base"
+  ]
+ },
+ {
+  "slug": "sbtinlake/aiomqtt",
+  "num": 318,
+  "fixed": {
+   "candidate": "empicano/aiomqtt",
+   "url": "https://github.com/empicano/aiomqtt"
+  },
+  "tried": [
+   "empicano/aiomqtt"
+  ]
+ },
+ {
+  "slug": "python-snap7/python-snap7",
+  "num": 320,
+  "fixed": {
+   "candidate": "gijzelaerr/python-snap7",
+   "url": "https://github.com/gijzelaerr/python-snap7"
+  },
+  "tried": [
+   "gijzelaerr/python-snap7"
+  ]
+ },
+ {
+  "slug": "i3visio/osrframework",
+  "num": 326,
+  "fixed": {
+   "candidate": "lockfale/OSINT-Framework",
+   "url": "https://github.com/lockfale/OSINT-Framework"
+  },
+  "tried": [
+   "lockfale/OSINT-Framework"
+  ]
+ },
+ {
+  "slug": "Dreamacro/clash",
+  "num": 363,
+  "fixed": null,
+  "tried": []
+ },
+ {
+  "slug": "BeeGFS/beegfs",
+  "num": 404,
+  "fixed": {
+   "candidate": "ThinkParQ/beegfs",
+   "url": "https://github.com/ThinkParQ/beegfs"
+  },
+  "tried": [
+   "ThinkParQ/beegfs"
+  ]
+ },
+ {
+  "slug": "asv-runner/asv",
+  "num": 559,
+  "fixed": {
+   "candidate": "airspeed-velocity/asv",
+   "url": "https://github.com/airspeed-velocity/asv"
+  },
+  "tried": [
+   "airspeed-velocity/asv"
+  ]
+ },
+ {
+  "slug": "funkwhale/funkwhale",
+  "num": 617,
+  "fixed": null,
+  "tried": [
+   "gitlab:funkwhale/funkwhale"
+  ]
+ },
+ {
+  "slug": "automatisch-io/automatisch",
+  "num": 751,
+  "fixed": {
+   "candidate": "automatisch/automatisch",
+   "url": "https://github.com/automatisch/automatisch"
+  },
+  "tried": [
+   "automatisch/automatisch"
+  ]
+ },
+ {
+  "slug": "achillean/shodan",
+  "num": 766,
+  "fixed": null,
+  "tried": []
+ },
+ {
+  "slug": "FusionAuth/fusionauth",
+  "num": 899,
+  "fixed": {
+   "candidate": "FusionAuth/fusionauth-containers",
+   "url": "https://github.com/FusionAuth/fusionauth-containers"
+  },
+  "tried": [
+   "FusionAuth/fusionauth-containers"
+  ]
+ }
+]

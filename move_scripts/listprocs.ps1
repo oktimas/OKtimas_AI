@@ -1,0 +1,1 @@
+Get-CimInstance Win32_Process -Filter "Name='python.exe'" | ForEach-Object { Write-Output ("PID=" + $_.ProcessId + " CMD=" + $_.CommandLine) }

@@ -1,0 +1,80 @@
+"""argent integration for OKTIMAS (69/463) — mobile-framework.
+
+Upstream : https://github.com/software-mansion/argent
+License  : Apache-2.0 (unverified — see license_detail)
+Tier     : native-offline
+Ops      : demo | mobileapp_plan | platform_check | mobileapp_budget
+
+What OKTIMAS does with it: argent (software-mansion) — app plan, platform/API check and build-size budget.
+
+House implementation only.  The op algorithms are written from the upstream
+README / public API contract in the shared impl module; no upstream source is
+copied, so the only obligation is this attribution.
+"""
+
+from __future__ import annotations
+
+from brain import empire_repos as _er
+from brain import repo_bridge as _rb
+
+SPEC = {'num': 9848, 'slug': 'software-mansion/argent', 'name': 'argent', 'license': 'Apache-2.0', 'domain': 'mobile-framework', 'summary': 'argent (software-mansion) — app plan, platform/API check and build-size budget.', 'extra_ops': [], 'link_status': 'ok', 'license_verified': False, 'license_source': 'api-metadata', 'license_detail': '', 'user_num': 69, 'list_id': '650n', 'source': 'user list 650n (2026-12-19)', 'flag': '', 'resolution': 'direct', 'url': 'https://github.com/software-mansion/argent'}
+
+SLUG = SPEC["slug"]
+SLUG_ID = _er.slug_of(SPEC)
+INFO = {
+    "name": SPEC["name"],
+    "slug": SLUG,
+    "url": SPEC.get("url", ""),
+    "license": SPEC["license"],
+    "domain": SPEC["domain"],
+    "tier": "native-offline",
+    "offline": True,
+    "available": True,
+    "ops": _er.ops_of(SPEC),
+    "summary": SPEC["summary"],
+    "memory_namespace": SLUG_ID,
+    "link_status": SPEC.get("link_status", "unchecked"),
+    "license_verified": SPEC.get("license_verified", False),
+    "license_detail": SPEC.get("license_detail", ""),
+    "license_source": SPEC.get("license_source", "none"),
+    "user_num": SPEC.get("user_num"),
+    "list_id": SPEC.get("list_id", ""),
+}
+
+
+def is_software_mansion_argent_available() -> bool:
+    """Native offline implementation — always available, needs no upstream install."""
+    return True
+
+
+def software_mansion_argent_get_info() -> dict:
+    """Discovery payload used by the registry and by the agent."""
+    return dict(INFO)
+
+
+def software_mansion_argent_memory_add(text: str, namespace: str = "") -> str:
+    """Store one artefact (trace, config, result) for this repo's namespace."""
+    return _rb.memory_add(SLUG_ID, text, namespace)
+
+
+def software_mansion_argent_memory_search(query: str, namespace: str = "", k: int = 3) -> list:
+    """Retrieve stored artefacts relevant to the query."""
+    return _rb.memory_search(SLUG_ID, query, namespace, k)
+
+
+def software_mansion_argent_run(op: str = "demo", **kwargs) -> dict:
+    """Run any capability of this integration (see INFO["ops"])."""
+    return _er.run_op(SPEC, op, **kwargs)
+
+
+__all__ = [
+    "SPEC",
+    "SLUG",
+    "SLUG_ID",
+    "INFO",
+    "is_software_mansion_argent_available",
+    "software_mansion_argent_get_info",
+    "software_mansion_argent_memory_add",
+    "software_mansion_argent_memory_search",
+    "software_mansion_argent_run",
+]

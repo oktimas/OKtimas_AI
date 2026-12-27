@@ -1,0 +1,30 @@
+
+== COMPLETE RUN 2026-12-10T07:25:41.496220+00:00 ==
+DEAD https://github.com/islamic-network/api.aladhan.com
+NOGIT https://github.com/mlfoundations/dclm -> D:/OKTIMAS_REPOS\mlfoundations__dclm
+NOGIT https://github.com/snakers4/silero-vad -> C:\Users\Ibm\OneDrive\Desktop\OKtimas_AI\repos\snakers4__silero-vad
+NOGIT https://github.com/open-thoughts/open-thoughts -> D:/OKTIMAS_REPOS\open-thoughts__open-thoughts
+summary total=690 cloned=66 no_git=3 missing=620 dead=1
+
+== CLONE PHASE ==
+1/620 OK open-cascade-sas__occt
+2/620 FAIL zolko-123__freecad_assembly4 rc=128 fatal: repository 'https://github.com/Zolko-123/FreeCAD_Assembly4/' not found
+3/620 OK shaise__freecad_fastenerswb
+4/620 OK aewallin__opencamlib
+5/620 OK linuxcnc__linuxcnc
+6/620 OK gnea__grbl
+7/620 OK grblhal__core
+8/620 OK bdring__fluidnc
+9/620 OK klipper3d__klipper
+10/620 OK dw-0__kiauh
+11/620 OK arksine__moonraker
+12/620 OK mainsail-crew__mainsail
+13/620 OK fluidd-core__fluidd
+14/620 OK octoprint__octoprint
+15/620 OK prusa3d__prusaslicer
+16/620 OK ultimaker__cura
+17/620 OK supermerill__superslicer
+18/620 OK softfever__orcaslicer
+19/620 OK bambulab__bambustudio
+20/620 OK slic3r__slic3r
+21/620 OK cncjs__cncjs

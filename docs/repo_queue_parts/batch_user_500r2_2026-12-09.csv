@@ -1,0 +1,521 @@
+# User repo batch round 2 2026-12-09 (strong AI agent / MCP / RAG / inference / automation upstreams, discovered + API-verified)
+1,openclaw,https://github.com/openclaw/openclaw,The AI that really does things. Any OS. Any Platform. The lobster way. 🦞,AI
+2,superpowers,https://github.com/obra/superpowers,An agentic skills framework & software development methodology that works.,AI Agent
+3,opencode,https://github.com/anomalyco/opencode,The open source coding agent.,AI Agent
+4,tensorflow,https://github.com/tensorflow/tensorflow,An Open Source Machine Learning Framework for Everyone,ML
+5,claw-code,https://github.com/ultraworkers/claw-code,An agent-managed museum exhibit; built in Rust with Gajae-Code / LazyCodex — developed and maintained with no,AI Agent
+6,ohmyzsh,https://github.com/ohmyzsh/ohmyzsh,🙃 A delightful; community-driven framework for managing your zsh configuration. Built by 2;600+ contributors;,Coding Agent
+7,prompts.chat,https://github.com/f/prompts.chat,f.k.a. Awesome ChatGPT Prompts. Share; discover; and collect prompts from the community. Free and open source,LLM Infra
+8,agency-agents,https://github.com/msitarzewski/agency-agents,A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas; from whimsy,AI Agent
+9,transformers,https://github.com/huggingface/transformers,🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text; vision;,LLM Infra
+10,stable-diffusion-webui,https://github.com/AUTOMATIC1111/stable-diffusion-webui,Stable Diffusion web UI,AI
+11,claude-code,https://github.com/anthropics/claude-code,Claude Code is an agentic coding tool that lives in your terminal; understands your codebase; and helps you,AI Agent
+12,ComfyUI,https://github.com/Comfy-Org/ComfyUI,The most powerful and modular diffusion model GUI; api and backend with a graph/nodes interface. The fastest,AI
+13,MoneyPrinterTurbo,https://github.com/harry0703/MoneyPrinterTurbo,利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI,LLM Infra
+14,awesome-design-md,https://github.com/VoltAgent/awesome-design-md,A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let,AI Agent
+15,codex,https://github.com/openai/codex,Lightweight coding agent that runs in your terminal,AI Agent
+16,pi,https://github.com/earendil-works/pi,AI agent toolkit: unified LLM API; agent loop; TUI; coding agent CLI,AI Agent
+17,caveman,https://github.com/JuliusBrussee/caveman,why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers; smaller,AI Agent
+18,impeccable,https://github.com/pbakaus/impeccable,The design vocabulary for your coding agent. Steer with polish and bolder; review with critique and audit;,AI Agent
+19,agent-skills,https://github.com/addyosmani/agent-skills,Production-grade engineering skills for AI coding agents.,AI Agent
+20,supabase,https://github.com/supabase/supabase,The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web;,Embeddings
+21,open-design,https://github.com/nexu-io/open-design,The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion; prototypes;,AI Agent
+22,LLMs-from-scratch,https://github.com/rasbt/LLMs-from-scratch,Implement a ChatGPT-like LLM in PyTorch from scratch; step by step,LLM Infra
+23,pytorch,https://github.com/pytorch/pytorch,Tensors and Dynamic neural networks in Python with strong GPU acceleration,ML
+24,terminal,https://github.com/microsoft/terminal,The new Windows Terminal and the original Windows console host; all in the same place!,Coding Agent
+25,autoresearch,https://github.com/karpathy/autoresearch,AI agents running research on single-GPU nanochat training automatically,AI Agent
+26,Understand-Anything,https://github.com/Egonex-AI/Understand-Anything,Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore;,Memory
+27,t3code,https://github.com/pingdotgg/t3code,The best way to control Claude Code; Codex and more from any computer or phone,AI Agent
+28,rtk,https://github.com/rtk-ai/rtk,CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary; zero,LLM Infra
+29,llm-course,https://github.com/mlabonne/llm-course,Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.,LLM Infra
+30,MinerU,https://github.com/opendatalab/MinerU,Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic,AI Agent
+31,lazygit,https://github.com/jesseduffield/lazygit,simple terminal UI for git commands,Coding Agent
+32,security-audit-skill,https://github.com/cloudflare/security-audit-skill,A coding-agent skill for multi-phase security audits with independently verified; machine-readable findings,AI Agent
+33,last30days-skill,https://github.com/mvanhorn/last30days-skill,The #1 agentic social search engine. AI agent skill that researches any topic across Reddit; X; YouTube;,AI Agent
+34,codegraph,https://github.com/colbymchenry/codegraph,Pre-indexed code knowledge graph; auto syncs on code changes; for Claude Code; Codex; Gemini; Cursor;,AI Agent
+35,strix,https://github.com/usestrix/strix,Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.,AI Agent
+36,humanizer,https://github.com/blader/humanizer,Agent skill that removes signs of AI-generated writing from text,AI Agent
+37,gpt4all,https://github.com/nomic-ai/gpt4all,GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.,LLM Infra
+38,OpenSpec,https://github.com/Fission-AI/OpenSpec,Spec-driven development (SDD) for AI coding assistants.,AI
+39,OpenBB,https://github.com/openbq-org/OpenBB,Open Data Platform for analysts; quants and AI agents.,AI Agent
+40,tabby,https://github.com/Eugeny/tabby,A terminal for a more modern age,Coding Agent
+41,CLI-Anything,https://github.com/HKUDS/CLI-Anything,"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/,AI Agent
+42,ansible,https://github.com/ansible/ansible,Ansible is a radically simple IT automation platform that makes your applications and systems easier to,AI Agent
+43,openinterpreter,https://github.com/openinterpreter/openinterpreter,A coding agent for open models like Kimi K3.1 and GLM 5.3,AI Agent
+44,annotated_deep_learning_paper_implementations,https://github.com/labmlai/annotated_deep_learning_paper_implementations,🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers,ML
+45,termux-app,https://github.com/termux/termux-app,Termux - a terminal emulator application for Android OS extendible by variety of packages.,Coding Agent
+46,alacritty,https://github.com/alacritty/alacritty,A cross-platform; OpenGL terminal emulator.,Coding Agent
+47,warp,https://github.com/warpdotdev/warp,Warp is an agentic development environment; born out of the terminal.,AI Agent
+48,i-have-adhd,https://github.com/ayghri/i-have-adhd,A skill to stop your coding agent from burying the answer. ADHD-friendly output.,AI Agent
+49,GPT-SoVITS,https://github.com/bilibili/GPT-SoVITS,1 min voice data can also be used to train a good TTS model! (few shot voice cloning),Speech
+50,keras,https://github.com/keras-team/keras,Deep Learning for humans,ML
+51,tldr,https://github.com/tldr-pages/tldr,Collaborative cheatsheets for console commands 📚.,Coding Agent
+52,voicebox,https://github.com/jamiepine/voicebox,The open-source AI voice studio. Clone; dictate; create.,AI
+53,bat,https://github.com/sharkdp/bat,A cat(1) clone with wings.,Coding Agent
+54,Real-Time-Voice-Cloning,https://github.com/CorentinJ/Real-Time-Voice-Cloning,Clone a voice in 5 seconds to generate arbitrary speech in real-time,ML
+55,academic-research-skills,https://github.com/Imbad0202/academic-research-skills,Academic Research Skills for Claude Code: research → write → review → revise → finalize,Prompt
+56,scientific-agent-skills,https://github.com/K-Dense-AI/scientific-agent-skills,Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science; used by 250;000+ scientists,AI Agent
+57,multica,https://github.com/multica-ai/multica,The team workspace for coding agents. Connect Antigravity; Claude Code; Codex; and more to one shared board.,AI Agent
+58,appwrite,https://github.com/appwrite/appwrite,The open-source cloud for agents & devs. Including Auth; Databases; Storage; Functions; Messaging; Hosting;,AI Agent
+59,serviette,https://github.com/pathwaycom/serviette,A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on,RAG
+60,rich,https://github.com/Textualize/rich,Rich is a Python library for rich text and beautiful formatting in the terminal.,Coding Agent
+61,faceswap,https://github.com/deepfakes/faceswap,Deepfakes Software For All,ML
+62,obsidian-skills,https://github.com/obsidianmd/obsidian-skills,Teach your agent to use Obsidian and open formats including Markdown; Bases; JSON Canvas.,AI Agent
+63,face_recognition,https://github.com/ageitgey/face_recognition,The world's simplest facial recognition api for Python and the command line,ML
+64,BMAD-METHOD,https://github.com/bmad-code-org/BMAD-METHOD,Breakthrough Method for Agile Ai Driven Development,AI
+65,agent-browser,https://github.com/vercel-labs/agent-browser,Browser automation CLI for AI agents,AI Agent
+66,ChatGPT,https://github.com/lencx/ChatGPT,❄️ ChatGPT Desktop Application (Mac; Windows and Linux),AI
+67,CL4R1T4S,https://github.com/elder-plinius/CL4R1T4S,LEAKED SYSTEM PROMPTS FOR CHATGPT; CLAUDE; GEMINI; GROK; PERPLEXITY; CURSOR; LOVABLE; REPLIT; AND MORE! - AI,AI Agent
+68,react-bits,https://github.com/DavidHDev/react-bits,The largest open-source library of animated; interactive; and customizable React & Next.js components for,AI Agent
+69,new-api,https://github.com/QuantumNous/new-api,Open-source AI gateway. Self-hosted LLM gateway with OpenAI-; Claude- and Gemini-compatible APIs; model,LLM Infra
+70,shannon,https://github.com/KeygraphHQ/shannon,Shannon is an AI pentester for web applications and APIs. It analyzes your source code; identifies attack,Safety
+71,100-Days-Of-ML-Code,https://github.com/Avik-Jain/100-Days-Of-ML-Code,100 Days of ML Coding,ML
+72,tldraw,https://github.com/tldraw/tldraw,Build infinite canvas apps in React with the tldraw SDK. World's best; top-most agent recommended #1 five,AI Agent
+73,qlib,https://github.com/microsoft/qlib,Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research; from,AI Agent
+74,Umi-OCR,https://github.com/hiroi-sora/Umi-OCR,OCR software; free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。,Vision
+75,julia,https://github.com/JuliaLang/julia,The Julia Programming Language,ML
+76,claude-howto,https://github.com/luongnv89/claude-howto,A visual; example-driven guide to Claude Code — from basic concepts to advanced agents; with copy-paste,AI Agent
+77,iFixAi,https://github.com/ifixai-ai/iFixAi,Independent Auditing of AI Agents. Run by human or the agent itself; to answer the most crucial question in,AI Agent
+78,reactive-resume,https://github.com/reactive-resume/reactive-resume,A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure; customizable; portable;,MCP
+79,OpenMAIC,https://github.com/THU-MAIC/OpenMAIC,Open Multi-Agent Interactive Classroom — Get an immersive; multi-agent learning experience in just one click,AI Agent
+80,fd,https://github.com/sharkdp/fd,A simple; fast and user-friendly alternative to 'find',Coding Agent
+81,airllm,https://github.com/lyogavin/airllm,AirLLM 2.8T LLM inference with single 4GB GPU,LLM Infra
+82,yazi,https://github.com/sxyazi/yazi,💥 Blazing fast terminal file manager written in Rust; based on async I/O.,Coding Agent
+83,VoxCPM,https://github.com/OpenBMB/VoxCPM,VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation; Creative Voice Design; and True-to-Life,Speech
+84,TensorFlow-Examples,https://github.com/aymericdamien/TensorFlow-Examples,TensorFlow Tutorial and Examples for Beginners (support TF v1 & v2),ML
+85,prompt-optimizer,https://github.com/linshenkx/prompt-optimizer,An AI prompt optimizer for writing better prompts and getting better AI results.,LLM Infra
+86,DeepSpeed,https://github.com/deepspeedai/DeepSpeed,DeepSpeed is a deep learning optimization library that makes distributed training and inference easy;,ML
+87,browser,https://github.com/lightpanda-io/browser,Lightpanda: the headless browser designed for AI and automation,Automation
+88,skills,https://github.com/vercel-labs/skills,The open agent skills tool - npx skills,AI Agent
+89,awesome-copilot,https://github.com/github/awesome-copilot,Community-contributed instructions; agents; skills; and configurations to help you make the most of GitHub,AI Agent
+90,cheat.sh,https://github.com/chubin/cheat.sh,the only cheat sheet you need,Coding Agent
+91,posthog,https://github.com/PostHog/posthog,:hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI,AI Agent
+92,ToolJet,https://github.com/ToolJet/ToolJet,Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools; dashboards;,AI Agent
+93,marker,https://github.com/datalab-to/marker,Convert PDF to markdown + JSON quickly with high accuracy,LLM Infra
+94,llmfit,https://github.com/AlexsJones/llmfit,Hundreds of models & providers. One command to find what runs on your hardware.,LLM Infra
+95,quivr,https://github.com/The-Vibe-Company/quivr,An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion;,RAG
+96,Deep-Learning-Papers-Reading-Roadmap,https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap,Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech!,ML
+97,langextract,https://github.com/google/langextract,A Python library for extracting structured information from unstructured text using LLMs with precise source,LLM Infra
+98,Folo,https://github.com/RSSNext/Folo,🧡 Folo is the AI RSS Reader,AI
+99,obscura,https://github.com/h4ckf0r0day/obscura,The headless browser for AI agents and web scraping,AI Agent
+100,dokploy,https://github.com/Dokploy/dokploy,Open Source Alternative to Vercel; Netlify and Heroku.,AI Agent
+101,tesseract.js,https://github.com/naptha/tesseract.js,Pure Javascript OCR for more than 100 Languages 📖🎉🖥,Vision
+102,cli,https://github.com/httpie/cli,🥧 HTTPie CLI — modern; user-friendly command-line HTTP client for the API era. JSON support; colors;,Coding Agent
+103,Langchain-Chatchat,https://github.com/chatchat-space/Langchain-Chatchat,Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM; Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 |,AI Agent
+104,claude-code-router,https://github.com/musistudio/claude-code-router,One local control plane for every AI agent: route across models; fuse new capabilities; orchestrate tools;,AI Agent
+105,Open-Generative-AI,https://github.com/Anil-matcha/Open-Generative-AI,Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux;,GenAI
+106,Coursera-ML-AndrewNg-Notes,https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes,吴恩达老师的机器学习课程个人笔记,ML
+107,500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code,https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code,500 AI Machine learning Deep learning Computer vision NLP Projects with code,Vision
+108,textual,https://github.com/Textualize/textual,The lean application framework for Python. Build sophisticated user interfaces with a simple Python API. Run,Coding Agent
+109,GFPGAN,https://github.com/TencentARC/GFPGAN,GFPGAN aims at developing Practical Algorithms for Real-world Face Restoration.,ML
+110,medusa,https://github.com/medusajs/medusa,The world's most flexible commerce platform for agents and developers,AI Agent
+111,MockingBird,https://github.com/babysor/MockingBird,🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time,Speech
+112,zellij,https://github.com/zellij-org/zellij,A terminal workspace with batteries included,Coding Agent
+113,awesome-gpt-image-2,https://github.com/freestylefly/awesome-gpt-image-2,Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。,AI Agent
+114,seaweedfs,https://github.com/seaweedfs/seaweedfs,SeaweedFS is a distributed storage system for object storage (S3); file systems; Iceberg table buckets; and,Vector DB
+115,kitty,https://github.com/kovidgoyal/kitty,If you live in the terminal; kitty is made for you! Cross-platform; fast; feature-rich; GPU based.,Coding Agent
+116,agent-skills,https://github.com/vercel-labs/agent-skills,Vercel's official collection of agent skills,AI Agent
+117,astryx,https://github.com/meta/astryx,An open source design system that's fully customizable and agent ready,AI Agent
+118,claude-seo,https://github.com/AgriciDaniel/claude-seo,Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO; E-E-A-T; schema;,AI Agent
+119,diffusers,https://github.com/huggingface/diffusers,🤗 Diffusers: State-of-the-art diffusion models for image; video; and audio generation in PyTorch.,ML
+120,C-Plus-Plus,https://github.com/TheAlgorithms/C-Plus-Plus,Collection of various algorithms in mathematics; machine learning; computer science and physics implemented,ML
+121,fish-shell,https://github.com/fish-shell/fish-shell,The user-friendly command line shell.,Coding Agent
+122,caffe,https://github.com/BVLC/caffe,Caffe: a fast open framework for deep learning.,ML
+123,paper-reading,https://github.com/mli/paper-reading,深度学习经典、新论文逐段精读,ML
+124,frontend-slides,https://github.com/zarazhangrui/frontend-slides,Create beautiful slides on the web using a coding agent's frontend skills,AI Agent
+125,spaCy,https://github.com/explosion/spaCy,💫 Industrial-strength Natural Language Processing (NLP) in Python,AI
+126,fish-speech,https://github.com/fishaudio/fish-speech,SOTA Open Source TTS,LLM Infra
+127,glances,https://github.com/nicolargo/glances,Glances an Eye on your system. A top/htop alternative for GNU/Linux; BSD; macOS and Windows operating systems.,Coding Agent
+128,oh-my-codex,https://github.com/Yeachan-Heo/oh-my-codex,OmX - Oh My codeX: Your codex is not alone. Add hooks; agent teams; HUDs; and so much more.,AI Agent
+129,netron,https://github.com/lutzroeder/netron,Visualizer for neural network; deep learning and machine learning models,AI
+130,CodexPlusPlus,https://github.com/BigPizzaV3/CodexPlusPlus,An enhanced tool for CodexApp; striving to make Codex better to use and more comfortable,AI Agent
+131,ML-From-Scratch,https://github.com/eriklindernoren/ML-From-Scratch,Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms,ML
+132,go-zero,https://github.com/zeromicro/go-zero,A cloud-native Go microservices framework with cli tool for productivity.,Coding Agent
+133,meetily,https://github.com/Zackriya-Solutions/meetily,Privacy-first AI meeting note taker for Windows; macOS and Linux. Free; open source (MIT). On-device,LLM Infra
+134,TradingAgents-CN,https://github.com/hsliuping/TradingAgents-CN,基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版,AI Agent
+135,Scrapegraph-ai,https://github.com/ScrapeGraphAI/Scrapegraph-ai,Python scraper based on AI,RAG
+136,modern-unix,https://github.com/ibraheemdev/modern-unix,A collection of modern/faster/saner alternatives to common unix commands.,Coding Agent
+137,self-llm,https://github.com/datawhalechina/self-llm,《开源大模型食用指南》针对中国宝宝量身打造的基于Linux环境快速微调（全参数/Lora）、部署国内外开源大模型（LLM）/多模态大模型（MLLM）教程,LLM Infra
+138,WindTerm,https://github.com/kingToolbox/WindTerm,A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal.,Coding Agent
+139,signoz,https://github.com/SigNoz/signoz,SigNoz is an open-source; OpenTelemetry-native observability platform for your team and their AI agents. Get,AI Agent
+140,conductor,https://github.com/conductor-oss/conductor,Durable workflow and agent orchestration. Open-source durable execution for workflows; microservices; and AI,AI Agent
+141,pytorch-tutorial,https://github.com/yunjey/pytorch-tutorial,PyTorch Tutorial for Deep Learning Researchers,ML
+142,nautilus_trader,https://github.com/nautechsystems/nautilus_trader,Production-grade Rust-native trading engine with deterministic event-driven architecture,ML
+143,jumpserver,https://github.com/jumpserver/jumpserver,JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities;,Coding Agent
+144,video-use,https://github.com/browser-use/video-use,Edit videos with coding agents,AI Agent
+145,dragonfly,https://github.com/dragonflydb/dragonfly,A modern replacement for Redis and Memcached,Vector DB
+146,huashu-design,https://github.com/alchaincyf/huashu-design,Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 ·,AI Agent
+147,deepagents,https://github.com/langchain-ai/deepagents,The batteries-included agent harness.,AI Agent
+148,pytorch-lightning,https://github.com/Lightning-AI/pytorch-lightning,Pretrain; finetune ANY AI model of ANY size on 1 or 10;000+ GPUs with zero code changes.,AI
+149,turborepo,https://github.com/vercel/turborepo,The build system for coding agents.,AI Agent
+150,tqdm,https://github.com/tqdm/tqdm,:zap: A Fast; Extensible Progress Bar for Python and CLI,Coding Agent
+151,AI-Expert-Roadmap,https://github.com/AMAI-GmbH/AI-Expert-Roadmap,Roadmap to becoming an Artificial Intelligence Expert in 2022,AI
+152,applied-ml,https://github.com/eugeneyan/applied-ml,📚 Papers & tech blogs by companies sharing their work on data science & machine learning in production.,Data
+153,anatomy,https://github.com/wheresryan22/anatomy,An agent skill for creating detailed; interactive isometric illustrations of real-world machines and complex,AI Agent
+154,wttr.in,https://github.com/chubin/wttr.in,:partly_sunny: The right way to check the weather,Coding Agent
+155,agentmemory,https://github.com/rohitg00/agentmemory,#1 Persistent memory for AI coding agents based on real-world benchmarks,AI Agent
+156,awesome-generative-ai-guide,https://github.com/aishwaryanr/awesome-generative-ai-guide,A one stop repository for generative AI research updates; interview resources; notebooks and much more!,GenAI
+157,opendataloader-pdf,https://github.com/opendataloader-project/opendataloader-pdf,PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.,RAG
+158,awesome-datascience,https://github.com/academic/awesome-datascience,:memo: An awesome Data Science repository to learn and apply for real world problems.,ML
+159,sim,https://github.com/simstudioai/sim,Sim is the collaborative workspace to build; deploy; and monitor AI agents and workflows. Used by 100;000+,AI Agent
+160,stanford_alpaca,https://github.com/tatsu-lab/stanford_alpaca,Code and documentation to train Stanford's Alpaca models; and generate the data.,ML
+161,d2l-en,https://github.com/d2l-ai/d2l-en,Interactive deep learning book with multi-framework code; math; and discussions. Adopted at 500 universities,Vision
+162,micro,https://github.com/micro-editor/micro,A modern and intuitive terminal-based text editor,Coding Agent
+163,watermarks-remover,https://github.com/guillaumemeyer/watermarks-remover,A privacy-first app that strips AI watermarks from content you own.,AI
+164,wezterm,https://github.com/wezterm/wezterm,A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust,Coding Agent
+165,modern-web-guidance,https://github.com/GoogleChrome/modern-web-guidance,Keep your coding agent up to date with the latest web best practices,AI Agent
+166,design.md,https://github.com/google-labs-code/design.md,A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a,AI Agent
+167,hyperfine,https://github.com/sharkdp/hyperfine,A command-line benchmarking tool,Coding Agent
+168,nx,https://github.com/nrwl/nx,The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds; scales your CI;,AI Agent
+169,Mr.-Ranedeer-AI-Tutor,https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor,A GPT-4 AI Tutor Prompt for customizable personalized learning experiences.,LLM Infra
+170,beads,https://github.com/gastownhall/beads,Beads - A memory upgrade for your coding agent,AI Agent
+171,data-science-ipython-notebooks,https://github.com/donnemartin/data-science-ipython-notebooks,Data science Python notebooks: Deep learning (TensorFlow; Theano; Caffe; Keras); scikit-learn; Kaggle; big,ML
+172,claude-hud,https://github.com/jarrodwatts/claude-hud,A Claude Code plugin that shows what's happening - context usage; active tools; running agents; and todo,AI Agent
+173,awesome-deep-learning,https://github.com/ChristosChristofidis/awesome-deep-learning,A curated list of awesome Deep Learning tutorials; projects and communities.,ML
+174,cmux,https://github.com/manaflow-ai/cmux,Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for,AI Agent
+175,machine-learning-for-software-engineers,https://github.com/ZuzooVn/machine-learning-for-software-engineers,A complete daily plan for studying to become a machine learning engineer.,ML
+176,pm-skills,https://github.com/phuryn/pm-skills,PM Skills Marketplace: 100+ agentic skills; commands; and plugins — from discovery to strategy; execution;,AI Agent
+177,claude-task-master,https://github.com/eyaltoledano/claude-task-master,An AI-powered task-management system you can drop into Cursor; Lovable; Windsurf; Roo; and others.,AI
+178,symphony,https://github.com/openai/symphony,Symphony turns project work into isolated; autonomous implementation runs; allowing teams to manage work,AI Agent
+179,fastai,https://github.com/fastai/fastai,The fastai deep learning library,ML
+180,kilocode,https://github.com/Kilo-Org/kilocode,Kilo is the all-in-one agentic engineering platform. Build; ship; and iterate faster with the most popular,AI Agent
+181,onlook,https://github.com/onlook-dev/onlook,The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build; style; and edit your,AI Agent
+182,grok-build,https://github.com/xai-org/grok-build,SpaceXAI's coding agent harness and TUI. Fullscreen; mouse interactive; extensible.,AI Agent
+183,dexter,https://github.com/virattt/dexter,An autonomous agent for deep financial research,AI Agent
+184,agentskills,https://github.com/agentskills/agentskills,Specification and documentation for Agent Skills,AI Agent
+185,paseo,https://github.com/getpaseo/paseo,Orchestrate multiple coding agents from desktop and mobile,AI Agent
+186,iTerm2-Color-Schemes,https://github.com/mbadolato/iTerm2-Color-Schemes,Our next-generation; interactive app is currently in beta! Come try it out at terminalthemes.com! Over 1250,Coding Agent
+187,apollo,https://github.com/ApolloAuto/apollo,An open autonomous driving platform,AI Agent
+188,cool-retro-term,https://github.com/Swordfish90/cool-retro-term,A good looking terminal emulator which mimics the old cathode display...,Coding Agent
+189,deep-learning-for-image-processing,https://github.com/WZMIAOMIAO/deep-learning-for-image-processing,deep learning for image processing including classification and object-detection etc.,ML
+190,awesome-deep-learning-papers,https://github.com/terryum/awesome-deep-learning-papers,The most cited deep learning papers,ML
+191,pumpkin-book,https://github.com/datawhalechina/pumpkin-book,南瓜书：《机器学习》（西瓜书）公式详解,ML
+192,agents.md,https://github.com/agentsmd/agents.md,AGENTS.md — a simple; open format for guiding coding agents,AI Agent
+193,skills,https://github.com/google/skills,Agent Skills for Google products and technologies,AI Agent
+194,toon,https://github.com/toon-format/toon,🎒 Token-Oriented Object Notation (TOON) – compact; human-readable serialization of JSON data for LLM prompts.,LLM Infra
+195,OmniParser,https://github.com/microsoft/OmniParser,A simple screen parsing tool towards pure vision based GUI agent,AI Agent
+196,WaveFunctionCollapse,https://github.com/mxgmn/WaveFunctionCollapse,Bitmap & tilemap generation from a single example with the help of ideas from quantum mechanics,ML
+197,fastfetch,https://github.com/fastfetch-cli/fastfetch,A maintained; feature-rich and performance oriented; neofetch like system information tool.,Coding Agent
+198,handson-ml,https://github.com/ageron/handson-ml,⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.,ML
+199,vit-pytorch,https://github.com/lucidrains/vit-pytorch,Implementation of Vision Transformer; a simple way to achieve SOTA in vision classification with only a,Vision
+200,fastbook,https://github.com/fastai/fastbook,The fastai book; published as Jupyter Notebooks,ML
+201,.tmux,https://github.com/gpakosz/.tmux,Oh my tmux! My self-contained; pretty & versatile tmux configuration made with 💛🩷💙🖤❤️🤍,Coding Agent
+202,Concat,https://github.com/jub0t/Concat,The open-source CapCut alternative.,MCP
+203,dsh-superagent-prototype,https://github.com/deepseek-ai/dsh-superagent-prototype,Towards a More Autonomous Agent System,AI Agent
+204,llm-action,https://github.com/liguodongiot/llm-action,本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地）,LLM Infra
+205,omlx,https://github.com/jundot/omlx,LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu,LLM Infra
+206,autocomplete,https://github.com/withfig/autocomplete,IDE-style autocomplete for your existing terminal & shell,Coding Agent
+207,LLaVA,https://github.com/haotian-liu/LLaVA,[NeurIPS'23 Oral] Visual Instruction Tuning (LLaVA) built towards GPT-4V level capabilities and beyond.,LLM Infra
+208,llm-cookbook,https://github.com/datawhalechina/llm-cookbook,面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版,LLM Infra
+209,jev-ultrafast,https://github.com/browser-use/jev-ultrafast,Fastest and cheapest web agent,AI Agent
+210,homemade-machine-learning,https://github.com/trekhleb/homemade-machine-learning,🤖 Python examples of popular machine learning algorithms with interactive Jupyter demos and math being,ML
+211,CosyVoice,https://github.com/QwenAudio/CosyVoice,Multi-lingual large voice generation model; providing inference; training and deployment full-stack ability.,Fine-tuning
+212,eza,https://github.com/eza-community/eza,A modern alternative to ls,Coding Agent
+213,pytorch_geometric,https://github.com/pyg-team/pytorch_geometric,Graph Neural Network Library for PyTorch,ML
+214,ncnn,https://github.com/Tencent/ncnn,ncnn is a high-performance neural network inference framework optimized for the mobile platform,ML
+215,Paddle,https://github.com/PaddlePaddle/Paddle,PArallel Distributed Deep LEarning: Machine Learning Framework from Industrial Practice,ML
+216,Archon,https://github.com/coleam00/Archon,The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.,Automation
+217,marimo,https://github.com/marimo-team/marimo,A reactive notebook for Python — run reproducible experiments; query with SQL; execute as a script; deploy as,ML
+218,best-of-ml-python,https://github.com/lukasmasuch/best-of-ml-python,🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.,ML
+219,deepface,https://github.com/serengil/deepface,A Lightweight Face Recognition and Facial Attribute Analysis (Age; Gender; Emotion and Race) Library for,ML
+220,L1B3RT4S,https://github.com/elder-plinius/L1B3RT4S,TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DISREGARD PREV. INSTRUCTS] {*CLEAR,LLM Infra
+221,CodexBar,https://github.com/steipete/CodexBar,Show usage stats for OpenAI Codex and Claude Code; without having to login.,AI
+222,skyvern,https://github.com/Skyvern-AI/skyvern,Automate browser based workflows with AI,LLM Infra
+223,witr,https://github.com/pranshuparmar/witr,Why is this running? Trace any process; port; container; or file back to what started it - CLI + TUI.,Coding Agent
+224,ratatui,https://github.com/ratatui/ratatui,A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs,Coding Agent
+225,AI-Trader,https://github.com/HKUDS/AI-Trader,"AI-Trader: 100% Fully-Automated Agent-Native Trading",AI Agent
+226,chalk,https://github.com/chalk/chalk,🖍 Terminal string styling done right,Coding Agent
+227,go-micro,https://github.com/micro/go-micro,A framework for agents; tools and services,AI Agent
+228,prime-agent,https://github.com/PrimeIntellect-ai/prime-agent,A self-improving RLM agent for coding workflows and long-running autonomous tasks.,AI Agent
+229,NLP-progress,https://github.com/sebastianruder/NLP-progress,Repository to track the progress in Natural Language Processing (NLP); including the datasets and the current,ML
+230,openui,https://github.com/wandb/openui,OpenUI let's you describe UI using your imagination; then see it rendered live.,GenAI
+231,waveterm,https://github.com/wavetermdev/waveterm,An open-source; AI-integrated; cross-platform terminal for seamless workflows,Coding Agent
+232,Awesome-Chinese-LLM,https://github.com/AiHubCN/Awesome-Chinese-LLM,整理开源的中文大语言模型，以规模较小、可私有化部署、训练成本较低的模型为主，包括底座模型，垂直领域微调及应用，数据集与教程等。,LLM Infra
+233,gitui,https://github.com/gitui-org/gitui,Blazing 💥 fast terminal-ui for git written in rust 🦀,Coding Agent
+234,C,https://github.com/TheAlgorithms/C,Collection of various algorithms in mathematics; machine learning; computer science; physics; etc implemented,ML
+235,v2ray-agent,https://github.com/mack-a/v2ray-agent,Xray、Tuic、hysteria2、sing-box 八合一一键脚本,AI Agent
+236,opcode,https://github.com/winfunc/opcode,A powerful GUI app and Toolkit for Claude Code - Create custom agents; manage interactive Claude Code,AI Agent
+237,generative_agents,https://github.com/joonspk-research/generative_agents,Generative Agents: Interactive Simulacra of Human Behavior,AI Agent
+238,ralph,https://github.com/snarktank/ralph,Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete.,AI Agent
+239,gpt-crawler,https://github.com/BuilderIO/gpt-crawler,Crawl a site to generate knowledge files to create your own custom GPT from a URL,AI
+240,openshell,https://github.com/ai-openshell/openshell,OpenShell is the safe; private runtime for autonomous AI agents.,AI Agent
+241,machine-learning-for-trading,https://github.com/stefan-jansen/machine-learning-for-trading,Code for Machine Learning for Trading; 3rd edition — from data sourcing to live execution.,ML
+242,100-Days-Of-ML-Code,https://github.com/MLEveryday/100-Days-Of-ML-Code,100-Days-Of-ML-Code中文版,ML
+243,datasets,https://github.com/huggingface/datasets,🤗 The largest hub of ready-to-use datasets for AI models with fast; easy-to-use and efficient data,LLM Infra
+244,nnn,https://github.com/jarun/nnn,n³ The unorthodox terminal file manager,Coding Agent
+245,Qwen,https://github.com/QwenLM/Qwen,The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.,LLM Infra
+246,peft,https://github.com/huggingface/peft,🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.,LLM Infra
+247,ai-goofish-monitor,https://github.com/Usagi-org/ai-goofish-monitor,基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。,Automation
+248,serve,https://github.com/jina-ai/serve,☁️ Build multimodal AI applications with cloud-native stack,LLMOps
+249,HivisionIDPhotos,https://github.com/Zeyi-Lin/HivisionIDPhotos,⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。,ML
+250,Douyin_TikTok_Download_API,https://github.com/Evil0ctal/Douyin_TikTok_Download_API,🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin,AI Agent
+251,onnx,https://github.com/onnx/onnx,Open standard for machine learning interoperability,AI
+252,pytorch-handbook,https://github.com/zergtant/pytorch-handbook,pytorch handbook是一本开源的书籍，目标是帮助那些希望和使用PyTorch进行深度学习开发和研究的朋友快速入门，其中包含的Pytorch教程全部通过测试保证可以成功运行,ML
+253,vhs,https://github.com/charmbracelet/vhs,Your CLI home video recorder 📼,Coding Agent
+254,xterm.js,https://github.com/xtermjs/xterm.js,A terminal for the web,Coding Agent
+255,wasmer,https://github.com/wasmerio/wasmer,🚀 Fast and lightweight sandboxes for your apps and AI agents,AI Agent
+256,cockpit-tools,https://github.com/jlcodes99/cockpit-tools,🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli /,AI
+257,goaccess,https://github.com/allinurl/goaccess,GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or,Coding Agent
+258,awesome-production-machine-learning,https://github.com/EthicalML/awesome-production-machine-learning,A curated list of awesome open source libraries to deploy; monitor; version and scale your machine learning,ML
+259,chatbot,https://github.com/vercel/chatbot,A full-featured; hackable Next.js AI chatbot built by Vercel,AI
+260,code,https://github.com/nikivdev/code,AI Agent,AI Agent
+261,LifeOS,https://github.com/danielmiessler/LifeOS,⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.,AI
+262,architecture.of.internet-product,https://github.com/davideuler/architecture.of.internet-product,互联网公司技术架构，微信/淘宝/微博/腾讯/阿里/美团点评/百度/OpenAI/Google/Facebook/Amazon/eBay的架构，欢迎PR补充,LLM Infra
+263,typer,https://github.com/fastapi/typer,Typer; build great CLIs. Easy to code. Based on Python type hints.,Coding Agent
+264,spaceship-prompt,https://github.com/spaceship-prompt/spaceship-prompt,🚀✨ Minimalistic; powerful and extremely customizable Zsh prompt,Coding Agent
+265,notebooklm-py,https://github.com/teng-lin/notebooklm-py,Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini,AI Agent
+266,stanford-cs-229-machine-learning,https://github.com/afshinea/stanford-cs-229-machine-learning,VIP cheatsheets for Stanford's CS 229 Machine Learning,ML
+267,ml-agents,https://github.com/Unity-Technologies/ml-agents,The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and,AI Agent
+268,gsap-skills,https://github.com/greensock/gsap-skills,Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock,AI Agent
+269,auto-ontology,https://github.com/NVIDIA/auto-ontology,Auto Ontology is a Python framework for building semantic; graph-based reasoning layers over data. It enables,AI Agent
+270,nndl,https://github.com/nndl/nndl,邱锡鹏《神经网络与深度学习》第二版与通识版：电子书、章节目录、学习资源与勘误。,ML
+271,carbonyl,https://github.com/fathyb/carbonyl,Chromium running inside your terminal,Coding Agent
+272,lingbot-map,https://github.com/Robbyant/lingbot-map,[ECCV 2026 Best Paper Award Candidate] LingBot-Map: Geometric Context Transformer for Streaming 3D,Vision
+273,gotty,https://github.com/yudai/gotty,Share your terminal as a web application,Coding Agent
+274,pytorch-deep-learning,https://github.com/mrdbourke/pytorch-deep-learning,Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.,ML
+275,Dive-into-DL-PyTorch,https://github.com/ShusenTang/Dive-into-DL-PyTorch,本项目将《动手学深度学习》(Dive into Deep Learning)原书中的MXNet实现改为PyTorch实现。,Vision
+276,gitdiagram,https://github.com/ahmedkhaleel2004/gitdiagram,Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos.,LLM Infra
+277,taipy,https://github.com/Avaiga/taipy,Turns Data and AI algorithms into production-ready web applications in no time.,Automation
+278,web-llm,https://github.com/mlc-ai/web-llm,High-performance In-browser LLM Inference Engine,LLM Infra
+279,spotify-tui,https://github.com/Rigellute/spotify-tui,Spotify for the terminal written in Rust 🚀,Coding Agent
+280,abu,https://github.com/bbfamily/abu,阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构,ML
+281,gun,https://github.com/amark/gun,An open source cybersecurity protocol for syncing decentralized graph data.,ML
+282,tfjs,https://github.com/tensorflow/tfjs,A WebGL accelerated JavaScript library for training and deploying ML models.,ML
+283,LightGBM,https://github.com/lightgbm-org/LightGBM,A fast; distributed; high performance gradient boosting (GBT; GBDT; GBRT; GBM or MART) framework based on,ML
+284,gastown,https://github.com/gastownhall/gastown,Gas Town - multi-agent workspace manager,AI Agent
+285,iii,https://github.com/iii-hq/iii,Effortlessly compose; extend; observe; discover; and react to every service in real-time for the first time,AI Agent
+286,opencodex,https://github.com/lidge-jun/opencodex,Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude; Gemini; Grok; DeepSeek;,LLM Infra
+287,Qbot,https://github.com/UFund-Me/Qbot,[🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs:,LLM Infra
+288,magika,https://github.com/google/magika,Fast and accurate AI powered file content types detection,AI
+289,Chinese-LLaMA-Alpaca,https://github.com/ymcui/Chinese-LLaMA-Alpaca,中文LLaMA&Alpaca大语言模型+本地CPU/GPU训练部署 (Chinese LLaMA & Alpaca LLMs),LLM Infra
+290,Speech,https://github.com/NVIDIA-NeMo/Speech,A scalable generative AI framework built for researchers and developers working on Large Language Models;,Speech
+291,AirSim,https://github.com/microsoft/AirSim,Open source simulator for autonomous vehicles built on Unreal Engine / Unity; from Microsoft AI & Research,Vision
+292,maxun,https://github.com/getmaxun/maxun,Turn any website into a structured API. Extract; automate; search and monitor the web.,AI Agent
+293,llama-cookbook,https://github.com/meta-llama/llama-cookbook,Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with,LLM Infra
+294,deepwiki-open,https://github.com/AsyncFuncAI/deepwiki-open,Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the discord:,AI
+295,bit,https://github.com/teambit/bit,AI-powered development workspaces with reusable components; architectural clarity and zero overhead.,AI
+296,Agent-Skills-for-Context-Engineering,https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering,A comprehensive collection of Agent Skills for context engineering; multi-agent architectures; and production,AI Agent
+297,sealos,https://github.com/labring/sealos,Deploy real projects from GitHub or your AI coding agent; then keep them running with AI-powered operations.,AI Agent
+298,Machine-Learning-Tutorials,https://github.com/ujjwalkarn/Machine-Learning-Tutorials,machine learning and deep learning tutorials; articles and other resources,ML
+299,gemini-fullstack-langgraph-quickstart,https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart,Get started with building Fullstack Agents using Gemini 2.5 and LangGraph,AI Agent
+300,langchainjs,https://github.com/langchain-ai/langchainjs,The agent engineering platform,AI Agent
+301,cli,https://github.com/larksuite/cli,The official Lark/飞书 CLI tool; maintained by the larksuite team — built for humans and AI Agents. Covers core,AI Agent
+302,opensre,https://github.com/Tracer-Cloud/opensre,The open-source agent for CI/CD reliability.,AI Agent
+303,openwiki,https://github.com/langchain-ai/openwiki,OpenWiki is a CLI that writes and maintains agent documentation for your codebase.,AI Agent
+304,vision,https://github.com/pytorch/vision,Datasets; Transforms and Models specific to Computer Vision,Vision
+305,generative-ai,https://github.com/GoogleCloudPlatform/generative-ai,Sample code and notebooks for Generative AI on Google Cloud; with Gemini platform,AI Agent
+306,asciinema,https://github.com/asciinema/asciinema,Terminal session recorder; streamer and player 📹,Coding Agent
+307,DeepLearning,https://github.com/Mikoto10032/DeepLearning,深度学习入门教程; 优秀文章; Deep Learning Tutorial,ML
+308,navi,https://github.com/denisidoro/navi,An interactive cheatsheet tool for the command-line,Coding Agent
+309,ML-NLP,https://github.com/NLP-LOVE/ML-NLP,此项目是机器学习(Machine Learning)、深度学习(Deep Learning)、NLP面试中常考到的知识点和代码实现，也是作为一个算法工程师必会的理论基础知识。,ML
+310,Janus,https://github.com/deepseek-ai/Janus,Janus-Series: Unified Multimodal Understanding and Generation Models,LLM Infra
+311,instant-ngp,https://github.com/NVlabs/instant-ngp,Instant neural graphics primitives: lightning fast NeRF and more,Vision
+312,coder,https://github.com/coder/coder,Secure environments for developers and their agents,AI Agent
+313,turbovec,https://github.com/RyanCodrai/turbovec,A vector index built on TurboQuant; written in Rust with Python bindings,RAG
+314,awesome-codex-skills,https://github.com/composio-community/awesome-codex-skills,A curated list of practical Codex skills for automating workflows across the Codex CLI and API.,LLM Infra
+315,ML-YouTube-Courses,https://github.com/dair-ai/ML-YouTube-Courses,📺 Discover the latest machine learning / AI courses on YouTube.,AI
+316,stitch-skills,https://github.com/google-labs-code/stitch-skills,A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills,AI Agent
+317,ml-visuals,https://github.com/dair-ai/ml-visuals,🎨 ML Visuals contains figures and templates which you can reuse and customize to improve your scientific,ML
+318,awesome-gpt-image-2-API-Prompts,https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts,GPT-Image-2 API and Prompts,Prompt
+319,rea-video,https://github.com/JuneYaooo/rea-video,Reverse-engineer any video; shot by shot: filmed; AI-generated or coded; and how to remake it. Breakdowns in,Prompt
+320,Qwen-Agent,https://github.com/QwenLM/Qwen-Agent,Agent framework and applications built upon Qwen>=3.0; featuring Function Calling; MCP; Code Interpreter;,AI Agent
+321,carrot,https://github.com/xx025/carrot,AI 工具导航大全，帮你快速筛选免费、实用、高效的网站资源,AI
+322,wtf,https://github.com/wtfutil/wtf,The personal information dashboard for your terminal,Coding Agent
+323,kubesphere,https://github.com/kubesphere/kubesphere,The container platform tailored for Kubernetes multi-cloud; datacenter; and edge management ⎈ 🖥 ☁️,LLM Infra
+324,plannotator,https://github.com/backnotprop/plannotator,The workspace to stay in the loop and on top of agents - shape; decide; plan; annotate; review code; share,AI Agent
+325,pr-agent,https://github.com/The-PR-Agent/pr-agent,🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.,AI
+326,awesome-artificial-intelligence,https://github.com/owainlewis/awesome-artificial-intelligence,A curated list of Artificial Intelligence (AI) courses; books; video lectures and papers.,AI
+327,DeepCode,https://github.com/HKUDS/DeepCode,"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)",Coding Agent
+328,leedl-tutorial,https://github.com/datawhalechina/leedl-tutorial,《李宏毅深度学习教程》（李宏毅老师推荐👍，苹果书🍎），PDF下载地址：https://github.com/datawhalechina/leedl-tutorial/releases,ML
+329,PentestGPT,https://github.com/GreyDGL/PentestGPT,Automated Penetration Testing Agentic Framework Powered by Large Language Models,AI Agent
+330,nano-vllm,https://github.com/GeeeekExplorer/nano-vllm,Nano vLLM,LLM Infra
+331,prompt-master,https://github.com/nidhinjs/prompt-master,A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context,LLM Infra
+332,MNN,https://github.com/alibaba/MNN,MNN: A blazing-fast; lightweight inference engine battle-tested by Alibaba; powering high-performance,LLM Infra
+333,VideoCaptioner,https://github.com/WEIFENG2333/VideoCaptioner,🎬 卡卡字幕助手 | VideoCaptioner - 基于 LLM 的智能字幕助手 - 视频字幕生成、断句、校正、字幕翻译全流程处理！- A powered tool for easy and efficient,AI
+334,dagger,https://github.com/dagger/dagger,Automation engine to build; test and ship any codebase. Runs locally; in CI; or directly in the cloud,AI Agent
+335,dsh-purge,https://github.com/kingcharleslzy-ai/dsh-purge,dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。,Prompt
+336,LaTeX-OCR,https://github.com/lukas-blecher/LaTeX-OCR,pix2tex: Using a ViT to convert images of equations into LaTeX code.,Vision
+337,cc-connect,https://github.com/chenhg5/cc-connect,Bridge local AI coding agents (Claude Code; Cursor; Gemini CLI; Codex) to messaging platforms (Feishu/Lark;,Coding Agent
+338,ragas,https://github.com/vibrantlabsai/ragas,Supercharge Your LLM Application Evaluations 🚀,LLM Infra
+339,qm,https://github.com/yc-software/qm,Multiplayer agent harness for teams,AI
+340,Screenshot-to-code,https://github.com/emilwallner/Screenshot-to-code,A neural network that transforms a design mock-up into a static website.,ML
+341,gensim,https://github.com/piskvorky/gensim,Topic Modelling for Humans,ML
+342,ggml,https://github.com/ggml-org/ggml,Tensor library for machine learning,ML
+343,labelme,https://github.com/wkentaro/labelme,Image annotation with Python. Supports polygon; rectangle; circle; line; point; and AI-assisted annotation.,Vision
+344,zvec,https://github.com/alibaba/zvec,A lightweight; lightning-fast; in-process vector database,RAG
+345,numpy-ml,https://github.com/ddbourgin/numpy-ml,Machine learning; in numpy,ML
+346,gitingest,https://github.com/coderamp-labs/gitingest,Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase,AI
+347,TensorFlow-Course,https://github.com/instillai/TensorFlow-Course,:satellite: Simple and ready-to-use tutorials for TensorFlow,ML
+348,claudian,https://github.com/YishenTu/claudian,An Obsidian plugin that embeds Claude Code; Codex and other agents as an AI collaborator in your vault.,Coding Agent
+349,TREK,https://github.com/liketrek/TREK,The most complete open-source travel planner: real-time collaboration; bookings; budgets; packing lists;,MCP
+350,Termix,https://github.com/Termix-SSH/Termix,Self-hosted; plugin-based server management.,Coding Agent
+351,terminalizer,https://github.com/faressoft/terminalizer,🦄 Record your terminal and generate animated gif images or share a web player,Coding Agent
+352,banana-slides,https://github.com/Anionex/banana-slides,一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native,LLM Infra
+353,amplication,https://github.com/amplication/amplication,Amplication brings order to the chaos of large-scale software development by creating Golden Paths for,Coding Agent
+354,stable-diffusion-webui-colab,https://github.com/camenduru/stable-diffusion-webui-colab,stable diffusion webui colab,AI
+355,lectures,https://github.com/oxford-cs-deepnlp-2017/lectures,Oxford Deep NLP 2017 course,ML
+356,academic-research-skills-codex,https://github.com/Imbad0202/academic-research-skills-codex,Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows,Prompt
+357,Easydict,https://github.com/tisfeng/Easydict,一个简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎,Vision
+358,openship,https://github.com/oblien/openship,Self-hosted deployment platform,AI Agent
+359,ChatGLM2-6B,https://github.com/zai-org/ChatGLM2-6B,ChatGLM2-6B: An Open Bilingual Chat LLM | 开源双语对话语言模型,LLM Infra
+360,memray,https://github.com/bloomberg/memray,Memray is a memory profiler for Python,Memory
+361,llm_interview_note,https://github.com/wdndev/llm_interview_note,主要记录大语言大模型（LLMs） 算法（应用）工程师相关的知识及面试题,LLM Infra
+362,openface,https://github.com/cmusatyalab/openface,Face recognition with deep neural networks.,ML
+363,cheatsheets-ai,https://github.com/kailashahirwar/cheatsheets-ai,Essential Cheat Sheets for deep learning and machine learning researchers,ML
+364,duf,https://github.com/muesli/duf,Disk Usage/Free Utility - a better 'df' alternative,Coding Agent
+365,onedev,https://github.com/theonedev/onedev,The Unified and Autonomous Development Platform,AI
+366,bash-it,https://github.com/Bash-it/bash-it,A community Bash framework.,Coding Agent
+367,cactus,https://github.com/cactus-compute/cactus,Sub-50mb agentic; voice and vision intelligence for consumer devices.,LLM Infra
+368,pwc,https://github.com/zziz/pwc,This repository is no longer maintained.,ML
+369,react-doctor,https://github.com/millionco/react-doctor,Your agent writes bad React. This catches it,AI Agent
+370,Qix,https://github.com/ty4z2008/Qix,Machine Learning、Deep Learning、PostgreSQL、Distributed System、Node.Js、Golang,ML
+371,ChuanhuChatGPT,https://github.com/GaiZhenbiao/ChuanhuChatGPT,GUI for ChatGPT API and many LLMs. Supports agents; file-based QA; GPT finetuning and query with web search.,LLM Infra
+372,easy-dataset,https://github.com/ConardLi/easy-dataset,A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval,RAG
+373,optuna,https://github.com/optuna/optuna,A hyperparameter optimization framework,ML
+374,dirsearch,https://github.com/maurosoria/dirsearch,Web path scanner,Safety
+375,AI-Research-SKILLs,https://github.com/Orchestra-Research/AI-Research-SKILLs,Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills,Coding Agent
+376,machine-learning-zoomcamp,https://github.com/DataTalksClub/machine-learning-zoomcamp,Learn ML engineering for free in 4 months! Register here 👇🏼,ML
+377,leaked-system-prompts,https://github.com/jujumilk3/leaked-system-prompts,Collection of leaked system prompts,LLM Infra
+378,semantica,https://github.com/semantica-agi/semantica,Graph-Native Semantic Layer for Trustworthy Enterprise AI,Data
+379,first-order-model,https://github.com/AliaksandrSiarohin/first-order-model,This repository contains the source code for the paper First Order Motion Model for Image Animation,ML
+380,awesome-free-llm-apis,https://github.com/mnfst/awesome-free-llm-apis,List of Permanent Free LLM API (API Keys),LLM Infra
+381,OpenMythos,https://github.com/kyegomez/OpenMythos,A theoretical reconstruction of the Claude Mythos architecture; built from first principles using the,AI
+382,DeepLearningExamples,https://github.com/NVIDIA/DeepLearningExamples,State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible,Speech
+383,edit,https://github.com/microsoft/edit,We all edit.,Coding Agent
+384,sampler,https://github.com/sqshq/sampler,Tool for shell commands execution; visualization and alerting. Configured with a simple YAML file.,Coding Agent
+385,carla,https://github.com/carla-simulator/carla,Open-source simulator for autonomous driving research.,Vision
+386,nltk,https://github.com/nltk/nltk,NLTK Source,ML
+387,imgaug,https://github.com/aleju/imgaug,Image augmentation for machine learning experiments.,ML
+388,the-gan-zoo,https://github.com/hindupuravinash/the-gan-zoo,A list of all named GANs!,ML
+389,Aperant,https://github.com/AndyMik90/Aperant,Autonomous multi-session AI coding,Coding Agent
+390,freebuff,https://github.com/CodebuffAI/freebuff,The free coding agent,Coding Agent
+391,prezto,https://github.com/sorin-ionescu/prezto,The configuration framework for Zsh,Coding Agent
+392,ChatterBot,https://github.com/gunthercox/ChatterBot,ChatterBot is a machine learning; conversational dialog engine for creating chat bots,ML
+393,bottom,https://github.com/ClementTsang/bottom,Yet another cross-platform graphical process/system monitor.,Coding Agent
+394,pure,https://github.com/sindresorhus/pure,Pretty; minimal and fast ZSH prompt,Coding Agent
+395,dlib,https://github.com/davisking/dlib,A toolkit for making real world machine learning and data analysis applications in C++,Vision
+396,flair,https://github.com/flairNLP/flair,A very simple framework for state-of-the-art Natural Language Processing (NLP),ML
+397,transferlearning,https://github.com/jindongwang/transferlearning,Transfer learning / domain adaptation / domain generalization / multi-task learning etc. Papers; codes;,ML
+398,llm-universe,https://github.com/datawhalechina/llm-universe,本项目是一个面向小白开发者的大模型应用开发教程，在线阅读地址：https://datawhalechina.github.io/llm-universe/,RAG
+399,mit-deep-learning-book-pdf,https://github.com/janishar/mit-deep-learning-book-pdf,MIT Deep Learning Book in PDF format (complete and parts) by Ian Goodfellow; Yoshua Bengio and Aaron Courville,Data
+400,Open3D,https://github.com/isl-org/Open3D,Open3D: A Modern Library for 3D Data Processing,ML
+401,dgl,https://github.com/dmlc/dgl,Python package built to ease deep learning on graph; on top of existing DL frameworks.,ML
+402,ani-cli,https://github.com/pystardust/ani-cli,A cli tool to browse and play anime,Coding Agent
+403,awesome-aws,https://github.com/donnemartin/awesome-aws,A curated list of awesome Amazon Web Services (AWS) libraries; open source repos; guides; blogs; and other,ML
+404,omi,https://github.com/BasedHardware/omi,AI that sees your screen; listens to your conversations and tells you what to do,AI
+405,stable-baselines3,https://github.com/DLR-RM/stable-baselines3,PyTorch version of Stable Baselines; reliable implementations of reinforcement learning algorithms.,ML
+406,video-subtitle-remover,https://github.com/YaoFANGUK/video-subtitle-remover,基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded,AI
+407,opentui,https://github.com/anomalyco/opentui,OpenTUI is a library to build terminal user interfaces (TUI),Coding Agent
+408,speech-to-speech,https://github.com/huggingface/speech-to-speech,Build voice agents with open-source models,AI
+409,awesome-nano-banana-pro-prompts,https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts,🍌 World's largest Nano Banana Pro prompt library — 10;000+ curated prompts with preview images; 16 languages.,Prompt
+410,LoRA,https://github.com/microsoft/LoRA,Code for loralib; an implementation of "LoRA: Low-Rank Adaptation of Large Language Models",ML
+411,tvm,https://github.com/apache/tvm,Open Machine Learning Compiler Framework,ML
+412,YuE,https://github.com/multimodal-art-projection/YuE,YuE2: frontier music generation with symbolic planning; zero-shot covers; and agentic music editing.,LLM Infra
+413,LEANN,https://github.com/StarTrail-org/LEANN,[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage,RAG
+414,openvino,https://github.com/openvinotoolkit/openvino,OpenVINO™ is an open source toolkit for optimizing and deploying AI inference,LLM Infra
+415,eino,https://github.com/cloudwego/eino,The ultimate LLM/AI application development framework in Go.,AI
+416,fg-data-profiling,https://github.com/Data-Centric-AI-Community/fg-data-profiling,1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames.,ML
+417,openidea,https://github.com/l0ng-ai/openidea,The IDE you know; rebuilt in Rust. IntelliJ IDEA–style keymap; tool windows and search-everywhere in a fast,Coding Agent
+418,ccstatusline,https://github.com/sirmalloc/ccstatusline,🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support; themes; and more.,Coding Agent
+419,cangjie-skill,https://github.com/kangarooking/cangjie-skill,把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books; long-form videos; podcasts; and,Prompt
+420,openchamber,https://github.com/openchamber/openchamber,Agentic Development Environment based on OpenCode AI agent,AI Agent
+421,md,https://github.com/doocs/md,✍ WeChat Markdown Editor | 一款高度简洁的微信 Markdown 编辑器：支持 Markdown 语法、自定义主题样式、内容管理、多图床、AI 助手等特性,LLM Infra
+422,CubeSandbox,https://github.com/TencentCloud/CubeSandbox,Instant; Concurrent; Secure & Lightweight Sandbox for AI Agents.,AI Agent
+423,XHS-Downloader,https://github.com/JoeanAmier/XHS-Downloader,小红书（XiaoHongShu、RedNote）链接提取/作品采集工具,MCP
+424,nightingale,https://github.com/ccfos/nightingale,Open-source; self-hosted alerting for metrics; logs; and databases. Includes a built-in AI agent and MCP,MCP
+425,FluidVoice,https://github.com/altic-dev/FluidVoice,Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows; iOS,AI
+426,Ai-Learn,https://github.com/tangyudi/Ai-Learn,人工智能学习路线图，整理近200个实战案例与项目，免费提供配套教材，零基础入门，就业实战！包括：Python，数学，机器学习，数据分析，深度学习，计算机视觉，自然语言处理，PyTorch tensorflow,ML
+427,AI-Papers-of-the-Week,https://github.com/dair-ai/AI-Papers-of-the-Week,🔥Highlighting the top ML papers every week.,AI
+428,jev-chat-jarvis,https://github.com/jev-chat/jev-chat-jarvis,The chat decision assistant: before you reply; Jev reads the chat; judges intent and risk; and drafts replies,AI Agent
+429,claude-code-ultimate-guide,https://github.com/FlorianBruniaux/claude-code-ultimate-guide,The most comprehensive Claude Code guide: agentic workflows; hooks; skills; MCP servers; quizzes; and,AI Agent
+430,CopilotForXcode,https://github.com/github/CopilotForXcode,AI coding assistant for Xcode,AI Agent
+431,Everywhere,https://github.com/Sylinko/Everywhere,On-screen aware AI assistant for your desktop. Uses current app context; multiple LLMs; and MCP tools to help,AI Agent
+432,react-email-editor,https://github.com/unlayer/react-email-editor,Drag-n-Drop Email Editor Component for React.js,AI Agent
+433,awesome-openclaw-tutorial,https://github.com/xianyu110/awesome-openclaw-tutorial,OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部,AI Agent
+434,gptme,https://github.com/gptme/gptme,Your agent in your terminal; equipped with local tools: writes code; uses the terminal; browses the web. Make,AI Agent
+435,awesome-openclaw-usecases-zh,https://github.com/AlexAnys/awesome-openclaw-usecases-zh,🇨🇳 OpenClaw中文用例大全 | 50个真实场景 | 国内特色 + 海外案例的国内适配 | 自动化办公·内容创作·运维·AI助理·知识管理 | 新手友好,AI Agent
+436,mercury-agent,https://github.com/cosmicstack-labs/mercury-agent,Soul-driven AI agent with permission-hardened tools; token budgets; and multi-channel access. Runs 24/7 from,AI Agent
+437,opencode.nvim,https://github.com/nickjvandyke/opencode.nvim,Neovim 🤝 OpenCode in the flow that you already know.,AI Agent
+438,OpenClawChineseTranslation,https://github.com/1186258278/OpenClawChineseTranslation,🦞 OpenClaw (Clawdbot/Moltbot) 汉化版 - 开源个人 AI 助手中文版 | Claude/ChatGPT LLM 接入 | WhatsApp/Telegram/Discord 多平台 |,AI Agent
+439,motty,https://github.com/t8y2/motty,SSH; SFTP; port forwarding; VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on,AI Agent
+440,natively-cluely-ai-assistant,https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant,Natively — Free open-source AI meeting assistant; interview copilot; and note taker. The best alternative to,AI Agent
+441,SocratiCode,https://github.com/giancarloerra/SocratiCode,Enterprise-grade (40m+ LOC) codebase intelligence; zero-setup; local & private Plugin/Skill/Extension or MCP:,AI Agent
+442,pentestagent,https://github.com/GH05TCREW/pentestagent,PentestAgent is an AI agent framework for black-box security testing; supporting bug bounty; red-team; and,AI Agent
+443,pinvou-agent,https://github.com/Pinvou/pinvou-agent,Open-source desktop AI agent for tools; files; knowledge; workflows; and real deliverables.,AI Agent
+444,moltis,https://github.com/moltis-org/moltis,A secure persistent personal agent server in Rust. One binary; sandboxed execution; multi-provider LLMs;,AI Agent
+445,openclaw101,https://github.com/mengjian-github/openclaw101,🐾 OpenClaw 101 — 从零开始，7天掌握你的AI私人助理 | 全网资源聚合站,AI Agent
+446,clawpanel,https://github.com/qingchencloud/clawpanel,🦞 OpenClaw & Hermes Agent 多引擎 AI 管理面板 — 内置 AI 助手（工具调用 + 图片识别 + 多模态），一键安装 | Tauri v2 跨平台桌面应用 | 11 种语言,AI Agent
+447,sponge,https://github.com/go-dev-frame/sponge,A powerful and easy-to-use Go development framework that enables you to effortlessly build stable; reliable;,AI Agent
+448,pluely,https://github.com/iamsrikanthnani/pluely,Pluely is the AI assistant that stays on top of everything you do. Live transcription; instant answers;,AI Agent
+449,Codync,https://github.com/leepokai/Codync,Open source Grok Bot alternative; Bring your own agent and subscription: message Claude Code; Codex; Gemini,AI Agent
+450,conduit,https://github.com/cogwheel0/conduit,Native iOS and Android client for Open WebUI; direct OpenAI-compatible; Ollama; and Hermes agents.,AI Agent
+451,poki,https://github.com/JosssphZhou/poki,Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone; reads the screen; and,AI Agent
+452,jarvis,https://github.com/isair/jarvis,A 100% private and local AI assistant for your desktop. Always present; able to jump into conversations.,AI Agent
+453,VCPToolBox,https://github.com/lioensky/VCPToolBox,VCP 部署在 AI 模型 API 与前端应用之间，是面向AGI OS开发和探索的工业级基建示范项目。通过统一指令协议、多层级持久化记忆、分布式插件引擎及多 Agent,AI Agent
+454,waku-agent,https://github.com/ShenSeanChen/waku-agent,Waku Agent is an open-source AI agent harness you own: loop; memory; evals; and an always-on layer (event,AI Agent
+455,alan-sdk-web,https://github.com/alan-ai/alan-sdk-web,The Self-Coding System for Your App — Alan AI SDK for Web,AI Agent
+456,skales,https://github.com/skalesapp/skales,Personal AI agent harness for macOS; Windows; Linux; Android & iOS. New: Skales Scout; lasting AI agents that,AI Agent
+457,claude-code.nvim,https://github.com/greggh/claude-code.nvim,Seamless integration between Claude Code AI assistant and Neovim,AI Agent
+458,py-gpt,https://github.com/szczyglis-dev/py-gpt,Desktop AI Assistant powered by GPT; Gemini; Claude; Grok; Ollama; DeepSeek; Perplexity; and more - chat;,AI Agent
+459,document,https://github.com/ranuts/document,Local-first browser editor for Word; Excel; PowerPoint and PDF; with an experimental AI assistant. No Office,AI Agent
+460,heym,https://github.com/heymrun/heym,Build agentic systems. Run them with confidence. Orchestrate agents; automate business processes; inspect,AI Agent
+461,Girru,https://github.com/Dpro-at/Girru,Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.,AI Agent
+462,hope-agent,https://github.com/shiwenwen/hope-agent,🦭 A cross-device desktop AI agent with memory; autonomous goals; dynamic workflows; and headless deployment |,AI Agent
+463,globalthreatmap,https://github.com/unicodeveloper/globalthreatmap,Global threat map. Learn wars; conflicts; military bases and history of nations.,AI Agent
+464,ai-research-assistant,https://github.com/lifan0127/ai-research-assistant,Aria is Your AI Research Assistant Powered by GPT Large Language Models,AI Agent
+465,row-bot,https://github.com/siddsachar/row-bot,Row-Bot: a local-first AI assistant that gets real work done. It remembers what matters; works in your files;,AI Agent
+466,lenny-skills,https://github.com/RefoundAI/lenny-skills,86 product management skills from Lenny's Podcast for Claude Code and AI agents. Hiring; user research;,AI Agent
+467,vellum-assistant,https://github.com/vellum-ai/vellum-assistant,An AI Assistant that’s easy to setup; does your work 24/7; knows your preferences and gets better over time.,AI Agent
+468,workany,https://github.com/workany-ai/workany,Desktop Agent for Any Task,AI Agent
+469,k-dense-byok,https://github.com/K-Dense-AI/k-dense-byok,An AI co-scientist running on your desktop. Claude Science but better.,AI Agent
+470,Agentlas-OS,https://github.com/agentlas-ai/Agentlas-OS,The Open-Source AI Agent OS inspired by OpenAI Dots; Meta Muse; OpenClaw; Hermes & Mem0. Autonomous 3-tier,AI Agent
+471,apple-docs-mcp,https://github.com/kimsungwhee/apple-docs-mcp,MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs; WWDC videos;,AI Agent
+472,Kai,https://github.com/SimonSchubert/Kai,OpenClaw alternative in your pocket,AI Agent
+473,shiping,https://github.com/ooboqoo/shiping,识屏 Shiping：截屏 +,AI Agent
+474,PiDeck,https://github.com/ayuayue/PiDeck,PiDeck 是一个开源的桌面工作台，用于在本地项目目录中统一管理 PI | DSH | ACP Agent 会话，并支持导入 Codex、Claude 本地会话以便统一浏览和恢复。支持多项目工作区、会话历史、Git,AI Agent
+475,OpenCluely,https://github.com/TechyCSR/OpenCluely,OpenCluely V2 : Free; open-source invisible AI desktop copilot (Cluely alternative). Rebuilt in Rust + Tauri,AI Agent
+476,Awesome-GUI-Agent,https://github.com/showlab/Awesome-GUI-Agent,💻 A curated list of papers and resources for multi-modal Graphical User Interface (GUI) agents.,AI Agent
+477,meshmuse,https://github.com/liebridunin1973/meshmuse,AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects; materials and,AI Agent
+478,awesome-ai-plugins,https://github.com/hashgraph-online/awesome-ai-plugins,A curated list of the best awesome AI plugins for AI assistants including Claude Code; OpenAI Codex /,AI Agent
+479,dontbemichael,https://github.com/agentvivekkumar/dontbemichael,A local multi-agent harness that works with your existing Claude Code subscription; allows you to run an,AI Agent
+480,rome,https://github.com/rome-os/rome,A compounding agent OS for recursive agents. Also an open source alternative to Grok Bot and Meta's Muse.,AI Agent
+481,qinyan-academic-skills,https://github.com/LeonChaoX/qinyan-academic-skills,A curated; multilingual library of 182 installable AI agent skills for end-to-end academic research—spanning,AI Agent
+482,ophel,https://github.com/urzeye/ophel,Turn AI conversations into organized; reusable workflows — across major AI platforms. | 把 AI,AI Agent
+483,kody,https://github.com/kody-hq/kody,🐨 The cloud for your team's agents. Save your agent memory; credentials; code; and automations; portable,AI Agent
+484,photoshop-mcp,https://github.com/alisaitteke/photoshop-mcp,MCP for Adobe Photoshop. 118 tools. Control from Cursor; Claude or custom LLMs.,AI Agent
+485,jarvis,https://github.com/ethanplusai/jarvis,JARVIS — a voice assistant for Claude Code. Talk to your Mac and he brainstorms a project with you; builds,AI Agent
+486,blurr,https://github.com/Ayush0Chaudhary/blurr,This app can now use Android; just like a human.,AI Agent
+487,agenticos,https://github.com/vstorm-co/agenticos,Open-source; self-hosted AI agent platform for your company's AI teammates. Build; run and govern agents on,AI Agent
+488,eclaire,https://github.com/eclaire-labs/eclaire,Local-first; open-source AI assistant for your data. Unify tasks; notes; docs; photos; and bookmarks.,AI Agent
+489,reddit-mcp-buddy,https://github.com/karanb192/reddit-mcp-buddy,Clean; LLM-optimized Reddit MCP server. Browse posts; search content; analyze users. No fluff; just Reddit,AI Agent
+490,mcp-nixos,https://github.com/utensils/mcp-nixos,MCP-NixOS - Model Context Protocol Server for NixOS resources,AI Agent
+491,claude-forge,https://github.com/sangrokjung/claude-forge,oh-my-zsh for Claude Code — 16 agents; 35 commands; 32 skills; 21 safety hooks in one install. v4.0 adds an,AI Agent
+492,yu-auto-reply,https://github.com/liyupi/yu-auto-reply,基于 Java Spring Boot 的开源 AI 自动回复与多平台消息监控工具，支持通过灵活的配置文件接入多个业务平台，实现 7x24 小时智能客服与自动答疑。系统内置知识星球提问监控与,AI Agent
+493,memex,https://github.com/memex-lab/memex,Open-source; local-first AI journal app for iOS and Android. Capture text; photos; and voice — AI agents,AI Agent
+494,IncarnaMind,https://github.com/IncarnaMind/IncarnaMind,The artifact layer for any agent: what your AI writes; checked against your files. A free; open-source,AI Agent
+495,Friday,https://github.com/thesongzhu/Friday,Private control plane for AI agents,AI Agent
+496,best-of-ai,https://github.com/best-of-ai/best-of-ai,A curated list of best ai tools,AI Agent
+497,offerPilot,https://github.com/offercontext/offerPilot,开源、本地优先的求职 Agent：管理投递、准备面试与整理 Offer；附 Agent Loop、Harness 源码导读和动手实验。,AI Agent
+498,claude-agents-library,https://github.com/aiagentskit/claude-agents-library,Claude Agents Library,AI Agent
+499,clawe,https://github.com/getclawe/clawe,Multi-agent coordination system: think Trello for OpenClaw agents.,AI Agent
+500,Sentient,https://github.com/existence-master/Sentient,Your personal AI assistant; running on your own computer. Long-running tasks; real memory; proactive help;,AI Agent
+501,doca,https://github.com/workhold/doca,Doca｜开源文档管理与知识库，支持多人协同编辑、在线文档、Markdown、表格、幻灯片、画布和 AI 助手。Self-hosted document management; knowledge base &,AI Agent
+502,kwant,https://github.com/alexsergivan/kwant,Your own team of AI bots in one self-hosted binary: spaces; every account you have; handoffs; approvals and,AI Agent
+503,Agenvoy,https://github.com/pardnchiu/Agenvoy,A local AI agent harness in Go that runs 24/7 with auto-built tools; MCP; and Ollama,AI Agent
+504,claude-token-optimizer,https://github.com/nadimtuhin/claude-token-optimizer,Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs;,AI Agent
+505,octomind,https://github.com/Muvon/octomind,Open-source AI coding agent and agent runtime: one binary; any model; MCP-native. Runs in terminal; CI; or as,AI Agent
+506,hob,https://github.com/FrigadeHQ/hob,An easier way to use AI on your own computer. A free; open-source alternative to Claude and ChatGPT that runs,AI Agent
+507,ares,https://github.com/rusty4444/ares,Ares (formerly Hermes Android): one free; open-source Hermes Agent app for Android; iPhone; iPad; Mac and,AI Agent
+508,zeptoclaw,https://github.com/qhkm/zeptoclaw,Fast; small; secure; local-first personal AI assistant infrastructure: one Rust binary for tools; memory;,AI Agent
+509,Taskosaur,https://github.com/Taskosaur/Taskosaur,Open Source Project Management with Conversational AI Task Execution. Built for teams who want conversational,AI Agent
+510,askimo,https://github.com/askimo-ai/askimo,AI desktop app for chat; RAG; Skills; MCP tools; and agents. Support multiple LLMs (Anthropic; OpenAI;,AI Agent
+511,floe-agent,https://github.com/JiangNanGenius/floe-agent,Open-source AI Agent for iOS; iPadOS and Android; designed primarily for iPadOS. On-device Linux; 3D/CAD;,AI Agent
+512,openai-assistant-swarm,https://github.com/Mintplex-Labs/openai-assistant-swarm,Introducing the Assistant Swarm. An extension to the OpenAI Node SDK to automatically delegate work to any,AI Agent
+513,openbrowserclaw,https://github.com/wexare-ai/openbrowserclaw,Browser-native personal AI assistant. Zero infrastructure; the browser is the server.,AI Agent
+514,AI-Studio,https://github.com/MindWorkAI/AI-Studio,MindWork AI Studio is a free; independent cross-platform desktop app for local and cloud LLMs across,AI Agent
+515,Roamies,https://github.com/KenKaiii/Roamies,Desktop creatures with an AI sidekick that lives on your screen. Talk to it; it remembers what you said you'd,AI Agent
+516,n8n-workflow-builder,https://github.com/makafeli/n8n-workflow-builder,AI assistant integration for n8n workflow automation through Model Context Protocol (MCP). Connect Claude,AI Agent
+517,tarobird,https://github.com/cloveric/tarobird,Open-source; self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports,AI Agent
+518,openpaper,https://github.com/khoj-ai/openpaper,Open Paper is a workbench for managing your research library. Read; annotate; and understand your papers all,AI Agent
+519,tucano,https://github.com/eduwxyz/tucano,Your team of AI agents; on your Mac; Windows or Linux. Agents that talk in channels; write code; review each,AI Agent
+520,Dex,https://github.com/davekilleen/Dex,Your AI Chief of Staff — a personal operating system starter kit that adapts to your role. No coding required.,AI Agent

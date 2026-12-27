@@ -1,0 +1,1749 @@
+{
+ "updated": "2026-12-23T11:43:29+00:00",
+ "dest": "F:\\OKTIMAS_REPOS",
+ "repos": {
+  "spatie/laravel-medialibrary": {
+   "n": "3",
+   "slug": "spatie/laravel-medialibrary",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-medialibrary.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-query-builder": {
+   "n": "5",
+   "slug": "spatie/laravel-query-builder",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-query-builder.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-activitylog": {
+   "n": "4",
+   "slug": "spatie/laravel-activitylog",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-activitylog.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-permission": {
+   "n": "1",
+   "slug": "spatie/laravel-permission",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-permission.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-backup": {
+   "n": "2",
+   "slug": "spatie/laravel-backup",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-backup.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-data": {
+   "n": "6",
+   "slug": "spatie/laravel-data",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-data.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-settings": {
+   "n": "7",
+   "slug": "spatie/laravel-settings",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-settings.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-translatable": {
+   "n": "8",
+   "slug": "spatie/laravel-translatable",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-translatable.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-tags": {
+   "n": "9",
+   "slug": "spatie/laravel-tags",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-tags.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-sitemap": {
+   "n": "10",
+   "slug": "spatie/laravel-sitemap",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-sitemap.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-feed": {
+   "n": "11",
+   "slug": "spatie/laravel-feed",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-feed.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-webhook-client": {
+   "n": "12",
+   "slug": "spatie/laravel-webhook-client",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-webhook-client.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-webhook-server": {
+   "n": "13",
+   "slug": "spatie/laravel-webhook-server",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-webhook-server.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-health": {
+   "n": "14",
+   "slug": "spatie/laravel-health",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-health.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-uptime-monitor": {
+   "n": "15",
+   "slug": "spatie/laravel-uptime-monitor",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-uptime-monitor.tar.gz",
+   "status": "present"
+  },
+  "spatie/crawler": {
+   "n": "17",
+   "slug": "spatie/crawler",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__crawler.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-responsecache": {
+   "n": "16",
+   "slug": "spatie/laravel-responsecache",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-responsecache.tar.gz",
+   "status": "present"
+  },
+  "spatie/image": {
+   "n": "19",
+   "slug": "spatie/image",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__image.tar.gz",
+   "status": "present"
+  },
+  "spatie/browsershot": {
+   "n": "18",
+   "slug": "spatie/browsershot",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__browsershot.tar.gz",
+   "status": "present"
+  },
+  "spatie/pdf-to-image": {
+   "n": "21",
+   "slug": "spatie/pdf-to-image",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__pdf-to-image.tar.gz",
+   "status": "present"
+  },
+  "spatie/image-optimizer": {
+   "n": "20",
+   "slug": "spatie/image-optimizer",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__image-optimizer.tar.gz",
+   "status": "present"
+  },
+  "spatie/fork": {
+   "n": "23",
+   "slug": "spatie/fork",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__fork.tar.gz",
+   "status": "present"
+  },
+  "spatie/async": {
+   "n": "22",
+   "slug": "spatie/async",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__async.tar.gz",
+   "status": "present"
+  },
+  "spatie/simple-excel": {
+   "n": "24",
+   "slug": "spatie/simple-excel",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__simple-excel.tar.gz",
+   "status": "present"
+  },
+  "spatie/valuestore": {
+   "n": "25",
+   "slug": "spatie/valuestore",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__valuestore.tar.gz",
+   "status": "present"
+  },
+  "spatie/data-transfer-object": {
+   "n": "27",
+   "slug": "spatie/data-transfer-object",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__data-transfer-object.tar.gz",
+   "status": "present"
+  },
+  "spatie/once": {
+   "n": "26",
+   "slug": "spatie/once",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__once.tar.gz",
+   "status": "present"
+  },
+  "spatie/enum": {
+   "n": "28",
+   "slug": "spatie/enum",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__enum.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-route-attributes": {
+   "n": "30",
+   "slug": "spatie/laravel-route-attributes",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-route-attributes.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-model-states": {
+   "n": "29",
+   "slug": "spatie/laravel-model-states",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-model-states.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-view-models": {
+   "n": "31",
+   "slug": "spatie/laravel-view-models",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-view-models.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-multitenancy": {
+   "n": "32",
+   "slug": "spatie/laravel-multitenancy",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-multitenancy.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-schedule-monitor": {
+   "n": "33",
+   "slug": "spatie/laravel-schedule-monitor",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-schedule-monitor.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-honeypot": {
+   "n": "34",
+   "slug": "spatie/laravel-honeypot",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-honeypot.tar.gz",
+   "status": "present"
+  },
+  "spatie/laravel-sluggable": {
+   "n": "35",
+   "slug": "spatie/laravel-sluggable",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\spatie__laravel-sluggable.tar.gz",
+   "status": "present"
+  },
+  "laravel/sail": {
+   "n": "37",
+   "slug": "laravel/sail",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\laravel__sail.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "laravel/octane": {
+   "n": "38",
+   "slug": "laravel/octane",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\laravel__octane.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "laravel/scout": {
+   "n": "39",
+   "slug": "laravel/scout",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\laravel__scout.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "laravel/echo": {
+   "n": "40",
+   "slug": "laravel/echo",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\laravel__echo.tar.gz",
+   "status": "present"
+  },
+  "laravel/pint": {
+   "n": "36",
+   "slug": "laravel/pint",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\laravel__pint.tar.gz",
+   "status": "present"
+  },
+  "laravel/forge-sdk": {
+   "n": "42",
+   "slug": "laravel/forge-sdk",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\laravel__forge-sdk.tar.gz",
+   "status": "present"
+  },
+  "Maatwebsite/Laravel-Excel": {
+   "n": "43",
+   "slug": "Maatwebsite/Laravel-Excel",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Maatwebsite__Laravel-Excel.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "laravel/vapor-cli": {
+   "n": "41",
+   "slug": "laravel/vapor-cli",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\laravel__vapor-cli.tar.gz",
+   "status": "present"
+  },
+  "barryvdh/laravel-dompdf": {
+   "n": "44",
+   "slug": "barryvdh/laravel-dompdf",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\barryvdh__laravel-dompdf.tar.gz",
+   "status": "present"
+  },
+  "barryvdh/laravel-debugbar": {
+   "n": "45",
+   "slug": "barryvdh/laravel-debugbar",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\barryvdh__laravel-debugbar.tar.gz",
+   "status": "present"
+  },
+  "Intervention/image": {
+   "n": "46",
+   "slug": "Intervention/image",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Intervention__image.tar.gz",
+   "status": "present"
+  },
+  "thephpleague/csv": {
+   "n": "47",
+   "slug": "thephpleague/csv",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\thephpleague__csv.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.08,
+   "url": "https://codeload.github.com/thephpleague/csv/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "thephpleague/flysystem": {
+   "n": "48",
+   "slug": "thephpleague/flysystem",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\thephpleague__flysystem.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "brick/money": {
+   "n": "50",
+   "slug": "brick/money",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\brick__money.tar.gz",
+   "status": "present"
+  },
+  "PHPOffice/PhpSpreadsheet": {
+   "n": "49",
+   "slug": "PHPOffice/PhpSpreadsheet",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\PHPOffice__PhpSpreadsheet.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 1.09,
+   "url": "https://codeload.github.com/PHPOffice/PhpSpreadsheet/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "django-extensions/django-extensions": {
+   "n": "52",
+   "slug": "django-extensions/django-extensions",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\django-extensions__django-extensions.tar.gz",
+   "status": "present"
+  },
+  "jazzband/django-debug-toolbar": {
+   "n": "51",
+   "slug": "jazzband/django-debug-toolbar",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\jazzband__django-debug-toolbar.tar.gz",
+   "status": "present"
+  },
+  "jazzband/django-model-utils": {
+   "n": "54",
+   "slug": "jazzband/django-model-utils",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\jazzband__django-model-utils.tar.gz",
+   "status": "present"
+  },
+  "jazzband/django-taggit": {
+   "n": "53",
+   "slug": "jazzband/django-taggit",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\jazzband__django-taggit.tar.gz",
+   "status": "present"
+  },
+  "django-crispy-forms/crispy-bootstrap5": {
+   "n": "55",
+   "slug": "django-crispy-forms/crispy-bootstrap5",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\django-crispy-forms__crispy-bootstrap5.tar.gz",
+   "status": "present"
+  },
+  "django-compressor/django-compressor": {
+   "n": "56",
+   "slug": "django-compressor/django-compressor",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\django-compressor__django-compressor.tar.gz",
+   "status": "present"
+  },
+  "django-mptt/django-mptt": {
+   "n": "58",
+   "slug": "django-mptt/django-mptt",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\django-mptt__django-mptt.tar.gz",
+   "status": "present"
+  },
+  "django-treebeard/django-treebeard": {
+   "n": "57",
+   "slug": "django-treebeard/django-treebeard",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\django-treebeard__django-treebeard.tar.gz",
+   "status": "present"
+  },
+  "django-guardian/django-guardian": {
+   "n": "59",
+   "slug": "django-guardian/django-guardian",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\django-guardian__django-guardian.tar.gz",
+   "status": "present"
+  },
+  "jazzband/django-oauth-toolkit": {
+   "n": "60",
+   "slug": "jazzband/django-oauth-toolkit",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\jazzband__django-oauth-toolkit.tar.gz",
+   "status": "present"
+  },
+  "jazzband/django-simple-history": {
+   "n": "61",
+   "slug": "jazzband/django-simple-history",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\jazzband__django-simple-history.tar.gz",
+   "status": "present"
+  },
+  "django-import-export/django-import-export": {
+   "n": "62",
+   "slug": "django-import-export/django-import-export",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\django-import-export__django-import-export.tar.gz",
+   "status": "present"
+  },
+  "django-money/django-money": {
+   "n": "63",
+   "slug": "django-money/django-money",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\django-money__django-money.tar.gz",
+   "status": "present"
+  },
+  "stefanfoulis/django-phonenumber-field": {
+   "n": "65",
+   "slug": "stefanfoulis/django-phonenumber-field",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\stefanfoulis__django-phonenumber-field.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.04,
+   "url": "https://codeload.github.com/django-phonenumber-field/django-phonenumber-field/tar.gz/refs/heads/main",
+   "license": "unverified",
+   "license_file": "LICENSE"
+  },
+  "SmileyChris/django-countries": {
+   "n": "64",
+   "slug": "SmileyChris/django-countries",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\SmileyChris__django-countries.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.68,
+   "url": "https://codeload.github.com/SmileyChris/django-countries/tar.gz/refs/heads/main",
+   "license": "unverified",
+   "license_file": "LICENSE"
+  },
+  "jazzband/django-redis": {
+   "n": "66",
+   "slug": "jazzband/django-redis",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\jazzband__django-redis.tar.gz",
+   "status": "present"
+  },
+  "django/channels": {
+   "n": "67",
+   "slug": "django/channels",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\django__channels.tar.gz",
+   "status": "present"
+  },
+  "Django-Q2/django-q2": {
+   "n": "69",
+   "slug": "Django-Q2/django-q2",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Django-Q2__django-q2.tar.gz",
+   "status": "present"
+  },
+  "coleifer/django-huey": {
+   "n": "70",
+   "slug": "coleifer/django-huey",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\coleifer__django-huey.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "django/channels_redis": {
+   "n": "68",
+   "slug": "django/channels_redis",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\django__channels_redis.tar.gz",
+   "status": "present"
+  },
+  "flask-admin/flask-admin": {
+   "n": "71",
+   "slug": "flask-admin/flask-admin",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\flask-admin__flask-admin.tar.gz",
+   "status": "present"
+  },
+  "flask-restful/flask-restful": {
+   "n": "72",
+   "slug": "flask-restful/flask-restful",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\flask-restful__flask-restful.tar.gz",
+   "status": "present"
+  },
+  "miguelgrinberg/Flask-Migrate": {
+   "n": "73",
+   "slug": "miguelgrinberg/Flask-Migrate",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\miguelgrinberg__Flask-Migrate.tar.gz",
+   "status": "present"
+  },
+  "pallets-eco/Flask-Caching": {
+   "n": "74",
+   "slug": "pallets-eco/Flask-Caching",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\pallets-eco__Flask-Caching.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.23,
+   "url": "https://codeload.github.com/pallets-eco/Flask-Caching/tar.gz/refs/heads/main",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE"
+  },
+  "alisaifee/flask-limiter": {
+   "n": "75",
+   "slug": "alisaifee/flask-limiter",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\alisaifee__flask-limiter.tar.gz",
+   "status": "present"
+  },
+  "GoogleCloudPlatform/flask-talisman": {
+   "n": "76",
+   "slug": "GoogleCloudPlatform/flask-talisman",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\GoogleCloudPlatform__flask-talisman.tar.gz",
+   "status": "present"
+  },
+  "miguelgrinberg/Flask-SocketIO": {
+   "n": "77",
+   "slug": "miguelgrinberg/Flask-SocketIO",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\miguelgrinberg__Flask-SocketIO.tar.gz",
+   "status": "present"
+  },
+  "marshmallow-code/flask-smorest": {
+   "n": "78",
+   "slug": "marshmallow-code/flask-smorest",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\marshmallow-code__flask-smorest.tar.gz",
+   "status": "present"
+  },
+  "tiangolo/full-stack-fastapi-template": {
+   "n": "79",
+   "slug": "tiangolo/full-stack-fastapi-template",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\tiangolo__full-stack-fastapi-template.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.98,
+   "url": "https://codeload.github.com/fastapi/full-stack-fastapi-template/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "long2ice/fastapi-limiter": {
+   "n": "81",
+   "slug": "long2ice/fastapi-limiter",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\long2ice__fastapi-limiter.tar.gz",
+   "status": "present"
+  },
+  "zhanymkanov/fastapi-best-practices": {
+   "n": "80",
+   "slug": "zhanymkanov/fastapi-best-practices",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\zhanymkanov__fastapi-best-practices.tar.gz",
+   "status": "present"
+  },
+  "aminalaee/sqladmin": {
+   "n": "83",
+   "slug": "aminalaee/sqladmin",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\aminalaee__sqladmin.tar.gz",
+   "status": "present"
+  },
+  "piccolo-orm/piccolo_admin": {
+   "n": "84",
+   "slug": "piccolo-orm/piccolo_admin",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\piccolo-orm__piccolo_admin.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 4.16,
+   "url": "https://codeload.github.com/piccolo-orm/piccolo_admin/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "graphql-python/graphene": {
+   "n": "85",
+   "slug": "graphql-python/graphene",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\graphql-python__graphene.tar.gz",
+   "status": "present"
+  },
+  "fastapi-mvc/fastapi-mvc": {
+   "n": "82",
+   "slug": "fastapi-mvc/fastapi-mvc",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\fastapi-mvc__fastapi-mvc.tar.gz",
+   "status": "present"
+  },
+  "python-social-auth/social-core": {
+   "n": "87",
+   "slug": "python-social-auth/social-core",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\python-social-auth__social-core.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.68,
+   "url": "https://codeload.github.com/python-social-auth/social-core/tar.gz/refs/heads/master",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE"
+  },
+  "tartiflette/tartiflette": {
+   "n": "86",
+   "slug": "tartiflette/tartiflette",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\tartiflette__tartiflette.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 4.09,
+   "url": "https://codeload.github.com/tartiflette/tartiflette/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "passlib/passlib": {
+   "n": "88",
+   "slug": "passlib/passlib",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\passlib__passlib.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "alisaifee/limits": {
+   "n": "89",
+   "slug": "alisaifee/limits",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\alisaifee__limits.tar.gz",
+   "status": "present"
+  },
+  "emmett-framework/granian": {
+   "n": "90",
+   "slug": "emmett-framework/granian",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\emmett-framework__granian.tar.gz",
+   "status": "present"
+  },
+  "meinheld/meinheld": {
+   "n": "91",
+   "slug": "meinheld/meinheld",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\meinheld__meinheld.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "pgjones/hypercorn": {
+   "n": "92",
+   "slug": "pgjones/hypercorn",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\pgjones__hypercorn.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.17,
+   "url": "https://codeload.github.com/pgjones/hypercorn/tar.gz/refs/heads/main",
+   "license": "unverified",
+   "license_file": "LICENSE"
+  },
+  "encode/orm": {
+   "n": "94",
+   "slug": "encode/orm",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\encode__orm.tar.gz",
+   "status": "present"
+  },
+  "encode/broadcaster": {
+   "n": "93",
+   "slug": "encode/broadcaster",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\encode__broadcaster.tar.gz",
+   "status": "present"
+  },
+  "edgedb/edgedb-python": {
+   "n": "96",
+   "slug": "edgedb/edgedb-python",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\edgedb__edgedb-python.tar.gz",
+   "status": "present"
+  },
+  "collerek/ormar": {
+   "n": "95",
+   "slug": "collerek/ormar",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\collerek__ormar.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 1.11,
+   "url": "https://codeload.github.com/ormar-orm/ormar/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE.md"
+  },
+  "withyoyo/yoyo": {
+   "n": "97",
+   "slug": "withyoyo/yoyo",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\withyoyo__yoyo.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "amacneil/dbmate": {
+   "n": "98",
+   "slug": "amacneil/dbmate",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\amacneil__dbmate.tar.gz",
+   "status": "present"
+  },
+  "supabase/postgrest-py": {
+   "n": "100",
+   "slug": "supabase/postgrest-py",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\supabase__postgrest-py.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.1,
+   "url": "https://codeload.github.com/supabase/postgrest-py/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "ariga/atlas": {
+   "n": "99",
+   "slug": "ariga/atlas",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\ariga__atlas.tar.gz",
+   "status": "present"
+  },
+  "nestjs/swagger": {
+   "n": "101",
+   "slug": "nestjs/swagger",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__swagger.tar.gz",
+   "status": "present"
+  },
+  "nestjs/mongoose": {
+   "n": "102",
+   "slug": "nestjs/mongoose",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__mongoose.tar.gz",
+   "status": "present"
+  },
+  "nestjs/jwt": {
+   "n": "103",
+   "slug": "nestjs/jwt",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__jwt.tar.gz",
+   "status": "present"
+  },
+  "nestjs/passport": {
+   "n": "104",
+   "slug": "nestjs/passport",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__passport.tar.gz",
+   "status": "present"
+  },
+  "nestjs/config": {
+   "n": "105",
+   "slug": "nestjs/config",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__config.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.1,
+   "url": "https://codeload.github.com/nestjs/config/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "nestjs/schedule": {
+   "n": "106",
+   "slug": "nestjs/schedule",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__schedule.tar.gz",
+   "status": "present"
+  },
+  "nestjs/throttler": {
+   "n": "108",
+   "slug": "nestjs/throttler",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__throttler.tar.gz",
+   "status": "present"
+  },
+  "nestjs/event-emitter": {
+   "n": "107",
+   "slug": "nestjs/event-emitter",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__event-emitter.tar.gz",
+   "status": "present"
+  },
+  "nestjs/cqrs": {
+   "n": "110",
+   "slug": "nestjs/cqrs",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__cqrs.tar.gz",
+   "status": "present"
+  },
+  "nestjs/terminus": {
+   "n": "109",
+   "slug": "nestjs/terminus",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__terminus.tar.gz",
+   "status": "present"
+  },
+  "nestjs/apollo": {
+   "n": "112",
+   "slug": "nestjs/apollo",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__apollo.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "nestjs/bull": {
+   "n": "113",
+   "slug": "nestjs/bull",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__bull.tar.gz",
+   "status": "present"
+  },
+  "nestjs/graphql": {
+   "n": "111",
+   "slug": "nestjs/graphql",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__graphql.tar.gz",
+   "status": "present"
+  },
+  "nestjs/cache-manager": {
+   "n": "115",
+   "slug": "nestjs/cache-manager",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__cache-manager.tar.gz",
+   "status": "present"
+  },
+  "nestjs/serve-static": {
+   "n": "114",
+   "slug": "nestjs/serve-static",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nestjs__serve-static.tar.gz",
+   "status": "present"
+  },
+  "iamolegga/nestjs-pino": {
+   "n": "117",
+   "slug": "iamolegga/nestjs-pino",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\iamolegga__nestjs-pino.tar.gz",
+   "status": "present"
+  },
+  "toonvanstrijp/nestjs-i18n": {
+   "n": "116",
+   "slug": "toonvanstrijp/nestjs-i18n",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\toonvanstrijp__nestjs-i18n.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 2.02,
+   "url": "https://codeload.github.com/toonvanstrijp/nestjs-i18n/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE.md"
+  },
+  "naskio/nestjs-typeorm-paginate": {
+   "n": "119",
+   "slug": "naskio/nestjs-typeorm-paginate",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\naskio__nestjs-typeorm-paginate.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "notiz-dev/nestjs-prisma-starter": {
+   "n": "118",
+   "slug": "notiz-dev/nestjs-prisma-starter",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\notiz-dev__nestjs-prisma-starter.tar.gz",
+   "status": "present"
+  },
+  "prisma/prisma-examples": {
+   "n": "121",
+   "slug": "prisma/prisma-examples",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\prisma__prisma-examples.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "Papooch/nestjs-cls": {
+   "n": "120",
+   "slug": "Papooch/nestjs-cls",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Papooch__nestjs-cls.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 1.59,
+   "url": "https://codeload.github.com/Papooch/nestjs-cls/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "knex/knex": {
+   "n": "123",
+   "slug": "knex/knex",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\knex__knex.tar.gz",
+   "status": "present"
+  },
+  "drizzle-team/drizzle-kit-mirror": {
+   "n": "122",
+   "slug": "drizzle-team/drizzle-kit-mirror",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\drizzle-team__drizzle-kit-mirror.tar.gz",
+   "status": "present"
+  },
+  "typeorm/typeorm": {
+   "n": "125",
+   "slug": "typeorm/typeorm",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\typeorm__typeorm.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 2.16,
+   "url": "https://codeload.github.com/typeorm/typeorm/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "sequelize/sequelize": {
+   "n": "126",
+   "slug": "sequelize/sequelize",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\sequelize__sequelize.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 2.6,
+   "url": "https://codeload.github.com/sequelize/sequelize/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "mikro-orm/mikro-orm": {
+   "n": "124",
+   "slug": "mikro-orm/mikro-orm",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\mikro-orm__mikro-orm.tar.gz",
+   "status": "present"
+  },
+  "vercel/og": {
+   "n": "128",
+   "slug": "vercel/og",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\vercel__og.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "i18next/i18next": {
+   "n": "129",
+   "slug": "i18next/i18next",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\i18next__i18next.tar.gz",
+   "status": "present"
+  },
+  "vercel/satori": {
+   "n": "127",
+   "slug": "vercel/satori",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\vercel__satori.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 14.89,
+   "url": "https://codeload.github.com/vercel/satori/tar.gz/refs/heads/main",
+   "license": "GPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "i18next/react-i18next": {
+   "n": "130",
+   "slug": "i18next/react-i18next",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\i18next__react-i18next.tar.gz",
+   "status": "present"
+  },
+  "marnusw/date-fns-tz": {
+   "n": "132",
+   "slug": "marnusw/date-fns-tz",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\marnusw__date-fns-tz.tar.gz",
+   "status": "present"
+  },
+  "gpbl/react-day-picker": {
+   "n": "133",
+   "slug": "gpbl/react-day-picker",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\gpbl__react-day-picker.tar.gz",
+   "status": "present"
+  },
+  "jquense/react-big-calendar": {
+   "n": "134",
+   "slug": "jquense/react-big-calendar",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\jquense__react-big-calendar.tar.gz",
+   "status": "present"
+  },
+  "fullcalendar/fullcalendar-react": {
+   "n": "135",
+   "slug": "fullcalendar/fullcalendar-react",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\fullcalendar__fullcalendar-react.tar.gz",
+   "status": "present"
+  },
+  "fullcalendar/fullcalendar": {
+   "n": "136",
+   "slug": "fullcalendar/fullcalendar",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\fullcalendar__fullcalendar.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 1.23,
+   "url": "https://codeload.github.com/fullcalendar/fullcalendar/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE.md"
+  },
+  "nhn/tui.calendar": {
+   "n": "137",
+   "slug": "nhn/tui.calendar",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nhn__tui.calendar.tar.gz",
+   "status": "present"
+  },
+  "nhn/tui.editor": {
+   "n": "138",
+   "slug": "nhn/tui.editor",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nhn__tui.editor.tar.gz",
+   "status": "present"
+  },
+  "nhn/tui.grid": {
+   "n": "139",
+   "slug": "nhn/tui.grid",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nhn__tui.grid.tar.gz",
+   "status": "present"
+  },
+  "nhn/tui.chart": {
+   "n": "140",
+   "slug": "nhn/tui.chart",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nhn__tui.chart.tar.gz",
+   "status": "present"
+  },
+  "nhn/tui.image-editor": {
+   "n": "141",
+   "slug": "nhn/tui.image-editor",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nhn__tui.image-editor.tar.gz",
+   "status": "present"
+  },
+  "mdx-js/mdx": {
+   "n": "142",
+   "slug": "mdx-js/mdx",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\mdx-js__mdx.tar.gz",
+   "status": "present"
+  },
+  "remarkjs/remark": {
+   "n": "143",
+   "slug": "remarkjs/remark",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\remarkjs__remark.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.03,
+   "url": "https://codeload.github.com/remarkjs/remark/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "license"
+  },
+  "rehypejs/rehype": {
+   "n": "144",
+   "slug": "rehypejs/rehype",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\rehypejs__rehype.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.06,
+   "url": "https://codeload.github.com/rehypejs/rehype/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "license"
+  },
+  "unifiedjs/unified": {
+   "n": "145",
+   "slug": "unifiedjs/unified",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\unifiedjs__unified.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.04,
+   "url": "https://codeload.github.com/unifiedjs/unified/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "license"
+  },
+  "markedjs/marked": {
+   "n": "146",
+   "slug": "markedjs/marked",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\markedjs__marked.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.39,
+   "url": "https://codeload.github.com/markedjs/marked/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "markdown-it/markdown-it": {
+   "n": "147",
+   "slug": "markdown-it/markdown-it",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\markdown-it__markdown-it.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.22,
+   "url": "https://codeload.github.com/markdown-it/markdown-it/tar.gz/refs/heads/master",
+   "license": "unverified",
+   "license_file": "LICENSE"
+  },
+  "moment/moment-timezone": {
+   "n": "131",
+   "slug": "moment/moment-timezone",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\moment__moment-timezone.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 38.14,
+   "url": "https://codeload.github.com/moment/moment-timezone/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "kentcdodds/mdx-bundler": {
+   "n": "149",
+   "slug": "kentcdodds/mdx-bundler",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\kentcdodds__mdx-bundler.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.03,
+   "url": "https://codeload.github.com/kentcdodds/mdx-bundler/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "showdownjs/showdown": {
+   "n": "148",
+   "slug": "showdownjs/showdown",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\showdownjs__showdown.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 1.37,
+   "url": "https://codeload.github.com/showdownjs/showdown/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "gpbl/react-day-picker-utils": {
+   "n": "150",
+   "slug": "gpbl/react-day-picker-utils",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\gpbl__react-day-picker-utils.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "alecthomas/kong": {
+   "n": "152",
+   "slug": "alecthomas/kong",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\alecthomas__kong.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.35,
+   "url": "https://codeload.github.com/alecthomas/kong/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "COPYING"
+  },
+  "alexflint/go-arg": {
+   "n": "153",
+   "slug": "alexflint/go-arg",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\alexflint__go-arg.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.05,
+   "url": "https://codeload.github.com/alexflint/go-arg/tar.gz/refs/heads/master",
+   "license": "BSD-2-Clause",
+   "license_file": "LICENSE"
+  },
+  "alecthomas/kingpin": {
+   "n": "154",
+   "slug": "alecthomas/kingpin",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\alecthomas__kingpin.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.06,
+   "url": "https://codeload.github.com/alecthomas/kingpin/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "COPYING"
+  },
+  "gin-contrib/cors": {
+   "n": "155",
+   "slug": "gin-contrib/cors",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\gin-contrib__cors.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.06,
+   "url": "https://codeload.github.com/gin-contrib/cors/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "gin-contrib/sessions": {
+   "n": "156",
+   "slug": "gin-contrib/sessions",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\gin-contrib__sessions.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.07,
+   "url": "https://codeload.github.com/gin-contrib/sessions/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "gin-gonic/autotls": {
+   "n": "157",
+   "slug": "gin-gonic/autotls",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\gin-gonic__autotls.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.06,
+   "url": "https://codeload.github.com/gin-gonic/autotls/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "gofiber/contrib": {
+   "n": "158",
+   "slug": "gofiber/contrib",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\gofiber__contrib.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 2.11,
+   "url": "https://codeload.github.com/gofiber/contrib/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "labstack/gommon": {
+   "n": "159",
+   "slug": "labstack/gommon",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\labstack__gommon.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.02,
+   "url": "https://codeload.github.com/labstack/gommon/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "go-chi/cors": {
+   "n": "160",
+   "slug": "go-chi/cors",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\go-chi__cors.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.01,
+   "url": "https://codeload.github.com/go-chi/cors/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "go-chi/jwtauth": {
+   "n": "161",
+   "slug": "go-chi/jwtauth",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\go-chi__jwtauth.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.01,
+   "url": "https://codeload.github.com/go-chi/jwtauth/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "urfave/cli": {
+   "n": "151",
+   "slug": "urfave/cli",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\urfave__cli.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 6.9,
+   "url": "https://codeload.github.com/urfave/cli/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "gorilla/handlers": {
+   "n": "163",
+   "slug": "gorilla/handlers",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\gorilla__handlers.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.02,
+   "url": "https://codeload.github.com/gorilla/handlers/tar.gz/refs/heads/main",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE"
+  },
+  "go-chi/httprate": {
+   "n": "162",
+   "slug": "go-chi/httprate",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\go-chi__httprate.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.02,
+   "url": "https://codeload.github.com/go-chi/httprate/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "gorilla/sessions": {
+   "n": "164",
+   "slug": "gorilla/sessions",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\gorilla__sessions.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.01,
+   "url": "https://codeload.github.com/gorilla/sessions/tar.gz/refs/heads/main",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE"
+  },
+  "gorilla/schema": {
+   "n": "165",
+   "slug": "gorilla/schema",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\gorilla__schema.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.03,
+   "url": "https://codeload.github.com/gorilla/schema/tar.gz/refs/heads/main",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE"
+  },
+  "gorilla/csrf": {
+   "n": "166",
+   "slug": "gorilla/csrf",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\gorilla__csrf.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.04,
+   "url": "https://codeload.github.com/gorilla/csrf/tar.gz/refs/heads/main",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE"
+  },
+  "go-gorm/driver-postgres": {
+   "n": "167",
+   "slug": "go-gorm/driver-postgres",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\go-gorm__driver-postgres.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "go-gorm/gen": {
+   "n": "168",
+   "slug": "go-gorm/gen",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\go-gorm__gen.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.33,
+   "url": "https://codeload.github.com/go-gorm/gen/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "License"
+  },
+  "ent/contrib": {
+   "n": "169",
+   "slug": "ent/contrib",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\ent__contrib.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 2.28,
+   "url": "https://codeload.github.com/ent/contrib/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "jackc/tern": {
+   "n": "171",
+   "slug": "jackc/tern",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\jackc__tern.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.06,
+   "url": "https://codeload.github.com/jackc/tern/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "jackc/pgx": {
+   "n": "170",
+   "slug": "jackc/pgx",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\jackc__pgx.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.63,
+   "url": "https://codeload.github.com/jackc/pgx/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "rueidis/rueidis": {
+   "n": "173",
+   "slug": "rueidis/rueidis",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\rueidis__rueidis.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.95,
+   "url": "https://codeload.github.com/redis/rueidis/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "nats-io/nats.go": {
+   "n": "174",
+   "slug": "nats-io/nats.go",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nats-io__nats.go.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.85,
+   "url": "https://codeload.github.com/nats-io/nats.go/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "nats-io/natscli": {
+   "n": "175",
+   "slug": "nats-io/natscli",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\nats-io__natscli.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.38,
+   "url": "https://codeload.github.com/nats-io/natscli/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "redis/go-redis": {
+   "n": "172",
+   "slug": "redis/go-redis",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\redis__go-redis.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 2.57,
+   "url": "https://codeload.github.com/redis/go-redis/tar.gz/refs/heads/master",
+   "license": "BSD-2-Clause",
+   "license_file": "LICENSE"
+  },
+  "centrifugal/centrifugo": {
+   "n": "176",
+   "slug": "centrifugal/centrifugo",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\centrifugal__centrifugo.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 6.25,
+   "url": "https://codeload.github.com/centrifugal/centrifugo/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "dunglas/mercure": {
+   "n": "177",
+   "slug": "dunglas/mercure",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\dunglas__mercure.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 2.0,
+   "url": "https://codeload.github.com/dunglas/mercure/tar.gz/refs/heads/main",
+   "license": "AGPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "hibiken/asynqmon": {
+   "n": "178",
+   "slug": "hibiken/asynqmon",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\hibiken__asynqmon.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 2.15,
+   "url": "https://codeload.github.com/hibiken/asynqmon/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "riverqueue/riverui": {
+   "n": "179",
+   "slug": "riverqueue/riverui",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\riverqueue__riverui.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 1.21,
+   "url": "https://codeload.github.com/riverqueue/riverui/tar.gz/refs/heads/master",
+   "license": "GPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "vmihailenco/taskq": {
+   "n": "180",
+   "slug": "vmihailenco/taskq",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\vmihailenco__taskq.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "adenvt/gronx": {
+   "n": "181",
+   "slug": "adenvt/gronx",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\adenvt__gronx.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "hashicorp/raft": {
+   "n": "182",
+   "slug": "hashicorp/raft",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\hashicorp__raft.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.18,
+   "url": "https://codeload.github.com/hashicorp/raft/tar.gz/refs/heads/main",
+   "license": "GPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "hashicorp/memberlist": {
+   "n": "183",
+   "slug": "hashicorp/memberlist",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\hashicorp__memberlist.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.11,
+   "url": "https://codeload.github.com/hashicorp/memberlist/tar.gz/refs/heads/master",
+   "license": "GPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "hashicorp/go-memdb": {
+   "n": "185",
+   "slug": "hashicorp/go-memdb",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\hashicorp__go-memdb.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.04,
+   "url": "https://codeload.github.com/hashicorp/go-memdb/tar.gz/refs/heads/main",
+   "license": "GPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "hashicorp/serf": {
+   "n": "184",
+   "slug": "hashicorp/serf",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\hashicorp__serf.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.23,
+   "url": "https://codeload.github.com/hashicorp/serf/tar.gz/refs/heads/master",
+   "license": "GPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "hashicorp/go-retryablehttp": {
+   "n": "186",
+   "slug": "hashicorp/go-retryablehttp",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\hashicorp__go-retryablehttp.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.03,
+   "url": "https://codeload.github.com/hashicorp/go-retryablehttp/tar.gz/refs/heads/main",
+   "license": "GPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "hashicorp/go-cleanhttp": {
+   "n": "187",
+   "slug": "hashicorp/go-cleanhttp",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\hashicorp__go-cleanhttp.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.01,
+   "url": "https://codeload.github.com/hashicorp/go-cleanhttp/tar.gz/refs/heads/master",
+   "license": "GPL-3.0",
+   "license_file": "LICENSE"
+  },
+  "oapi-codegen/oapi-codegen": {
+   "n": "188",
+   "slug": "oapi-codegen/oapi-codegen",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\oapi-codegen__oapi-codegen.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 3.41,
+   "url": "https://codeload.github.com/oapi-codegen/oapi-codegen/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "connectrpc/examples-go": {
+   "n": "190",
+   "slug": "connectrpc/examples-go",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\connectrpc__examples-go.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.02,
+   "url": "https://codeload.github.com/connectrpc/examples-go/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "segmentio/kafka-go": {
+   "n": "191",
+   "slug": "segmentio/kafka-go",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\segmentio__kafka-go.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.36,
+   "url": "https://codeload.github.com/segmentio/kafka-go/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "IBM/sarama": {
+   "n": "192",
+   "slug": "IBM/sarama",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\IBM__sarama.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.6,
+   "url": "https://codeload.github.com/IBM/sarama/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE.md"
+  },
+  "rs/xid": {
+   "n": "193",
+   "slug": "rs/xid",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\rs__xid.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.01,
+   "url": "https://codeload.github.com/rs/xid/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "matoous/go-nanoid": {
+   "n": "194",
+   "slug": "matoous/go-nanoid",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\matoous__go-nanoid.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.01,
+   "url": "https://codeload.github.com/matoous/go-nanoid/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "rs/cors": {
+   "n": "195",
+   "slug": "rs/cors",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\rs__cors.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.04,
+   "url": "https://codeload.github.com/rs/cors/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "danielgtaylor/huma": {
+   "n": "189",
+   "slug": "danielgtaylor/huma",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\danielgtaylor__huma.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 8.51,
+   "url": "https://codeload.github.com/danielgtaylor/huma/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE.md"
+  },
+  "oapi-codegen/runtime": {
+   "n": "197",
+   "slug": "oapi-codegen/runtime",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\oapi-codegen__runtime.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.11,
+   "url": "https://codeload.github.com/oapi-codegen/runtime/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "google/go-github": {
+   "n": "196",
+   "slug": "google/go-github",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\google__go-github.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 1.2,
+   "url": "https://codeload.github.com/google/go-github/tar.gz/refs/heads/master",
+   "license": "BSD-3-Clause",
+   "license_file": "LICENSE"
+  },
+  "go-co-op/gocron-extra": {
+   "n": "199",
+   "slug": "go-co-op/gocron-extra",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\go-co-op__gocron-extra.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "go-playground/validator-extra": {
+   "n": "198",
+   "slug": "go-playground/validator-extra",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\go-playground__validator-extra.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "samber/lo-extra": {
+   "n": "200",
+   "slug": "samber/lo-extra",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\samber__lo-extra.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "tokio-rs/tokio-util": {
+   "n": "201",
+   "slug": "tokio-rs/tokio-util",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\tokio-rs__tokio-util.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "tokio-rs/mio": {
+   "n": "203",
+   "slug": "tokio-rs/mio",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\tokio-rs__mio.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.16,
+   "url": "https://codeload.github.com/tokio-rs/mio/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "tokio-rs/bytes": {
+   "n": "202",
+   "slug": "tokio-rs/bytes",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\tokio-rs__bytes.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.08,
+   "url": "https://codeload.github.com/tokio-rs/bytes/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "askama-rs/askama": {
+   "n": "205",
+   "slug": "askama-rs/askama",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\askama-rs__askama.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.42,
+   "url": "https://codeload.github.com/askama-rs/askama/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE-APACHE"
+  },
+  "maxcountryman/axum-login": {
+   "n": "204",
+   "slug": "maxcountryman/axum-login",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\maxcountryman__axum-login.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.05,
+   "url": "https://codeload.github.com/maxcountryman/axum-login/tar.gz/refs/heads/main",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "Keats/tera": {
+   "n": "207",
+   "slug": "Keats/tera",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\Keats__tera.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.23,
+   "url": "https://codeload.github.com/Keats/tera/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "rinja-rs/rinja": {
+   "n": "206",
+   "slug": "rinja-rs/rinja",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\rinja-rs__rinja.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.42,
+   "url": "https://codeload.github.com/askama-rs/askama/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE-APACHE"
+  },
+  "sunng87/handlebars-rust": {
+   "n": "208",
+   "slug": "sunng87/handlebars-rust",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\sunng87__handlebars-rust.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.17,
+   "url": "https://codeload.github.com/sunng87/handlebars-rust/tar.gz/refs/heads/master",
+   "license": "MIT",
+   "license_file": "LICENSE"
+  },
+  "rbatis/rbatis": {
+   "n": "209",
+   "slug": "rbatis/rbatis",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\rbatis__rbatis.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.36,
+   "url": "https://codeload.github.com/rbatis/rbatis/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "rustgd/cgmath": {
+   "n": "211",
+   "slug": "rustgd/cgmath",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\rustgd__cgmath.tar.gz",
+   "status": "snapshot",
+   "branch": "master",
+   "size_mb": 0.07,
+   "url": "https://codeload.github.com/rustgd/cgmath/tar.gz/refs/heads/master",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "fereidani/daggy": {
+   "n": "212",
+   "slug": "fereidani/daggy",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\fereidani__daggy.tar.gz",
+   "status": "missing",
+   "note": "404 on main and master"
+  },
+  "bitshifter/glam-rs": {
+   "n": "210",
+   "slug": "bitshifter/glam-rs",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\bitshifter__glam-rs.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.93,
+   "url": "https://codeload.github.com/bitshifter/glam-rs/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE-APACHE"
+  },
+  "huggingface/tokenizers": {
+   "n": "214",
+   "slug": "huggingface/tokenizers",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\huggingface__tokenizers.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 1.57,
+   "url": "https://codeload.github.com/huggingface/tokenizers/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "huggingface/candle": {
+   "n": "215",
+   "slug": "huggingface/candle",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\huggingface__candle.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 6.27,
+   "url": "https://codeload.github.com/huggingface/candle/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE-APACHE"
+  },
+  "guillaume-be/rust-bert": {
+   "n": "216",
+   "slug": "guillaume-be/rust-bert",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\guillaume-be__rust-bert.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.49,
+   "url": "https://codeload.github.com/guillaume-be/rust-bert/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  },
+  "sonos/tract": {
+   "n": "213",
+   "slug": "sonos/tract",
+   "path": "T:\\OKTIMAS_REPOS\\_archives\\sonos__tract.tar.gz",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 13.44,
+   "url": "https://codeload.github.com/sonos/tract/tar.gz/refs/heads/main",
+   "license": "Apache-2.0",
+   "license_file": "LICENSE"
+  }
+ }
+}

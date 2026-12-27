@@ -1,0 +1,70 @@
+{
+ "updated": "2026-12-19T13:40:06+00:00",
+ "dest": "F:\\OKTIMAS_REPOS",
+ "repos": {
+  "spatie/laravel-permission": {
+   "n": "1",
+   "slug": "spatie/laravel-permission",
+   "path": "P:\\OKTIMAS_REPOS\\spatie__laravel-permission",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.03,
+   "url": "https://codeload.github.com/spatie/laravel-permission/tar.gz/refs/heads/main"
+  },
+  "spatie/laravel-backup": {
+   "slug": "spatie/laravel-backup",
+   "status": "failed",
+   "note": "Error([('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_oca8eqch\\\\x\\\\laravel-backup-main\\\\resources\\\\lang\\\\pl', 'P:\\\\OKTIMAS_REPOS\\\\spatie__laravel-backup\\\\resources\\\\lang\\\\pl', \"[WinError 1117] The request could not be performed because of an I/O device error: 'P:\\\\\\\\OKTIMAS_REPOS\\\\\\\\spatie__laravel-backup\\\\\\\\resources\\\\\\\\lang\\\\\\\\pl'\")])"
+  },
+  "spatie/laravel-medialibrary": {
+   "n": "3",
+   "slug": "spatie/laravel-medialibrary",
+   "path": "P:\\OKTIMAS_REPOS\\spatie__laravel-medialibrary",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.06,
+   "url": "https://codeload.github.com/spatie/laravel-medialibrary/tar.gz/refs/heads/main"
+  },
+  "spatie/laravel-activitylog": {
+   "n": "4",
+   "slug": "spatie/laravel-activitylog",
+   "path": "P:\\OKTIMAS_REPOS\\spatie__laravel-activitylog",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.49,
+   "url": "https://codeload.github.com/spatie/laravel-activitylog/tar.gz/refs/heads/main"
+  },
+  "spatie/laravel-query-builder": {
+   "n": "5",
+   "slug": "spatie/laravel-query-builder",
+   "path": "P:\\OKTIMAS_REPOS\\spatie__laravel-query-builder",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.05,
+   "url": "https://codeload.github.com/spatie/laravel-query-builder/tar.gz/refs/heads/main"
+  },
+  "spatie/laravel-settings": {
+   "n": "7",
+   "slug": "spatie/laravel-settings",
+   "path": "P:\\OKTIMAS_REPOS\\spatie__laravel-settings",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.03,
+   "url": "https://codeload.github.com/spatie/laravel-settings/tar.gz/refs/heads/main"
+  },
+  "spatie/laravel-translatable": {
+   "n": "8",
+   "slug": "spatie/laravel-translatable",
+   "path": "P:\\OKTIMAS_REPOS\\spatie__laravel-translatable",
+   "status": "snapshot",
+   "branch": "main",
+   "size_mb": 0.02,
+   "url": "https://codeload.github.com/spatie/laravel-translatable/tar.gz/refs/heads/main"
+  },
+  "spatie/laravel-tags": {
+   "slug": "spatie/laravel-tags",
+   "status": "failed",
+   "note": "Error([('C:\\\\Users\\\\Ibm\\\\AppData\\\\Local\\\\Temp\\\\oktimas_snap_lku_ondm\\\\x\\\\laravel-tags-main\\\\config', 'P:\\\\OKTIMAS_REPOS\\\\spatie__laravel-tags\\\\config', \"[WinError 1117] The request could not be performed because of an I/O device error: 'P:\\\\\\\\OKTIMAS_REPOS\\\\\\\\spatie__laravel-tags\\\\\\\\config'\")])"
+  }
+ }
+}

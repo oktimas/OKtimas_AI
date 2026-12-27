@@ -1,0 +1,3 @@
+REPO='https://github.com/stalwartlabs/stalwart'; LICENSE='AGPL-3.0-only OR LicenseRef-SEL'; UPSTREAM_COMMIT='a0b3c630c1dab5b43ab83e9c64246b3bc1b9850e'
+def info():return {'number':135,'name':'Stalwart','repo':REPO,'license':LICENSE,'upstream_commit':UPSTREAM_COMMIT,'native_tools':['repo135_stalwart_info'],'service_required':True,'protocols':['SMTP','IMAP','JMAP','POP3','CalDAV','CardDAV','WebDAV','ManageSieve','SCIM'],'no_remote_binding':True,'no_secret_output':True,'runtime_status':'not run; Rust/Docker unavailable','license_boundary':'AGPL-3.0-only OR LicenseRef-SEL; original licenses retained; no source copied; no relicensing'}
+def tool_info():return info()

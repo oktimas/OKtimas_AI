@@ -1,0 +1,27 @@
+== CHUNK RUN 2026-12-20T12:01:47.449052 ==
+list=docs/repo_queue_parts/cad690_remaining_2026-12-20.txt budget=15.0GB
+== CHUNK RUN 2026-12-20T12:03:29.973214 ==
+list=docs/repo_queue_parts/cad690_remaining_2026-12-20.txt budget=15.0GB
+1 STOP chunk/disk-guard used=0.00GB
+== CHUNK RUN END ok=0 skip=0 fail=0 used=0.00GB stop=('chunk-budget-or-disk', 1) ==
+== CHUNK RUN 2026-12-20T12:35:21.621619 ==
+list=docs/repo_queue_parts/clone_list_not_cloned_2026-12-20.txt budget=15.9GB
+1 STOP chunk/disk-guard used=0.00GB
+== CHUNK RUN END ok=0 skip=0 fail=0 used=0.00GB stop=('chunk-budget-or-disk', 1) ==
+== CHUNK RUN 2026-12-20T12:04:15.684855 ==
+list=docs/repo_queue_parts/cad690_remaining_2026-12-20.txt budget=14.8GB
+1 FAIL zolko-123__freecad_assembly4 rc=128 Cloning into 'P:/OKTIMAS_REPOS\zolko-123__freecad_assembly4'... remote: Repository not found. fatal: repository 'https://github.com/Zolko-123/FreeCAD_Assembly4/' not found 
+2 FAIL radiusdesk__radiusdesk rc=128 Cloning into 'P:/OKTIMAS_REPOS\radiusdesk__radiusdesk'... remote: Repository not found. fatal: repository 'https://github.com/RADIUSdesk/radiusdesk/' not found 
+3 FAIL openloyalty__openloyalty rc=128 Cloning into 'P:/OKTIMAS_REPOS\openloyalty__openloyalty'... remote: Repository not found. fatal: repository 'https://github.com/OpenLoyalty/OpenLoyalty/' not found 
+4 TIMEOUT 240s pytorch__torchrec
+5 FAIL kiwix__libkiwix rc=128 D': cannot lock ref 'HEAD': Unable to create 'P:/OKTIMAS_REPOS/kiwix__libkiwix/.git/HEAD.lock': File exists.  Another git process seems to be running in this repository, or the lock file may be stale 
+6 FAIL islamic-network__api.aladhan.com rc=128 Cloning into 'P:/OKTIMAS_REPOS\islamic-network__api.aladhan.com'... remote: Repository not found. fatal: repository 'https://github.com/islamic-network/api.aladhan.com/' not found 
+7 FAIL scikit-fem__scikit-fem rc=128 Cloning into 'P:/OKTIMAS_REPOS\scikit-fem__scikit-fem'... remote: Repository not found. fatal: repository 'https://github.com/scikit-fem/scikit-fem/' not found 
+8 FAIL rowanz__hellaswag rc=128 more details: remote:   https://github.com/github/dmca/blob/master/2026/09/2026-09-14-wikihow.md. fatal: unable to access 'https://github.com/rowanz/hellaswag/': The requested URL returned error: 403 
+9 TIMEOUT 240s webis-de__resiliparse
+10 TIMEOUT 240s ai4bharat__indicbart
+== CHUNK RUN END ok=0 skip=0 fail=10 used=0.00GB ==
+== CHUNK RUN 2026-12-20T13:04:25.813130 ==
+list=docs/repo_queue_parts/cad690_remaining_2026-12-20.txt items=65 budget=15.0GB targets=E:/OKTIMAS_REPOS,P:/OKTIMAS_REPOS,Y:/OKTIMAS_REPOS,D:/OKTIMAS_REPOS
+1 SKIP already-cloned shaise__freecad_fastenerswb
+2 SKIP already-cloned prusa3d__prusaslicer

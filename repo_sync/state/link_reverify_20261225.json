@@ -1,0 +1,978 @@
+{
+ "updated": "2026-12-25T11:53:39",
+ "statuses": [
+  "missing"
+ ],
+ "summary": {
+  "missing": 96,
+  "ok": 16,
+  "redirect": 1
+ },
+ "mirrorless_skipped": [
+  "ALF-Project/ALF",
+  "ALPSProject/ALPS",
+  "Amber-MD/amber",
+  "BenChung/SimJulia",
+  "BerkeleyGW/BerkeleyGW",
+  "CCP5/DL_MONTE",
+  "CSS-Tricks/open-peeps",
+  "Cauchy73/EnergyStats",
+  "JeffSackmann/tennis_atp",
+  "JeffSackmann/tennis_wta",
+  "MaximaProject/maxima",
+  "Minglement/block3",
+  "OpenADRAlliance/OpenADR2-Specification",
+  "QEF/EPW",
+  "ReagentX/purpleair-api-python",
+  "Secretchronicles/TSE3",
+  "UIUC-PPL/namd",
+  "XanaduAI/xanadu-cloud",
+  "arabiu033/trip-planner",
+  "austinhuang0131/barinsta",
+  "bdiemer/colossus",
+  "brewblox/brewblox",
+  "c4dm/vamp-plugins",
+  "ciat-lonardo/athenacl",
+  "cocoa-project/CoCoA",
+  "cwtch/cwtch",
+  "dss-extensions/electricdss-tcl",
+  "extreme-tux-racer/etr",
+  "hyperpipe/hyperpipe",
+  "jobshoplib/jobshoplib",
+  "kanthalaiah/football-data-org-python",
+  "karolpiczak/keyword-spotting",
+  "liquidfeedback/liquidfeedback-core",
+  "maxima-language/maxima",
+  "nobodycatchesme/LocalCDN",
+  "openxc/openxc-core",
+  "oscada/oscada",
+  "pari-pari/gp",
+  "pari/pari",
+  "paulorb/noaa-sdk",
+  "pypolicyd-spf/pypolicyd-spf",
+  "reduce-algebra/reduce",
+  "rigetti/forest-benchmarks",
+  "rimgo/rimgo",
+  "sauerbraten/sauerbraten",
+  "siesta-project/siesta",
+  "simonkelly/dnsmasq",
+  "simonpintarelli/nexus",
+  "simpy/simpy",
+  "sleepyq/sleeper-api-python",
+  "speed-dreams/speed-dreams",
+  "syten/syten",
+  "te4/t-engine4",
+  "torcs/torcs",
+  "torproject/arti",
+  "torproject/tor-browser",
+  "trigger-rally/trigger",
+  "xact-contrib/xact",
+  "xiph/riff"
+ ],
+ "results": [
+  {
+   "slug": "adenvt/gronx",
+   "url": "https://github.com/adenvt/gronx",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "algesten/ureq-extra",
+   "url": "https://github.com/algesten/ureq-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "apache/jmeter-testing",
+   "url": "https://github.com/apache/jmeter-testing",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "apache/pinot-java",
+   "url": "https://github.com/apache/pinot-java",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "apache/superset-helm",
+   "url": "https://github.com/apache/superset-helm",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "appwrite/sdk-for-javascript",
+   "url": "https://github.com/appwrite/sdk-for-javascript",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "aquasecurity/kube-bench-extra",
+   "url": "https://github.com/aquasecurity/kube-bench-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "aquasecurity/trivy-operator-extra",
+   "url": "https://github.com/aquasecurity/trivy-operator-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "assetnote/wordlists-extra",
+   "url": "https://github.com/assetnote/wordlists-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "auth0/auth0-spring-mvc",
+   "url": "https://github.com/auth0/auth0-spring-mvc",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "autonoML/auton-survival",
+   "url": "https://github.com/autonoML/auton-survival",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "basecamp/handbook",
+   "url": "https://github.com/basecamp/handbook",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/basecamp/handbook",
+   "list_id": "1000"
+  },
+  {
+   "slug": "bespokelabs/curator",
+   "url": "https://github.com/bespokelabsai/curator",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/bespokelabsai/curator",
+   "list_id": null
+  },
+  {
+   "slug": "BookedScheduler/booked",
+   "url": "https://github.com/BookedScheduler/booked",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "905"
+  },
+  {
+   "slug": "braintree/braintree-android",
+   "url": "https://github.com/braintree/braintree-android",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "bridgecrewio/checkov-extra",
+   "url": "https://github.com/bridgecrewio/checkov-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "calcom/cal.com-extra",
+   "url": "https://github.com/calcom/cal.com-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "chatwoot/chatwoot-extra",
+   "url": "https://github.com/chatwoot/chatwoot-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "clap-rs/clap_complete",
+   "url": "https://github.com/clap-rs/clap_complete",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "coastalcph/lex-glue",
+   "url": "https://github.com/coastalcph/lex-glue",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/coastalcph/lex-glue",
+   "list_id": "1000"
+  },
+  {
+   "slug": "coleifer/django-huey",
+   "url": "https://github.com/coleifer/django-huey",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "corca-ai/awesome-llm-security",
+   "url": "https://github.com/corca-ai/awesome-llm-security",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/corca-ai/awesome-llm-security",
+   "list_id": "1000"
+  },
+  {
+   "slug": "cozo-org/cozo",
+   "url": "https://github.com/cozo-org/cozo",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "1000"
+  },
+  {
+   "slug": "crewAIInc/crewAI-examples",
+   "url": "https://github.com/crewAIInc/crewAI-examples",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/crewAIInc/crewAI-examples",
+   "list_id": "1000"
+  },
+  {
+   "slug": "cypress-io/cypress-testing",
+   "url": "https://github.com/cypress-io/cypress-testing",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "danielmiessler/SecLists-extra",
+   "url": "https://github.com/danielmiessler/SecLists-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "datawhalechina/all-in-rag",
+   "url": "https://github.com/datawhalechina/all-in-rag",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/datawhalechina/all-in-rag",
+   "list_id": "1000"
+  },
+  {
+   "slug": "dfm/corner",
+   "url": "https://github.com/dfm/corner",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "547"
+  },
+  {
+   "slug": "espocrm/espocrm-extra",
+   "url": "https://github.com/espocrm/espocrm-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "etched-ai/open-oasis",
+   "url": "https://github.com/etched-ai/open-oasis",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": null
+  },
+  {
+   "slug": "FairwindsOps/goldilocks-extra",
+   "url": "https://github.com/FairwindsOps/goldilocks-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "FairwindsOps/polaris-extra",
+   "url": "https://github.com/FairwindsOps/polaris-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "fbdesignpro/sweetviz-extra",
+   "url": "https://github.com/fbdesignpro/sweetviz-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "fereidani/daggy",
+   "url": "https://github.com/fereidani/daggy",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "frappe/erpnext-extra",
+   "url": "https://github.com/frappe/erpnext-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "frappe/hrms-extra",
+   "url": "https://github.com/frappe/hrms-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "go-co-op/gocron-extra",
+   "url": "https://github.com/go-co-op/gocron-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "go-gorm/driver-postgres",
+   "url": "https://github.com/go-gorm/driver-postgres",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "go-playground/validator-extra",
+   "url": "https://github.com/go-playground/validator-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "gpbl/react-day-picker-utils",
+   "url": "https://github.com/gpbl/react-day-picker-utils",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "HazyResearch/legalbench",
+   "url": "https://github.com/HazyResearch/legalbench",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/HazyResearch/legalbench",
+   "list_id": "1000"
+  },
+  {
+   "slug": "infobip/infobip-api-node-client",
+   "url": "https://github.com/infobip/infobip-api-node-client",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "jestjs/jest-testing",
+   "url": "https://github.com/jestjs/jest-testing",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "JetBrains/Exposed-sample",
+   "url": "https://github.com/JetBrains/Exposed-sample",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "ktorio/ktor-client",
+   "url": "https://github.com/ktorio/ktor-client",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "ktorio/ktor-server",
+   "url": "https://github.com/ktorio/ktor-server",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "kubescape/kubescape-extra",
+   "url": "https://github.com/kubescape/kubescape-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "langchain-ai/rag-from-scratch",
+   "url": "https://github.com/langchain-ai/rag-from-scratch",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/langchain-ai/rag-from-scratch",
+   "list_id": "1000"
+  },
+  {
+   "slug": "LappleApple/awesome-leading-and-managing",
+   "url": "https://github.com/LappleApple/awesome-leading-and-managing",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "1000"
+  },
+  {
+   "slug": "lballabio/QuantLib",
+   "url": "https://github.com/lballabio/QuantLib",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/lballabio/QuantLib",
+   "list_id": "1000"
+  },
+  {
+   "slug": "listmonk/listmonk",
+   "url": "https://github.com/listmonk/listmonk",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "listmonk/listmonk-extra",
+   "url": "https://github.com/listmonk/listmonk-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "locust/locust-testing",
+   "url": "https://github.com/locust/locust-testing",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "loldrivers/loldrivers",
+   "url": "https://github.com/loldrivers/loldrivers",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "lukasz-madon/awesome-remote-job",
+   "url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "list_id": "1000"
+  },
+  {
+   "slug": "lux-org/lux-extra",
+   "url": "https://github.com/lux-org/lux-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "man-group/dtale-extra",
+   "url": "https://github.com/man-group/dtale-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "marqeta/marqeta-node",
+   "url": "https://github.com/marqeta/marqeta-node",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "mautic/mautic-extra",
+   "url": "https://github.com/mautic/mautic-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "meinheld/meinheld",
+   "url": "https://github.com/meinheld/meinheld",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "messagebird/messagebird-go",
+   "url": "https://github.com/messagebird/messagebird-go",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "microsoft/playwright-testing",
+   "url": "https://github.com/microsoft/playwright-testing",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "mollie/mollie-api-go",
+   "url": "https://github.com/mollie/mollie-api-go",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "naskio/nestjs-typeorm-paginate",
+   "url": "https://github.com/naskio/nestjs-typeorm-paginate",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "nestjs/apollo",
+   "url": "https://github.com/nestjs/apollo",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "nhost/dashboard",
+   "url": "https://github.com/nhost/dashboard",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "OCA/server-ux-odoo",
+   "url": "https://github.com/OCA/server-ux-odoo",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "OCA/stock-odoo",
+   "url": "https://github.com/OCA/stock-odoo",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "OpenMolcas/OpenMolcas",
+   "url": "https://gitlab.com/Molcas/OpenMolcas",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://gitlab.com/Molcas/OpenMolcas",
+   "list_id": "920"
+  },
+  {
+   "slug": "openzipkin/zipkin-python",
+   "url": "https://github.com/openzipkin/zipkin-python",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "orcasecurity-research/AI-Goat",
+   "url": "https://github.com/orcasecurity-research/AI-Goat",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "1000"
+  },
+  {
+   "slug": "OWASP/samm",
+   "url": "https://github.com/OWASP/samm",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/OWASP/samm",
+   "list_id": "1000"
+  },
+  {
+   "slug": "Paitesanshi/LLM-Agent-Survey",
+   "url": "https://github.com/Paitesanshi/LLM-Agent-Survey",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/Paitesanshi/LLM-Agent-Survey",
+   "list_id": "1000"
+  },
+  {
+   "slug": "passlib/passlib",
+   "url": "https://github.com/passlib/passlib",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "paypal/PayPal-node-SDK",
+   "url": "https://github.com/paypal/PayPal-node-SDK",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "pentacent/keila-extra",
+   "url": "https://github.com/pentacent/keila-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "pocketbase/jsvm",
+   "url": "https://github.com/pocketbase/jsvm",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "pretix/pretix-extra",
+   "url": "https://github.com/pretix/pretix-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "prisma/adapter-pg",
+   "url": "https://github.com/prisma/adapter-pg",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "prisma/extension-accelerate",
+   "url": "https://github.com/prisma/extension-accelerate",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "project-flogo/flogo",
+   "url": "https://github.com/project-flogo/flogo",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "prosody/prosody",
+   "url": "https://github.com/prosody/prosody",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "905"
+  },
+  {
+   "slug": "quantumblacklabs/causalnex",
+   "url": "https://github.com/quantumblacklabs/causalnex",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "rbatis/rbatis-example",
+   "url": "https://github.com/rbatis/rbatis-example",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "redis/redis-stack",
+   "url": "https://github.com/redis/redis-stack",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "ripienaar/free-for-dev",
+   "url": "https://github.com/ripienaar/free-for-dev",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/ripienaar/free-for-dev",
+   "list_id": "1000"
+  },
+  {
+   "slug": "ryanburgess/engineering-management",
+   "url": "https://github.com/ryanburgess/engineering-management",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "1000"
+  },
+  {
+   "slug": "samber/lo-extra",
+   "url": "https://github.com/samber/lo-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "SeleniumHQ/selenium-testing",
+   "url": "https://github.com/SeleniumHQ/selenium-testing",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "SnafflerTeam/Snaffler",
+   "url": "https://github.com/SnafflerTeam/Snaffler",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "snapview/tokio-tungstenite-extra",
+   "url": "https://github.com/snapview/tokio-tungstenite-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "sodadata/soda-extra",
+   "url": "https://github.com/sodadata/soda-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "spdx/license-list-data",
+   "url": "https://github.com/spdx/license-list-data",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/spdx/license-list-data",
+   "list_id": "1000"
+  },
+  {
+   "slug": "storybookjs/storybook-testing",
+   "url": "https://github.com/storybookjs/storybook-testing",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "supabase/docs",
+   "url": "https://github.com/supabase/docs",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "tenable/terrascan-extra",
+   "url": "https://github.com/tenable/terrascan-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "TheAtticusProject/cuad",
+   "url": "https://github.com/TheAtticusProject/cuad",
+   "http": 200,
+   "verdict": "redirect",
+   "final_url": "https://github.com/The-Atticus-Project/cuad",
+   "list_id": "1000"
+  },
+  {
+   "slug": "tiagopeixoto/graph-tool",
+   "url": "https://github.com/tiagopeixoto/graph-tool",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "Tiledesk/tiledesk-server",
+   "url": "https://github.com/Tiledesk/tiledesk-server",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "547"
+  },
+  {
+   "slug": "tldrsec/prompt-injection-defenses",
+   "url": "https://github.com/tldrsec/prompt-injection-defenses",
+   "http": 200,
+   "verdict": "ok",
+   "final_url": "https://github.com/tldrsec/prompt-injection-defenses",
+   "list_id": "1000"
+  },
+  {
+   "slug": "tokio-rs/axum-extra",
+   "url": "https://github.com/tokio-rs/axum-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "tokio-rs/tokio-util",
+   "url": "https://github.com/tokio-rs/tokio-util",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "twentyhq/twenty-extra",
+   "url": "https://github.com/twentyhq/twenty-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "twopirllc/pandas-ta",
+   "url": "https://github.com/twopirllc/pandas-ta",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "1000"
+  },
+  {
+   "slug": "unionai-oss/pandera-extra",
+   "url": "https://github.com/unionai-oss/pandera-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "vercel/og",
+   "url": "https://github.com/vercel/og",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "vercel/postgres",
+   "url": "https://github.com/vercel/postgres",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "vitest-dev/vitest-testing",
+   "url": "https://github.com/vitest-dev/vitest-testing",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "waylonflinn/beautifulsoup",
+   "url": "https://github.com/waylonflinn/beautifulsoup",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "weaviate/weaviate-ts-client",
+   "url": "https://github.com/weaviate/weaviate-ts-client",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "withyoyo/yoyo",
+   "url": "https://github.com/withyoyo/yoyo",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "ydataai/ydata-profiling-extra",
+   "url": "https://github.com/ydataai/ydata-profiling-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  },
+  {
+   "slug": "zammad/zammad-extra",
+   "url": "https://github.com/zammad/zammad-extra",
+   "http": 404,
+   "verdict": "missing",
+   "final_url": null,
+   "list_id": "650F"
+  }
+ ]
+}

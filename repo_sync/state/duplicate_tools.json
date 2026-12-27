@@ -1,0 +1,72 @@
+{
+ "add": [
+  "brain\\repo14_012_taskwarrior.py",
+  "brain\\repo14_015_todo_txt_cli.py",
+  "brain\\repo14_016_sleek.py"
+ ],
+ "base": [
+  "brain\\faster_whisper_integration.py",
+  "brain\\whisper_integration.py"
+ ],
+ "export": [
+  "brain\\repo14_012_taskwarrior.py",
+  "brain\\repo14_013_timewarrior.py"
+ ],
+ "medium": [
+  "brain\\faster_whisper_integration.py",
+  "brain\\whisper_integration.py"
+ ],
+ "operations": [
+  "brain\\repo14_008_super_productivity.py",
+  "brain\\repo14_009_stretchly.py",
+  "brain\\repo14_010_workrave.py",
+  "brain\\repo14_011_safeeyes.py",
+  "brain\\repo14_012_taskwarrior.py",
+  "brain\\repo14_013_timewarrior.py",
+  "brain\\repo14_015_todo_txt_cli.py",
+  "brain\\repo14_016_sleek.py",
+  "brain\\repo14_017_watson.py",
+  "brain\\repo14_018_hamster.py"
+ ],
+ "plan": [
+  "brain\\repo14_010_workrave.py",
+  "brain\\repo14_011_safeeyes.py"
+ ],
+ "probe": [
+  "brain\\repo14_008_super_productivity.py",
+  "brain\\repo14_009_stretchly.py",
+  "brain\\repo14_010_workrave.py",
+  "brain\\repo14_011_safeeyes.py",
+  "brain\\repo14_012_taskwarrior.py",
+  "brain\\repo14_013_timewarrior.py",
+  "brain\\repo14_015_todo_txt_cli.py",
+  "brain\\repo14_016_sleek.py",
+  "brain\\repo14_017_watson.py",
+  "brain\\repo14_018_hamster.py"
+ ],
+ "read": [
+  "brain\\repo14_015_todo_txt_cli.py",
+  "brain\\repo14_016_sleek.py"
+ ],
+ "read_config": [
+  "brain\\repo14_009_stretchly.py",
+  "brain\\repo14_010_workrave.py",
+  "brain\\repo14_011_safeeyes.py"
+ ],
+ "small": [
+  "brain\\faster_whisper_integration.py",
+  "brain\\whisper_integration.py"
+ ],
+ "start": [
+  "brain\\repo14_013_timewarrior.py",
+  "brain\\repo14_017_watson.py"
+ ],
+ "stop": [
+  "brain\\repo14_013_timewarrior.py",
+  "brain\\repo14_017_watson.py"
+ ],
+ "tiny": [
+  "brain\\faster_whisper_integration.py",
+  "brain\\whisper_integration.py"
+ ]
+}

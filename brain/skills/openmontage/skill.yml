@@ -1,0 +1,23 @@
+schema_version: 2
+name: openmontage
+layer: B
+owner_domain: video_production
+maturity: native-port
+
+when_to_use: "Plan, validate and track a multi-stage AI video production (research, proposal, script, scene plan, assets, edit, compose) with approval gates."
+when_NOT_to_use: "Lightweight HTML/GSAP code-to-video (use hyperframes or brag); single-image editing; audio-only work."
+
+inputs:
+  - "brief (audience, goal, duration, aspect, language)"
+  - "per-stage outputs from the agent (notes, script, shots, assets, timeline)"
+outputs:
+  - "ordered stage plan with prompts, checks, approvals and time estimates"
+  - "per-stage validation report and retry advice"
+  - "pipeline progress record"
+side_effects:
+  - writes_memory
+  - requests_user_approval_for_render_and_publish
+risk: low
+license: "upstream AGPL-3.0 (attribution only; no upstream code copied)"
+upstream: "https://github.com/OpenMontageInc/OpenMontage"
+tool: openmontage
