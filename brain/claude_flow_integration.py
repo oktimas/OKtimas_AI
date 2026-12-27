@@ -1,0 +1,83 @@
+"""Claude Flow integration for OKTIMAS.
+
+Claude Flow (MIT) [B112] — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/ruvnet/claude-flow
+
+License: MIT. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ('CLAUDE_FLOW_DIR',)
+_CLAUDE_FLOW_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _CLAUDE_FLOW_ENDPOINT = _val
+        break
+_CLAUDE_FLOW_AVAILABLE = bool(_CLAUDE_FLOW_ENDPOINT)
+_CLAUDE_FLOW_IMPORT_ERROR = None if _CLAUDE_FLOW_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the Claude Flow adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.claude_flow")
+
+
+def is_claude_flow_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _CLAUDE_FLOW_AVAILABLE
+
+
+def claude_flow_memory_add(text: str, namespace: str = "claude_flow") -> str:
+    """Store a note in the OKTIMAS memory layer under the Claude Flow namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def claude_flow_memory_search(query: str, namespace: str = "claude_flow", k: int = 3) -> list:
+    """Search OKTIMAS memory for Claude Flow notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def claude_flow_get_info() -> dict:
+    """Return Claude Flow integration info for discovery/registry."""
+    return {
+        "name": "Claude Flow",
+        "repo": "https://github.com/ruvnet/claude-flow",
+        "license": "MIT",
+        "kind": "adapter",
+        "available": _CLAUDE_FLOW_AVAILABLE,
+        "load_error": _CLAUDE_FLOW_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_claude_flow_available",
+            "claude_flow_memory_add",
+            "claude_flow_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_claude_flow_available",
+    "claude_flow_memory_add",
+    "claude_flow_memory_search",
+    "claude_flow_get_info",
+]
+
+if _CLAUDE_FLOW_AVAILABLE:
+    _logger.info("Claude Flow adapter configured")
+else:
+    _logger.debug("Claude Flow adapter not configured")

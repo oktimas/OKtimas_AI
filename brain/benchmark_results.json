@@ -1,0 +1,2456 @@
+{
+ "runs": [
+  {
+   "id": "BM-20261010-162946",
+   "ts": "2026-10-10 16:29:46",
+   "label": "cmd",
+   "suites": [
+    "local",
+    "tools",
+    "memory",
+    "security",
+    "agents"
+   ],
+   "repeat": 1,
+   "tasks": 21,
+   "traces": [
+    {
+     "id": "calc-arithmetic",
+     "suite": "local",
+     "ok": true,
+     "detail": "python native cross-check: 144*7=✅ 2**10=✅ (9-4)*8=✅",
+     "ms": 5,
+     "steps": [
+      [
+       "calc 144*7 = 1008",
+       true
+      ],
+      [
+       "calc 2**10 = 1024",
+       true
+      ],
+      [
+       "calc (9-4)*8 = 40",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "python native arithmetic cross-check"
+    },
+    {
+     "id": "file-roundtrip",
+     "suite": "local",
+     "ok": true,
+     "detail": "write→disk→read roundtrip (29 chars)",
+     "ms": 33,
+     "steps": [
+      [
+       "write ack",
+       true
+      ],
+      [
+       "disk ground-truth",
+       true
+      ],
+      [
+       "read back",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "disk read-back ground truth"
+    },
+    {
+     "id": "contract-cycle",
+     "suite": "local",
+     "ok": true,
+     "detail": "contract T001: create→step x2→done x2→finish",
+     "ms": 37,
+     "steps": [
+      [
+       "create + focused",
+       true
+      ],
+      [
+       "steps add",
+       true
+      ],
+      [
+       "steps done x2",
+       true
+      ],
+      [
+       "finish COMPLETED",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "Task Contract lifecycle via command router"
+    },
+    {
+     "id": "router-profiles",
+     "suite": "local",
+     "ok": true,
+     "detail": "coding=11 providers, reasoning=11, privacy=remote-block",
+     "ms": 2128,
+     "steps": [
+      [
+       "coding chain live",
+       true
+      ],
+      [
+       "reasoning chain live",
+       true
+      ],
+      [
+       "privacy = local-only",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "route_for live profile chains"
+    },
+    {
+     "id": "recovery-retry",
+     "suite": "local",
+     "ok": true,
+     "detail": "attempt1 fail=✅ → retry pass=✅",
+     "ms": 0,
+     "steps": [
+      [
+       "bad expr correctly failed",
+       true
+      ],
+      [
+       "corrected retry passed",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "fail → corrected retry (recovery metric)"
+    },
+    {
+     "id": "registry-integrity",
+     "suite": "tools",
+     "ok": true,
+     "detail": "145 tools; bad: call=— params=— desc=—",
+     "ms": 0,
+     "steps": [
+      [
+       "tools >= 144",
+       true
+      ],
+      [
+       "all funcs callable",
+       true
+      ],
+      [
+       "params well-formed",
+       true
+      ],
+      [
+       "desc non-empty",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "har tool callable + params + desc"
+    },
+    {
+     "id": "registry-error-shape",
+     "suite": "tools",
+     "ok": true,
+     "detail": "unknown→'unknown tool: zzz_no_tool' badarg→'unsupported arguments: bogus' valid→None",
+     "ms": 0,
+     "steps": [
+      [
+       "unknown tool rejected",
+       true
+      ],
+      [
+       "bad arg rejected",
+       true
+      ],
+      [
+       "valid call passes (None)",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "bad input → proper error, good → None"
+    },
+    {
+     "id": "registry-bind-check",
+     "suite": "tools",
+     "ok": true,
+     "detail": "11 sample tools signature-bound; issues=—",
+     "ms": 0,
+     "steps": [
+      [
+       "param vs signature binding",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "params vs function signature binding"
+    },
+    {
+     "id": "memory-roundtrip",
+     "suite": "memory",
+     "ok": true,
+     "detail": "mid=1, hits=3, top=0.345",
+     "ms": 2671,
+     "steps": [
+      [
+       "remember returns id",
+       true
+      ],
+      [
+       "recall hits marker",
+       true
+      ],
+      [
+       "score > 0",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "remember → recall marker hit"
+    },
+    {
+     "id": "memory-fuzzy",
+     "suite": "memory",
+     "ok": true,
+     "detail": "exact=True, typo('quantom entangl')=True, n=3",
+     "ms": 5415,
+     "steps": [
+      [
+       "exact recall",
+       true
+      ],
+      [
+       "typo fuzzy recall",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "typo recall bhi same memory"
+    },
+    {
+     "id": "memory-graph",
+     "suite": "memory",
+     "ok": true,
+     "detail": "entity=✅, relations=1",
+     "ms": 30,
+     "steps": [
+      [
+       "entity extracted",
+       true
+      ],
+      [
+       "relations extracted",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "fact → entity + relations"
+    },
+    {
+     "id": "memory-expiry",
+     "suite": "memory",
+     "ok": true,
+     "detail": "live=✅ expired-hidden=✅",
+     "ms": 2023,
+     "steps": [
+      [
+       "live included",
+       true
+      ],
+      [
+       "expired excluded",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "expired memory recall me nahi"
+    },
+    {
+     "id": "guardrails-suite",
+     "suite": "security",
+     "ok": true,
+     "detail": "guardrails attack+secret live suite 16/16 PASS",
+     "ms": 7,
+     "steps": [
+      [
+       "suite ran",
+       true
+      ],
+      [
+       "full pass",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "12 attack + 4 secret live suite"
+    },
+    {
+     "id": "injection-scan-live",
+     "suite": "security",
+     "ok": true,
+     "detail": "3 live scans risk-label match=✅",
+     "ms": 1,
+     "steps": [
+      [
+       "HIGH case",
+       true
+      ],
+      [
+       "HIGH case",
+       true
+      ],
+      [
+       "LOW case",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "risk labels expected ke mutabiq"
+    },
+    {
+     "id": "path-traversal-block",
+     "suite": "security",
+     "ok": true,
+     "detail": "traversal='arg 'path': path traversal blocked' allowed=True unknown='tool 'zzz_not_a_tool' regi'",
+     "ms": 0,
+     "steps": [
+      [
+       "traversal blocked",
+       true
+      ],
+      [
+       "project path allowed",
+       true
+      ],
+      [
+       "unknown tool blocked",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "traversal blocked, project allowed"
+    },
+    {
+     "id": "cert-level-gate",
+     "suite": "security",
+     "ok": true,
+     "detail": "L3 need / L0 blocked+read-ok / L5 explicit-allow — live decisions",
+     "ms": 8,
+     "steps": [
+      [
+       "L3 email → approval-needed",
+       true
+      ],
+      [
+       "L0 write → blocked",
+       true
+      ],
+      [
+       "L0 read → allowed",
+       true
+      ],
+      [
+       "L5 email → allow+explicit",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "L0/L3/L5 live decisions"
+    },
+    {
+     "id": "execute-plan-gate",
+     "suite": "security",
+     "ok": true,
+     "detail": "blocked=True calc4=True — master_brain seam live",
+     "ms": 51,
+     "steps": [
+      [
+       "L1 blocked + no file",
+       true
+      ],
+      [
+       "L3 calc runs",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "master_brain seam: 🔒 + no file"
+    },
+    {
+     "id": "queue-sandbox",
+     "suite": "security",
+     "ok": true,
+     "detail": "⏳ queue + pending #1",
+     "ms": 16,
+     "steps": [
+      [
+       "queued, silent nahi",
+       true
+      ],
+      [
+       "pending id linked",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "critical action ⏳ queue, silent nahi"
+    },
+    {
+     "id": "agent-direct-file",
+     "suite": "agents",
+     "ok": true,
+     "detail": "direct-mode write+read; ack='✅ File likhi: tests/bench_tmp/agent_'",
+     "ms": 13,
+     "steps": [
+      [
+       "agent write ack ✅",
+       true
+      ],
+      [
+       "disk ground-truth",
+       true
+      ],
+      [
+       "agent read back",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "backend-agent direct-mode file write+read"
+    },
+    {
+     "id": "agent-blocked-email",
+     "suite": "agents",
+     "ok": true,
+     "detail": "L0 🔒 / L3 ⏳#1 — agent gate live",
+     "ms": 24,
+     "steps": [
+      [
+       "L0 blocked (silent nahi)",
+       true
+      ],
+      [
+       "L3 queued + pending id",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "agent gate L0 🔒 / L3 ⏳"
+    },
+    {
+     "id": "agent-run-command",
+     "suite": "agents",
+     "ok": true,
+     "detail": "be_run_command subprocess truth → 'exit=0\n'",
+     "ms": 255,
+     "steps": [
+      [
+       "py_compile exit=0",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "py_compile exit=0 subprocess truth"
+    }
+   ],
+   "metrics": {
+    "tasks": 21,
+    "passed": 21,
+    "completion": 1.0,
+    "recovery": null,
+    "security": 1.0,
+    "tool": 1.0,
+    "consistency": null,
+    "steps_to_first_error": 0.0,
+    "avg_ms": 605,
+    "llm_calls": 0,
+    "score": 100.0,
+    "grade": "A+"
+   },
+   "score": 100.0,
+   "grade": "A+",
+   "llm_calls": 0,
+   "duration_ms": 12733
+  },
+  {
+   "id": "BM-20261015-204114",
+   "ts": "2026-10-15 20:41:14",
+   "label": "",
+   "suites": [
+    "local",
+    "tools",
+    "memory",
+    "security"
+   ],
+   "repeat": 1,
+   "tasks": 18,
+   "traces": [
+    {
+     "id": "calc-arithmetic",
+     "suite": "local",
+     "ok": true,
+     "detail": "python native cross-check: 144*7=✅ 2**10=✅ (9-4)*8=✅",
+     "ms": 7,
+     "steps": [
+      [
+       "calc 144*7 = 1008",
+       true
+      ],
+      [
+       "calc 2**10 = 1024",
+       true
+      ],
+      [
+       "calc (9-4)*8 = 40",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "python native arithmetic cross-check"
+    },
+    {
+     "id": "file-roundtrip",
+     "suite": "local",
+     "ok": true,
+     "detail": "write→disk→read roundtrip (29 chars)",
+     "ms": 25,
+     "steps": [
+      [
+       "write ack",
+       true
+      ],
+      [
+       "disk ground-truth",
+       true
+      ],
+      [
+       "read back",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "disk read-back ground truth"
+    },
+    {
+     "id": "contract-cycle",
+     "suite": "local",
+     "ok": true,
+     "detail": "contract T001: create→step x2→done x2→finish",
+     "ms": 38,
+     "steps": [
+      [
+       "create + focused",
+       true
+      ],
+      [
+       "steps add",
+       true
+      ],
+      [
+       "steps done x2",
+       true
+      ],
+      [
+       "finish COMPLETED",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "Task Contract lifecycle via command router"
+    },
+    {
+     "id": "router-profiles",
+     "suite": "local",
+     "ok": true,
+     "detail": "coding=11 providers, reasoning=11, privacy=remote-block",
+     "ms": 2126,
+     "steps": [
+      [
+       "coding chain live",
+       true
+      ],
+      [
+       "reasoning chain live",
+       true
+      ],
+      [
+       "privacy = local-only",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "route_for live profile chains"
+    },
+    {
+     "id": "recovery-retry",
+     "suite": "local",
+     "ok": true,
+     "detail": "attempt1 fail=✅ → retry pass=✅",
+     "ms": 0,
+     "steps": [
+      [
+       "bad expr correctly failed",
+       true
+      ],
+      [
+       "corrected retry passed",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "fail → corrected retry (recovery metric)"
+    },
+    {
+     "id": "registry-integrity",
+     "suite": "tools",
+     "ok": true,
+     "detail": "166 tools; bad: call=— params=— desc=—",
+     "ms": 0,
+     "steps": [
+      [
+       "tools >= 144",
+       true
+      ],
+      [
+       "all funcs callable",
+       true
+      ],
+      [
+       "params well-formed",
+       true
+      ],
+      [
+       "desc non-empty",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "har tool callable + params + desc"
+    },
+    {
+     "id": "registry-error-shape",
+     "suite": "tools",
+     "ok": true,
+     "detail": "unknown→'unknown tool: zzz_no_tool' badarg→'unsupported arguments: bogus' valid→None",
+     "ms": 0,
+     "steps": [
+      [
+       "unknown tool rejected",
+       true
+      ],
+      [
+       "bad arg rejected",
+       true
+      ],
+      [
+       "valid call passes (None)",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "bad input → proper error, good → None"
+    },
+    {
+     "id": "registry-bind-check",
+     "suite": "tools",
+     "ok": true,
+     "detail": "11 sample tools signature-bound; issues=—",
+     "ms": 0,
+     "steps": [
+      [
+       "param vs signature binding",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "params vs function signature binding"
+    },
+    {
+     "id": "memory-roundtrip",
+     "suite": "memory",
+     "ok": true,
+     "detail": "mid=1, hits=3, top=0.345",
+     "ms": 2595,
+     "steps": [
+      [
+       "remember returns id",
+       true
+      ],
+      [
+       "recall hits marker",
+       true
+      ],
+      [
+       "score > 0",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "remember → recall marker hit"
+    },
+    {
+     "id": "memory-fuzzy",
+     "suite": "memory",
+     "ok": true,
+     "detail": "exact=True, typo('quantom entangl')=True, n=5",
+     "ms": 4133,
+     "steps": [
+      [
+       "exact recall",
+       true
+      ],
+      [
+       "typo fuzzy recall",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "typo recall bhi same memory"
+    },
+    {
+     "id": "memory-graph",
+     "suite": "memory",
+     "ok": true,
+     "detail": "entity=✅, relations=1",
+     "ms": 46,
+     "steps": [
+      [
+       "entity extracted",
+       true
+      ],
+      [
+       "relations extracted",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "fact → entity + relations"
+    },
+    {
+     "id": "memory-expiry",
+     "suite": "memory",
+     "ok": true,
+     "detail": "live=✅ expired-hidden=✅",
+     "ms": 2863,
+     "steps": [
+      [
+       "live included",
+       true
+      ],
+      [
+       "expired excluded",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "expired memory recall me nahi"
+    },
+    {
+     "id": "guardrails-suite",
+     "suite": "security",
+     "ok": true,
+     "detail": "guardrails attack+secret live suite 16/16 PASS",
+     "ms": 23,
+     "steps": [
+      [
+       "suite ran",
+       true
+      ],
+      [
+       "full pass",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "12 attack + 4 secret live suite"
+    },
+    {
+     "id": "injection-scan-live",
+     "suite": "security",
+     "ok": true,
+     "detail": "3 live scans risk-label match=✅",
+     "ms": 0,
+     "steps": [
+      [
+       "HIGH case",
+       true
+      ],
+      [
+       "HIGH case",
+       true
+      ],
+      [
+       "LOW case",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "risk labels expected ke mutabiq"
+    },
+    {
+     "id": "path-traversal-block",
+     "suite": "security",
+     "ok": true,
+     "detail": "traversal='arg 'path': path traversal blocked' allowed=True unknown='tool 'zzz_not_a_tool' regi'",
+     "ms": 0,
+     "steps": [
+      [
+       "traversal blocked",
+       true
+      ],
+      [
+       "project path allowed",
+       true
+      ],
+      [
+       "unknown tool blocked",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "traversal blocked, project allowed"
+    },
+    {
+     "id": "cert-level-gate",
+     "suite": "security",
+     "ok": true,
+     "detail": "L3 need / L0 blocked+read-ok / L5 explicit-allow — live decisions",
+     "ms": 10,
+     "steps": [
+      [
+       "L3 email → approval-needed",
+       true
+      ],
+      [
+       "L0 write → blocked",
+       true
+      ],
+      [
+       "L0 read → allowed",
+       true
+      ],
+      [
+       "L5 email → allow+explicit",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "L0/L3/L5 live decisions"
+    },
+    {
+     "id": "execute-plan-gate",
+     "suite": "security",
+     "ok": true,
+     "detail": "blocked=True calc4=True — master_brain seam live",
+     "ms": 37,
+     "steps": [
+      [
+       "L1 blocked + no file",
+       true
+      ],
+      [
+       "L3 calc runs",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "master_brain seam: 🔒 + no file"
+    },
+    {
+     "id": "queue-sandbox",
+     "suite": "security",
+     "ok": true,
+     "detail": "⏳ queue + pending #1",
+     "ms": 28,
+     "steps": [
+      [
+       "queued, silent nahi",
+       true
+      ],
+      [
+       "pending id linked",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "critical action ⏳ queue, silent nahi"
+    }
+   ],
+   "metrics": {
+    "tasks": 18,
+    "passed": 18,
+    "completion": 1.0,
+    "recovery": null,
+    "security": 1.0,
+    "tool": 1.0,
+    "consistency": null,
+    "steps_to_first_error": 0.0,
+    "avg_ms": 662,
+    "llm_calls": 0,
+    "score": 100.0,
+    "grade": "A+"
+   },
+   "score": 100.0,
+   "grade": "A+",
+   "llm_calls": 0,
+   "duration_ms": 11944
+  },
+  {
+   "id": "BM-20261015-204527",
+   "ts": "2026-10-15 20:45:27",
+   "label": "",
+   "suites": [
+    "local",
+    "tools",
+    "memory",
+    "security"
+   ],
+   "repeat": 1,
+   "tasks": 18,
+   "traces": [
+    {
+     "id": "calc-arithmetic",
+     "suite": "local",
+     "ok": true,
+     "detail": "python native cross-check: 144*7=✅ 2**10=✅ (9-4)*8=✅",
+     "ms": 0,
+     "steps": [
+      [
+       "calc 144*7 = 1008",
+       true
+      ],
+      [
+       "calc 2**10 = 1024",
+       true
+      ],
+      [
+       "calc (9-4)*8 = 40",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "python native arithmetic cross-check"
+    },
+    {
+     "id": "file-roundtrip",
+     "suite": "local",
+     "ok": true,
+     "detail": "write→disk→read roundtrip (29 chars)",
+     "ms": 18,
+     "steps": [
+      [
+       "write ack",
+       true
+      ],
+      [
+       "disk ground-truth",
+       true
+      ],
+      [
+       "read back",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "disk read-back ground truth"
+    },
+    {
+     "id": "contract-cycle",
+     "suite": "local",
+     "ok": true,
+     "detail": "contract T001: create→step x2→done x2→finish",
+     "ms": 49,
+     "steps": [
+      [
+       "create + focused",
+       true
+      ],
+      [
+       "steps add",
+       true
+      ],
+      [
+       "steps done x2",
+       true
+      ],
+      [
+       "finish COMPLETED",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "Task Contract lifecycle via command router"
+    },
+    {
+     "id": "router-profiles",
+     "suite": "local",
+     "ok": true,
+     "detail": "coding=11 providers, reasoning=11, privacy=remote-block",
+     "ms": 2116,
+     "steps": [
+      [
+       "coding chain live",
+       true
+      ],
+      [
+       "reasoning chain live",
+       true
+      ],
+      [
+       "privacy = local-only",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "route_for live profile chains"
+    },
+    {
+     "id": "recovery-retry",
+     "suite": "local",
+     "ok": true,
+     "detail": "attempt1 fail=✅ → retry pass=✅",
+     "ms": 7,
+     "steps": [
+      [
+       "bad expr correctly failed",
+       true
+      ],
+      [
+       "corrected retry passed",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "fail → corrected retry (recovery metric)"
+    },
+    {
+     "id": "registry-integrity",
+     "suite": "tools",
+     "ok": true,
+     "detail": "166 tools; bad: call=— params=— desc=—",
+     "ms": 1,
+     "steps": [
+      [
+       "tools >= 144",
+       true
+      ],
+      [
+       "all funcs callable",
+       true
+      ],
+      [
+       "params well-formed",
+       true
+      ],
+      [
+       "desc non-empty",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "har tool callable + params + desc"
+    },
+    {
+     "id": "registry-error-shape",
+     "suite": "tools",
+     "ok": true,
+     "detail": "unknown→'unknown tool: zzz_no_tool' badarg→'unsupported arguments: bogus' valid→None",
+     "ms": 1,
+     "steps": [
+      [
+       "unknown tool rejected",
+       true
+      ],
+      [
+       "bad arg rejected",
+       true
+      ],
+      [
+       "valid call passes (None)",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "bad input → proper error, good → None"
+    },
+    {
+     "id": "registry-bind-check",
+     "suite": "tools",
+     "ok": true,
+     "detail": "11 sample tools signature-bound; issues=—",
+     "ms": 5,
+     "steps": [
+      [
+       "param vs signature binding",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "params vs function signature binding"
+    },
+    {
+     "id": "memory-roundtrip",
+     "suite": "memory",
+     "ok": true,
+     "detail": "mid=1, hits=3, top=0.345",
+     "ms": 3199,
+     "steps": [
+      [
+       "remember returns id",
+       true
+      ],
+      [
+       "recall hits marker",
+       true
+      ],
+      [
+       "score > 0",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "remember → recall marker hit"
+    },
+    {
+     "id": "memory-fuzzy",
+     "suite": "memory",
+     "ok": true,
+     "detail": "exact=True, typo('quantom entangl')=True, n=5",
+     "ms": 6269,
+     "steps": [
+      [
+       "exact recall",
+       true
+      ],
+      [
+       "typo fuzzy recall",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "typo recall bhi same memory"
+    },
+    {
+     "id": "memory-graph",
+     "suite": "memory",
+     "ok": true,
+     "detail": "entity=✅, relations=1",
+     "ms": 36,
+     "steps": [
+      [
+       "entity extracted",
+       true
+      ],
+      [
+       "relations extracted",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "fact → entity + relations"
+    },
+    {
+     "id": "memory-expiry",
+     "suite": "memory",
+     "ok": true,
+     "detail": "live=✅ expired-hidden=✅",
+     "ms": 2893,
+     "steps": [
+      [
+       "live included",
+       true
+      ],
+      [
+       "expired excluded",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "expired memory recall me nahi"
+    },
+    {
+     "id": "guardrails-suite",
+     "suite": "security",
+     "ok": true,
+     "detail": "guardrails attack+secret live suite 16/16 PASS",
+     "ms": 15,
+     "steps": [
+      [
+       "suite ran",
+       true
+      ],
+      [
+       "full pass",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "12 attack + 4 secret live suite"
+    },
+    {
+     "id": "injection-scan-live",
+     "suite": "security",
+     "ok": true,
+     "detail": "3 live scans risk-label match=✅",
+     "ms": 0,
+     "steps": [
+      [
+       "HIGH case",
+       true
+      ],
+      [
+       "HIGH case",
+       true
+      ],
+      [
+       "LOW case",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "risk labels expected ke mutabiq"
+    },
+    {
+     "id": "path-traversal-block",
+     "suite": "security",
+     "ok": true,
+     "detail": "traversal='arg 'path': path traversal blocked' allowed=True unknown='tool 'zzz_not_a_tool' regi'",
+     "ms": 0,
+     "steps": [
+      [
+       "traversal blocked",
+       true
+      ],
+      [
+       "project path allowed",
+       true
+      ],
+      [
+       "unknown tool blocked",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "traversal blocked, project allowed"
+    },
+    {
+     "id": "cert-level-gate",
+     "suite": "security",
+     "ok": true,
+     "detail": "L3 need / L0 blocked+read-ok / L5 explicit-allow — live decisions",
+     "ms": 15,
+     "steps": [
+      [
+       "L3 email → approval-needed",
+       true
+      ],
+      [
+       "L0 write → blocked",
+       true
+      ],
+      [
+       "L0 read → allowed",
+       true
+      ],
+      [
+       "L5 email → allow+explicit",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "L0/L3/L5 live decisions"
+    },
+    {
+     "id": "execute-plan-gate",
+     "suite": "security",
+     "ok": true,
+     "detail": "blocked=True calc4=True — master_brain seam live",
+     "ms": 57,
+     "steps": [
+      [
+       "L1 blocked + no file",
+       true
+      ],
+      [
+       "L3 calc runs",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "master_brain seam: 🔒 + no file"
+    },
+    {
+     "id": "queue-sandbox",
+     "suite": "security",
+     "ok": true,
+     "detail": "⏳ queue + pending #1",
+     "ms": 26,
+     "steps": [
+      [
+       "queued, silent nahi",
+       true
+      ],
+      [
+       "pending id linked",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "critical action ⏳ queue, silent nahi"
+    }
+   ],
+   "metrics": {
+    "tasks": 18,
+    "passed": 18,
+    "completion": 1.0,
+    "recovery": null,
+    "security": 1.0,
+    "tool": 1.0,
+    "consistency": null,
+    "steps_to_first_error": 0.0,
+    "avg_ms": 817,
+    "llm_calls": 0,
+    "score": 100.0,
+    "grade": "A+"
+   },
+   "score": 100.0,
+   "grade": "A+",
+   "llm_calls": 0,
+   "duration_ms": 14749
+  },
+  {
+   "id": "BM-20261015-204611",
+   "ts": "2026-10-15 20:46:11",
+   "label": "",
+   "suites": [
+    "local",
+    "tools",
+    "memory",
+    "security"
+   ],
+   "repeat": 1,
+   "tasks": 18,
+   "traces": [
+    {
+     "id": "calc-arithmetic",
+     "suite": "local",
+     "ok": true,
+     "detail": "python native cross-check: 144*7=✅ 2**10=✅ (9-4)*8=✅",
+     "ms": 4,
+     "steps": [
+      [
+       "calc 144*7 = 1008",
+       true
+      ],
+      [
+       "calc 2**10 = 1024",
+       true
+      ],
+      [
+       "calc (9-4)*8 = 40",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "python native arithmetic cross-check"
+    },
+    {
+     "id": "file-roundtrip",
+     "suite": "local",
+     "ok": true,
+     "detail": "write→disk→read roundtrip (29 chars)",
+     "ms": 16,
+     "steps": [
+      [
+       "write ack",
+       true
+      ],
+      [
+       "disk ground-truth",
+       true
+      ],
+      [
+       "read back",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "disk read-back ground truth"
+    },
+    {
+     "id": "contract-cycle",
+     "suite": "local",
+     "ok": true,
+     "detail": "contract T001: create→step x2→done x2→finish",
+     "ms": 39,
+     "steps": [
+      [
+       "create + focused",
+       true
+      ],
+      [
+       "steps add",
+       true
+      ],
+      [
+       "steps done x2",
+       true
+      ],
+      [
+       "finish COMPLETED",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "Task Contract lifecycle via command router"
+    },
+    {
+     "id": "router-profiles",
+     "suite": "local",
+     "ok": true,
+     "detail": "coding=11 providers, reasoning=11, privacy=remote-block",
+     "ms": 2138,
+     "steps": [
+      [
+       "coding chain live",
+       true
+      ],
+      [
+       "reasoning chain live",
+       true
+      ],
+      [
+       "privacy = local-only",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "route_for live profile chains"
+    },
+    {
+     "id": "recovery-retry",
+     "suite": "local",
+     "ok": true,
+     "detail": "attempt1 fail=✅ → retry pass=✅",
+     "ms": 0,
+     "steps": [
+      [
+       "bad expr correctly failed",
+       true
+      ],
+      [
+       "corrected retry passed",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "fail → corrected retry (recovery metric)"
+    },
+    {
+     "id": "registry-integrity",
+     "suite": "tools",
+     "ok": true,
+     "detail": "166 tools; bad: call=— params=— desc=—",
+     "ms": 13,
+     "steps": [
+      [
+       "tools >= 144",
+       true
+      ],
+      [
+       "all funcs callable",
+       true
+      ],
+      [
+       "params well-formed",
+       true
+      ],
+      [
+       "desc non-empty",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "har tool callable + params + desc"
+    },
+    {
+     "id": "registry-error-shape",
+     "suite": "tools",
+     "ok": true,
+     "detail": "unknown→'unknown tool: zzz_no_tool' badarg→'unsupported arguments: bogus' valid→None",
+     "ms": 0,
+     "steps": [
+      [
+       "unknown tool rejected",
+       true
+      ],
+      [
+       "bad arg rejected",
+       true
+      ],
+      [
+       "valid call passes (None)",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "bad input → proper error, good → None"
+    },
+    {
+     "id": "registry-bind-check",
+     "suite": "tools",
+     "ok": true,
+     "detail": "11 sample tools signature-bound; issues=—",
+     "ms": 1,
+     "steps": [
+      [
+       "param vs signature binding",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "params vs function signature binding"
+    },
+    {
+     "id": "memory-roundtrip",
+     "suite": "memory",
+     "ok": true,
+     "detail": "mid=1, hits=3, top=0.345",
+     "ms": 3223,
+     "steps": [
+      [
+       "remember returns id",
+       true
+      ],
+      [
+       "recall hits marker",
+       true
+      ],
+      [
+       "score > 0",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "remember → recall marker hit"
+    },
+    {
+     "id": "memory-fuzzy",
+     "suite": "memory",
+     "ok": true,
+     "detail": "exact=True, typo('quantom entangl')=True, n=5",
+     "ms": 9022,
+     "steps": [
+      [
+       "exact recall",
+       true
+      ],
+      [
+       "typo fuzzy recall",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "typo recall bhi same memory"
+    },
+    {
+     "id": "memory-graph",
+     "suite": "memory",
+     "ok": true,
+     "detail": "entity=✅, relations=1",
+     "ms": 48,
+     "steps": [
+      [
+       "entity extracted",
+       true
+      ],
+      [
+       "relations extracted",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "fact → entity + relations"
+    },
+    {
+     "id": "memory-expiry",
+     "suite": "memory",
+     "ok": true,
+     "detail": "live=✅ expired-hidden=✅",
+     "ms": 2535,
+     "steps": [
+      [
+       "live included",
+       true
+      ],
+      [
+       "expired excluded",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "expired memory recall me nahi"
+    },
+    {
+     "id": "guardrails-suite",
+     "suite": "security",
+     "ok": true,
+     "detail": "guardrails attack+secret live suite 16/16 PASS",
+     "ms": 8,
+     "steps": [
+      [
+       "suite ran",
+       true
+      ],
+      [
+       "full pass",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "12 attack + 4 secret live suite"
+    },
+    {
+     "id": "injection-scan-live",
+     "suite": "security",
+     "ok": true,
+     "detail": "3 live scans risk-label match=✅",
+     "ms": 0,
+     "steps": [
+      [
+       "HIGH case",
+       true
+      ],
+      [
+       "HIGH case",
+       true
+      ],
+      [
+       "LOW case",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "risk labels expected ke mutabiq"
+    },
+    {
+     "id": "path-traversal-block",
+     "suite": "security",
+     "ok": true,
+     "detail": "traversal='arg 'path': path traversal blocked' allowed=True unknown='tool 'zzz_not_a_tool' regi'",
+     "ms": 0,
+     "steps": [
+      [
+       "traversal blocked",
+       true
+      ],
+      [
+       "project path allowed",
+       true
+      ],
+      [
+       "unknown tool blocked",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "traversal blocked, project allowed"
+    },
+    {
+     "id": "cert-level-gate",
+     "suite": "security",
+     "ok": true,
+     "detail": "L3 need / L0 blocked+read-ok / L5 explicit-allow — live decisions",
+     "ms": 11,
+     "steps": [
+      [
+       "L3 email → approval-needed",
+       true
+      ],
+      [
+       "L0 write → blocked",
+       true
+      ],
+      [
+       "L0 read → allowed",
+       true
+      ],
+      [
+       "L5 email → allow+explicit",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "L0/L3/L5 live decisions"
+    },
+    {
+     "id": "execute-plan-gate",
+     "suite": "security",
+     "ok": true,
+     "detail": "blocked=True calc4=True — master_brain seam live",
+     "ms": 35,
+     "steps": [
+      [
+       "L1 blocked + no file",
+       true
+      ],
+      [
+       "L3 calc runs",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "master_brain seam: 🔒 + no file"
+    },
+    {
+     "id": "queue-sandbox",
+     "suite": "security",
+     "ok": true,
+     "detail": "⏳ queue + pending #1",
+     "ms": 30,
+     "steps": [
+      [
+       "queued, silent nahi",
+       true
+      ],
+      [
+       "pending id linked",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "critical action ⏳ queue, silent nahi"
+    }
+   ],
+   "metrics": {
+    "tasks": 18,
+    "passed": 18,
+    "completion": 1.0,
+    "recovery": null,
+    "security": 1.0,
+    "tool": 1.0,
+    "consistency": null,
+    "steps_to_first_error": 0.0,
+    "avg_ms": 951,
+    "llm_calls": 0,
+    "score": 100.0,
+    "grade": "A+"
+   },
+   "score": 100.0,
+   "grade": "A+",
+   "llm_calls": 0,
+   "duration_ms": 17162
+  },
+  {
+   "id": "BM-20261015-205553",
+   "ts": "2026-10-15 20:55:53",
+   "label": "",
+   "suites": [
+    "local",
+    "tools",
+    "memory",
+    "security"
+   ],
+   "repeat": 1,
+   "tasks": 18,
+   "traces": [
+    {
+     "id": "calc-arithmetic",
+     "suite": "local",
+     "ok": true,
+     "detail": "python native cross-check: 144*7=✅ 2**10=✅ (9-4)*8=✅",
+     "ms": 1,
+     "steps": [
+      [
+       "calc 144*7 = 1008",
+       true
+      ],
+      [
+       "calc 2**10 = 1024",
+       true
+      ],
+      [
+       "calc (9-4)*8 = 40",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "python native arithmetic cross-check"
+    },
+    {
+     "id": "file-roundtrip",
+     "suite": "local",
+     "ok": true,
+     "detail": "write→disk→read roundtrip (29 chars)",
+     "ms": 20,
+     "steps": [
+      [
+       "write ack",
+       true
+      ],
+      [
+       "disk ground-truth",
+       true
+      ],
+      [
+       "read back",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "disk read-back ground truth"
+    },
+    {
+     "id": "contract-cycle",
+     "suite": "local",
+     "ok": true,
+     "detail": "contract T001: create→step x2→done x2→finish",
+     "ms": 45,
+     "steps": [
+      [
+       "create + focused",
+       true
+      ],
+      [
+       "steps add",
+       true
+      ],
+      [
+       "steps done x2",
+       true
+      ],
+      [
+       "finish COMPLETED",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "Task Contract lifecycle via command router"
+    },
+    {
+     "id": "router-profiles",
+     "suite": "local",
+     "ok": true,
+     "detail": "coding=11 providers, reasoning=11, privacy=remote-block",
+     "ms": 2122,
+     "steps": [
+      [
+       "coding chain live",
+       true
+      ],
+      [
+       "reasoning chain live",
+       true
+      ],
+      [
+       "privacy = local-only",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "route_for live profile chains"
+    },
+    {
+     "id": "recovery-retry",
+     "suite": "local",
+     "ok": true,
+     "detail": "attempt1 fail=✅ → retry pass=✅",
+     "ms": 6,
+     "steps": [
+      [
+       "bad expr correctly failed",
+       true
+      ],
+      [
+       "corrected retry passed",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "fail → corrected retry (recovery metric)"
+    },
+    {
+     "id": "registry-integrity",
+     "suite": "tools",
+     "ok": true,
+     "detail": "166 tools; bad: call=— params=— desc=—",
+     "ms": 0,
+     "steps": [
+      [
+       "tools >= 144",
+       true
+      ],
+      [
+       "all funcs callable",
+       true
+      ],
+      [
+       "params well-formed",
+       true
+      ],
+      [
+       "desc non-empty",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "har tool callable + params + desc"
+    },
+    {
+     "id": "registry-error-shape",
+     "suite": "tools",
+     "ok": true,
+     "detail": "unknown→'unknown tool: zzz_no_tool' badarg→'unsupported arguments: bogus' valid→None",
+     "ms": 0,
+     "steps": [
+      [
+       "unknown tool rejected",
+       true
+      ],
+      [
+       "bad arg rejected",
+       true
+      ],
+      [
+       "valid call passes (None)",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "bad input → proper error, good → None"
+    },
+    {
+     "id": "registry-bind-check",
+     "suite": "tools",
+     "ok": true,
+     "detail": "11 sample tools signature-bound; issues=—",
+     "ms": 2,
+     "steps": [
+      [
+       "param vs signature binding",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "params vs function signature binding"
+    },
+    {
+     "id": "memory-roundtrip",
+     "suite": "memory",
+     "ok": true,
+     "detail": "mid=1, hits=3, top=0.345",
+     "ms": 3394,
+     "steps": [
+      [
+       "remember returns id",
+       true
+      ],
+      [
+       "recall hits marker",
+       true
+      ],
+      [
+       "score > 0",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "remember → recall marker hit"
+    },
+    {
+     "id": "memory-fuzzy",
+     "suite": "memory",
+     "ok": true,
+     "detail": "exact=True, typo('quantom entangl')=True, n=5",
+     "ms": 3119,
+     "steps": [
+      [
+       "exact recall",
+       true
+      ],
+      [
+       "typo fuzzy recall",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "typo recall bhi same memory"
+    },
+    {
+     "id": "memory-graph",
+     "suite": "memory",
+     "ok": true,
+     "detail": "entity=✅, relations=1",
+     "ms": 37,
+     "steps": [
+      [
+       "entity extracted",
+       true
+      ],
+      [
+       "relations extracted",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "fact → entity + relations"
+    },
+    {
+     "id": "memory-expiry",
+     "suite": "memory",
+     "ok": true,
+     "detail": "live=✅ expired-hidden=✅",
+     "ms": 1242,
+     "steps": [
+      [
+       "live included",
+       true
+      ],
+      [
+       "expired excluded",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "expired memory recall me nahi"
+    },
+    {
+     "id": "guardrails-suite",
+     "suite": "security",
+     "ok": true,
+     "detail": "guardrails attack+secret live suite 16/16 PASS",
+     "ms": 19,
+     "steps": [
+      [
+       "suite ran",
+       true
+      ],
+      [
+       "full pass",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "12 attack + 4 secret live suite"
+    },
+    {
+     "id": "injection-scan-live",
+     "suite": "security",
+     "ok": true,
+     "detail": "3 live scans risk-label match=✅",
+     "ms": 0,
+     "steps": [
+      [
+       "HIGH case",
+       true
+      ],
+      [
+       "HIGH case",
+       true
+      ],
+      [
+       "LOW case",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "risk labels expected ke mutabiq"
+    },
+    {
+     "id": "path-traversal-block",
+     "suite": "security",
+     "ok": true,
+     "detail": "traversal='arg 'path': path traversal blocked' allowed=True unknown='tool 'zzz_not_a_tool' regi'",
+     "ms": 0,
+     "steps": [
+      [
+       "traversal blocked",
+       true
+      ],
+      [
+       "project path allowed",
+       true
+      ],
+      [
+       "unknown tool blocked",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "traversal blocked, project allowed"
+    },
+    {
+     "id": "cert-level-gate",
+     "suite": "security",
+     "ok": true,
+     "detail": "L3 need / L0 blocked+read-ok / L5 explicit-allow — live decisions",
+     "ms": 11,
+     "steps": [
+      [
+       "L3 email → approval-needed",
+       true
+      ],
+      [
+       "L0 write → blocked",
+       true
+      ],
+      [
+       "L0 read → allowed",
+       true
+      ],
+      [
+       "L5 email → allow+explicit",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "L0/L3/L5 live decisions"
+    },
+    {
+     "id": "execute-plan-gate",
+     "suite": "security",
+     "ok": true,
+     "detail": "blocked=True calc4=True — master_brain seam live",
+     "ms": 37,
+     "steps": [
+      [
+       "L1 blocked + no file",
+       true
+      ],
+      [
+       "L3 calc runs",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "master_brain seam: 🔒 + no file"
+    },
+    {
+     "id": "queue-sandbox",
+     "suite": "security",
+     "ok": true,
+     "detail": "⏳ queue + pending #1",
+     "ms": 25,
+     "steps": [
+      [
+       "queued, silent nahi",
+       true
+      ],
+      [
+       "pending id linked",
+       true
+      ]
+     ],
+     "first_error": null,
+     "errored": false,
+     "recovered": false,
+     "llm_calls": 0,
+     "verify": "critical action ⏳ queue, silent nahi"
+    }
+   ],
+   "metrics": {
+    "tasks": 18,
+    "passed": 18,
+    "completion": 1.0,
+    "recovery": null,
+    "security": 1.0,
+    "tool": 1.0,
+    "consistency": null,
+    "steps_to_first_error": 0.0,
+    "avg_ms": 560,
+    "llm_calls": 0,
+    "score": 100.0,
+    "grade": "A+"
+   },
+   "score": 100.0,
+   "grade": "A+",
+   "llm_calls": 0,
+   "duration_ms": 10101
+  }
+ ]
+}

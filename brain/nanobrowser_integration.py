@@ -1,0 +1,83 @@
+"""Nanobrowser integration for OKTIMAS.
+
+Nanobrowser (Apache-2.0) [B77] — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/nanobrowser/nanobrowser
+
+License: Apache-2.0. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ('NANOBROWSER_URL',)
+_NANOBROWSER_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _NANOBROWSER_ENDPOINT = _val
+        break
+_NANOBROWSER_AVAILABLE = bool(_NANOBROWSER_ENDPOINT)
+_NANOBROWSER_IMPORT_ERROR = None if _NANOBROWSER_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the Nanobrowser adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.nanobrowser")
+
+
+def is_nanobrowser_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _NANOBROWSER_AVAILABLE
+
+
+def nanobrowser_memory_add(text: str, namespace: str = "nanobrowser") -> str:
+    """Store a note in the OKTIMAS memory layer under the Nanobrowser namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def nanobrowser_memory_search(query: str, namespace: str = "nanobrowser", k: int = 3) -> list:
+    """Search OKTIMAS memory for Nanobrowser notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def nanobrowser_get_info() -> dict:
+    """Return Nanobrowser integration info for discovery/registry."""
+    return {
+        "name": "Nanobrowser",
+        "repo": "https://github.com/nanobrowser/nanobrowser",
+        "license": "Apache-2.0",
+        "kind": "adapter",
+        "available": _NANOBROWSER_AVAILABLE,
+        "load_error": _NANOBROWSER_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_nanobrowser_available",
+            "nanobrowser_memory_add",
+            "nanobrowser_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_nanobrowser_available",
+    "nanobrowser_memory_add",
+    "nanobrowser_memory_search",
+    "nanobrowser_get_info",
+]
+
+if _NANOBROWSER_AVAILABLE:
+    _logger.info("Nanobrowser adapter configured")
+else:
+    _logger.debug("Nanobrowser adapter not configured")

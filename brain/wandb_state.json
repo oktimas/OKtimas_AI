@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "experiments": {
+    "experiment_1": {
+      "id": "experiment_1",
+      "name": "my-exp",
+      "project": "\"test",
+      "description": "experiment\"",
+      "status": "active",
+      "ts": "2026-11-20T12:26:07Z"
+    }
+  },
+  "runs": {},
+  "artifacts": {},
+  "sweeps": {},
+  "models": {},
+  "metrics": {},
+  "cache": {}
+}

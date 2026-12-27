@@ -1,0 +1,101 @@
+{
+ "scanned": 17846,
+ "files": 12,
+ "todo_comments": 14,
+ "not_implemented_raises": 4,
+ "rows": [
+  {
+   "file": "brain\\discovery_engine.py",
+   "todo_comments": 4,
+   "not_implemented_raises": 0,
+   "sample": [
+    "#   - todos scan    : poore codebase me TODO/FIXME/baqi markers",
+    "# Commands: discovery | scan | todos | modules | gaps | tools |",
+    "# todos/modules scan root (sandbox-swappable)"
+   ]
+  },
+  {
+   "file": "brain\\claude_agent.py",
+   "todo_comments": 2,
+   "not_implemented_raises": 0,
+   "sample": [
+    "# TodoWrite tracking (SDK todo-tracking feature)",
+    "# TodoWrite tracking \u2014 agent ka todo progress capture karo"
+   ]
+  },
+  {
+   "file": "brain\\islamic_brain.py",
+   "todo_comments": 2,
+   "not_implemented_raises": 0,
+   "sample": [
+    "# Pattern: \"surah XXX\" or \"surat XXX\" or \"XXX ka tarjuma\"",
+    "# Try \"XXX ka tarjuma\""
+   ]
+  },
+  {
+   "file": "brain\\todo_txt.py",
+   "todo_comments": 2,
+   "not_implemented_raises": 0,
+   "sample": [
+    "# Shared adapter helpers \u2014 todo.txt-cli (#15), Sleek (#16) aur aage aane wale",
+    "# sab todo.txt based repos yahi use karte hain (duplicate code nahi)."
+   ]
+  },
+  {
+   "file": "brain\\repo14_015_todo_txt_cli.py",
+   "todo_comments": 1,
+   "not_implemented_raises": 0,
+   "sample": [
+    "# shared parser: brain/todo_txt.py (Sleek #16 bhi wahi use karta hai)"
+   ]
+  },
+  {
+   "file": "tools\\audit_master.py",
+   "todo_comments": 1,
+   "not_implemented_raises": 0,
+   "sample": [
+    "# DONE = oktimas mein native | DUP = pehle ki list se covered | SKIP = wajah | TODO = naya banana"
+   ]
+  },
+  {
+   "file": "tools\\feature_audit.py",
+   "todo_comments": 1,
+   "not_implemented_raises": 0,
+   "sample": [
+    "#             TODO-xxx = naya banana hai"
+   ]
+  },
+  {
+   "file": "scripts\\repo_sync_manager.py",
+   "todo_comments": 1,
+   "not_implemented_raises": 0,
+   "sample": [
+    "# strip vendor prefix heuristics: empire_xxx_xxx_integration"
+   ]
+  },
+  {
+   "file": "brain\\crew_layer.py",
+   "todo_comments": 0,
+   "not_implemented_raises": 1,
+   "sample": []
+  },
+  {
+   "file": "brain\\langchain_lcel.py",
+   "todo_comments": 0,
+   "not_implemented_raises": 1,
+   "sample": []
+  },
+  {
+   "file": "brain\\nemo_rails.py",
+   "todo_comments": 0,
+   "not_implemented_raises": 1,
+   "sample": []
+  },
+  {
+   "file": "brain\\rerankers_layer.py",
+   "todo_comments": 0,
+   "not_implemented_raises": 1,
+   "sample": []
+  }
+ ]
+}

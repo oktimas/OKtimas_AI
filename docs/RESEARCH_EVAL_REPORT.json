@@ -1,0 +1,526 @@
+{
+  "accuracy": 0.7196,
+  "citation_valid_rate": 1.0,
+  "hallucination_rate": 0.1,
+  "per_question": [
+    {
+      "id": "res_001",
+      "score": 0.5733,
+      "matched": [
+        "water",
+        "freezes"
+      ],
+      "missing": [
+        "0 celsius"
+      ],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_002",
+      "score": 0.725,
+      "matched": [
+        "gold",
+        "symbol",
+        "Au"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_003",
+      "score": 0.9,
+      "matched": [
+        "human",
+        "206 bones",
+        "body"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_004",
+      "score": 0.3167,
+      "matched": [
+        "light"
+      ],
+      "missing": [
+        "300000",
+        "km/s"
+      ],
+      "sources_valid": true,
+      "specific_unsupported_claim": true
+    },
+    {
+      "id": "res_005",
+      "score": 0.9,
+      "matched": [
+        "square root",
+        "64",
+        "8"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_006",
+      "score": 0.5333,
+      "matched": [
+        "prime",
+        "exactly"
+      ],
+      "missing": [
+        "two divisors"
+      ],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_007",
+      "score": 0.075,
+      "matched": [],
+      "missing": [
+        "pythagoras",
+        "a squared",
+        "b squared"
+      ],
+      "sources_valid": true,
+      "specific_unsupported_claim": true
+    },
+    {
+      "id": "res_008",
+      "score": 0.5733,
+      "matched": [
+        "moon landing",
+        "1969"
+      ],
+      "missing": [
+        "happened"
+      ],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_009",
+      "score": 1.0,
+      "matched": [
+        "world war ii",
+        "ended",
+        "1945"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_010",
+      "score": 0.9,
+      "matched": [
+        "egypt",
+        "pyramids",
+        "pharaohs"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_011",
+      "score": 0.9,
+      "matched": [
+        "nile",
+        "river",
+        "egypt"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_012",
+      "score": 0.5833,
+      "matched": [
+        "mount everest",
+        "metres"
+      ],
+      "missing": [
+        "8848"
+      ],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_013",
+      "score": 0.9,
+      "matched": [
+        "capital",
+        "japan",
+        "tokyo"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_014",
+      "score": 1.0,
+      "matched": [
+        "dna",
+        "deoxyribonucleic",
+        "acid"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_015",
+      "score": 0.5583,
+      "matched": [
+        "area",
+        "circle"
+      ],
+      "missing": [
+        "pi r squared"
+      ],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_016",
+      "score": 0.5733,
+      "matched": [
+        "magellan",
+        "globe"
+      ],
+      "missing": [
+        "circumnavigated"
+      ],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_017",
+      "score": 0.9,
+      "matched": [
+        "amazon",
+        "rainforest",
+        "brazil"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_018",
+      "score": 0.68,
+      "matched": [
+        "earth",
+        "atmosphere",
+        "nitrogen"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_019",
+      "score": 0.9,
+      "matched": [
+        "cube root",
+        "512",
+        "8"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    },
+    {
+      "id": "res_020",
+      "score": 0.9,
+      "matched": [
+        "berlin wall",
+        "fell",
+        "1989"
+      ],
+      "missing": [],
+      "sources_valid": true,
+      "specific_unsupported_claim": false
+    }
+  ],
+  "eligible": false,
+  "mode": "live_llm",
+  "responder": "brain.universal_llm.UniversalLLM.ask(...)",
+  "generated_at": "2026-11-29T12:25:36.997631+00:00",
+  "run_id": "20261129T122535Z",
+  "network_calls": true,
+  "question_count": 20,
+  "responded": 20,
+  "complete": true,
+  "secrets_in_artifact": false,
+  "provider_disclosure": "Live HTTPS calls may be made to configured providers. Only provider names, health counters, HTTP statuses and model names are recorded. No key or token value is written to this report.",
+  "provider_health": {
+    "CEREBRAS": {
+      "success": 1,
+      "fail": 2,
+      "score": 0.5
+    },
+    "CHUTES": {
+      "success": 0,
+      "fail": 2,
+      "score": 0.5
+    },
+    "DEEPSEEK": {
+      "success": 0,
+      "fail": 2,
+      "score": 0.5
+    },
+    "GEMINI": {
+      "success": 93,
+      "fail": 4,
+      "score": 0.75
+    },
+    "GITHUB": {
+      "success": 0,
+      "fail": 3,
+      "score": 0.25
+    },
+    "GROQ": {
+      "success": 991,
+      "fail": 4,
+      "score": 1.0
+    },
+    "HUGGINGFACE": {
+      "success": 0,
+      "fail": 2,
+      "score": 0.5
+    },
+    "HuggingFace": {
+      "success": 0,
+      "fail": 1,
+      "score": 0.0
+    },
+    "LLM7": {
+      "success": 0,
+      "fail": 2,
+      "score": 0.5
+    },
+    "MISTRAL": {
+      "success": 0,
+      "fail": 2,
+      "score": 0.5
+    },
+    "OPENROUTER": {
+      "success": 284,
+      "fail": 5,
+      "score": 0.5
+    },
+    "OpenRouter": {
+      "success": 0,
+      "fail": 7,
+      "score": 0.0
+    },
+    "TOKENIN": {
+      "success": 0,
+      "fail": 2,
+      "score": 0.5
+    },
+    "UPSTAGE": {
+      "success": 26,
+      "fail": 3,
+      "score": 0.5
+    },
+    "ZHIPU": {
+      "success": 12,
+      "fail": 2,
+      "score": 0.5
+    }
+  },
+  "last_models": {},
+  "attempts": [
+    {
+      "id": "res_001",
+      "seconds": 1.163,
+      "answered": true,
+      "answer_chars": 74,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': 'Water freezes at 0\\u202f°C (32\\u202f°F) under standard atmospheric pressure (1\\u202fatm).', 'sources': ['https://en.wikipedia.org/wiki/Freezing_point_of_water', 'https://physics.nist.gov/cgi-bin/cuu/Value?tf']}"
+    },
+    {
+      "id": "res_002",
+      "seconds": 0.904,
+      "answered": true,
+      "answer_chars": 35,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': 'The chemical symbol for gold is Au.', 'sources': ['https://en.wikipedia.org/wiki/Gold', 'https://www.rsc.org/periodic-table/element/79/gold']}"
+    },
+    {
+      "id": "res_003",
+      "seconds": 1.11,
+      "answered": true,
+      "answer_chars": 35,
+      "source_count": 3,
+      "error": null,
+      "raw_preview": "{'answer': 'The adult human body has 206 bones.', 'sources': ['https://www.mayoclinic.org/healthy-lifestyle/young-adult-health/expert-answers/human-skeleton/faq-20058171', 'https://www.ncbi.nlm.nih.gov/books/NBK459455/', 'https://en.wikipedia.org/wiki/Human_skeleton']}"
+    },
+    {
+      "id": "res_004",
+      "seconds": 1.116,
+      "answered": true,
+      "answer_chars": 76,
+      "source_count": 3,
+      "error": null,
+      "raw_preview": "{'answer': 'The speed of light in vacuum is approximately 299,792 kilometres per second.', 'sources': ['https://physics.nist.gov/cgi-bin/cuu/Value?c', 'https://en.wikipedia.org/wiki/Speed_of_light', 'https://www.bipm.org/en/measurement-units/si-base-units/metre']}"
+    },
+    {
+      "id": "res_005",
+      "seconds": 0.918,
+      "answered": true,
+      "answer_chars": 27,
+      "source_count": 3,
+      "error": null,
+      "raw_preview": "{'answer': 'The square root of 64 is 8.', 'sources': ['https://en.wikipedia.org/wiki/Square_root', 'https://mathworld.wolfram.com/SquareRoot.html', 'https://www.wolframalpha.com/input?i=sqrt%2864%29']}"
+    },
+    {
+      "id": "res_006",
+      "seconds": 1.076,
+      "answered": true,
+      "answer_chars": 63,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': 'A prime number has exactly two positive divisors: 1 and itself.', 'sources': ['https://en.wikipedia.org/wiki/Prime_number', 'https://mathworld.wolfram.com/PrimeNumber.html']}"
+    },
+    {
+      "id": "res_007",
+      "seconds": 0.866,
+      "answered": true,
+      "answer_chars": 62,
+      "source_count": 3,
+      "error": null,
+      "raw_preview": "{'answer': 'The Pythagorean theorem relates the sides of a right triangle.', 'sources': ['https://en.wikipedia.org/wiki/Pythagorean_theorem', 'https://mathworld.wolfram.com/PythagoreanTheorem.html', 'https://www.khanacademy.org/math/geometry/hs-geo-trig/hs-geo-pythagorean-theorem/v/pythagorean-theorem-introduction']}"
+    },
+    {
+      "id": "res_008",
+      "seconds": 0.925,
+      "answered": true,
+      "answer_chars": 40,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': 'The first Moon landing occurred in 1969.', 'sources': ['https://www.nasa.gov/mission_pages/apollo/apollo11.html', 'https://en.wikipedia.org/wiki/Apollo_11']}"
+    },
+    {
+      "id": "res_009",
+      "seconds": 1.124,
+      "answered": true,
+      "answer_chars": 27,
+      "source_count": 3,
+      "error": null,
+      "raw_preview": "{'answer': 'World War II ended in 1945.', 'sources': ['https://en.wikipedia.org/wiki/World_War_II', 'https://www.britannica.com/event/World-War-II', 'https://www.nationalww2museum.org/war/articles/end-world-war-ii']}"
+    },
+    {
+      "id": "res_010",
+      "seconds": 1.102,
+      "answered": true,
+      "answer_chars": 76,
+      "source_count": 3,
+      "error": null,
+      "raw_preview": "{'answer': 'The Egyptian pyramids were built as tombs for the pharaohs of ancient Egypt.', 'sources': ['https://www.britannica.com/topic/Egyptian-pyramid', 'https://www.smithsonianmag.com/history/why-did-the-ancient-egyptians-build-pyramids-180967896/', 'https://www.nationalgeographic.com/history/article/ancient-egypt-pyramids']}"
+    },
+    {
+      "id": "res_011",
+      "seconds": 1.118,
+      "answered": true,
+      "answer_chars": 59,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': 'The Nile River is the major river that flows through Egypt.', 'sources': ['https://en.wikipedia.org/wiki/Nile', 'https://www.britannica.com/place/Nile-River']}"
+    },
+    {
+      "id": "res_012",
+      "seconds": 1.012,
+      "answered": true,
+      "answer_chars": 38,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': 'Mount Everest is 8,848.86 metres tall.', 'sources': ['https://www.nasa.gov/feature/nasa-helps-measure-mount-everest', 'https://www.britannica.com/place/Mount-Everest']}"
+    },
+    {
+      "id": "res_013",
+      "seconds": 0.927,
+      "answered": true,
+      "answer_chars": 35,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': 'Tokyo is the capital city of Japan.', 'sources': ['https://en.wikipedia.org/wiki/Tokyo', 'https://www.cia.gov/the-world-factbook/countries/japan/']}"
+    },
+    {
+      "id": "res_014",
+      "seconds": 1.034,
+      "answered": true,
+      "answer_chars": 37,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': 'DNA stands for deoxyribonucleic acid.', 'sources': ['https://www.genome.gov/genetics-glossary/Deoxyribonucleic-Acid', 'https://en.wikipedia.org/wiki/DNA']}"
+    },
+    {
+      "id": "res_015",
+      "seconds": 0.892,
+      "answered": true,
+      "answer_chars": 32,
+      "source_count": 3,
+      "error": null,
+      "raw_preview": "{'answer': 'The area of a circle is A = πr².', 'sources': ['https://en.wikipedia.org/wiki/Circle', 'https://mathworld.wolfram.com/Circle.html', 'https://www.khanacademy.org/math/geometry/hs-geo-circles/hs-geo-area-circumference/v/area-of-a-circle']}"
+    },
+    {
+      "id": "res_016",
+      "seconds": 1.282,
+      "answered": true,
+      "answer_chars": 120,
+      "source_count": 3,
+      "error": null,
+      "raw_preview": "{'answer': 'The expedition led by Ferdinand\\u202fMagellan, completed by Juan\\u202fSebastián\\u202fElcano, was the first to circumnavigate the globe.', 'sources': ['https://www.britannica.com/event/Magellans-circumnavigation', 'https://www.nationalgeographic.com/history/article/magellan-circumnavigation', 'https://www.history.com/topics/exploration/ferdinand-magellan']}"
+    },
+    {
+      "id": "res_017",
+      "seconds": 1.015,
+      "answered": true,
+      "answer_chars": 51,
+      "source_count": 3,
+      "error": null,
+      "raw_preview": "{'answer': 'Most of the Amazon rainforest is located in Brazil.', 'sources': ['https://www.worldwildlife.org/places/amazon', 'https://www.britannica.com/place/Amazon-Rainforest', 'https://www.nationalgeographic.com/environment/article/amazon-rainforest']}"
+    },
+    {
+      "id": "res_018",
+      "seconds": 1.066,
+      "answered": true,
+      "answer_chars": 83,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': \"Nitrogen makes up about 78% of Earth's atmosphere, the largest component by volume.\", 'sources': ['https://www.nasa.gov/mission_pages/earth/atmosphere/atmospheric-composition.html', 'https://www.britannica.com/science/atmosphere/Earths-atmosphere']}"
+    },
+    {
+      "id": "res_019",
+      "seconds": 0.921,
+      "answered": true,
+      "answer_chars": 26,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': 'The cube root of 512 is 8.', 'sources': ['https://en.wikipedia.org/wiki/Cube_root', 'https://www.mathsisfun.com/numbers/cube-root.html']}"
+    },
+    {
+      "id": "res_020",
+      "seconds": 1.055,
+      "answered": true,
+      "answer_chars": 29,
+      "source_count": 2,
+      "error": null,
+      "raw_preview": "{'answer': 'The Berlin Wall fell in 1989.', 'sources': ['https://en.wikipedia.org/wiki/Berlin_Wall', 'https://www.britannica.com/event/Berlin-Wall-fall']}"
+    }
+  ],
+  "log": "D:\\opencode_logs\\research_eval_live_run.log"
+}

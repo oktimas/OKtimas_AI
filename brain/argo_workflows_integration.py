@@ -1,0 +1,83 @@
+"""Argo Workflows integration for OKTIMAS.
+
+Argo Workflows (unverified) [377] — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/argoproj/argo-workflows
+
+License: unverified. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ()
+_ARGO_WORKFLOWS_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _ARGO_WORKFLOWS_ENDPOINT = _val
+        break
+_ARGO_WORKFLOWS_AVAILABLE = bool(_ARGO_WORKFLOWS_ENDPOINT)
+_ARGO_WORKFLOWS_IMPORT_ERROR = None if _ARGO_WORKFLOWS_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the Argo Workflows adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.argo_workflows")
+
+
+def is_argo_workflows_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _ARGO_WORKFLOWS_AVAILABLE
+
+
+def argo_workflows_memory_add(text: str, namespace: str = "argo_workflows") -> str:
+    """Store a note in the OKTIMAS memory layer under the Argo Workflows namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def argo_workflows_memory_search(query: str, namespace: str = "argo_workflows", k: int = 3) -> list:
+    """Search OKTIMAS memory for Argo Workflows notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def argo_workflows_get_info() -> dict:
+    """Return Argo Workflows integration info for discovery/registry."""
+    return {
+        "name": "Argo Workflows",
+        "repo": "https://github.com/argoproj/argo-workflows",
+        "license": "unverified",
+        "kind": "adapter",
+        "available": _ARGO_WORKFLOWS_AVAILABLE,
+        "load_error": _ARGO_WORKFLOWS_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_argo_workflows_available",
+            "argo_workflows_memory_add",
+            "argo_workflows_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_argo_workflows_available",
+    "argo_workflows_memory_add",
+    "argo_workflows_memory_search",
+    "argo_workflows_get_info",
+]
+
+if _ARGO_WORKFLOWS_AVAILABLE:
+    _logger.info("Argo Workflows adapter configured")
+else:
+    _logger.debug("Argo Workflows adapter not configured")

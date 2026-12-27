@@ -1,0 +1,58 @@
+[
+ {
+  "ts": "2026-10-08 00:07:40",
+  "kind": "unicode_console",
+  "severity": "medium",
+  "detail": "UnicodeEncodeError: 'charmap' codec can't encode character",
+  "fix_applied": true,
+  "fix_msg": "stdout/stderr UTF-8 reconfigure ✅ (emoji ab print honge)"
+ },
+ {
+  "ts": "2026-10-08 00:07:40",
+  "kind": "port_busy",
+  "severity": "medium",
+  "detail": "OSError: [WinError 10048] address already in use",
+  "fix_applied": false,
+  "fix_msg": "port occupied — 'system kill_port <port>' ya doosra port use karo."
+ },
+ {
+  "ts": "2026-10-08 00:07:50",
+  "kind": "file_missing",
+  "severity": "medium",
+  "detail": "FileNotFoundError: [Errno 2] No such file or directory: 'C:/nahi_hai_ye_file_xyz.txt'",
+  "fix_applied": false,
+  "fix_msg": "file path check karo — relative vs absolute path."
+ },
+ {
+  "ts": "2026-10-08 00:07:51",
+  "kind": "unknown",
+  "severity": "medium",
+  "detail": "ValueError: dummy thread crash for self-heal test",
+  "fix_applied": false,
+  "fix_msg": "diagnosis unknown — traceback self_heal_log.json mein saved, manually dekho."
+ },
+ {
+  "ts": "2026-10-08 00:25:55",
+  "kind": "port_busy",
+  "severity": "medium",
+  "detail": "OSError: [WinError 10048] address already in use",
+  "fix_applied": false,
+  "fix_msg": "port occupied — 'system kill_port <port>' ya doosra port use karo."
+ },
+ {
+  "ts": "2026-10-08 00:26:37",
+  "kind": "missing_module",
+  "severity": "medium",
+  "detail": "ModuleNotFoundError: No module named 'fakerlib'",
+  "fix_applied": false,
+  "fix_msg": "pip install fakerlib ❌ fail — Defaulting to user installation because normal site-packages is not writeable"
+ },
+ {
+  "ts": "2026-10-08 00:27:52",
+  "kind": "missing_module",
+  "severity": "medium",
+  "detail": "ModuleNotFoundError: No module named 'fakerlib'",
+  "fix_applied": false,
+  "fix_msg": "pip install fakerlib ❌ fail — Defaulting to user installation because normal site-packages is not writeable"
+ }
+]

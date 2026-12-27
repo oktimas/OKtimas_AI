@@ -1,0 +1,84 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oktimas"
+version = "1.0.0"
+description = "Autonomous AI empire — AI employees, contracts, ledger, dashboard"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic",
+    "claude-agent-sdk",
+    "langgraph>=1.2",
+    "langchain>=1.0",
+    "langgraph-checkpoint-sqlite",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
+temporal = ["temporalio>=1.0,<2"]
+kafka = ["kafka-python>=2.0,<3"]
+nats = ["nats-py>=2.7,<3"]
+rabbitmq = ["pika>=1.3,<2"]
+celery = ["celery>=5.4,<6"]
+postgres = ["psycopg2-binary>=2.9,<3"]
+redis = ["redis>=5,<7"]
+whisper = ["openai-whisper>=20240930"]
+faster-whisper = ["faster-whisper>=1.1,<2"]
+livekit = ["livekit-agents>=1.0,<2"]
+pipecat = ["pipecat-ai>=0.0.80"]
+hatchet = ["hatchet-sdk>=1.0,<2"]
+twilio = ["twilio>=9,<10"]
+apprise = ["apprise>=1.9,<2"]
+sklearn-official = ["scikit-learn>=1.5,<2"]
+lightgbm-official = ["lightgbm>=4,<5"]
+xgboost-official = ["xgboost>=2.1,<4"]
+statsforecast = ["statsforecast>=1.7,<2"]
+prophet = ["prophet>=1.1.6,<2"]
+darts = ["u8darts>=0.30,<1"]
+catboost = ["catboost>=1.2,<2"]
+feast = ["feast>=0.40,<1"]
+dbt = ["dbt-core>=1.8,<2"]
+inspect-ai = ["inspect-ai>=0.3,<1"]
+mesa = ["mesa>=3,<4"]
+locust = ["locust>=2.31,<3"]
+giskard = ["giskard>=2.16,<3"]
+llm-guard = ["llm-guard>=0.3,<1"]
+presidio = ["presidio-analyzer>=2.2,<3", "presidio-anonymizer>=2.2,<3"]
+# OpenAI Evals integration; upstream code is MIT, datasets have separate licenses.
+openai-evals = ["evals==3.0.1.post1"]
+# Wave H 101-120 optional upstream packages; native OKTIMAS adapters work without these.
+# No upstream source is vendored; verify each upstream license before distribution.
+# Fast Downward, MiniZinc, Choco Solver, POMDPs.jl, Julia/C++/Java runtimes are separate external tools.
+wave-h = [
+    "unified-planning",
+    "pyperplan",
+    "pomdp-py",
+    "open_spiel",
+    "mctx",
+    "clingo",
+    "cvc5",
+    "pysmt",
+]
+# LightZero PyPI source can fail because its sdist omits requirements.txt on Python 3.15;
+# keep it opt-in instead of poisoning the main `wave-h` extra. Use upstream checkout if needed.
+wave-h-lightzero = ["lightzero"]
+# Repo #128: separate GPL-3.0-or-later Radicale service; no upstream source is copied.
+radicale = ["Radicale==3.9.3"]
+# Repo #138: safe read-only IMAP adapter.
+imapclient = ["IMAPClient==4.3.0"]
+# Repo #139: safe read-only IMAP adapter.
+imap-tools = ["imap-tools==1.16.0"]
+# Repo #140: approval-gated SMTP adapter.
+yagmail = ["yagmail==0.16.0"]
+# Repo #62: read-only GPU query.
+gpustat = ["gpustat==1.1.1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.setuptools.packages.find]
+include = ["brain*", "tools*", "web_dashboard*"]

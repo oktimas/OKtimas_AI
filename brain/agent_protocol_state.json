@@ -1,0 +1,41 @@
+{
+ "me": {
+  "agent_id": "OKT-C8F55F",
+  "name": "OKTIMAS",
+  "owner": "Hassan Ali",
+  "version": "1.0",
+  "created": "2026-10-15T19:38:43",
+  "capabilities": [
+   "alignment",
+   "automation",
+   "coding",
+   "data_analysis",
+   "documents",
+   "evidence",
+   "memory",
+   "planning",
+   "quality",
+   "research",
+   "self_evolution",
+   "swarm",
+   "trading",
+   "video",
+   "voice",
+   "world_model"
+  ],
+  "fingerprint": "68e96b1755dcd718"
+ },
+ "peers": {},
+ "tasks": {},
+ "next_task": 1,
+ "next_msg": 1,
+ "inbox": [],
+ "outbox": [],
+ "history": [
+  {
+   "ts": "2026-10-15T19:38:43",
+   "kind": "identity",
+   "detail": "created OKT-C8F55F"
+  }
+ ]
+}

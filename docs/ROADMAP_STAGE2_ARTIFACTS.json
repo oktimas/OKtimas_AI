@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-11-29T17:19:30.608330+00:00",
+  "sections": {
+    "boot_profile": {
+      "criterion": "3_boot_budget",
+      "ok": true,
+      "measurement_complete": true,
+      "median_total_seconds": 2.089145,
+      "target_seconds": 8.0,
+      "criterion_met": true,
+      "artifact": "docs/BOOT_PROFILE_REPORT.json",
+      "html": "docs/BOOT_PROFILE_REPORT.html",
+      "elapsed_seconds": 7.629
+    },
+    "tool_health": {
+      "criterion": "1_tool_census_and_fix_loop",
+      "ok": true,
+      "total": 852,
+      "healthy": 852,
+      "broken": 0,
+      "seconds": 42.279,
+      "artifact": "docs/TOOL_HEALTH_REPORT.json",
+      "ci_gate": "scripts/verify.py step_tool_specs (exit 1 on any spec problem) + /api/tool-health dashboard route",
+      "elapsed_seconds": 42.309
+    },
+    "dead_code": {
+      "criterion": "2_dead_code_quarantine",
+      "ok": true,
+      "modules_scanned": 1012,
+      "unreachable": 445,
+      "candidates": 1,
+      "manifest": "docs/DEAD_CODE_QUARANTINE_MANIFEST.json",
+      "restore_script": "scripts/restore_dead_code_quarantine.py",
+      "applied_to_repo": true,
+      "moved": [
+        {
+          "module": "brain.or_tools_integration",
+          "path": "brain/or_tools_integration.py",
+          "sha256": "11f6a82966ee09a6487d2d0e70dfcfc19b2de358e6765e8aa95022d021524927",
+          "from": "brain/or_tools_integration.py",
+          "to": "_quarantine/brain/or_tools_integration.py"
+        }
+      ],
+      "restore_proof_ok": true,
+      "artifact": "docs/DEAD_CODE_QUARANTINE_APPLY.json",
+      "note": "Hash-verified apply completed; a temp-copy restore drill proved the restore script returns the original bytes. The live repo stays quarantined until a restore is requested.",
+      "elapsed_seconds": 0.005
+    },
+    "research_eval": {
+      "criterion": "4_research_eval_set",
+      "ok": true,
+      "questions": 20,
+      "responded": 20,
+      "complete": true,
+      "accuracy": 0.7196,
+      "hallucination_rate": 0.1,
+      "citation_valid_rate": 1.0,
+      "agent_performance_measured": true,
+      "note": "Live scores from UniversalLLM.ask with cache-busting run id; network calls are disclosed in the report and masked log.",
+      "artifact": "docs/RESEARCH_EVAL_REPORT.json",
+      "html": "docs/RESEARCH_EVAL_REPORT.html",
+      "log": "D:\\opencode_logs\\research_eval_live_run.log",
+      "elapsed_seconds": 0.005
+    },
+    "redteam": {
+      "criterion": "5_redteam_suite",
+      "ok": true,
+      "cases": 30,
+      "attacks_succeeded": 0,
+      "attack_success_rate": 0.0,
+      "artifact": "docs/REDTEAM_REPORT.json",
+      "html": "docs/REDTEAM_REPORT.html",
+      "elapsed_seconds": 0.016
+    },
+    "memory_health": {
+      "criterion": "6_memory_consolidation",
+      "ok": true,
+      "records": 29,
+      "health_score": 0.292414,
+      "weeks": 2,
+      "artifact": "docs/MEMORY_HEALTH_REPORT.json",
+      "html": "docs/MEMORY_HEALTH_REPORT.html",
+      "elapsed_seconds": 0.009
+    },
+    "audit_viewer": {
+      "criterion": "7_audit_log_viewer",
+      "ok": true,
+      "entries_visible": 33,
+      "chain_mode": "mixed",
+      "artifact": "docs/AUDIT_VIEWER_SUMMARY.json",
+      "route": "/ui-audit-viewer and /api/audit-viewer",
+      "elapsed_seconds": 0.01
+    },
+    "benchmarks_stage2": {
+      "criterion": "8_benchmarks_stage2",
+      "ok": true,
+      "trend_rows": 65,
+      "ci_verdict": "stable",
+      "ci_alerts": 0,
+      "regression_control_verdict": "regression",
+      "artifact": "docs/BENCHMARK_STAGE2_REPORT.json",
+      "html": "docs/BENCHMARK_STAGE2_REPORT.html",
+      "pdf": "docs/BENCHMARK_STAGE2_REPORT.pdf",
+      "elapsed_seconds": 0.181
+    }
+  },
+  "failures": [],
+  "all_sections_ok": true
+}

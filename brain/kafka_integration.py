@@ -1,0 +1,83 @@
+"""Apache Kafka integration for OKTIMAS.
+
+Apache Kafka (unverified) [1140] — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/apache/kafka
+
+License: unverified. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ()
+_KAFKA_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _KAFKA_ENDPOINT = _val
+        break
+_KAFKA_AVAILABLE = bool(_KAFKA_ENDPOINT)
+_KAFKA_IMPORT_ERROR = None if _KAFKA_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the Apache Kafka adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.kafka")
+
+
+def is_kafka_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _KAFKA_AVAILABLE
+
+
+def kafka_memory_add(text: str, namespace: str = "kafka") -> str:
+    """Store a note in the OKTIMAS memory layer under the Apache Kafka namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def kafka_memory_search(query: str, namespace: str = "kafka", k: int = 3) -> list:
+    """Search OKTIMAS memory for Apache Kafka notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def kafka_get_info() -> dict:
+    """Return Apache Kafka integration info for discovery/registry."""
+    return {
+        "name": "Apache Kafka",
+        "repo": "https://github.com/apache/kafka",
+        "license": "unverified",
+        "kind": "adapter",
+        "available": _KAFKA_AVAILABLE,
+        "load_error": _KAFKA_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_kafka_available",
+            "kafka_memory_add",
+            "kafka_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_kafka_available",
+    "kafka_memory_add",
+    "kafka_memory_search",
+    "kafka_get_info",
+]
+
+if _KAFKA_AVAILABLE:
+    _logger.info("Apache Kafka adapter configured")
+else:
+    _logger.debug("Apache Kafka adapter not configured")

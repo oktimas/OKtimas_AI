@@ -1,0 +1,72 @@
+{
+  "criterion": "8_benchmarks_stage2",
+  "ok": true,
+  "source": "brain/benchmark_results.json",
+  "trend_rows": 65,
+  "first_score": 1.0,
+  "last_score": 1.0,
+  "comparison": {
+    "ok": true,
+    "deltas": {
+      "agents": -1.0,
+      "local": 0.0,
+      "memory": 0.0,
+      "security": 0.0,
+      "tools": 0.0
+    },
+    "regressions": [
+      "agents"
+    ],
+    "overall_delta": 0.0,
+    "verdict": "regression",
+    "eligible": true,
+    "threshold": 0.05
+  },
+  "ci_check": {
+    "ok": true,
+    "alerts": [],
+    "verdict": "stable",
+    "eligible": true,
+    "run_count": 65,
+    "vs_previous": {
+      "ok": true,
+      "deltas": {
+        "local": 0.0,
+        "memory": 0.0,
+        "security": 0.0,
+        "tools": 0.0
+      },
+      "regressions": [],
+      "overall_delta": 0.0,
+      "verdict": "stable",
+      "eligible": true,
+      "threshold": 0.05
+    },
+    "vs_best": {
+      "ok": true,
+      "deltas": {
+        "local": 0.0,
+        "memory": 0.0,
+        "security": 0.0,
+        "tools": 0.0
+      },
+      "regressions": [],
+      "overall_delta": 0.0,
+      "verdict": "stable",
+      "eligible": true,
+      "threshold": 0.05
+    }
+  },
+  "synthetic_regression_control": {
+    "label": "synthetic control, not a real benchmark result",
+    "delta_applied": -0.15,
+    "verdict": "regression",
+    "regressions": [
+      "local",
+      "memory",
+      "security",
+      "tools"
+    ]
+  },
+  "generated_at": "2026-11-29T17:20:20.766150+00:00"
+}

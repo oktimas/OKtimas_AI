@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-11-29T10:32:55.252264+00:00",
+  "base": "C:/Users/Ibm/OneDrive/Desktop/OKtimas_AI",
+  "total": 1012,
+  "unreachable": 445,
+  "candidates": [
+    {
+      "module": "brain.or_tools_integration",
+      "path": "brain/or_tools_integration.py",
+      "sha256": "11f6a82966ee09a6487d2d0e70dfcfc19b2de358e6765e8aa95022d021524927"
+    }
+  ],
+  "restore_instructions": [
+    "Review candidates in this manifest before moving anything.",
+    "Apply from Python: dead_code_quarantine.apply(manifest, confirm=True)",
+    "Restore with: python scripts/restore_dead_code_quarantine.py --confirm",
+    "The restore script verifies sha256 for every file and never deletes data."
+  ],
+  "dry_run_default": true
+}

@@ -1,0 +1,66 @@
+{
+  "acts": [
+    [
+      "spend_cap",
+      1
+    ],
+    [
+      "phase5_triage_approval",
+      1
+    ],
+    [
+      "phase5_dr_safe_prep",
+      1
+    ],
+    [
+      "anomaly_stop",
+      1
+    ],
+    [
+      "phase5_snapshot_retry3_failed",
+      1
+    ],
+    [
+      "phase5_snapshot_hardening",
+      1
+    ],
+    [
+      "phase5_real_restore_drill",
+      1
+    ],
+    [
+      "phase5_full_suite_post_restore_errors",
+      1
+    ],
+    [
+      "phase5_pgvector_contract_fix",
+      1
+    ],
+    [
+      "phase5_network_disclosure",
+      1
+    ],
+    [
+      "phase5_full_suite_green",
+      1
+    ],
+    [
+      "phase5_live_soak_attempt1_failed",
+      1
+    ]
+  ],
+  "chain": {
+    "mismatches": [],
+    "mode": "mixed",
+    "note": "22 older plain entries precede the chain and were not rewritten",
+    "ok": true,
+    "plain_after": 0,
+    "plain_before": 22,
+    "verified": 11
+  },
+  "first_ts": "2026-10-18 00:27:35",
+  "last_ts": "2026-11-29 23:32:03",
+  "note": "summary only; full entries stay in brain/safety_audit.jsonl and the live /api/audit-viewer route",
+  "ok": true,
+  "written_entry_count": 33
+}

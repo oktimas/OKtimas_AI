@@ -1,0 +1,16 @@
+{
+ "log": [
+  {
+   "ts": "2026-10-20 14:53:19",
+   "kind": "warn",
+   "detail": "repeat-spam"
+  }
+ ],
+ "counters": {
+  "warn": 1
+ },
+ "mute_until": 0,
+ "warns": [
+  1792489999.599607
+ ]
+}

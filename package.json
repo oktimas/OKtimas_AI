@@ -1,0 +1,15 @@
+{
+  "name": "oktimas-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Action history database tooling for the OKTIMAS Action History app (frontend/).",
+  "scripts": {
+    "db:migrate": "node --env-file=frontend/.env scripts/db-migrate.mjs"
+  },
+  "dependencies": {
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/pg": "8.20.0"
+  }
+}

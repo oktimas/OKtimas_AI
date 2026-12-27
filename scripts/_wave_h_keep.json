@@ -1,0 +1,714 @@
+[
+ {
+  "num": 1,
+  "name": "gpt migrate",
+  "repo": "joshpxyne/gpt-migrate",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "0xpayne/gpt-migrate"
+ },
+ {
+  "num": 2,
+  "name": "GPTeam",
+  "repo": "101dotxyz/GPTeam",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "101dotxyz/GPTeam"
+ },
+ {
+  "num": 3,
+  "name": "OpenAGI",
+  "repo": "agiresearch/OpenAGI",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "agiresearch/OpenAGI"
+ },
+ {
+  "num": 4,
+  "name": "fastagency",
+  "repo": "ag2ai/fastagency",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "airtai/fastagency"
+ },
+ {
+  "num": 5,
+  "name": "agents",
+  "repo": "aiwaves-cn/agents",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "aiwaves-cn/agents"
+ },
+ {
+  "num": 6,
+  "name": "cody",
+  "repo": "ajhous44/cody",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "ajhous44/cody"
+ },
+ {
+  "num": 7,
+  "name": "friday",
+  "repo": "amirrezasalimi/friday",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "amirrezasalimi/friday"
+ },
+ {
+  "num": 8,
+  "name": "gpt engineer",
+  "repo": "AntonOsika/gpt-engineer",
+  "license": "MIT",
+  "archived": true,
+  "old_repo": "AntonOsika/gpt-engineer"
+ },
+ {
+  "num": 9,
+  "name": "beebot",
+  "repo": "erik-megarad/beebot",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "AutoPackAI/beebot"
+ },
+ {
+  "num": 10,
+  "name": "mentat",
+  "repo": "AbanteAI/archive-old-cli-mentat",
+  "license": "Apache-2.0",
+  "archived": true,
+  "old_repo": "biobootloader/mentat"
+ },
+ {
+  "num": 11,
+  "name": "Instrukt",
+  "repo": "blob42/Instrukt",
+  "license": "AGPL-3.0",
+  "archived": false,
+  "old_repo": "blob42/Instrukt"
+ },
+ {
+  "num": 12,
+  "name": "bloop",
+  "repo": "BloopAI/bloop",
+  "license": "Apache-2.0",
+  "archived": true,
+  "old_repo": "BloopAI/bloop"
+ },
+ {
+  "num": 13,
+  "name": "camel",
+  "repo": "camel-ai/camel",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "camel-ai/camel"
+ },
+ {
+  "num": 14,
+  "name": "WrenAI",
+  "repo": "Canner/WrenAI",
+  "license": "NOASSERTION",
+  "archived": false,
+  "old_repo": "Canner/WrenAI"
+ },
+ {
+  "num": 15,
+  "name": "codefuse chatbot",
+  "repo": "codefuse-ai/codefuse-chatbot",
+  "license": "NOASSERTION",
+  "archived": false,
+  "old_repo": "codefuse-ai/codefuse-chatbot"
+ },
+ {
+  "num": 16,
+  "name": "mutahunter",
+  "repo": "codeintegrity-ai/mutahunter",
+  "license": "AGPL-3.0",
+  "archived": false,
+  "old_repo": "codeintegrity-ai/mutahunter"
+ },
+ {
+  "num": 17,
+  "name": "llm multiagent debate",
+  "repo": "composable-models/llm_multiagent_debate",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "composable-models/llm_multiagent_debate"
+ },
+ {
+  "num": 18,
+  "name": "Suspicion Agent",
+  "repo": "CR-Gjx/Suspicion-Agent",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "CR-Gjx/Suspicion-Agent"
+ },
+ {
+  "num": 19,
+  "name": "AgentForge",
+  "repo": "DataBassGit/AgentForge",
+  "license": "GPL-3.0",
+  "archived": false,
+  "old_repo": "DataBassGit/AgentForge"
+ },
+ {
+  "num": 20,
+  "name": "dotagent",
+  "repo": "dot-agent/nextpy",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "dot-agent/dotagent"
+ },
+ {
+  "num": 21,
+  "name": "gptrpg",
+  "repo": "dzoba/gptrpg",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "dzoba/gptrpg"
+ },
+ {
+  "num": 22,
+  "name": "awesome sdks for ai agents",
+  "repo": "e2b-dev/awesome-ai-sdks",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "e2b-dev/awesome-sdks-for-ai-agents"
+ },
+ {
+  "num": 23,
+  "name": "e2b cookbook",
+  "repo": "e2b-dev/e2b-cookbook",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "e2b-dev/e2b-cookbook"
+ },
+ {
+  "num": 24,
+  "name": "eidolon",
+  "repo": "eidolon-ai/eidolon",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "eidolon-ai/eidolon"
+ },
+ {
+  "num": 25,
+  "name": "automata",
+  "repo": "emrgnt-cmplxty/automata",
+  "license": "Apache-2.0",
+  "archived": true,
+  "old_repo": "emrgnt-cmplxty/automata"
+ },
+ {
+  "num": 26,
+  "name": "clippy",
+  "repo": "ennucore/clippinator",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "ennucore/clippy"
+ },
+ {
+  "num": 27,
+  "name": "Devon",
+  "repo": "entropy-research/Devon",
+  "license": "AGPL-3.0",
+  "archived": false,
+  "old_repo": "entropy-research/Devon"
+ },
+ {
+  "num": 28,
+  "name": "ai legion",
+  "repo": "eumemic/ai-legion",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "eumemic/ai-legion"
+ },
+ {
+  "num": 29,
+  "name": "react agent",
+  "repo": "eylonmiz/react-agent",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "eylonmiz/react-agent"
+ },
+ {
+  "num": 30,
+  "name": "chatarena",
+  "repo": "Farama-Foundation/chatarena",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "Farama-Foundation/chatarena"
+ },
+ {
+  "num": 31,
+  "name": "loopgpt",
+  "repo": "vitalops/openvibe",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "farizrahman4u/loopgpt"
+ },
+ {
+  "num": 32,
+  "name": "lemon agent",
+  "repo": "felixbrock/lemon-agent",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "felixbrock/lemon-agent"
+ },
+ {
+  "num": 33,
+  "name": "autopilot",
+  "repo": "fjrdomingues/autopilot",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "fjrdomingues/autopilot"
+ },
+ {
+  "num": 34,
+  "name": "Godmode GPT",
+  "repo": "FOLLGAD/godmode",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "FOLLGAD/Godmode-GPT"
+ },
+ {
+  "num": 35,
+  "name": "GeniA",
+  "repo": "genia-dev/GeniA",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "genia-dev/GeniA"
+ },
+ {
+  "num": 36,
+  "name": "cursor",
+  "repo": "cursor/cursor",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "getcursor/cursor"
+ },
+ {
+  "num": 37,
+  "name": "databerry",
+  "repo": "gmpetrov/databerry",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "gmpetrov/databerry"
+ },
+ {
+  "num": 38,
+  "name": "superagent",
+  "repo": "superagent-ai/superagent",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "homanp/superagent"
+ },
+ {
+  "num": 39,
+  "name": "Adala",
+  "repo": "HumanSignal/Adala",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "HumanSignal/Adala"
+ },
+ {
+  "num": 40,
+  "name": "AutoPR",
+  "repo": "irgolic/AutoPR",
+  "license": "MIT",
+  "archived": true,
+  "old_repo": "irgolic/AutoPR"
+ },
+ {
+  "num": 41,
+  "name": "AgentPilot",
+  "repo": "jbexta/AgentPilot",
+  "license": "AGPL-3.0",
+  "archived": false,
+  "old_repo": "jbexta/AgentPilot"
+ },
+ {
+  "num": 42,
+  "name": "dev gpt",
+  "repo": "jina-ai/dev-gpt",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "jina-ai/dev-gpt"
+ },
+ {
+  "num": 43,
+  "name": "GPTDiscord",
+  "repo": "Kav-K/GPTDiscord",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "Kav-K/GPTDiscord"
+ },
+ {
+  "num": 44,
+  "name": "ix",
+  "repo": "kreneskyp/ix",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "kreneskyp/ix"
+ },
+ {
+  "num": 45,
+  "name": "bondai",
+  "repo": "krohling/bondai",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "krohling/bondai"
+ },
+ {
+  "num": 46,
+  "name": "DevOpsGPT",
+  "repo": "kuafuai/DevOpsGPT",
+  "license": "NOASSERTION",
+  "archived": false,
+  "old_repo": "kuafuai/DevOpsGPT"
+ },
+ {
+  "num": 47,
+  "name": "Agent4Rec",
+  "repo": "LehengTHU/Agent4Rec",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "LehengTHU/Agent4Rec"
+ },
+ {
+  "num": 48,
+  "name": "street fighter AI",
+  "repo": "linyiLYi/street-fighter-ai",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "linyiLYi/street-fighter-ai"
+ },
+ {
+  "num": 49,
+  "name": "web3gpt",
+  "repo": "markeljan/web3gpt",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "markeljan/web3gpt"
+ },
+ {
+  "num": 50,
+  "name": "NLSOM",
+  "repo": "metauto-ai/Mindstorm",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "mczhuge/NLSOM"
+ },
+ {
+  "num": 51,
+  "name": "DemoGPT",
+  "repo": "melih-unsal/DemoGPT",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "melih-unsal/DemoGPT"
+ },
+ {
+  "num": 52,
+  "name": "memfree",
+  "repo": "memfreeme/memfree",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "memfreeme/memfree"
+ },
+ {
+  "num": 53,
+  "name": "GPTSwarm",
+  "repo": "metauto-ai/GPTSwarm",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "metauto-ai/GPTSwarm"
+ },
+ {
+  "num": 54,
+  "name": "Voyager",
+  "repo": "MineDojo/Voyager",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "MineDojo/Voyager"
+ },
+ {
+  "num": 55,
+  "name": "llm agents",
+  "repo": "mpaepper/llm_agents",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "mpaepper/llm_agents"
+ },
+ {
+  "num": 56,
+  "name": "mini agi",
+  "repo": "muellerberndt/mini-agi",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "muellerberndt/mini-agi"
+ },
+ {
+  "num": 57,
+  "name": "AIlice",
+  "repo": "myshell-ai/AIlice",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "myshell-ai/AIlice"
+ },
+ {
+  "num": 58,
+  "name": "gpt runner",
+  "repo": "nicepkg/gpt-runner",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "nicepkg/gpt-runner"
+ },
+ {
+  "num": 59,
+  "name": "Magick",
+  "repo": "Oneirocom/Magick",
+  "license": "NOASSERTION",
+  "archived": false,
+  "old_repo": "Oneirocom/Magick"
+ },
+ {
+  "num": 60,
+  "name": "pezzo",
+  "repo": "pezzolabs/pezzo",
+  "license": "Apache-2.0",
+  "archived": false,
+  "old_repo": "pezzolabs/pezzo"
+ },
+ {
+  "num": 61,
+  "name": "BambooAI",
+  "repo": "pgalko/BambooAI",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "pgalko/BambooAI"
+ },
+ {
+  "num": 62,
+  "name": "yourgoal",
+  "repo": "pj4533/yourgoal",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "pj4533/yourgoal"
+ },
+ {
+  "num": 63,
+  "name": "evo.ninja",
+  "repo": "agentcoinorg/evo.ninja",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "polywrap/evo.ninja"
+ },
+ {
+  "num": 64,
+  "name": "js",
+  "repo": "proficientai/js",
+  "license": "AGPL-3.0",
+  "archived": false,
+  "old_repo": "proficientai/js"
+ },
+ {
+  "num": 65,
+  "name": "localGPT",
+  "repo": "PromtEngineer/localGPT",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "PromtEngineer/localGPT"
+ },
+ {
+  "num": 66,
+  "name": "gpt pilot",
+  "repo": "Pythagora-io/gpt-pilot",
+  "license": "NOASSERTION",
+  "archived": false,
+  "old_repo": "Pythagora-io/gpt-pilot"
+ },
+ {
+  "num": 67,
+  "name": "maige",
+  "repo": "RubricLab/maige",
+  "license": "AGPL-3.0",
+  "archived": false,
+  "old_repo": "RubricLab/maige"
+ },
+ {
+  "num": 68,
+  "name": "Multi GPT",
+  "repo": "sidhq/Multi-GPT",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "rumpfmax/Multi-GPT"
+ },
+ {
+  "num": 69,
+  "name": "l2mac",
+  "repo": "samholt/l2mac",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "samholt/l2mac"
+ },
+ {
+  "num": 70,
+  "name": "Neurite",
+  "repo": "satellitecomponent/Neurite",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "satellitecomponent/Neurite"
+ },
+ {
+  "num": 71,
+  "name": "BabyCommandAGI",
+  "repo": "saten-private/BabyCommandAGI",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "saten-private/BabyCommandAGI"
+ },
+ {
+  "num": 72,
+  "name": "blinky",
+  "repo": "seahyinghang8/blinky",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "seahyinghang8/blinky"
+ },
+ {
+  "num": 73,
+  "name": "Teenage AGI",
+  "repo": "seanpixel/Teenage-AGI",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "seanpixel/Teenage-AGI"
+ },
+ {
+  "num": 74,
+  "name": "developer",
+  "repo": "smol-ai/developer",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "smol-ai/developer"
+ },
+ {
+  "num": 75,
+  "name": "sourcegraph",
+  "repo": "sourcegraph/sourcegraph",
+  "license": "unverified",
+  "archived": false,
+  "old_repo": "sourcegraph/sourcegraph"
+ },
+ {
+  "num": 76,
+  "name": "stackwise",
+  "repo": "stackwiseai/stackwise",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "stackwiseai/stackwise"
+ },
+ {
+  "num": 77,
+  "name": "autonomous hr chatbot",
+  "repo": "stepanogil/autonomous-hr-chatbot",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "stepanogil/autonomous-hr-chatbot"
+ },
+ {
+  "num": 78,
+  "name": "browser extension",
+  "repo": "TaxyAI/browser-extension",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "TaxyAI/browser-extension"
+ },
+ {
+  "num": 79,
+  "name": "workgpt",
+  "repo": "team-openpm/workgpt",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "team-openpm/workgpt"
+ },
+ {
+  "num": 80,
+  "name": "data to paper",
+  "repo": "Technion-Kishony-lab/data-to-paper",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "Technion-Kishony-lab/data-to-paper"
+ },
+ {
+  "num": 81,
+  "name": "westworld",
+  "repo": "TheoLvs/westworld",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "TheoLvs/westworld"
+ },
+ {
+  "num": 82,
+  "name": "westworldjs",
+  "repo": "TheoLvs/westworldjs",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "TheoLvs/westworldjs"
+ },
+ {
+  "num": 83,
+  "name": "PromethAI Backend",
+  "repo": "topoteretes/PromethAI-Backend",
+  "license": "MIT",
+  "archived": true,
+  "old_repo": "topoteretes/PromethAI-Backend"
+ },
+ {
+  "num": 84,
+  "name": "LLMStack",
+  "repo": "trypromptly/LLMStack",
+  "license": "NOASSERTION",
+  "archived": false,
+  "old_repo": "trypromptly/LLMStack"
+ },
+ {
+  "num": 85,
+  "name": "english compiler",
+  "repo": "uilicious/english-compiler",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "uilicious/english-compiler"
+ },
+ {
+  "num": 86,
+  "name": "vanna",
+  "repo": "vanna-ai/vanna",
+  "license": "MIT",
+  "archived": true,
+  "old_repo": "vanna-ai/vanna"
+ },
+ {
+  "num": 87,
+  "name": "bumpgen",
+  "repo": "xeol-io/bumpgen",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "xeol-io/bumpgen"
+ },
+ {
+  "num": 88,
+  "name": "yeagerai agent",
+  "repo": "genlayerlabs/yeagerai-agent",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "yeagerai/yeagerai-agent"
+ },
+ {
+  "num": 89,
+  "name": "AutoGPT.js",
+  "repo": "zabirauf/AutoGPT.js",
+  "license": "MIT",
+  "archived": false,
+  "old_repo": "zabirauf/AutoGPT.js"
+ }
+]

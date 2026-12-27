@@ -1,0 +1,1083 @@
+{
+ "summary": {
+  "py_files_checked": 17807,
+  "syntax_errors": 163,
+  "empty_py_files": 1,
+  "files_with_secret_patterns": 2,
+  "files_with_stub_markers": 56,
+  "docs_checked": 1308,
+  "empty_docs": 5,
+  "junk_entries": 0,
+  "junk_mb": 0.0
+ },
+ "syntax": [
+  {
+   "file": "empire-finicity-python_finicity-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire-mastercard-python_mastercard-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire-mx-python_mx-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire-open-banking-uk_open-banking-uk_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire-plaid-python_plaid-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire-salt-edge-python_salt-edge-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire-tink-python_tink-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire-truelayer-python_truelayer-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire-visa-python_visa-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire-yodlee-python_yodlee-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_adguardhome_adguardhome_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_adyen-python-adyen-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_affirm-python_affirm-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_airflow_airflow_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_appium_appium_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_ardupilot_ardupilot_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_artemis_artemis_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_autohotkey_autohotkey_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_automa_automa_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_ballista_ballista_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_batfish_batfish_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_behaviortreecpp_behaviortreecpp_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_betaflight_betaflight_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_braintree-python_braintree-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_cacti_cacti_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_cadence_cadence_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_cartographer_ros_cartographer_ros_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_centerpoint_centerpoint_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_cflib_cflib_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_chdb_chdb_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_citydb_citydb_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_cityjson_cityjson_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_cockroachdb_cockroachdb_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_colmap_colmap_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_consul_consul_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_containerlab_containerlab_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_coredns_coredns_integration.py",
+   "line": 12,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_crazyswarm_crazyswarm_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_dagster_dagster_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_datafusion_datafusion_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_debezium_debezium_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_deck_gl_deck_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_dronekit_dronekit_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_duckdb_duckdb_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_energyplus_energyplus_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_etcd_etcd_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_fiona_fiona_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_flaui_flaui_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_flutterwave-python_flutterwave-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_folium_folium_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_foundationdb_foundationdb_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_franz-go_franz_go_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_gdal_gdal_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_geopandas_geopandas_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_gmapping_gmapping_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_gns3-server_gns3-server_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_groot_groot_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_hammerspoon_hammerspoon_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_ibis_ibis_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_inav_inav_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_kafka_kafka_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_kepler_kepler_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_klarna-python_klarna-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_ksqldb_ksqldb_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_kubeflow_kubeflow_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_landxml_landxml_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_leafmap_leafmap_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_libsql_libsql_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_mage_mage_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_maplibre_maplibre_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_mavproxy_mavproxy_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_mavros_mavros_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_mercado-pago-python_mercado-pago-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_meshroom_meshroom_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_micro-ros_micro-ros_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_mininet_mininet_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_mlflow_mlflow_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_mo-sql-parsing_mo-sql-parsing_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_moveit2_moveit2_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_moveit_servo_moveit_servo_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_nagios-core_nagioscore_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_napalm_napalm_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_nats-py_nats-py_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_nats_nats_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_nautobot_nautobot_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_nav2_bringup_nav2_bringup_integration.py",
+   "line": 12,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_nav2_nav2_integration.py",
+   "line": 12,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_netbox_netbox_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_netmiko_netmiko_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_nornir_nornir_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_nutjs_nutjs_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_opendronemap_opendronemap_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_openlayers_openlayers_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_openpcdet_openpcdet_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_openrpa_openrpa_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_opensfm_opensfm_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_openstudio_openstudio_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_oxidized_oxidized_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_paypal-checkout_paypal-checkout_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_paystack-python_paystack-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_peekaboo_peekaboo_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_pilz_industrial_motion_pilz_industrial_motion_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_pointpillars_pointpillars_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_powerdns_powerdns_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_prefect_prefect_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_protomaps_pmtiles_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_pulsar_pulsar_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_px4_autopilot_px4_autopilot_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_pyats_pyats_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_pymavlink_pymavlink_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_pynput_pynput_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_pywinauto_pywinauto_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_pyzmq_pyzmq_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_qgis_qgis_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_qgroundcontrol_qgroundcontrol_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_rabbitmq_rabbitmq_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_radiance_radiance_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_rasterio_rasterio_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_razorpay-python_razorpay-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_robotframework_robotframework_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_robotjs_robotjs_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_ros2_controllers_ros2_controllers_integration.py",
+   "line": 12,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_ros2_control_ros2_control_integration.py",
+   "line": 12,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_ros2_socketcan_ros2_socketcan_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_rosapi_rosapi_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_rosbridge_suite_rosbridge_suite_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_rpaframework_rpaframework_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_rqlite_rqlite_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_saga_gis_saga_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_sarama_sarama_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_scrapli_scrapli_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_second_pytorch_second_pytorch_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_shapely_shapely_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_sikulix_sikulix_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_slam_toolbox_slam_toolbox_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_smokeping_smokeping_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_sqlite_sqlite_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_square-python-square-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_substrait-python_substrait-python_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_substrait_substrait_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_tagui_tagui_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_technitiun-dnsserver_technitiun-dnsserver_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_temporal_temporal_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_tidb_tidb_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_trac_ik_trac_ik_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_uivisionvision_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_velodyne_ros_velodyne_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_velox_velox_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_webodm_webodm_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_web_video_server_web_video_server_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_winappdriver_winappdriver_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_windowsmcp_windowsmcp_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_xdotool_xdotool_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_ydotool_ydotool_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_yugabytedb_yugabytedb_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_zeromq_zeromq_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "empire_zookeeper_zookeeper_integration.py",
+   "line": 11,
+   "error": "invalid syntax"
+  },
+  {
+   "file": "reg8.py",
+   "line": 7,
+   "error": "parameters cannot follow var-keyword parameter"
+  },
+  {
+   "file": "brain\\agopengps_layer.py",
+   "line": 1,
+   "error": "invalid non-printable character U+FEFF"
+  },
+  {
+   "file": "brain\\empire_domains_lesson_905.py",
+   "line": 1,
+   "error": "invalid non-printable character U+FEFF"
+  },
+  {
+   "file": "brain\\hookdeck_layer.py",
+   "line": 1,
+   "error": "invalid non-printable character U+FEFF"
+  },
+  {
+   "file": "scripts\\clone_batch_905.py",
+   "line": 1,
+   "error": "invalid non-printable character U+FEFF"
+  },
+  {
+   "file": "scripts\\gen_lesson_905_semantics.py",
+   "line": 1,
+   "error": "invalid non-printable character U+FEFF"
+  }
+ ],
+ "empty": [
+  "brain\\lesson_760_specs_b.py"
+ ],
+ "secrets": [
+  {
+   "file": "brain\\guardrails.py",
+   "kinds": [
+    "aws access key",
+    "github token",
+    "openai/other sk- key"
+   ]
+  },
+  {
+   "file": "scripts\\smoke_batch_221_860_ops.py",
+   "kinds": [
+    "aws access key"
+   ]
+  }
+ ],
+ "stubs": [
+  {
+   "file": "tools\\feature_audit.py",
+   "markers": 22
+  },
+  {
+   "file": "tools\\audit_42_features.py",
+   "markers": 21
+  },
+  {
+   "file": "tools\\audit_master.py",
+   "markers": 20
+  },
+  {
+   "file": "scripts\\audit_oktimas_quality.py",
+   "markers": 12
+  },
+  {
+   "file": "brain\\web_dashboard.py",
+   "markers": 11
+  },
+  {
+   "file": "brain\\discovery_engine.py",
+   "markers": 10
+  },
+  {
+   "file": "scripts\\oktimas_hygiene_audit.py",
+   "markers": 10
+  },
+  {
+   "file": "scripts\\audit_static.py",
+   "markers": 9
+  },
+  {
+   "file": "scripts\\empire_quality_audit.py",
+   "markers": 9
+  },
+  {
+   "file": "brain\\blockly_layer.py",
+   "markers": 8
+  },
+  {
+   "file": "tools\\guardrails_v2.py",
+   "markers": 6
+  },
+  {
+   "file": "brain\\browser_layer.py",
+   "markers": 5
+  },
+  {
+   "file": "brain\\pc_empire4.py",
+   "markers": 5
+  },
+  {
+   "file": "brain\\islamic_brain.py",
+   "markers": 4
+  },
+  {
+   "file": "brain\\nemo_rails.py",
+   "markers": 3
+  },
+  {
+   "file": "brain\\safe_import.py",
+   "markers": 3
+  },
+  {
+   "file": "brain\\mcp_servers_integration.py",
+   "markers": 2
+  },
+  {
+   "file": "brain\\oktimas_constitution.py",
+   "markers": 2
+  },
+  {
+   "file": "brain\\pc_automation.py",
+   "markers": 2
+  },
+  {
+   "file": "brain\\pc_empire3.py",
+   "markers": 2
+  },
+  {
+   "file": "brain\\quality_engine.py",
+   "markers": 2
+  },
+  {
+   "file": "brain\\repos_221_240.py",
+   "markers": 2
+  },
+  {
+   "file": "brain\\skill_matrix.py",
+   "markers": 2
+  },
+  {
+   "file": "brain\\tool_registry.py",
+   "markers": 2
+  },
+  {
+   "file": "brain\\all_requested_repos.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\batch561_impl.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\claude_agent_sdk_integration.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\coding_agent.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\crewai_layer.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\crew_layer.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\domain_impl.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\evoprompt_layer.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\langchain_lcel.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\modalities.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\orchestrator.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\pc_empire.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\repo14_services.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\rerankers_layer.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\science_impl.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\seamless_integration.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\sklearn_layer.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\specialized_impl.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\toolchain_impl.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\verified_answer_engine.py",
+   "markers": 1
+  },
+  {
+   "file": "brain\\wave_viz_docs_101_120.py",
+   "markers": 1
+  },
+  {
+   "file": "tools\\command_palette.py",
+   "markers": 1
+  },
+  {
+   "file": "tools\\crash_reporting.py",
+   "markers": 1
+  },
+  {
+   "file": "tools\\fix_registry_gaps.py",
+   "markers": 1
+  },
+  {
+   "file": "tools\\system_verifier.py",
+   "markers": 1
+  },
+  {
+   "file": "tools\\__init__.py",
+   "markers": 1
+  },
+  {
+   "file": "scripts\\build_empire_manifest.py",
+   "markers": 1
+  },
+  {
+   "file": "scripts\\check_911_integrated.py",
+   "markers": 1
+  },
+  {
+   "file": "scripts\\empire_audit.py",
+   "markers": 1
+  },
+  {
+   "file": "scripts\\gen_repo14_from_spec.py",
+   "markers": 1
+  },
+  {
+   "file": "scripts\\precommit_check.py",
+   "markers": 1
+  },
+  {
+   "file": "security\\__init__.py",
+   "markers": 1
+  }
+ ],
+ "empty_docs": [
+  "docs\\d_repos_sizes_2026-12-09.txt",
+  "docs\\USER_AUTONOMY_DECISION_2026-12-07.md",
+  "docs\\repo911\\clone_log_20261210_185829.txt",
+  "docs\\repo911\\clone_log_20261215_234800.txt",
+  "docs\\repo_queue_parts\\test_cad690_run2.txt"
+ ],
+ "junk": []
+}

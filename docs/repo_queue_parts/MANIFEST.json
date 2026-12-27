@@ -1,0 +1,43 @@
+{
+ "total": 1479,
+ "parts": 6,
+ "updated": "2026-12-06",
+ "part_ranges": [
+  {
+   "part": 1,
+   "lo": 1,
+   "hi": 149,
+   "status": "IN_PROGRESS"
+  },
+  {
+   "part": 2,
+   "lo": 150,
+   "hi": 415,
+   "status": "PENDING"
+  },
+  {
+   "part": 3,
+   "lo": 416,
+   "hi": 681,
+   "status": "PENDING"
+  },
+  {
+   "part": 4,
+   "lo": 682,
+   "hi": 947,
+   "status": "PENDING"
+  },
+  {
+   "part": 5,
+   "lo": 948,
+   "hi": 1213,
+   "status": "PENDING"
+  },
+  {
+   "part": 6,
+   "lo": 1214,
+   "hi": 1479,
+   "status": "PENDING"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+{"ts": "2026-10-10T00:26:35", "trace_id": "002635-b0b5", "task": "quality self-test", "status": "done", "total_ms": 0, "steps": [{"name": "battery-prep", "ms": 0}, {"name": "step-record", "ms": 0}], "result": "self-test complete"}
+{"ts": "2026-10-10T00:26:35", "trace_id": "002635-b0c2", "task": "demo trace — file analysis", "status": "done", "total_ms": 0, "steps": [{"name": "scan-files", "ms": 0, "data": "12 files mile"}, {"name": "llm-summarize", "ms": 0, "data": "ok"}], "result": "summary ban gayi"}

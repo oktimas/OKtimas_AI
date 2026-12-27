@@ -1,0 +1,6160 @@
+{
+ "rows": {
+  "353": {
+   "num": 353,
+   "status": "matched",
+   "pip": "botorch",
+   "module": "botorch",
+   "license": "unverified",
+   "version": "0.18.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "352": {
+   "num": 352,
+   "status": "override",
+   "pip": "ax-platform",
+   "module": "ax",
+   "license": "unverified",
+   "version": "1.3.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "351": {
+   "num": 351,
+   "status": "matched",
+   "pip": "causalml",
+   "module": "causalml",
+   "license": "Apache Software License",
+   "version": "0.18.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "354": {
+   "num": 354,
+   "status": "matched",
+   "pip": "nevergrad",
+   "module": "nevergrad",
+   "license": "MIT",
+   "version": "1.0.12",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "362": {
+   "num": 362,
+   "status": "override",
+   "pip": "pyod",
+   "module": "pyod",
+   "license": "unverified",
+   "version": "3.6.9",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "358": {
+   "num": 358,
+   "status": "override",
+   "pip": "pyscipopt",
+   "module": "pyscipopt",
+   "license": "MIT",
+   "version": "6.3.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "364": {
+   "num": 364,
+   "status": "matched",
+   "pip": "tsfresh",
+   "module": "tsfresh",
+   "license": "MIT",
+   "version": "0.21.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "357": {
+   "num": 357,
+   "status": "override",
+   "pip": "highspy",
+   "module": "highspy",
+   "license": "unverified",
+   "version": "1.16.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "363": {
+   "num": 363,
+   "status": "override",
+   "pip": "salesforce-merlion",
+   "module": "merlion",
+   "license": "3-Clause BSD",
+   "version": "2.0.4",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "367": {
+   "num": 367,
+   "status": "override",
+   "pip": "neuralprophet",
+   "module": "neuralprophet",
+   "license": "MIT",
+   "version": "0.9.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "366": {
+   "num": 366,
+   "status": "override",
+   "pip": "stumpy",
+   "module": "stumpy",
+   "license": "unverified",
+   "version": "1.14.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "371": {
+   "num": 371,
+   "status": "override",
+   "pip": "tslib",
+   "module": "tslib",
+   "license": "unverified",
+   "version": "2.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "368": {
+   "num": 368,
+   "status": "matched",
+   "pip": "neuralforecast",
+   "module": "neuralforecast",
+   "license": "Apache-2.0",
+   "version": "3.4.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "365": {
+   "num": 365,
+   "status": "matched",
+   "pip": "tslearn",
+   "module": "tslearn",
+   "license": "unverified",
+   "version": "0.10.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "373": {
+   "num": 373,
+   "status": "override",
+   "pip": "kats",
+   "module": "kats",
+   "license": "MIT",
+   "version": "0.2.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "372": {
+   "num": 372,
+   "status": "override",
+   "pip": "pytorch-forecasting",
+   "module": "pytorch_forecasting",
+   "license": "MIT License",
+   "version": "1.8.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "374": {
+   "num": 374,
+   "status": "matched",
+   "pip": "docker-compose",
+   "module": "docker_compose",
+   "license": "Apache License 2.0",
+   "version": "1.29.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "382": {
+   "num": 382,
+   "status": "override",
+   "pip": "ansible",
+   "module": "ansible",
+   "license": "GPL-3.0-or-later",
+   "version": "15.1.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "381": {
+   "num": 381,
+   "status": "override",
+   "pip": "pulumi",
+   "module": "pulumi",
+   "license": "Apache-2.0",
+   "version": "3.279.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "422": {
+   "num": 422,
+   "status": "matched",
+   "pip": "infisical",
+   "module": "infisical",
+   "license": "MIT License",
+   "version": "1.6.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "427": {
+   "num": 427,
+   "status": "override",
+   "pip": "semgrep",
+   "module": "semgrep",
+   "license": "unverified",
+   "version": "1.188.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "433": {
+   "num": 433,
+   "status": "override",
+   "pip": "checkov",
+   "module": "checkov",
+   "license": "Apache License 2.0",
+   "version": "3.4.14",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "443": {
+   "num": 443,
+   "status": "override",
+   "pip": "yara-python",
+   "module": "yara",
+   "license": "Apache 2.0",
+   "version": "4.5.4",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "456": {
+   "num": 456,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "override"
+  },
+  "457": {
+   "num": 457,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "override"
+  },
+  "465": {
+   "num": 465,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "override"
+  },
+  "466": {
+   "num": 466,
+   "status": "override",
+   "pip": "gitingest",
+   "module": "gitingest",
+   "license": "MIT License",
+   "version": "0.3.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "472": {
+   "num": 472,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "481": {
+   "num": 481,
+   "status": "override",
+   "pip": "pytest",
+   "module": "pytest",
+   "license": "unverified",
+   "version": "9.2.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "482": {
+   "num": 482,
+   "status": "override",
+   "pip": "poetry",
+   "module": "poetry",
+   "license": "unverified",
+   "version": "2.5.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "483": {
+   "num": 483,
+   "status": "override",
+   "pip": "black",
+   "module": "black",
+   "license": "unverified",
+   "version": "26.10.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "485": {
+   "num": 485,
+   "status": "override",
+   "pip": "pyright",
+   "module": "pyright",
+   "license": "MIT",
+   "version": "1.1.414",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "484": {
+   "num": 484,
+   "status": "override",
+   "pip": "mypy",
+   "module": "mypy",
+   "license": "unverified",
+   "version": "2.4.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "505": {
+   "num": 505,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "override"
+  },
+  "479": {
+   "num": 479,
+   "status": "override",
+   "pip": "uv",
+   "module": "uv",
+   "license": "unverified",
+   "version": "0.13.12",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "510": {
+   "num": 510,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "509": {
+   "num": 509,
+   "status": "override",
+   "pip": "Flask",
+   "module": "flask",
+   "license": "unverified",
+   "version": "3.1.3",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "508": {
+   "num": 508,
+   "status": "override",
+   "pip": "Django",
+   "module": "django",
+   "license": "unverified",
+   "version": "6.1.4",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "480": {
+   "num": 480,
+   "status": "override",
+   "pip": "ruff",
+   "module": "ruff",
+   "license": "unverified",
+   "version": "0.17.6",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "532": {
+   "num": 532,
+   "status": "override",
+   "pip": "protobuf",
+   "module": "google.protobuf",
+   "license": "3-Clause BSD License",
+   "version": "7.36.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "543": {
+   "num": 543,
+   "status": "override",
+   "pip": "httpx",
+   "module": "httpx",
+   "license": "BSD License",
+   "version": "0.29.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "542": {
+   "num": 542,
+   "status": "override",
+   "pip": "requests",
+   "module": "requests",
+   "license": "Apache-2.0",
+   "version": "2.34.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "531": {
+   "num": 531,
+   "status": "override",
+   "pip": "grpcio",
+   "module": "grpc",
+   "license": "unverified",
+   "version": "1.86.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "545": {
+   "num": 545,
+   "status": "override",
+   "pip": "uvicorn",
+   "module": "uvicorn",
+   "license": "unverified",
+   "version": "0.55.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "540": {
+   "num": 540,
+   "status": "matched",
+   "pip": "httpie",
+   "module": "httpie",
+   "license": "BSD",
+   "version": "3.2.4",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "546": {
+   "num": 546,
+   "status": "override",
+   "pip": "starlette",
+   "module": "starlette",
+   "license": "unverified",
+   "version": "1.10.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "549": {
+   "num": 549,
+   "status": "override",
+   "pip": "sqlmodel",
+   "module": "sqlmodel",
+   "license": "unverified",
+   "version": "0.0.50",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "548": {
+   "num": 548,
+   "status": "override",
+   "pip": "alembic",
+   "module": "alembic",
+   "license": "unverified",
+   "version": "1.20.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "551": {
+   "num": 551,
+   "status": "override",
+   "pip": "dramatiq",
+   "module": "dramatiq",
+   "license": "GNU Lesser General Public License v3 or later (LGPLv3+)",
+   "version": "2.2.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "552": {
+   "num": 552,
+   "status": "override",
+   "pip": "arq",
+   "module": "arq",
+   "license": "MIT",
+   "version": "0.28.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "550": {
+   "num": 550,
+   "status": "override",
+   "pip": "rq",
+   "module": "rq",
+   "license": "BSD License",
+   "version": "3.0.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "544": {
+   "num": 544,
+   "status": "override",
+   "pip": "aiohttp",
+   "module": "aiohttp",
+   "license": "unverified",
+   "version": "3.14.5",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "553": {
+   "num": 553,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "554": {
+   "num": 554,
+   "status": "matched",
+   "pip": "inngest",
+   "module": "inngest",
+   "license": "unverified",
+   "version": "0.5.20",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "565": {
+   "num": 565,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "579": {
+   "num": 579,
+   "status": "matched",
+   "pip": "fava",
+   "module": "fava",
+   "license": "unverified",
+   "version": "1.31",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "584": {
+   "num": 584,
+   "status": "matched",
+   "pip": "pyfolio",
+   "module": "pyfolio",
+   "license": "Apache License, Version 2.0",
+   "version": "0.9.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "586": {
+   "num": 586,
+   "status": "override",
+   "pip": "pandas-ta",
+   "module": "pandas_ta",
+   "license": "unverified",
+   "version": "0.4.71b0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "583": {
+   "num": 583,
+   "status": "override",
+   "pip": "quantstats",
+   "module": "quantstats",
+   "license": "Apache Software License",
+   "version": "0.0.86",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "587": {
+   "num": 587,
+   "status": "matched",
+   "pip": "ta",
+   "module": "ta",
+   "license": "The MIT License (MIT)",
+   "version": "0.11.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "585": {
+   "num": 585,
+   "status": "override",
+   "pip": "TA-Lib",
+   "module": "talib",
+   "license": "unverified",
+   "version": "0.8.3.post1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "588": {
+   "num": 588,
+   "status": "matched",
+   "pip": "bt",
+   "module": "bt",
+   "license": "MIT",
+   "version": "1.4.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "589": {
+   "num": 589,
+   "status": "matched",
+   "pip": "jesse",
+   "module": "jesse",
+   "license": "MIT License",
+   "version": "3.7.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "591": {
+   "num": 591,
+   "status": "matched",
+   "pip": "lumibot",
+   "module": "lumibot",
+   "license": "GPL-3.0",
+   "version": "4.6.116",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "593": {
+   "num": 593,
+   "status": "override",
+   "pip": "alpaca-py",
+   "module": "alpaca",
+   "license": "Apache-2.0",
+   "version": "0.45.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "594": {
+   "num": 594,
+   "status": "override",
+   "pip": "ib_insync",
+   "module": "ib_insync",
+   "license": "BSD",
+   "version": "0.9.86",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "592": {
+   "num": 592,
+   "status": "override",
+   "pip": "nautilus_trader",
+   "module": "nautilus_trader",
+   "license": "LGPL-3.0-or-later",
+   "version": "1.231.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "595": {
+   "num": 595,
+   "status": "override",
+   "pip": "financetoolkit",
+   "module": "financetoolkit",
+   "license": "MIT",
+   "version": "2.4.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "596": {
+   "num": 596,
+   "status": "override",
+   "pip": "financedatabase",
+   "module": "financedatabase",
+   "license": "MIT",
+   "version": "2.5.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "597": {
+   "num": 597,
+   "status": "override",
+   "pip": "pandas-datareader",
+   "module": "pandas_datareader",
+   "license": "unverified",
+   "version": "0.11.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "600": {
+   "num": 600,
+   "status": "matched",
+   "pip": "finrl-meta",
+   "module": "finrl_meta",
+   "license": "MIT",
+   "version": "0.3.6",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "601": {
+   "num": 601,
+   "status": "matched",
+   "pip": "FinNLP",
+   "module": "finnlp",
+   "license": "MIT",
+   "version": "0.0.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "599": {
+   "num": 599,
+   "status": "override",
+   "pip": "sec-edgar-downloader",
+   "module": "sec_edgar_downloader",
+   "license": "MIT License",
+   "version": "5.1.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "603": {
+   "num": 603,
+   "status": "override",
+   "pip": "mplfinance",
+   "module": "mplfinance",
+   "license": "BSD-style",
+   "version": "0.12.10b0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "598": {
+   "num": 598,
+   "status": "matched",
+   "pip": "edgartools",
+   "module": "edgartools",
+   "license": "MIT License",
+   "version": "6.5.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "604": {
+   "num": 604,
+   "status": "matched",
+   "pip": "empyrical",
+   "module": "empyrical",
+   "license": "Apache License, Version 2.0",
+   "version": "0.5.5",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "605": {
+   "num": 605,
+   "status": "matched",
+   "pip": "skfolio",
+   "module": "skfolio",
+   "license": "BSD License",
+   "version": "1.15.10",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "609": {
+   "num": 609,
+   "status": "override",
+   "pip": "rateslib",
+   "module": "rateslib",
+   "license": "unverified",
+   "version": "3.0.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "606": {
+   "num": 606,
+   "status": "matched",
+   "pip": "arch",
+   "module": "arch",
+   "license": "unverified",
+   "version": "9.0.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "607": {
+   "num": 607,
+   "status": "override",
+   "pip": "gs-quant",
+   "module": "gs_quant",
+   "license": "Apache-2.0",
+   "version": "2.3.4",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "547": {
+   "num": 547,
+   "status": "override",
+   "pip": "SQLAlchemy",
+   "module": "sqlalchemy",
+   "license": "unverified",
+   "version": "2.1.9",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "621": {
+   "num": 621,
+   "status": "override",
+   "pip": "web3",
+   "module": "web3",
+   "license": "unverified",
+   "version": "8.0.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "624": {
+   "num": 624,
+   "status": "override",
+   "pip": "slither-analyzer",
+   "module": "slither",
+   "license": "AGPL-3.0",
+   "version": "0.11.6",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "625": {
+   "num": 625,
+   "status": "override",
+   "pip": "mythril",
+   "module": "mythril",
+   "license": "MIT",
+   "version": "0.24.8",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "647": {
+   "num": 647,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "override"
+  },
+  "648": {
+   "num": 648,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "override"
+  },
+  "645": {
+   "num": 645,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "656": {
+   "num": 656,
+   "status": "matched",
+   "pip": "pdfplumber",
+   "module": "pdfplumber",
+   "license": "MIT License",
+   "version": "0.11.11",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "657": {
+   "num": 657,
+   "status": "override",
+   "pip": "camelot-py",
+   "module": "camelot",
+   "license": "MIT",
+   "version": "2.2.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "655": {
+   "num": 655,
+   "status": "override",
+   "pip": "PyMuPDF",
+   "module": "fitz",
+   "license": "unverified",
+   "version": "2.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "659": {
+   "num": 659,
+   "status": "matched",
+   "pip": "img2table",
+   "module": "img2table",
+   "license": "unverified",
+   "version": "2.0.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "665": {
+   "num": 665,
+   "status": "matched",
+   "pip": "olmocr",
+   "module": "olmocr",
+   "license": "Apache Software License",
+   "version": "0.4.27",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "670": {
+   "num": 670,
+   "status": "override",
+   "pip": "python-docx",
+   "module": "docx",
+   "license": "MIT",
+   "version": "1.2.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "669": {
+   "num": 669,
+   "status": "matched",
+   "pip": "pdf2image",
+   "module": "pdf2image",
+   "license": "MIT",
+   "version": "1.17.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "673": {
+   "num": 673,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "override"
+  },
+  "667": {
+   "num": 667,
+   "status": "override",
+   "pip": "kraken",
+   "module": "kraken",
+   "license": "Apache Software License",
+   "version": "7.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "661": {
+   "num": 661,
+   "status": "matched",
+   "pip": "layoutparser",
+   "module": "layoutparser",
+   "license": "Apache-2.0",
+   "version": "0.3.4",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "668": {
+   "num": 668,
+   "status": "override",
+   "pip": "ocrmypdf",
+   "module": "ocrmypdf",
+   "license": "unverified",
+   "version": "17.14.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "672": {
+   "num": 672,
+   "status": "override",
+   "pip": "python-pptx",
+   "module": "pptx",
+   "license": "MIT",
+   "version": "1.0.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "671": {
+   "num": 671,
+   "status": "override",
+   "pip": "XlsxWriter",
+   "module": "xlsxwriter",
+   "license": "unverified",
+   "version": "3.3.5",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "674": {
+   "num": 674,
+   "status": "override",
+   "pip": "weasyprint",
+   "module": "weasyprint",
+   "license": "BSD License",
+   "version": "70.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "675": {
+   "num": 675,
+   "status": "override",
+   "pip": "pypandoc",
+   "module": "pypandoc",
+   "license": "MIT License",
+   "version": "1.17",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "706": {
+   "num": 706,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "704": {
+   "num": 704,
+   "status": "override",
+   "pip": "RealtimeSTT",
+   "module": "RealtimeSTT",
+   "license": "Apache-2.0",
+   "version": "1.2.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "707": {
+   "num": 707,
+   "status": "matched",
+   "pip": "f5-tts",
+   "module": "f5_tts",
+   "license": "MIT License",
+   "version": "1.2.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "709": {
+   "num": 709,
+   "status": "matched",
+   "pip": "chattts",
+   "module": "chattts",
+   "license": "AGPLv3+",
+   "version": "0.2.5",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "708": {
+   "num": 708,
+   "status": "matched",
+   "pip": "kokoro",
+   "module": "kokoro",
+   "license": "Apache Software License",
+   "version": "0.9.4",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "713": {
+   "num": 713,
+   "status": "override",
+   "pip": "whisperx",
+   "module": "whisperx",
+   "license": "BSD-2-Clause",
+   "version": "3.8.6",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "702": {
+   "num": 702,
+   "status": "matched",
+   "pip": "vocode",
+   "module": "vocode",
+   "license": "MIT",
+   "version": "0.1.113",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "715": {
+   "num": 715,
+   "status": "override",
+   "pip": "nemo_toolkit",
+   "module": "nemo",
+   "license": "Apache Software License",
+   "version": "3.0.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "716": {
+   "num": 716,
+   "status": "override",
+   "pip": "speechbrain",
+   "module": "speechbrain",
+   "license": "Apache-2.0",
+   "version": "1.1.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "719": {
+   "num": 719,
+   "status": "override",
+   "pip": "silero-vad",
+   "module": "silero_vad",
+   "license": "MIT License",
+   "version": "6.3",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "718": {
+   "num": 718,
+   "status": "override",
+   "pip": "pyannote.audio",
+   "module": "pyannote.audio",
+   "license": "unverified",
+   "version": "4.2.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "717": {
+   "num": 717,
+   "status": "override",
+   "pip": "espnet",
+   "module": "espnet",
+   "license": "Apache Software License",
+   "version": "202612",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "714": {
+   "num": 714,
+   "status": "matched",
+   "pip": "vosk",
+   "module": "vosk",
+   "license": "Apache Software License",
+   "version": "0.3.45",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "725": {
+   "num": 725,
+   "status": "matched",
+   "pip": "novu",
+   "module": "novu",
+   "license": "MIT",
+   "version": "1.14.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "726": {
+   "num": 726,
+   "status": "matched",
+   "pip": "apprise",
+   "module": "apprise",
+   "license": "BSD-2-Clause",
+   "version": "2.3.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "735": {
+   "num": 735,
+   "status": "matched",
+   "pip": "growthbook",
+   "module": "growthbook",
+   "license": "MIT",
+   "version": "4.1.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "751": {
+   "num": 751,
+   "status": "matched",
+   "pip": "mkdocs",
+   "module": "mkdocs",
+   "license": "BSD License",
+   "version": "1.6.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "780": {
+   "num": 780,
+   "status": "override",
+   "pip": "GDAL",
+   "module": "osgeo",
+   "license": "unverified",
+   "version": "3.13.3",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "782": {
+   "num": 782,
+   "status": "override",
+   "pip": "geopandas",
+   "module": "geopandas",
+   "license": "unverified",
+   "version": "1.2.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "787": {
+   "num": 787,
+   "status": "override",
+   "pip": "osmnx",
+   "module": "osmnx",
+   "license": "unverified",
+   "version": "2.2.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "783": {
+   "num": 783,
+   "status": "override",
+   "pip": "shapely",
+   "module": "shapely",
+   "license": "unverified",
+   "version": "2.2.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "791": {
+   "num": 791,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "790": {
+   "num": 790,
+   "status": "override",
+   "pip": "h3",
+   "module": "h3",
+   "license": "Apache Software License",
+   "version": "4.5.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "800": {
+   "num": 800,
+   "status": "matched",
+   "pip": "esphome",
+   "module": "esphome",
+   "license": "unverified",
+   "version": "2026.11.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "809": {
+   "num": 809,
+   "status": "override",
+   "pip": "asyncua",
+   "module": "asyncua",
+   "license": "GNU Lesser General Public License v3 or later",
+   "version": "2.1.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "810": {
+   "num": 810,
+   "status": "override",
+   "pip": "pymodbus",
+   "module": "pymodbus",
+   "license": "BSD-3-Clause",
+   "version": "3.16.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "814": {
+   "num": 814,
+   "status": "matched",
+   "pip": "brightway2",
+   "module": "brightway2",
+   "license": "BSD License",
+   "version": "2.4.7",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "817": {
+   "num": 817,
+   "status": "matched",
+   "pip": "pandapower",
+   "module": "pandapower",
+   "license": "BSD License",
+   "version": "3.5.6",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "816": {
+   "num": 816,
+   "status": "override",
+   "pip": "codecarbon",
+   "module": "codecarbon",
+   "license": "unverified",
+   "version": "3.3.3",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "819": {
+   "num": 819,
+   "status": "matched",
+   "pip": "GridCal",
+   "module": "gridcal",
+   "license": "MPL2",
+   "version": "5.4.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "827": {
+   "num": 827,
+   "status": "matched",
+   "pip": "liionpack",
+   "module": "liionpack",
+   "license": "MIT License",
+   "version": "0.4.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "829": {
+   "num": 829,
+   "status": "matched",
+   "pip": "beep",
+   "module": "beep",
+   "license": "Apache-2.0",
+   "version": "2026.2.7",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "826": {
+   "num": 826,
+   "status": "matched",
+   "pip": "pybamm",
+   "module": "pybamm",
+   "license": "BSD License",
+   "version": "26.11.0.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "834": {
+   "num": 834,
+   "status": "matched",
+   "pip": "gridstatus",
+   "module": "gridstatus",
+   "license": "BSD License",
+   "version": "0.37.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "839": {
+   "num": 839,
+   "status": "override",
+   "pip": "graphcast",
+   "module": "graphcast",
+   "license": "unverified",
+   "version": "1.0.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "835": {
+   "num": 835,
+   "status": "override",
+   "pip": "entsoe-py",
+   "module": "entsoe",
+   "license": "unverified",
+   "version": "1.0.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "837": {
+   "num": 837,
+   "status": "override",
+   "pip": "metpy",
+   "module": "metpy",
+   "license": "BSD-3-Clause",
+   "version": "1.7.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "838": {
+   "num": 838,
+   "status": "override",
+   "pip": "herbie-data",
+   "module": "herbie",
+   "license": "MIT License",
+   "version": "2026.11.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "842": {
+   "num": 842,
+   "status": "override",
+   "pip": "earth2studio",
+   "module": "earth2studio",
+   "license": "Apache Software License",
+   "version": "1.0.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "843": {
+   "num": 843,
+   "status": "override",
+   "pip": "neuralgcm",
+   "module": "neuralgcm",
+   "license": "unverified",
+   "version": "1.2.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "845": {
+   "num": 845,
+   "status": "matched",
+   "pip": "xarray",
+   "module": "xarray",
+   "license": "unverified",
+   "version": "2026.12.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "848": {
+   "num": 848,
+   "status": "override",
+   "pip": "Cartopy",
+   "module": "cartopy",
+   "license": "unverified",
+   "version": "0.26.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "849": {
+   "num": 849,
+   "status": "override",
+   "pip": "scitools-iris",
+   "module": "iris",
+   "license": "unverified",
+   "version": "3.16.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "854": {
+   "num": 854,
+   "status": "matched",
+   "pip": "sentinelsat",
+   "module": "sentinelsat",
+   "license": "GPLv3+",
+   "version": "1.2.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "857": {
+   "num": 857,
+   "status": "override",
+   "pip": "segment-geospatial",
+   "module": "samgeo",
+   "license": "MIT license",
+   "version": "1.6.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "846": {
+   "num": 846,
+   "status": "matched",
+   "pip": "zarr",
+   "module": "zarr",
+   "license": "unverified",
+   "version": "3.4.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "853": {
+   "num": 853,
+   "status": "matched",
+   "pip": "rasterio",
+   "module": "rasterio",
+   "license": "unverified",
+   "version": "1.5.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "847": {
+   "num": 847,
+   "status": "matched",
+   "pip": "netCDF4",
+   "module": "netCDF4",
+   "license": "unverified",
+   "version": "1.7.5.1.post1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "856": {
+   "num": 856,
+   "status": "matched",
+   "pip": "rastervision",
+   "module": "rastervision",
+   "license": "Apache License 2.0",
+   "version": "0.31.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "858": {
+   "num": 858,
+   "status": "matched",
+   "pip": "leafmap",
+   "module": "leafmap",
+   "license": "MIT license",
+   "version": "0.64.8",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "879": {
+   "num": 879,
+   "status": "matched",
+   "pip": "build123d",
+   "module": "build123d",
+   "license": "Apache-2.0",
+   "version": "0.13.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "878": {
+   "num": 878,
+   "status": "matched",
+   "pip": "cadquery",
+   "module": "cadquery",
+   "license": "Apache Public License 2.0",
+   "version": "2.8.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "888": {
+   "num": 888,
+   "status": "override",
+   "pip": "pyvista",
+   "module": "pyvista",
+   "license": "unverified",
+   "version": "0.49.3",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "890": {
+   "num": 890,
+   "status": "override",
+   "pip": "vtk",
+   "module": "vtk",
+   "license": "BSD",
+   "version": "9.7.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "895": {
+   "num": 895,
+   "status": "matched",
+   "pip": "yolox",
+   "module": "yolox",
+   "license": "Apache Software License",
+   "version": "0.3.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "893": {
+   "num": 893,
+   "status": "matched",
+   "pip": "anastruct",
+   "module": "anastruct",
+   "license": "GPL-3.0-or-later",
+   "version": "1.7.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "900": {
+   "num": 900,
+   "status": "matched",
+   "pip": "mmsegmentation",
+   "module": "mmseg",
+   "license": "Apache License 2.0",
+   "version": "1.2.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "901": {
+   "num": 901,
+   "status": "matched",
+   "pip": "mmpose",
+   "module": "mmpose",
+   "license": "Apache License 2.0",
+   "version": "1.3.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "906": {
+   "num": 906,
+   "status": "override",
+   "pip": "open-clip-torch",
+   "module": "open_clip",
+   "license": "MIT",
+   "version": "4.2.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "927": {
+   "num": 927,
+   "status": "override",
+   "pip": "rembg",
+   "module": "rembg",
+   "license": "MIT",
+   "version": "2.0.88",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "929": {
+   "num": 929,
+   "status": "override",
+   "pip": "gfpgan",
+   "module": "gfpgan",
+   "license": "Apache License Version 2.0",
+   "version": "1.3.8",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "928": {
+   "num": 928,
+   "status": "override",
+   "pip": "realesrgan",
+   "module": "realesrgan",
+   "license": "BSD-3-Clause License",
+   "version": "0.3.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "932": {
+   "num": 932,
+   "status": "override",
+   "pip": "pydicom",
+   "module": "pydicom",
+   "license": "MIT License",
+   "version": "3.0.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "925": {
+   "num": 925,
+   "status": "override",
+   "pip": "yt-dlp",
+   "module": "yt_dlp",
+   "license": "unverified",
+   "version": "2026.11.23",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "935": {
+   "num": 935,
+   "status": "override",
+   "pip": "nnunetv2",
+   "module": "nnunetv2",
+   "license": "Apache License Version 2.0, January 2004",
+   "version": "1.7.1",
+   "source": "num-override-after-review",
+   "pypi_exists": true
+  },
+  "930": {
+   "num": 930,
+   "status": "override",
+   "pip": "scikit-image",
+   "module": "skimage",
+   "license": "BSD License",
+   "version": "0.26.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "936": {
+   "num": 936,
+   "status": "matched",
+   "pip": "TotalSegmentator",
+   "module": "totalsegmentator",
+   "license": "Apache 2.0",
+   "version": "2.18.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "940": {
+   "num": 940,
+   "status": "override",
+   "pip": "nibabel",
+   "module": "nibabel",
+   "license": "unverified",
+   "version": "5.5.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "941": {
+   "num": 941,
+   "status": "override",
+   "pip": "nilearn",
+   "module": "nilearn",
+   "license": "unverified",
+   "version": "0.14.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "943": {
+   "num": 943,
+   "status": "override",
+   "pip": "neurokit2",
+   "module": "neurokit2",
+   "license": "MIT",
+   "version": "0.2.0",
+   "source": "num-override-after-review",
+   "pypi_exists": true
+  },
+  "938": {
+   "num": 938,
+   "status": "override",
+   "pip": "torchio",
+   "module": "torchio",
+   "license": "unverified",
+   "version": "1.2.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "944": {
+   "num": 944,
+   "status": "override",
+   "pip": "wfdb",
+   "module": "wfdb",
+   "license": "unverified",
+   "version": "5.16.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "942": {
+   "num": 942,
+   "status": "override",
+   "pip": "mne",
+   "module": "mne",
+   "license": "OSI Approved",
+   "version": "1.13.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "939": {
+   "num": 939,
+   "status": "override",
+   "pip": "SimpleITK",
+   "module": "SimpleITK",
+   "license": "Apache-2.0",
+   "version": "2.5.8",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "953": {
+   "num": 953,
+   "status": "override",
+   "pip": "fhir.resources",
+   "module": "fhir.resources",
+   "license": "BSD license",
+   "version": "8.4.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "963": {
+   "num": 963,
+   "status": "override",
+   "pip": "medspacy",
+   "module": "medspacy",
+   "license": "MIT License",
+   "version": "1.3.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "962": {
+   "num": 962,
+   "status": "override",
+   "pip": "medcat",
+   "module": "medcat",
+   "license": "unverified",
+   "version": "2.10.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "970": {
+   "num": 970,
+   "status": "override",
+   "pip": "pyhealth",
+   "module": "pyhealth",
+   "license": "BSD-3-Clause",
+   "version": "2.1.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "973": {
+   "num": 973,
+   "status": "override",
+   "pip": "PyTDC",
+   "module": "tdc",
+   "license": "MIT",
+   "version": "1.1.15",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "974": {
+   "num": 974,
+   "status": "override",
+   "pip": "torchdrug",
+   "module": "torchdrug",
+   "license": "Apache-2.0",
+   "version": "0.2.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "975": {
+   "num": 975,
+   "status": "override",
+   "pip": "dgllife",
+   "module": "dgllife",
+   "license": "APACHE",
+   "version": "0.3.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "971": {
+   "num": 971,
+   "status": "override",
+   "pip": "scikit-survival",
+   "module": "sksurv",
+   "license": "unverified",
+   "version": "0.28.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "972": {
+   "num": 972,
+   "status": "override",
+   "pip": "lifelines",
+   "module": "lifelines",
+   "license": "MIT",
+   "version": "0.30.3",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "976": {
+   "num": 976,
+   "status": "override",
+   "pip": "openmm",
+   "module": "openmm",
+   "license": "Python Software Foundation License (BSD-like)",
+   "version": "8.6.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "982": {
+   "num": 982,
+   "status": "matched",
+   "pip": "guacamol",
+   "module": "guacamol",
+   "license": "MIT",
+   "version": "0.5.5",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "978": {
+   "num": 978,
+   "status": "matched",
+   "pip": "lammps",
+   "module": "lammps",
+   "license": "GNU General Public License v2 (GPLv2)",
+   "version": "2025.7.22.4.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "983": {
+   "num": 983,
+   "status": "matched",
+   "pip": "openbabel",
+   "module": "openbabel",
+   "license": "GPL-2.0-only",
+   "version": "3.2.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "984": {
+   "num": 984,
+   "status": "override",
+   "pip": "pyscf",
+   "module": "pyscf",
+   "license": "Apache-2.0",
+   "version": "2.15.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "988": {
+   "num": 988,
+   "status": "override",
+   "pip": "mace-torch",
+   "module": "mace",
+   "license": "MIT License",
+   "version": "0.3.17",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "990": {
+   "num": 990,
+   "status": "matched",
+   "pip": "chgnet",
+   "module": "chgnet",
+   "license": "Modified BSD",
+   "version": "0.4.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "992": {
+   "num": 992,
+   "status": "matched",
+   "pip": "matminer",
+   "module": "matminer",
+   "license": "unverified",
+   "version": "0.10.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "997": {
+   "num": 997,
+   "status": "override",
+   "pip": "pennylane",
+   "module": "pennylane",
+   "license": "unverified",
+   "version": "0.45.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "995": {
+   "num": 995,
+   "status": "override",
+   "pip": "qiskit",
+   "module": "qiskit",
+   "license": "unverified",
+   "version": "2.6.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "999": {
+   "num": 999,
+   "status": "matched",
+   "pip": "openfold",
+   "module": "openfold",
+   "license": "Apache License, Version 2.0",
+   "version": "0.0.1",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "996": {
+   "num": 996,
+   "status": "override",
+   "pip": "cirq",
+   "module": "cirq",
+   "license": "Apache-2.0",
+   "version": "1.7.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "1001": {
+   "num": 1001,
+   "status": "matched",
+   "pip": "protenix",
+   "module": "protenix",
+   "license": "Apache 2.0 License",
+   "version": "2.0.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1004": {
+   "num": 1004,
+   "status": "override",
+   "pip": "scanpy",
+   "module": "scanpy",
+   "license": "BSD License",
+   "version": "1.13.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "1006": {
+   "num": 1006,
+   "status": "override",
+   "pip": "scvi-tools",
+   "module": "scvi",
+   "license": "unverified",
+   "version": "1.5.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "1008": {
+   "num": 1008,
+   "status": "matched",
+   "pip": "scgpt",
+   "module": "scgpt",
+   "license": "MIT",
+   "version": "0.2.4",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1007": {
+   "num": 1007,
+   "status": "override",
+   "pip": "anndata",
+   "module": "anndata",
+   "license": "unverified",
+   "version": "0.13.4",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "1021": {
+   "num": 1021,
+   "status": "matched",
+   "pip": "CellProfiler",
+   "module": "cellprofiler",
+   "license": "BSD",
+   "version": "4.2.9",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1022": {
+   "num": 1022,
+   "status": "override",
+   "pip": "cellpose",
+   "module": "cellpose",
+   "license": "BSD",
+   "version": "4.2.1.1",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "1019": {
+   "num": 1019,
+   "status": "matched",
+   "pip": "galaxy",
+   "module": "galaxy",
+   "license": "MIT",
+   "version": "26.1.2",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1023": {
+   "num": 1023,
+   "status": "override",
+   "pip": "stardist",
+   "module": "stardist",
+   "license": "BSD-3-Clause",
+   "version": "0.9.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "1025": {
+   "num": 1025,
+   "status": "override",
+   "pip": "pylabrobot",
+   "module": "pylabrobot",
+   "license": "MIT",
+   "version": "0.2.2",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "1024": {
+   "num": 1024,
+   "status": "matched",
+   "pip": "napari",
+   "module": "napari",
+   "license": "unverified",
+   "version": "0.10.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1028": {
+   "num": 1028,
+   "status": "matched",
+   "pip": "mattergen",
+   "module": "mattergen",
+   "license": "unverified",
+   "version": "1.0.3",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1029": {
+   "num": 1029,
+   "status": "override",
+   "pip": "paper-qa",
+   "module": "paperqa",
+   "license": "Apache Software License",
+   "version": "2026.8.12",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "1026": {
+   "num": 1026,
+   "status": "matched",
+   "pip": "chemcrow",
+   "module": "chemcrow",
+   "license": "MIT",
+   "version": "0.3.24",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1038": {
+   "num": 1038,
+   "status": "matched",
+   "pip": "paperscraper",
+   "module": "paperscraper",
+   "license": "unverified",
+   "version": "1.1.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1039": {
+   "num": 1039,
+   "status": "matched",
+   "pip": "scholarly",
+   "module": "scholarly",
+   "license": "Unlicense",
+   "version": "1.7.11",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1043": {
+   "num": 1043,
+   "status": "matched",
+   "pip": "tutor",
+   "module": "tutor",
+   "license": "AGPL-3.0-only",
+   "version": "22.0.4",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1047": {
+   "num": 1047,
+   "status": "matched",
+   "pip": "nbgrader",
+   "module": "nbgrader",
+   "license": "BSD License",
+   "version": "0.9.6",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1046": {
+   "num": 1046,
+   "status": "override",
+   "pip": "jupyter-book",
+   "module": "jupyter_book",
+   "license": "BSD License",
+   "version": "2.2.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "1045": {
+   "num": 1045,
+   "status": "matched",
+   "pip": "kolibri",
+   "module": "kolibri",
+   "license": "MIT",
+   "version": "0.19.5",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1051": {
+   "num": 1051,
+   "status": "matched",
+   "pip": "sympy",
+   "module": "sympy",
+   "license": "BSD",
+   "version": "1.14.0",
+   "source": "pypi-repo-match",
+   "pypi_exists": true
+  },
+  "1055": {
+   "num": 1055,
+   "status": "override",
+   "pip": "z3-solver",
+   "module": "z3",
+   "license": "MIT License",
+   "version": "5.4.1.0",
+   "source": "override",
+   "pypi_exists": true
+  },
+  "356": {
+   "num": 356,
+   "status": "override",
+   "pip": "deap",
+   "module": "deap",
+   "license": "LGPL",
+   "version": "1.4.4",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "360": {
+   "num": 360,
+   "status": "override",
+   "pip": "mesa",
+   "module": "mesa",
+   "license": "Apache 2.0",
+   "version": "3.5.4",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "355": {
+   "num": 355,
+   "status": "override",
+   "pip": "pymoo",
+   "module": "pymoo",
+   "license": "unverified",
+   "version": "0.6.2",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "361": {
+   "num": 361,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "369": {
+   "num": 369,
+   "status": "override",
+   "pip": "lag-llama",
+   "module": "lag_llama",
+   "license": "unverified",
+   "version": "",
+   "source": "num-override",
+   "pypi_exists": false
+  },
+  "370": {
+   "num": 370,
+   "status": "override",
+   "pip": "uni2ts",
+   "module": "uni2ts",
+   "license": "unverified",
+   "version": "2.0.0",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "375": {
+   "num": 375,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "359": {
+   "num": 359,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "379": {
+   "num": 379,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "380": {
+   "num": 380,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "383": {
+   "num": 383,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "378": {
+   "num": 378,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "376": {
+   "num": 376,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "384": {
+   "num": 384,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "386": {
+   "num": 386,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "385": {
+   "num": 385,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "387": {
+   "num": 387,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "388": {
+   "num": 388,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "389": {
+   "num": 389,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "377": {
+   "num": 377,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "391": {
+   "num": 391,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "392": {
+   "num": 392,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "393": {
+   "num": 393,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "395": {
+   "num": 395,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "394": {
+   "num": 394,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "396": {
+   "num": 396,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "397": {
+   "num": 397,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "390": {
+   "num": 390,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "400": {
+   "num": 400,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "401": {
+   "num": 401,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "402": {
+   "num": 402,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "403": {
+   "num": 403,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "404": {
+   "num": 404,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "398": {
+   "num": 398,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "399": {
+   "num": 399,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "405": {
+   "num": 405,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "406": {
+   "num": 406,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "407": {
+   "num": 407,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "408": {
+   "num": 408,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "410": {
+   "num": 410,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "409": {
+   "num": 409,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "411": {
+   "num": 411,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "412": {
+   "num": 412,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "413": {
+   "num": 413,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "414": {
+   "num": 414,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "418": {
+   "num": 418,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "417": {
+   "num": 417,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "421": {
+   "num": 421,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "416": {
+   "num": 416,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "423": {
+   "num": 423,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "419": {
+   "num": 419,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "415": {
+   "num": 415,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "425": {
+   "num": 425,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "420": {
+   "num": 420,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "424": {
+   "num": 424,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "426": {
+   "num": 426,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "428": {
+   "num": 428,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "431": {
+   "num": 431,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "432": {
+   "num": 432,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "436": {
+   "num": 436,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "435": {
+   "num": 435,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "429": {
+   "num": 429,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "430": {
+   "num": 430,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "437": {
+   "num": 437,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "438": {
+   "num": 438,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "439": {
+   "num": 439,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "440": {
+   "num": 440,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "441": {
+   "num": 441,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "442": {
+   "num": 442,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "444": {
+   "num": 444,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "445": {
+   "num": 445,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "434": {
+   "num": 434,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "446": {
+   "num": 446,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "447": {
+   "num": 447,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "448": {
+   "num": 448,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "449": {
+   "num": 449,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "450": {
+   "num": 450,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "452": {
+   "num": 452,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "451": {
+   "num": 451,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "453": {
+   "num": 453,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "459": {
+   "num": 459,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "458": {
+   "num": 458,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "460": {
+   "num": 460,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "454": {
+   "num": 454,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "463": {
+   "num": 463,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "455": {
+   "num": 455,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "461": {
+   "num": 461,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "464": {
+   "num": 464,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "468": {
+   "num": 468,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "462": {
+   "num": 462,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "471": {
+   "num": 471,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "469": {
+   "num": 469,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "473": {
+   "num": 473,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "467": {
+   "num": 467,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "474": {
+   "num": 474,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "476": {
+   "num": 476,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "477": {
+   "num": 477,
+   "status": "matched",
+   "match": "owner",
+   "pip": "neovim",
+   "module": "neovim",
+   "license": "Apache",
+   "version": "0.3.1",
+   "source": "pypi-repo-owner",
+   "pypi_exists": true
+  },
+  "470": {
+   "num": 470,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "486": {
+   "num": 486,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "475": {
+   "num": 475,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "488": {
+   "num": 488,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "478": {
+   "num": 478,
+   "status": "matched",
+   "match": "owner",
+   "pip": "tree-sitter",
+   "module": "tree_sitter",
+   "license": "MIT License",
+   "version": "0.27.0",
+   "source": "pypi-repo-owner",
+   "pypi_exists": true
+  },
+  "487": {
+   "num": 487,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "490": {
+   "num": 490,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "492": {
+   "num": 492,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "493": {
+   "num": 493,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "494": {
+   "num": 494,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "491": {
+   "num": 491,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "489": {
+   "num": 489,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "495": {
+   "num": 495,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "496": {
+   "num": 496,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "499": {
+   "num": 499,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "498": {
+   "num": 498,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "501": {
+   "num": 501,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "500": {
+   "num": 500,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "497": {
+   "num": 497,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "502": {
+   "num": 502,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "504": {
+   "num": 504,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "507": {
+   "num": 507,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "511": {
+   "num": 511,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "506": {
+   "num": 506,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "513": {
+   "num": 513,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "503": {
+   "num": 503,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "514": {
+   "num": 514,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "516": {
+   "num": 516,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "515": {
+   "num": 515,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "517": {
+   "num": 517,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "518": {
+   "num": 518,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "520": {
+   "num": 520,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "512": {
+   "num": 512,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "523": {
+   "num": 523,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "521": {
+   "num": 521,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "522": {
+   "num": 522,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "525": {
+   "num": 525,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "527": {
+   "num": 527,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "519": {
+   "num": 519,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "526": {
+   "num": 526,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "529": {
+   "num": 529,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "530": {
+   "num": 530,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "528": {
+   "num": 528,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "524": {
+   "num": 524,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "537": {
+   "num": 537,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "533": {
+   "num": 533,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "538": {
+   "num": 538,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "536": {
+   "num": 536,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "534": {
+   "num": 534,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "535": {
+   "num": 535,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "539": {
+   "num": 539,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "541": {
+   "num": 541,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "558": {
+   "num": 558,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "557": {
+   "num": 557,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "556": {
+   "num": 556,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "559": {
+   "num": 559,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "562": {
+   "num": 562,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "555": {
+   "num": 555,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "564": {
+   "num": 564,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "563": {
+   "num": 563,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "566": {
+   "num": 566,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "560": {
+   "num": 560,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "561": {
+   "num": 561,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "567": {
+   "num": 567,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "571": {
+   "num": 571,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "570": {
+   "num": 570,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "572": {
+   "num": 572,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "573": {
+   "num": 573,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "574": {
+   "num": 574,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "577": {
+   "num": 577,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "576": {
+   "num": 576,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "568": {
+   "num": 568,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "569": {
+   "num": 569,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "578": {
+   "num": 578,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "580": {
+   "num": 580,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "575": {
+   "num": 575,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "581": {
+   "num": 581,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "590": {
+   "num": 590,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "602": {
+   "num": 602,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "611": {
+   "num": 611,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "612": {
+   "num": 612,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "582": {
+   "num": 582,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "615": {
+   "num": 615,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "610": {
+   "num": 610,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "608": {
+   "num": 608,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "614": {
+   "num": 614,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "617": {
+   "num": 617,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "616": {
+   "num": 616,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "613": {
+   "num": 613,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "623": {
+   "num": 623,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "618": {
+   "num": 618,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "622": {
+   "num": 622,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "626": {
+   "num": 626,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "620": {
+   "num": 620,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "628": {
+   "num": 628,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "629": {
+   "num": 629,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "619": {
+   "num": 619,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "630": {
+   "num": 630,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "631": {
+   "num": 631,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "633": {
+   "num": 633,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "632": {
+   "num": 632,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "627": {
+   "num": 627,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "635": {
+   "num": 635,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "637": {
+   "num": 637,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "634": {
+   "num": 634,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "636": {
+   "num": 636,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "638": {
+   "num": 638,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "642": {
+   "num": 642,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "640": {
+   "num": 640,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "639": {
+   "num": 639,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "643": {
+   "num": 643,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "646": {
+   "num": 646,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "644": {
+   "num": 644,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "641": {
+   "num": 641,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "649": {
+   "num": 649,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "652": {
+   "num": 652,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "651": {
+   "num": 651,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "650": {
+   "num": 650,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "658": {
+   "num": 658,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "654": {
+   "num": 654,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "662": {
+   "num": 662,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "653": {
+   "num": 653,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "663": {
+   "num": 663,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "664": {
+   "num": 664,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "677": {
+   "num": 677,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "660": {
+   "num": 660,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "678": {
+   "num": 678,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "676": {
+   "num": 676,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "680": {
+   "num": 680,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "666": {
+   "num": 666,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "681": {
+   "num": 681,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "679": {
+   "num": 679,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "683": {
+   "num": 683,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "685": {
+   "num": 685,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "686": {
+   "num": 686,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "688": {
+   "num": 688,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "684": {
+   "num": 684,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "682": {
+   "num": 682,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "687": {
+   "num": 687,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "691": {
+   "num": 691,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "692": {
+   "num": 692,
+   "status": "matched",
+   "match": "owner",
+   "pip": "zulip",
+   "module": "zulip",
+   "license": "Apache Software License",
+   "version": "0.9.1",
+   "source": "pypi-repo-owner",
+   "pypi_exists": true
+  },
+  "690": {
+   "num": 690,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "689": {
+   "num": 689,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "696": {
+   "num": 696,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "694": {
+   "num": 694,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "697": {
+   "num": 697,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "699": {
+   "num": 699,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "693": {
+   "num": 693,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "700": {
+   "num": 700,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "695": {
+   "num": 695,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "698": {
+   "num": 698,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "705": {
+   "num": 705,
+   "status": "override",
+   "pip": "piper-tts",
+   "module": "piper",
+   "license": "GPL-3.0-or-later",
+   "version": "1.8.0",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "701": {
+   "num": 701,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "720": {
+   "num": 720,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "703": {
+   "num": 703,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "711": {
+   "num": 711,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "722": {
+   "num": 722,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "721": {
+   "num": 721,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "710": {
+   "num": 710,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "723": {
+   "num": 723,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "712": {
+   "num": 712,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "724": {
+   "num": 724,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "727": {
+   "num": 727,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "730": {
+   "num": 730,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "732": {
+   "num": 732,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "733": {
+   "num": 733,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "731": {
+   "num": 731,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "728": {
+   "num": 728,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "734": {
+   "num": 734,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "729": {
+   "num": 729,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "736": {
+   "num": 736,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "737": {
+   "num": 737,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "739": {
+   "num": 739,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "740": {
+   "num": 740,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "741": {
+   "num": 741,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "742": {
+   "num": 742,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "743": {
+   "num": 743,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "744": {
+   "num": 744,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "745": {
+   "num": 745,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "746": {
+   "num": 746,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "738": {
+   "num": 738,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "747": {
+   "num": 747,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "750": {
+   "num": 750,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "748": {
+   "num": 748,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "753": {
+   "num": 753,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "754": {
+   "num": 754,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "752": {
+   "num": 752,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "749": {
+   "num": 749,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "755": {
+   "num": 755,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "756": {
+   "num": 756,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "759": {
+   "num": 759,
+   "status": "matched",
+   "match": "owner",
+   "pip": "kanboard",
+   "module": "kanboard",
+   "license": "unverified",
+   "version": "1.1.8",
+   "source": "pypi-repo-owner",
+   "pypi_exists": true
+  },
+  "757": {
+   "num": 757,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "758": {
+   "num": 758,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "760": {
+   "num": 760,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "761": {
+   "num": 761,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "762": {
+   "num": 762,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "763": {
+   "num": 763,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "765": {
+   "num": 765,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "766": {
+   "num": 766,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "767": {
+   "num": 767,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "768": {
+   "num": 768,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "764": {
+   "num": 764,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "769": {
+   "num": 769,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "771": {
+   "num": 771,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "774": {
+   "num": 774,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "775": {
+   "num": 775,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "772": {
+   "num": 772,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "770": {
+   "num": 770,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "776": {
+   "num": 776,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "777": {
+   "num": 777,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "779": {
+   "num": 779,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "781": {
+   "num": 781,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "773": {
+   "num": 773,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "784": {
+   "num": 784,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "785": {
+   "num": 785,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "778": {
+   "num": 778,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "793": {
+   "num": 793,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "792": {
+   "num": 792,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "788": {
+   "num": 788,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "789": {
+   "num": 789,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "786": {
+   "num": 786,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "796": {
+   "num": 796,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "797": {
+   "num": 797,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "798": {
+   "num": 798,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "799": {
+   "num": 799,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "801": {
+   "num": 801,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "794": {
+   "num": 794,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "803": {
+   "num": 803,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "795": {
+   "num": 795,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "802": {
+   "num": 802,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "807": {
+   "num": 807,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "804": {
+   "num": 804,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "805": {
+   "num": 805,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "806": {
+   "num": 806,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "808": {
+   "num": 808,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "812": {
+   "num": 812,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "811": {
+   "num": 811,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "820": {
+   "num": 820,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "821": {
+   "num": 821,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "813": {
+   "num": 813,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "818": {
+   "num": 818,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "815": {
+   "num": 815,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "823": {
+   "num": 823,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "822": {
+   "num": 822,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "824": {
+   "num": 824,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "830": {
+   "num": 830,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "828": {
+   "num": 828,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "831": {
+   "num": 831,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "832": {
+   "num": 832,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "825": {
+   "num": 825,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "833": {
+   "num": 833,
+   "status": "override",
+   "pip": "rdtools",
+   "module": "rdtools",
+   "license": "MIT",
+   "version": "3.2.1",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "841": {
+   "num": 841,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "844": {
+   "num": 844,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "850": {
+   "num": 850,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "836": {
+   "num": 836,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "840": {
+   "num": 840,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "851": {
+   "num": 851,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "855": {
+   "num": 855,
+   "status": "override",
+   "pip": "torchgeo",
+   "module": "torchgeo",
+   "license": "unverified",
+   "version": "0.10.1",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "860": {
+   "num": 860,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "861": {
+   "num": 861,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "859": {
+   "num": 859,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "863": {
+   "num": 863,
+   "status": "override",
+   "pip": "nerfstudio",
+   "module": "nerfstudio",
+   "license": "Apache 2.0",
+   "version": "1.1.5",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "866": {
+   "num": 866,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "862": {
+   "num": 862,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "865": {
+   "num": 865,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "867": {
+   "num": 867,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "870": {
+   "num": 870,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "852": {
+   "num": 852,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "868": {
+   "num": 868,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "869": {
+   "num": 869,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "872": {
+   "num": 872,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "875": {
+   "num": 875,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "864": {
+   "num": 864,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "871": {
+   "num": 871,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "876": {
+   "num": 876,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "877": {
+   "num": 877,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "873": {
+   "num": 873,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "874": {
+   "num": 874,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "881": {
+   "num": 881,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "883": {
+   "num": 883,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "880": {
+   "num": 880,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "884": {
+   "num": 884,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "886": {
+   "num": 886,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "889": {
+   "num": 889,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "882": {
+   "num": 882,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "885": {
+   "num": 885,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "892": {
+   "num": 892,
+   "status": "override",
+   "pip": "PyNite",
+   "module": "PyNite",
+   "license": "MIT",
+   "version": "1.4.2",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "891": {
+   "num": 891,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "887": {
+   "num": 887,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "894": {
+   "num": 894,
+   "status": "override",
+   "pip": "yolov5",
+   "module": "yolov5",
+   "license": "GPL",
+   "version": "7.0.14",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "898": {
+   "num": 898,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "899": {
+   "num": 899,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "902": {
+   "num": 902,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "896": {
+   "num": 896,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "897": {
+   "num": 897,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "903": {
+   "num": 903,
+   "status": "override",
+   "pip": "sam2",
+   "module": "sam2",
+   "license": "Apache 2.0",
+   "version": "1.1.0",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "904": {
+   "num": 904,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "907": {
+   "num": 907,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "905": {
+   "num": 905,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "908": {
+   "num": 908,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "910": {
+   "num": 910,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "912": {
+   "num": 912,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "909": {
+   "num": 909,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "915": {
+   "num": 915,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "913": {
+   "num": 913,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "916": {
+   "num": 916,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "917": {
+   "num": 917,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "911": {
+   "num": 911,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "914": {
+   "num": 914,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "919": {
+   "num": 919,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "921": {
+   "num": 921,
+   "status": "override",
+   "pip": "moviepy",
+   "module": "moviepy",
+   "license": "MIT License",
+   "version": "2.2.1",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "922": {
+   "num": 922,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "920": {
+   "num": 920,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "918": {
+   "num": 918,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "924": {
+   "num": 924,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "926": {
+   "num": 926,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "931": {
+   "num": 931,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "933": {
+   "num": 933,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "937": {
+   "num": 937,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "923": {
+   "num": 923,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "947": {
+   "num": 947,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "934": {
+   "num": 934,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "945": {
+   "num": 945,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "946": {
+   "num": 946,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "949": {
+   "num": 949,
+   "status": "matched",
+   "match": "owner",
+   "pip": "dhis2",
+   "module": "dhis2",
+   "license": "BSD-3-Clause",
+   "version": "0.7.5",
+   "source": "pypi-repo-owner",
+   "pypi_exists": true
+  },
+  "952": {
+   "num": 952,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "948": {
+   "num": 948,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "950": {
+   "num": 950,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "951": {
+   "num": 951,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "956": {
+   "num": 956,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "954": {
+   "num": 954,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "955": {
+   "num": 955,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "957": {
+   "num": 957,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "958": {
+   "num": 958,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "959": {
+   "num": 959,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "960": {
+   "num": 960,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "965": {
+   "num": 965,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "967": {
+   "num": 967,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "966": {
+   "num": 966,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "968": {
+   "num": 968,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "969": {
+   "num": 969,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "964": {
+   "num": 964,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "980": {
+   "num": 980,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "977": {
+   "num": 977,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "961": {
+   "num": 961,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "981": {
+   "num": 981,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "985": {
+   "num": 985,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "987": {
+   "num": 987,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "989": {
+   "num": 989,
+   "status": "override",
+   "pip": "matgl",
+   "module": "matgl",
+   "license": "BSD-3-Clause",
+   "version": "4.2.0",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "991": {
+   "num": 991,
+   "status": "override",
+   "pip": "fairchem-core",
+   "module": "fairchem",
+   "license": "MIT License",
+   "version": "2.26.0",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "998": {
+   "num": 998,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "993": {
+   "num": 993,
+   "status": "override",
+   "pip": "mp-api",
+   "module": "mp_api",
+   "license": "unverified",
+   "version": "0.47.2",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "994": {
+   "num": 994,
+   "status": "override",
+   "pip": "jarvis-tools",
+   "module": "jarvis",
+   "license": "MIT",
+   "version": "2026.6.12",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "979": {
+   "num": 979,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1000": {
+   "num": 1000,
+   "status": "override",
+   "pip": "chai-lab",
+   "module": "chai_lab",
+   "license": "unverified",
+   "version": "0.6.1",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "1002": {
+   "num": 1002,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1005": {
+   "num": 1005,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "986": {
+   "num": 986,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1009": {
+   "num": 1009,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1010": {
+   "num": 1010,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1012": {
+   "num": 1012,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1011": {
+   "num": 1011,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1013": {
+   "num": 1013,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1003": {
+   "num": 1003,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1014": {
+   "num": 1014,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1015": {
+   "num": 1015,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1016": {
+   "num": 1016,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1020": {
+   "num": 1020,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1030": {
+   "num": 1030,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1017": {
+   "num": 1017,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1031": {
+   "num": 1031,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1027": {
+   "num": 1027,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1018": {
+   "num": 1018,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1035": {
+   "num": 1035,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1034": {
+   "num": 1034,
+   "status": "override",
+   "pip": "arxiv",
+   "module": "arxiv",
+   "license": "MIT License",
+   "version": "4.1.0",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "1036": {
+   "num": 1036,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1032": {
+   "num": 1032,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1033": {
+   "num": 1033,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1037": {
+   "num": 1037,
+   "status": "override",
+   "pip": "pyalex",
+   "module": "pyalex",
+   "license": "MIT",
+   "version": "0.21",
+   "source": "num-override",
+   "pypi_exists": true
+  },
+  "1040": {
+   "num": 1040,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1044": {
+   "num": 1044,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1042": {
+   "num": 1042,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1048": {
+   "num": 1048,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1049": {
+   "num": 1049,
+   "status": "not_pypi",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "rejected-name-collision"
+  },
+  "1054": {
+   "num": 1054,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1041": {
+   "num": 1041,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1053": {
+   "num": 1053,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1052": {
+   "num": 1052,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1057": {
+   "num": 1057,
+   "status": "matched",
+   "match": "name",
+   "pip": "julia",
+   "module": "julia",
+   "license": "MIT",
+   "version": "0.6.2",
+   "source": "pypi-repo-name",
+   "pypi_exists": true
+  },
+  "1056": {
+   "num": 1056,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1050": {
+   "num": 1050,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1061": {
+   "num": 1061,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1058": {
+   "num": 1058,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1059": {
+   "num": 1059,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  },
+  "1060": {
+   "num": 1060,
+   "status": "unresolved",
+   "pip": "",
+   "module": "",
+   "license": "",
+   "source": "pypi-no-repo-match"
+  }
+ }
+}

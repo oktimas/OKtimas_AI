@@ -1,0 +1,209 @@
+.env
+__pycache__/
+*.pyc
+*.log
+brain/langgraph_checkpoints.sqlite3*
+brain/pca/claude_agent_sessions.sqlite3*
+.andromity/
+
+secrets/
+_archive/
+.pytest_cache/
+
+# runtime artifacts
+output/
+screenshots/
+generated_images/
+browser_profile/
+models/
+logs/
+monitoring/logs/
+memory_store.db
+data/emotional_state.json
+brain/action_log.jsonl
+
+# ---- git baseline exclusions (2026-11-10, full-project audit) ----
+# third-party / vendored / cloned source (not ours, huge, re-fetchable)
+_vendor/
+repos/
+external/
+github_research/
+imported_from_desktop/
+anthropics_skills_clone/
+claude-skills-collection/
+node_modules/
+.venv/
+venv/
+
+# nested duplicate project folder
+OKtimas_AI/
+
+# binaries / media / model artefacts
+*.sqlite3
+*.db
+*.whl
+*.zip
+*.tar
+*.gz
+*.pt
+*.bin
+*.onnx
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+
+# runtime state and stores
+brain/pca/
+data/
+memory/
+memory-bank/
+files/
+projects/
+.qoder/
+benchmarks/runs/
+
+# secrets inventory (names/possible values) — never commit
+env_keys.txt
+
+# scratch / probe / session output artifacts
+*_out.txt
+*_err.txt
+*_progress.txt
+bp_*.txt
+snap_*.txt
+diag*.txt
+proc*.txt
+mb_c*.txt
+tmp_*.txt
+t_*.txt
+sv_*.txt
+cfg_*.txt
+apex_*.txt
+hello.txt
+response.txt
+job_state.txt
+wtest.txt
+tests_list.txt
+tools_list.txt
+brain_root_files.txt
+tm_clean.txt
+ok_timus_output_backup.txt
+integration_summary.txt
+
+# runtime databases and personal state (privacy: never version user data)
+*.db-wal
+*.db-shm
+brain/conversation_history.json
+brain/quality_history.json
+brain/world_history.json
+brain/*_history.json
+
+# generated test report (regenerate with tests/run_golden.py)
+tests/golden_report.json
+
+# runtime state (never version heartbeats, logs, sessions, memory state)
+brain/always_on_log.txt
+brain/heartbeat.json
+brain/live_watch.json
+brain/memory_state.json
+brain/dashboard_sessions.json
+
+# local env overrides (frontend/.env holds DATABASE_URL and is ignored above)
+.env*.local
+
+# OKTIMAS test runner temp (scripts/run_tests.py)
+.tmp_test/
+
+# ---- ad-hoc debug/temp scripts (one-off, not part of OKTIMAS) ----
+zz3.py
+verify62.py
+reg8.py
+run_tests_once.py
+run_lg_test.py
+run_hl_test.py
+null
+
+# ---- runtime / tool generated output ----
+tmp_test2/
+.freeagentcoder/
+.vibefree/
+dashboard_dump.html
+lg_test_results.txt
+test_result.txt
+phase5_dr_canary_*.txt
+
+
+# ---- nested third-party git repo (has its own .git, not a submodule) ----
+vendor/
+
+# ---- runtime state files (regenerated at runtime, not source) ----
+brain/aider_state.json
+brain/casbin_state.json
+brain/cu_log.json
+brain/cu_v3_clipboard.json
+brain/llama_index_state.json
+brain/llm_cache.json
+brain/llm_health.json
+brain/llm_metrics.jsonl
+brain/safety_audit.jsonl
+brain/sandbox_state.json
+brain/social_queue.json
+brain/task_contracts.json
+brain/translation_state.json
+brain/unsloth_state.json
+brain/urdu_nlp.json
+
+# ---- one-off debug scripts ----
+check_found.py
+check_missing.py
+verify_files.py
+
+# runtime memory state (churns every run)
+brain/oktimas_memory.json
+
+# empire repo integrations: per-repo runtime state (brain.repo_bridge)
+brain/data/*_state.json
+brain/data/repo_bridge_audit.jsonl
+
+# generated O*NET 30.0 world-skill trees (reproducible: scripts/build_onet_full_skills.py)
+skills_world/onet-abilities/
+skills_world/onet-dwa/
+skills_world/onet-emerging-tasks/
+skills_world/onet-knowledge/
+skills_world/onet-skills/
+skills_world/onet-tasks/
+skills_world/onet-tech/
+skills_world/onet-work-activities/
+skills_world/onet-work-context/
+skills_world/onet-work-styles/
+
+# External reference clones (license-separated; not OKTIMAS source)
+external_clones/
+
+# repo911: upstream README corpus (third-party content, refetchable via scripts/repo911_fetch_readmes.py)
+docs/repo911/readmes/
+docs/repo911/INDEX.json
+
+# Secrets and credentials (never commit)
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+.env
+.env.*
+!.env.example
+brain/pca.key
+brain/pca/*.key
+

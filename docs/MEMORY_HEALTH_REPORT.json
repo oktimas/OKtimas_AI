@@ -1,0 +1,39 @@
+{
+  "criterion": "6_memory_consolidation",
+  "ok": true,
+  "source": "brain/oktimas_memory.json",
+  "privacy": "record text replaced with sha256 prefix before analysis; no user content written",
+  "health": {
+    "ok": true,
+    "total": 29,
+    "avg_confidence": 0.813793,
+    "stale_count": 27,
+    "duplicate_count": 0,
+    "empty_count": 0,
+    "score": 0.292414,
+    "eligible": false,
+    "policy": {
+      "stale_after_days": 30,
+      "eligible_score": 0.7,
+      "score_formula": "0.7 * (1 - problems/total) + 0.3 * avg_confidence"
+    }
+  },
+  "rollup": {
+    "weeks": 2,
+    "kept": 7,
+    "dropped": 22,
+    "policy": {
+      "grouping": "iso_week",
+      "keep_per_group": 5,
+      "group_count": 2,
+      "decay_factor": 0.9,
+      "recency_window_days": 30.0,
+      "recency_boost_max": 0.5,
+      "score_formula": "confidence * (1 + 0.5 * max(0, 1 - age_days/30))",
+      "decay_formula": "confidence * 0.9 ** weeks_behind_newest_group",
+      "input_count": 29,
+      "mutated_input": false
+    }
+  },
+  "generated_at": "2026-11-29T17:20:20.575542+00:00"
+}

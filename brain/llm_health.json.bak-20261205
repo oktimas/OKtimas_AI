@@ -1,0 +1,128 @@
+{
+ "GITHUB": {
+  "success": 0,
+  "fail": 4,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-04T23:30:28"
+ },
+ "GROQ": {
+  "success": 3298,
+  "fail": 34,
+  "score": 0.0,
+  "last_ok": "2026-12-05T01:25:25",
+  "last_fail": "2026-12-05T01:25:27"
+ },
+ "CEREBRAS": {
+  "success": 1,
+  "fail": 4,
+  "score": 0.0,
+  "last_ok": "2026-10-09T17:20:10",
+  "last_fail": "2026-12-04T23:30:40"
+ },
+ "UPSTAGE": {
+  "success": 26,
+  "fail": 5,
+  "score": 0.0,
+  "last_ok": "2026-10-30T15:22:15",
+  "last_fail": "2026-12-04T23:30:29"
+ },
+ "MISTRAL": {
+  "success": 0,
+  "fail": 4,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-04T23:30:44"
+ },
+ "OPENROUTER": {
+  "success": 376,
+  "fail": 12,
+  "score": 0.0,
+  "last_ok": "2026-12-05T00:17:40",
+  "last_fail": "2026-12-05T00:42:20"
+ },
+ "TOKENIN": {
+  "success": 0,
+  "fail": 4,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-04T23:30:39"
+ },
+ "GEMINI": {
+  "success": 332,
+  "fail": 21,
+  "score": 0.0,
+  "last_ok": "2026-12-05T01:25:15",
+  "last_fail": "2026-12-05T01:25:27"
+ },
+ "ZHIPU": {
+  "success": 35,
+  "fail": 13,
+  "score": 0.0,
+  "last_ok": "2026-12-05T01:24:31",
+  "last_fail": "2026-12-05T01:25:27"
+ },
+ "HUGGINGFACE": {
+  "success": 0,
+  "fail": 4,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-05T01:24:05"
+ },
+ "DEEPSEEK": {
+  "success": 0,
+  "fail": 4,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-05T01:24:06"
+ },
+ "LLM7": {
+  "success": 0,
+  "fail": 4,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-05T01:24:06"
+ },
+ "CHUTES": {
+  "success": 0,
+  "fail": 4,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-05T01:24:10"
+ },
+ "OpenRouter": {
+  "success": 0,
+  "fail": 21,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-05T15:08:54"
+ },
+ "HuggingFace": {
+  "success": 0,
+  "fail": 3,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-05T01:24:05"
+ },
+ "DAHL": {
+  "success": 255,
+  "fail": 13,
+  "score": 0.0,
+  "last_ok": "2026-12-04T00:11:13",
+  "last_fail": "2026-12-04T23:30:27"
+ },
+ "Groq": {
+  "success": 0,
+  "fail": 22,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-05T01:25:26"
+ },
+ "DeepSeek": {
+  "success": 0,
+  "fail": 4,
+  "score": 0.0,
+  "last_ok": null,
+  "last_fail": "2026-12-05T15:08:53"
+ }
+}

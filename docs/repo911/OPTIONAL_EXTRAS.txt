@@ -1,0 +1,196 @@
+# repo911 — optional extras (NOT installed, opt-in only)
+#
+# Ye file kisi bhi install se pehle review karo. OKTIMAS ka core
+# requirements.lock.txt chhua nahi gaya — ye sirf upstream packages ki
+# identity hai jo cloned repos ke apne metadata se nikli hai.
+#
+# scanned repos with metadata: 144
+
+# ===== cargo (5) =====
+# #182  vaultwarden 1.0.0  <- https://github.com/dani-garcia/vaultwarden
+# #206  ? 1  <- https://github.com/lldap/lldap
+# #207  ? 1.13.0-dev  <- https://github.com/kanidm/kanidm
+# #496  ?   <- https://github.com/orhun/git-cliff
+# #683  ? 0.1.0  <- https://github.com/bytedance/flowgram.ai
+
+# ===== cmake (24) =====
+# #169  qbittorrent__qbittorrent   <- https://github.com/qbittorrent/qBittorrent
+# #170  transmission__transmission   <- https://github.com/transmission/transmission
+# #226  mumble-voip__mumble   <- https://github.com/mumble-voip/mumble
+# #275  dolphin-emu__dolphin   <- https://github.com/dolphin-emu/dolphin
+# #276  pcsx2__pcsx2   <- https://github.com/PCSX2/pcsx2
+# #277  rpcs3__rpcs3   <- https://github.com/RPCS3/rpcs3
+# #278  hrydgard__ppsspp   <- https://github.com/hrydgard/ppsspp
+# #279  stenzek__duckstation   <- https://github.com/stenzek/duckstation
+# #280  mgba-emu__mgba   <- https://github.com/mgba-emu/mgba
+# #281  melonds-emu__melonds   <- https://github.com/melonDS-emu/melonDS
+# #282  cemu-project__cemu   <- https://github.com/cemu-project/Cemu
+# #284  flyinghead__flycast   <- https://github.com/flyinghead/flycast
+# #287  openrct2__openrct2   <- https://github.com/OpenRCT2/OpenRCT2
+# #294  supertuxkart__stk-code   <- https://github.com/supertuxkart/stk-code
+# #295  zdoom__gzdoom   <- https://github.com/ZDoom/gzdoom
+# #296  chocolate-doom__chocolate-doom   <- https://github.com/chocolate-doom/chocolate-doom
+# #298  ioquake__ioq3   <- https://github.com/ioquake/ioq3
+# #299  openxcom__openxcom   <- https://github.com/OpenXcom/OpenXcom
+# #300  openmw__openmw   <- https://github.com/OpenMW/openmw
+# #301  azahar-emu__azahar   <- https://github.com/azahar-emu/azahar
+# #303  visualboyadvance-m__visualboyadvance-m   <- https://github.com/visualboyadvance-m/visualboyadvance-m
+# #306  tasemulators__fceux   <- https://github.com/TASEmulators/fceux
+# #378  SFML__SFML   <- https://github.com/SFML/SFML
+# #840  NREL__OpenStudio   <- https://github.com/NREL/OpenStudio
+
+# ===== go (15) =====
+# #174  github.com/stashapp/stash   <- https://github.com/stashapp/stash
+# #187  github.com/filebrowser/filebrowser/v2   <- https://github.com/filebrowser/filebrowser
+# #190  github.com/usememos/memos   <- https://github.com/usememos/memos
+# #225  github.com/jech/galene   <- https://github.com/jech/galene
+# #227  github.com/42wim/matterbridge   <- https://github.com/42wim/matterbridge
+# #264  github.com/netbirdio/netbird   <- https://github.com/netbirdio/netbird
+# #265  github.com/cloudreve/Cloudreve/v4   <- https://github.com/cloudreve/Cloudreve
+# #266  github.com/alist-org/alist/v3   <- https://github.com/AlistGo/alist
+# #272  github.com/Unpackerr/unpackerr   <- https://github.com/Unpackerr/unpackerr
+# #340  github.com/danielmiessler/fabric   <- https://github.com/FabricMC/fabric
+# #457  github.com/cloudflare/cloudflared   <- https://github.com/cloudflare/cloudflared
+# #477  github.com/cli/cli/v2   <- https://github.com/httpie/cli
+# #483  github.com/cli/cli/v2   <- https://github.com/cli/cli
+# #526  github.com/cli/cli/v2   <- https://github.com/devcontainers/cli
+# #604  golang.org/x/tools   <- https://github.com/strands-agents/tools
+
+# ===== maven (1) =====
+# #688  spring-ai-alibaba   <- https://github.com/alibaba/spring-ai-alibaba
+
+# ===== npm (61) =====
+# #52   awesome-zig   <- https://github.com/zigcc/awesome-zig
+# #57   awesome-vscode 1.0.0  <- https://github.com/viatsko/awesome-vscode
+# #158  audiobookshelf 2.38.0  <- https://github.com/advplyr/audiobookshelf
+# #159  sonarr 4.0.0  <- https://github.com/Sonarr/Sonarr
+# #160  radarr 1.0.0  <- https://github.com/Radarr/Radarr
+# #161  prowlarr 0.1.0  <- https://github.com/Prowlarr/Prowlarr
+# #162  lidarr 1.0.0  <- https://github.com/Lidarr/Lidarr
+# #163  readarr 1.0.0  <- https://github.com/Readarr/Readarr
+# #167  seerr 0.1.0  <- https://github.com/Fallenbagel/jellyseerr
+# #168  overseerr 0.1.0  <- https://github.com/sct/overseerr
+# #172  tdarr 2.62.01  <- https://github.com/HaveAGitGat/Tdarr
+# #179  actual 0.0.1  <- https://github.com/actualbudget/actual
+# #180  ?   <- https://github.com/firefly-iii/firefly-iii
+# #181  ghostfolio 3.103.0  <- https://github.com/ghostfolio/ghostfolio
+# #183  nextcloud 1.0.0  <- https://github.com/nextcloud/server
+# #189  root   <- https://github.com/laurent22/joplin
+# #191  linkwarden 0.0.0  <- https://github.com/linkwarden/linkwarden
+# #192  @karakeep/root 0.1.0  <- https://github.com/karakeep-app/karakeep
+# #194  wallabag 2.6.0  <- https://github.com/wallabag/wallabag
+# #200  librephotos-monorepo   <- https://github.com/LibrePhotos/librephotos
+# #204  @zitadel/zitadel   <- https://github.com/zitadel/zitadel
+# #205  pocket-id-repo   <- https://github.com/pocket-id/pocket-id
+# #208  plane 1.5.1  <- https://github.com/makeplane/plane
+# #212  @affine/monorepo 0.27.5  <- https://github.com/toeverything/AFFiNE
+# #213  outline 1.13.0  <- https://github.com/outline/outline
+# #214  ?   <- https://github.com/BookStackApp/BookStack
+# #216  docmost 0.98.1  <- https://github.com/docmost/docmost
+# #217  logseq 0.0.1  <- https://github.com/logseq/logseq
+# #219  @triliumnext/source 0.108.0  <- https://github.com/TriliumNext/Trilium
+# #220  hedgedoc 2.0.0-alpha.3  <- https://github.com/hedgedoc/hedgedoc
+# #221  cryptpad 2026.10.2  <- https://github.com/cryptpad/cryptpad
+# #222  etherpad 3.3.24  <- https://github.com/ether/etherpad-lite
+# #223  jitsi-meet 0.0.0  <- https://github.com/jitsi/jitsi-meet
+# #229  ?   <- https://github.com/huginn/huginn
+# #235  kutt 3.2.6  <- https://github.com/thedevs-network/kutt
+# #236  dub-monorepo   <- https://github.com/dubinc/dub
+# #239  it-tools 2024.10.22-7ca5933  <- https://github.com/CorentinTh/it-tools
+# #240  cyberchef 11.7.0  <- https://github.com/gchq/CyberChef
+# #241  excalidraw-monorepo   <- https://github.com/excalidraw/excalidraw
+# #243  @portainer/ce 2.45.4  <- https://github.com/portainer/portainer
+# #244  coolify   <- https://github.com/coollabsio/coolify
+# #246  caprover 0.0.0  <- https://github.com/caprover/caprover
+# #250  uptime-kuma 3.0.0-beta.4  <- https://github.com/louislam/uptime-kuma
+# #251  web-check 2.4.7  <- https://github.com/Lissy93/web-check
+# #253  maybe 1.0.0  <- https://github.com/maybe-finance/maybe
+# #254  spacedrive   <- https://github.com/spacedriveapp/spacedrive
+# #255  planka 2.3.1  <- https://github.com/plankanban/planka
+# #257  @documenso/root 2.22.0  <- https://github.com/documenso/documenso
+# #260  papermark 0.1.0  <- https://github.com/mfts/papermark
+# #261  infisical   <- https://github.com/infisical/infisical
+# #262  passbolt_api 5.0.0  <- https://github.com/passbolt/passbolt_api
+# #263  teleport-ui 1.0.0  <- https://github.com/gravitational/teleport
+# #271  maintainerr 3.33.0  <- https://github.com/jorenn92/Maintainerr
+# #348  three 0.187.0  <- https://github.com/mrdoob/three.js
+# #488  release-please 17.12.0  <- https://github.com/googleapis/release-please
+# #489  semantic-release 0.0.0-development  <- https://github.com/semantic-release/semantic-release
+# #501  isomorphic-git 0.0.0-development  <- https://github.com/isomorphic-git/isomorphic-git
+# #515  danger 14.2.0  <- https://github.com/danger/danger-js
+# #583  @cline/packages   <- https://github.com/cline/cline
+# #596  mirascope-monorepo 2.8.2  <- https://github.com/Mirascope/mirascope
+# #681  monorepo 0.0.1  <- https://github.com/bytedance/UI-TARS-desktop
+
+# ===== python (38) =====
+# #108  ComfyUI 0.48.0  <- https://github.com/comfyanonymous/ComfyUI
+#         pip: ComfyUI==0.48.0
+# #157  calibreweb   <- https://github.com/janeczku/calibre-web
+#         pip: calibreweb
+# #175  paperless-ngx 3.5.1  <- https://github.com/paperless-ngx/paperless-ngx
+#         pip: paperless-ngx==3.5.1
+# #176  mealie 3.32.0  <- https://github.com/hay-kot/mealie
+#         pip: mealie==3.32.0
+# #177  ?   <- https://github.com/TandoorRecipes/recipes
+# #193  linkding 1.47.0  <- https://github.com/sissbruecker/linkding
+#         pip: linkding==1.47.0
+# #197  archivebox 0.9.78rc913  <- https://github.com/ArchiveBox/ArchiveBox
+#         pip: archivebox==0.9.78rc913
+# #203  authentik 2027.2.0-rc1  <- https://github.com/goauthentik/authentik
+#         pip: authentik==2027.2.0-rc1
+# #228  changedetection.io   <- https://github.com/dgtlmoon/changedetection.io
+#         pip: changedetection.io
+# #270  kometa 2.4.7  <- https://github.com/Kometa-Team/Kometa
+#         pip: kometa==2.4.7
+# #494  ?   <- https://github.com/pre-commit/pre-commit
+# #505  git-filter-repo   <- https://github.com/newren/git-filter-repo
+#         pip: git-filter-repo
+# #586  aider-chat   <- https://github.com/Aider-AI/aider
+#         pip: aider-chat
+# #591  shinka-evolve   <- https://github.com/SakanaAI/ShinkaEvolve
+#         pip: shinka-evolve
+# #592  openevolve 3.10  <- https://github.com/codelion/openevolve
+#         pip: openevolve==3.10
+# #594  textgrad 0.1.8  <- https://github.com/zou-group/textgrad
+#         pip: textgrad==0.1.8
+# #598  marvin   <- https://github.com/PrefectHQ/marvin
+#         pip: marvin
+# #599  controlflow py311  <- https://github.com/PrefectHQ/controlflow
+#         pip: controlflow
+# #600  magentic 0.41.1  <- https://github.com/jackmpcollins/magentic
+#         pip: magentic==0.41.1
+# #610  magentic_ui   <- https://github.com/microsoft/magentic-ui
+#         pip: magentic_ui
+# #611  taskweaver   <- https://github.com/microsoft/TaskWeaver
+#         pip: taskweaver
+# #616  ?   <- https://github.com/microsoft/LLMLingua
+# #621  sammo 0.3.4rc0  <- https://github.com/microsoft/sammo
+#         pip: sammo==0.3.4rc0
+# #622  trace-opt   <- https://github.com/microsoft/Trace
+#         pip: trace-opt
+# #629  t5x 0.4.16  <- https://github.com/google-research/t5x
+#         pip: t5x==0.4.16
+# #644  megatron-core 1.0.0+9edee0c  <- https://github.com/NVIDIA/Megatron-LM
+#         pip: megatron-core==1.0.0+9edee0c
+# #646  ?   <- https://github.com/NVIDIA/apex
+# #651  ai-dynamo 1.9.0  <- https://github.com/ai-dynamo/dynamo
+#         pip: ai-dynamo==1.9.0
+# #669  large-concept-model 0.1.0  <- https://github.com/facebookresearch/large_concept_model
+#         pip: large-concept-model==0.1.0
+# #670  blt 0.1.0  <- https://github.com/facebookresearch/blt
+#         pip: blt==0.1.0
+# #682  trae-agent 0.1.0  <- https://github.com/bytedance/trae-agent
+#         pip: trae-agent==0.1.0
+# #690  py-data-juicer   <- https://github.com/modelscope/data-juicer
+#         pip: py-data-juicer
+# #787  awq 0.1.0  <- https://github.com/mit-han-lab/llm-awq
+#         pip: awq==0.1.0
+# #790  ?   <- https://github.com/AutoGPTQ/AutoGPTQ
+# #791  ?   <- https://github.com/casper-hansen/AutoAWQ
+# #799  bigcode_eval   <- https://github.com/bigcode-project/bigcode-evaluation-harness
+#         pip: bigcode_eval
+# #800  megatron-core 1.0.0+9edee0c  <- https://github.com/bigcode-project/Megatron-LM
+#         pip: megatron-core==1.0.0+9edee0c
+# #835  calliope 0.*  <- https://github.com/calliope-project/calliope
+#         pip: calliope==0.*
+

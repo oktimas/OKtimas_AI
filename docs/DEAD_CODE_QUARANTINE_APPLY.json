@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-11-29T12:26:38.104799+00:00",
+  "ok": true,
+  "manifested_candidates": [
+    {
+      "module": "brain.or_tools_integration",
+      "path": "brain/or_tools_integration.py",
+      "sha256": "11f6a82966ee09a6487d2d0e70dfcfc19b2de358e6765e8aa95022d021524927",
+      "from": "brain/or_tools_integration.py",
+      "to": "_quarantine/brain/or_tools_integration.py",
+      "action": "move",
+      "source_exists": true,
+      "sha256_matches": true
+    }
+  ],
+  "backups": [
+    {
+      "path": "brain/or_tools_integration.py",
+      "backup": "D:\\opencode_logs\\dead_code_backups\\20261129T122638Z__or_tools_integration.py",
+      "sha256": "11f6a82966ee09a6487d2d0e70dfcfc19b2de358e6765e8aa95022d021524927"
+    }
+  ],
+  "apply": {
+    "ok": true,
+    "dry_run": false,
+    "actions": [
+      {
+        "module": "brain.or_tools_integration",
+        "path": "brain/or_tools_integration.py",
+        "sha256": "11f6a82966ee09a6487d2d0e70dfcfc19b2de358e6765e8aa95022d021524927",
+        "from": "brain/or_tools_integration.py",
+        "to": "_quarantine/brain/or_tools_integration.py",
+        "action": "move"
+      }
+    ],
+    "moved": [
+      {
+        "module": "brain.or_tools_integration",
+        "path": "brain/or_tools_integration.py",
+        "sha256": "11f6a82966ee09a6487d2d0e70dfcfc19b2de358e6765e8aa95022d021524927",
+        "from": "brain/or_tools_integration.py",
+        "to": "_quarantine/brain/or_tools_integration.py"
+      }
+    ],
+    "failed": []
+  },
+  "restore_proof": {
+    "ok": true,
+    "restore_result": {
+      "ok": true,
+      "dry_run": false,
+      "moved": [
+        {
+          "module": "brain.or_tools_integration",
+          "path": "brain/or_tools_integration.py",
+          "action": "restored"
+        }
+      ],
+      "failed": []
+    },
+    "checked": [
+      {
+        "path": "brain/or_tools_integration.py",
+        "sha256_ok": true
+      }
+    ],
+    "note": "Temporary copy only; the live repository remains quarantined."
+  }
+}

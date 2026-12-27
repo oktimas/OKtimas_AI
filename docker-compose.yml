@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  oktimas:
+    build: .
+    container_name: oktimas_ai_master
+    restart: unless-stopped
+    ports:
+      - "8765:8765"  # Backend Agent Orchestrator
+      - "8766:8766"  # Web Dashboard
+      - "8770:8770"  # 24/7 Cloud Mesh Daemon
+    volumes:
+      - ./brain:/app/brain
+      - ./data:/app/data
+      - ./projects:/app/projects
+      - ./tools/user_tools:/app/tools/user_tools
+      - ./.env:/app/.env
+    environment:
+      - PYTHONUTF8=1
+      - TZ=Asia/Karachi

@@ -1,0 +1,278 @@
+{
+  "modules": {
+    "perception": {
+      "name": "Perception",
+      "description": "Input systems — read, sense, observe",
+      "capabilities": [
+        "screen_capture",
+        "camera_access",
+        "microphone_input",
+        "ocr_engine",
+        "file_reader",
+        "clipboard_reader",
+        "window_detection",
+        "notification_reader",
+        "gps_location",
+        "system_monitor",
+        "network_monitor",
+        "process_monitor",
+        "audio_recording",
+        "video_recording",
+        "sensor_integration"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:42:26.389365"
+    },
+    "action": {
+      "name": "Action",
+      "description": "Output systems — control, execute, manipulate",
+      "capabilities": [
+        "mouse_control",
+        "keyboard_control",
+        "file_writer",
+        "app_launcher",
+        "app_terminator",
+        "browser_controller",
+        "terminal_executor",
+        "system_controller",
+        "print_manager",
+        "email_sender",
+        "message_sender",
+        "call_maker",
+        "click_engine",
+        "type_engine",
+        "scroll_engine",
+        "drag_engine",
+        "hotkey_engine",
+        "download_manager",
+        "upload_manager",
+        "package_installer"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:42:26.389365"
+    },
+    "cognition": {
+      "name": "Cognition",
+      "description": "Reasoning — analyze, plan, decide",
+      "capabilities": [
+        "islamic_knowledge",
+        "academic_knowledge",
+        "technical_knowledge",
+        "business_knowledge",
+        "medical_knowledge",
+        "legal_knowledge",
+        "language_translation",
+        "data_analysis",
+        "problem_solver",
+        "strategy_planner",
+        "code_generator",
+        "content_writer",
+        "researcher",
+        "fact_checker",
+        "reasoning_engine",
+        "decision_engine",
+        "planner",
+        "task_decomposer"
+      ],
+      "custom_added": [
+        "test_langgraph_capability",
+        "ranx",
+        "pytrec_eval"
+      ],
+      "last_updated": "2026-11-05T21:18:12.609714"
+    },
+    "empathy": {
+      "name": "Empathy",
+      "description": "Emotional intelligence — understand, respond, support",
+      "capabilities": [
+        "mood_detection",
+        "empathetic_response",
+        "encouragement_engine",
+        "celebration_engine",
+        "comfort_engine",
+        "companion_mode",
+        "loyalty_system",
+        "care_system",
+        "protection_instinct",
+        "understanding_engine",
+        "respect_protocol",
+        "affection_system"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:42:26.389365"
+    },
+    "voice": {
+      "name": "Voice",
+      "description": "Speech — speak, listen, converse",
+      "capabilities": [
+        "text_to_speech",
+        "speech_to_text",
+        "voice_cloning",
+        "multilingual_voice",
+        "tone_adapter",
+        "call_engine",
+        "whisper_mode",
+        "public_speaker",
+        "singing_engine",
+        "realtime_voice",
+        "voice_commander",
+        "wake_word"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:42:26.389365"
+    },
+    "platform": {
+      "name": "Platform",
+      "description": "Infrastructure — where Oktimas runs",
+      "capabilities": [
+        "laptop_runtime",
+        "cloud_runtime",
+        "mobile_runtime",
+        "multi_device_sync",
+        "distributed_execution",
+        "offline_operation",
+        "online_operation",
+        "backup_system",
+        "recovery_system",
+        "portable_profile",
+        "auto_scaling"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:42:26.389365"
+    },
+    "memory": {
+      "name": "Memory",
+      "description": "Storage — remember, recall, learn",
+      "capabilities": [
+        "short_term_memory",
+        "long_term_memory",
+        "infinite_storage",
+        "people_profiles",
+        "business_memory",
+        "financial_memory",
+        "goal_tracking",
+        "date_tracking",
+        "conversation_history",
+        "searchable_archive",
+        "knowledge_graph",
+        "private_vault"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:42:26.389365"
+    },
+    "scheduler": {
+      "name": "Scheduler",
+      "description": "Time management — schedule, trigger, execute",
+      "capabilities": [
+        "realtime_execution",
+        "scheduled_tasks",
+        "recurring_tasks",
+        "deadline_tracker",
+        "background_worker",
+        "overnight_processor",
+        "instant_response",
+        "delayed_execution",
+        "time_reminders",
+        "calendar_manager",
+        "event_planner",
+        "history_logger"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:42:26.389365"
+    },
+    "context": {
+      "name": "Context",
+      "description": "Environmental awareness — location, situation",
+      "capabilities": [
+        "home_automation",
+        "office_integration",
+        "education_support",
+        "religious_awareness",
+        "healthcare_assist",
+        "banking_integration",
+        "shopping_integration",
+        "travel_support",
+        "global_awareness",
+        "mobile_presence"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:42:26.389365"
+    },
+    "finance": {
+      "name": "Finance",
+      "description": "Money management — earn, spend, invest",
+      "capabilities": [
+        "income_tracker",
+        "expense_tracker",
+        "payment_processor",
+        "investment_manager",
+        "trading_engine",
+        "crypto_engine",
+        "forex_engine",
+        "banking_integration",
+        "tax_calculator",
+        "invoice_generator",
+        "budget_manager",
+        "financial_planner"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:42:26.389365"
+    },
+    "social": {
+      "name": "Social",
+      "description": "Human relations — manage, coordinate, communicate",
+      "capabilities": [
+        "family_manager",
+        "friend_network",
+        "client_manager",
+        "teacher_coordinator",
+        "doctor_coordinator",
+        "lawyer_communicator",
+        "banker_relations",
+        "scholar_consultation",
+        "investor_relations",
+        "partner_coordination",
+        "public_communication",
+        "government_interface"
+      ],
+      "custom_added": [
+        "frappe_crm",
+        "espocrm",
+        "suitecrm",
+        "odoo"
+      ],
+      "last_updated": "2026-11-24T17:35:00.000000"
+    },
+    "evolution": {
+      "name": "Evolution",
+      "description": "Self-improvement — learn, upgrade, evolve",
+      "capabilities": [
+        "self_assessment",
+        "self_debugger",
+        "self_learner",
+        "self_upgrader",
+        "self_tester",
+        "self_protection",
+        "self_documentation",
+        "self_innovation",
+        "self_evolution",
+        "capability_discovery",
+        "skill_acquisition",
+        "knowledge_expansion"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:42:26.389365"
+    }
+  },
+  "total_capabilities": 159,
+  "last_updated": "2026-11-05T21:18:12.609763",
+  "history": [
+    {
+      "action": "added",
+      "module": "cognition",
+      "capability": "test_langgraph_capability",
+      "source": "langgraph",
+      "timestamp": "2026-11-05T21:18:12.609731"
+    }
+  ]
+}

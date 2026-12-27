@@ -1,0 +1,112 @@
+# Phase 1.1 — Post-Queue Audit (2026-11-30)
+
+- Registry size: **880** tools
+- Sample: **88** (10%, seed=20261124)
+- Passed: **75** | Failed: **13**
+
+## Failures (honest)
+
+- `quran` — desc
+- `bitcoin` — desc
+- `open_instagram` — desc
+- `okt_drag` — smoke
+- `paper_trade_sell` — smoke
+- `cu_drag` — desc
+- `cu_list_tasks` — desc
+- `erpnext_create_doc` — smoke
+- `cu_monitors` — desc
+- `xgboost_official` — smoke
+- `smart_type` — desc
+- `close_tab` — desc
+- `paste` — desc
+
+## Sampled tools
+
+- `vllm`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `casbin_memory_search`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `quran`: {"desc": "FIX", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `a2a_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `aider_memory_search`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `qdrant_memory_search`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `tree_of_thoughts`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `react_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `bitcoin`: {"desc": "FIX", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `open_instagram`: {"desc": "FIX", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `langfuse_observability`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `llama_models_info`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `browser_use_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `stt`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `lago_create_coupon`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `invoiceninja_create_payment`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `taskweaver_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `wa_rm`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `namaz_times`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `cu_cursor`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `arxiv`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `tree_of_thoughts_memory_search`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `semantic_kernel`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `a2a`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `okt_drag`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "FAIL(TypeError)"}
+- `mt`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `akaunting_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `browser_click`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `paper_trade_sell`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "FAIL(ValueError)"}
+- `lancedb`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `deepseek_v3_info`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `agent_zero_memory_search`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `strands`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `transformers`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `rerank`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `milvus`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `firefly_get_info`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `okt_scroll`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `cu_drag`: {"desc": "FIX", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `arize_phoenix_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `wa_status`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `mem0_native`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `cu_list_tasks`: {"desc": "FIX", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `peft`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `browser_use_memory_search`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `lago_list_subscriptions`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `mission`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `smolagents_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `erpnext_create_doc`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "FAIL(TypeError)"}
+- `create_cline_session`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `voice_a2a`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `cu_monitors`: {"desc": "FIX", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `vision_type`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `quality`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `cu_run_task`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `cu_speed`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `flowise_memory_search`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `neo4j_graphrag`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `brief`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `mastra_get_info`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `fastapi_memory_search`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `agentgpt_memory_search`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `docker_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `xgboost_official`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "FAIL(ValueError)"}
+- `browser_snapshot`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `voyager_get_info`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `deep_agents`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `mcp_servers`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `temporal`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `langgraph_core`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `temporal_sdk`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `guardrails_ai`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `litellm`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `guardrails_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `smart_type`: {"desc": "FIX", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `open_interpreter_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `mcp_python_sdk_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `power`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `invoiceninja_list_clients`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `computer_use`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `email_intel`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `claude_cookbooks_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `chatdev`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `babyagi_get_info`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `close_tab`: {"desc": "FIX", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `llamaindex_memory_add`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `paste`: {"desc": "FIX", "func": "PASS", "params": "PASS", "smoke": "PASS"}
+- `graphrag`: {"desc": "PASS", "func": "PASS", "params": "PASS", "smoke": "PASS"}

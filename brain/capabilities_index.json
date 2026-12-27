@@ -1,0 +1,56 @@
+{
+  "categories": {
+    "creative-tools": {
+      "name": "creative-tools",
+      "description": "Skills from Claude Skills Collection - 8 capabilities",
+      "count": 25,
+      "registered": "2026-11-02T01:58:51.869556"
+    },
+    "documents-data": {
+      "name": "documents-data",
+      "description": "Skills from Claude Skills Collection - 4 capabilities",
+      "count": 15,
+      "registered": "2026-11-02T01:58:51.869570"
+    },
+    "integrations-plugins": {
+      "name": "integrations-plugins",
+      "description": "Skills from Claude Skills Collection - 2 capabilities",
+      "count": 30,
+      "registered": "2026-11-02T01:58:51.869582"
+    },
+    "coding": {
+      "name": "coding",
+      "description": "Skills from Claude Skills Collection - 1 capabilities",
+      "count": 20,
+      "registered": "2026-11-02T01:58:51.869592"
+    },
+    "browser-layer": {
+      "name": "browser-layer",
+      "description": "Skills from Claude Skills Collection - 1 capabilities",
+      "count": 15,
+      "registered": "2026-11-02T01:58:51.869601"
+    },
+    "voice-senses": {
+      "description": "Voice and speech recognition, TTS, language mixing (Urdu+English)",
+      "count": 12
+    },
+    "research-analysis": {
+      "description": "Research, analysis, citation checking, data extraction",
+      "count": 18
+    },
+    "safety-control": {
+      "description": "Safety features, permission gating, audit logging, kill switch",
+      "count": 15
+    },
+    "data-engineering": {
+      "description": "Data pipelines, databases, storage, processing",
+      "count": 15
+    },
+    "frontend-mobile": {
+      "description": "Frontend development, mobile, responsive design, PWA",
+      "count": 15
+    }
+  },
+  "total": 180,
+  "last_updated": "2026-11-02T18:36:03.766479"
+}

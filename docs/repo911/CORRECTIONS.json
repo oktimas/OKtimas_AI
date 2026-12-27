@@ -1,0 +1,35 @@
+{
+ "_policy": "Sirf woh repos jahan SAME repository move/rename hui hai (GitHub API redirect ya official org move se proven). Jo truly delete ho gaye unhe upstream_gone mark kiya jata hai — substitute repo nahi lagaya jata, kyunki Hassan ki list hi source of truth hai.",
+ "_verified_on": "2026-12-10",
+ "corrections": {
+  "13": {
+   "url": "https://github.com/ai4s-research/awesome-ai-for-science",
+   "owner": "ai4s-research",
+   "repo": "awesome-ai-for-science",
+   "reason": "GitHub API redirect: api.github.com/repos/ai-boost/awesome-ai-for-science -> full_name ai4s-research/awesome-ai-for-science (org rename), MIT, 2143 stars",
+   "evidence": "api.github.com 200 full_name=ai4s-research/awesome-ai-for-science"
+  },
+  "75": {
+   "url": "https://github.com/qosf/awesome-quantum-software",
+   "owner": "qosf",
+   "repo": "awesome-quantum-software",
+   "reason": "Same curated list adopted by QOSF (Quantum Open Source Foundation) after desireevl/* went 404. CC0-1.0, 2446 stars.",
+   "evidence": "api.github.com search: qosf/awesome-quantum-software 2446 stars CC0-1.0 (only canonical-scale candidate)"
+  },
+  "302": {
+   "url": "https://github.com/snes9xgit/snes9x",
+   "owner": "snes9xgit",
+   "repo": "snes9x",
+   "reason": "Official SNES9x moved to the snes9xgit org; snes9x/snes9x is 404. 3420 stars.",
+   "evidence": "api.github.com search: snes9xgit/snes9x 3420 stars (official org)"
+  }
+ },
+ "upstream_gone": {
+  "74": "fkromer/awesome-ros2 — 404; only tiny unrelated forks exist (vovaekb/Awesome-ROS2 47*). No confident successor.",
+  "99": "PlexPt/awesome-chatgpt-prompts-zh — 404; only independent re-writes exist. Not the same upstream.",
+  "619": "microsoft/Foundry-Local — 404; microsoft-foundry/Foundry-Local-Lab is a different, lab-scoped repo.",
+  "728": "mindspore-lab/mindocr — 404; only personal forks remain.",
+  "729": "mindspore-lab/mindyolo — 404; only personal forks remain.",
+  "730": "mindspore-lab/mindone — 404; only personal forks remain."
+ }
+}

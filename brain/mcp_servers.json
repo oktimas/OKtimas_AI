@@ -1,0 +1,27 @@
+{
+  "memory": {
+    "command": "python tools/mcp_server_memory.py",
+    "added": true
+  },
+  "codebase-memory": {
+    "command": "%LOCALAPPDATA%\\Programs\\codebase-memory-mcp\\codebase-memory-mcp.exe",
+    "args": ["serve"],
+    "added": true,
+    "note": "Wave-5 repo #43 — 158-language code KG, token-saving"
+  },
+  "github": {
+    "command": "python tools/mcp_github_server.py",
+    "added": true,
+    "note": "GitHub MCP server for repository operations - read access, issues, PRs"
+  },
+  "notion": {
+    "command": "python tools/mcp_notion_server.py",
+    "added": true,
+    "note": "Notion MCP server for database and page operations - read access"
+  },
+  "google_drive": {
+    "command": "python tools/mcp_google_drive_server.py",
+    "added": true,
+    "note": "Google Drive MCP server for file and folder operations - read access"
+  }
+}

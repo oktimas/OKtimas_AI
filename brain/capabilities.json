@@ -1,0 +1,281 @@
+{
+  "doors": {
+    "1_hiss": {
+      "name": "Hiss (Senses)",
+      "name_urdu": "حس",
+      "description": "Kya mehsoos kar sakta hai",
+      "capabilities": [
+        "screen_capture",
+        "camera_access",
+        "microphone",
+        "ocr_read",
+        "file_read",
+        "clipboard_read",
+        "window_detect",
+        "notification_read",
+        "gps_location",
+        "system_monitor",
+        "network_monitor",
+        "process_monitor",
+        "screenshot",
+        "audio_record",
+        "video_record"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.110083"
+    },
+    "2_haath": {
+      "name": "Haath (Actions)",
+      "name_urdu": "ہاتھ",
+      "description": "Kya kar sakta hai",
+      "capabilities": [
+        "mouse_control",
+        "keyboard_control",
+        "file_write",
+        "app_launch",
+        "app_close",
+        "browser_control",
+        "terminal_command",
+        "system_control",
+        "print_document",
+        "send_email",
+        "send_message",
+        "make_call",
+        "click",
+        "type",
+        "scroll",
+        "drag",
+        "hotkey",
+        "download",
+        "upload",
+        "install",
+        "uninstall"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.110083"
+    },
+    "3_dimag": {
+      "name": "Dimag (Thinking)",
+      "name_urdu": "دماغ",
+      "description": "Kya soch sakta hai",
+      "capabilities": [
+        "islamic_knowledge",
+        "academic_knowledge",
+        "tech_knowledge",
+        "business_knowledge",
+        "medical_knowledge",
+        "legal_knowledge",
+        "language_translation",
+        "data_analysis",
+        "problem_solving",
+        "strategy_planning",
+        "code_generation",
+        "content_writing",
+        "research",
+        "fact_checking",
+        "reasoning",
+        "decision_making"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.110083"
+    },
+    "4_dil": {
+      "name": "Dil (Heart)",
+      "name_urdu": "دل",
+      "description": "Kya mehsoos karta hai",
+      "capabilities": [
+        "mood_detection",
+        "empathy_response",
+        "encouragement",
+        "celebration",
+        "comfort",
+        "companionship",
+        "loyalty",
+        "care",
+        "protection",
+        "understanding",
+        "respect",
+        "love"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.110083"
+    },
+    "5_zubaan": {
+      "name": "Zubaan (Voice)",
+      "name_urdu": "زبان",
+      "description": "Kaise baat karta hai",
+      "capabilities": [
+        "text_to_speech",
+        "speech_to_text",
+        "voice_cloning",
+        "multi_language",
+        "tone_adaptation",
+        "calling",
+        "whisper_mode",
+        "public_speaking",
+        "singing",
+        "real_time_voice",
+        "voice_commands",
+        "wake_word"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.110083"
+    },
+    "6_jism": {
+      "name": "Jism (Body/Platforms)",
+      "name_urdu": "جسم",
+      "description": "Kahan rehta hai",
+      "capabilities": [
+        "laptop_presence",
+        "cloud_presence",
+        "mobile_presence",
+        "multi_device_sync",
+        "distributed_execution",
+        "offline_mode",
+        "online_mode",
+        "backup_system",
+        "recovery_system",
+        "portable_profile"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.110083"
+    },
+    "7_yaad": {
+      "name": "Yaad (Memory)",
+      "name_urdu": "یاد",
+      "description": "Kya yaad rakhta hai",
+      "capabilities": [
+        "short_term_memory",
+        "long_term_memory",
+        "infinite_memory",
+        "people_profiles",
+        "business_memory",
+        "money_memory",
+        "dream_memory",
+        "dates_memory",
+        "conversation_memory",
+        "searchable_history",
+        "knowledge_graph",
+        "private_memory"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.110083"
+    },
+    "8_waqt": {
+      "name": "Waqt (Time)",
+      "name_urdu": "وقت",
+      "description": "Kab kaam karta hai",
+      "capabilities": [
+        "real_time_action",
+        "scheduled_tasks",
+        "recurring_tasks",
+        "deadline_tracking",
+        "background_tasks",
+        "overnight_work",
+        "instant_response",
+        "delayed_execution",
+        "time_based_reminders",
+        "calendar_management",
+        "event_planning",
+        "history_tracking"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.111083"
+    },
+    "9_jagah": {
+      "name": "Jagah (Space)",
+      "name_urdu": "جگہ",
+      "description": "Kahan kaam karta hai",
+      "capabilities": [
+        "home_automation",
+        "office_work",
+        "school_help",
+        "masjid_awareness",
+        "hospital_assist",
+        "bank_management",
+        "market_shopping",
+        "travel_support",
+        "global_access",
+        "phone_presence"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.111083"
+    },
+    "10_paisa": {
+      "name": "Paisa (Money)",
+      "name_urdu": "پیسہ",
+      "description": "Paisa kaise kamata aur sambhalta hai",
+      "capabilities": [
+        "income_tracking",
+        "expense_tracking",
+        "payment_handling",
+        "investment_management",
+        "trading",
+        "crypto_trading",
+        "forex_trading",
+        "banking",
+        "tax_calculation",
+        "invoicing",
+        "budgeting",
+        "financial_planning"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.111083"
+    },
+    "11_log": {
+      "name": "Log (People)",
+      "name_urdu": "لوگ",
+      "description": "Insano se kaise baat karta hai",
+      "capabilities": [
+        "family_management",
+        "friend_network",
+        "client_management",
+        "teacher_interaction",
+        "doctor_coordination",
+        "lawyer_communication",
+        "banker_relations",
+        "islamic_scholar_consultation",
+        "investor_relations",
+        "partner_coordination",
+        "public_communication",
+        "government_interaction"
+      ],
+      "custom_added": [],
+      "last_updated": "2026-09-17T20:11:39.111083"
+    },
+    "12_khud": {
+      "name": "Khud (Self)",
+      "name_urdu": "خود",
+      "description": "Khud ko kaise behtar karta hai",
+      "capabilities": [
+        "self_assessment",
+        "self_debugging",
+        "self_learning",
+        "self_upgrading",
+        "self_testing",
+        "self_protection",
+        "self_documentation",
+        "self_innovation",
+        "self_evolution",
+        "capability_discovery",
+        "skill_acquisition",
+        "knowledge_expansion"
+      ],
+      "custom_added": [
+        "trending:model"
+      ],
+      "last_updated": "2026-09-17T20:21:34.614396"
+    }
+  },
+  "total_capabilities": 157,
+  "last_updated": "2026-09-17T20:21:34.614396",
+  "history": [
+    {
+      "action": "added",
+      "door": "12_khud",
+      "capability": "trending:model",
+      "source": "auto",
+      "timestamp": "2026-09-17T20:21:34.614396"
+    }
+  ]
+}

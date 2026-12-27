@@ -1,0 +1,83 @@
+"""Graph Node integration for OKTIMAS.
+
+Graph Node (unverified) [627] — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/graphprotocol/graph-node
+
+License: unverified. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ()
+_GRAPH_NODE_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _GRAPH_NODE_ENDPOINT = _val
+        break
+_GRAPH_NODE_AVAILABLE = bool(_GRAPH_NODE_ENDPOINT)
+_GRAPH_NODE_IMPORT_ERROR = None if _GRAPH_NODE_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the Graph Node adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.graph_node")
+
+
+def is_graph_node_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _GRAPH_NODE_AVAILABLE
+
+
+def graph_node_memory_add(text: str, namespace: str = "graph_node") -> str:
+    """Store a note in the OKTIMAS memory layer under the Graph Node namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def graph_node_memory_search(query: str, namespace: str = "graph_node", k: int = 3) -> list:
+    """Search OKTIMAS memory for Graph Node notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def graph_node_get_info() -> dict:
+    """Return Graph Node integration info for discovery/registry."""
+    return {
+        "name": "Graph Node",
+        "repo": "https://github.com/graphprotocol/graph-node",
+        "license": "unverified",
+        "kind": "adapter",
+        "available": _GRAPH_NODE_AVAILABLE,
+        "load_error": _GRAPH_NODE_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_graph_node_available",
+            "graph_node_memory_add",
+            "graph_node_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_graph_node_available",
+    "graph_node_memory_add",
+    "graph_node_memory_search",
+    "graph_node_get_info",
+]
+
+if _GRAPH_NODE_AVAILABLE:
+    _logger.info("Graph Node adapter configured")
+else:
+    _logger.debug("Graph Node adapter not configured")

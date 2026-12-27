@@ -1,0 +1,3962 @@
+{
+ "generated_at": "2026-12-26T00:52:54+0500",
+ "scope": {
+  "anchor_count": 550,
+  "anchor_sha256": "1bb2317b0ce36b302cb299eddfef3633594c15c199e283ed2adfde124082f6ec",
+  "manifest_rows": 20823,
+  "exposed_rows": 20823,
+  "parked_rows": 0,
+  "requested_total": 20994,
+  "drift": -171,
+  "anchor_prefix_present": true,
+  "gate": "GREEN"
+ },
+ "ops": {
+  "distinct_ops": 1169,
+  "ops_in_programme": 103635,
+  "semantic": {
+   "covered": 1169,
+   "ops": [
+    "a11y_check",
+    "abi_call_plan",
+    "abi_check",
+    "abm_spec",
+    "acceptance_check",
+    "ach_validate",
+    "acq_plan",
+    "action_check",
+    "action_plan",
+    "ad_attack_plan",
+    "ad_exposure_check",
+    "ad_plan",
+    "ad_sim_budget",
+    "adapter_merge",
+    "adjust_set",
+    "affinity_plan",
+    "agent_cost_plan",
+    "agent_spec",
+    "agent_spend_limit",
+    "agent_wallet_policy",
+    "aggregate",
+    "airtime_budget",
+    "alert_check",
+    "alert_plan",
+    "alignment_plan",
+    "alignment_plan_speech",
+    "analysis_budget",
+    "analysis_plan",
+    "anim_budget",
+    "anim_plan",
+    "ann_config",
+    "annotation_plan",
+    "anomaly_scan",
+    "answer_citations",
+    "api_test_plan",
+    "apptest_budget",
+    "apptest_plan",
+    "arch_cost",
+    "archetype_plan",
+    "archive_plan",
+    "array_budget",
+    "array_plan",
+    "artifact_triage",
+    "asgi_check",
+    "asp",
+    "asr_engine_plan",
+    "asr_plan",
+    "assessment_plan",
+    "asset_check_3d",
+    "asset_enum_plan",
+    "asset_pipeline",
+    "assumption_check",
+    "ast_query",
+    "attack_map",
+    "attack_plan",
+    "attribution",
+    "attribution_plan",
+    "audio_feature_matrix",
+    "audio_features",
+    "audit_plan",
+    "audit_report",
+    "augment_plan",
+    "augmentation_plan",
+    "auth_check",
+    "automation_plan",
+    "av_budget",
+    "av_plan",
+    "av_stream_check",
+    "baas_budget",
+    "baas_plan",
+    "backlog_budget",
+    "backtest_stats",
+    "backup_plan",
+    "basis_check",
+    "bc_check",
+    "bearing_fault_freqs",
+    "bi_budget",
+    "bi_plan",
+    "bid_budget",
+    "billing_meter",
+    "binexp_budget",
+    "binexp_mitigation_check",
+    "binexp_plan",
+    "bit_pack",
+    "bn_structure",
+    "bond_budget",
+    "boot_budget",
+    "breaker_plan",
+    "breaking_change_check",
+    "browser_budget",
+    "browser_plan",
+    "browser_privacy_check",
+    "browser_profile",
+    "bucket_check",
+    "build_budget",
+    "build_cache_plan",
+    "build_manifest_check",
+    "build_matrix",
+    "build_plan",
+    "bulkhead_plan",
+    "bundle_budget",
+    "bundle_plan",
+    "bundler_config_check",
+    "bus_budget",
+    "c2_channel_budget",
+    "c2_opsec_plan",
+    "c2_profile_check",
+    "ca_chain_check",
+    "ca_lifecycle_budget",
+    "ca_plan",
+    "cache_budget",
+    "cache_plan",
+    "cad_export_plan",
+    "cad_format_check",
+    "calibration_curve",
+    "callback_check",
+    "camera_plan",
+    "campaign_plan",
+    "can_plan",
+    "capa_plan",
+    "capacity",
+    "capacity_plan",
+    "capture_check",
+    "capture_plan",
+    "carbon_estimate",
+    "catalog_audit",
+    "catalog_entry",
+    "catalog_search",
+    "cdn_plan",
+    "cdr_plan",
+    "cel_expr",
+    "centrality",
+    "cert_plan",
+    "cfd_budget",
+    "chain_contract_plan",
+    "chain_risk_check",
+    "chain_storage_plan",
+    "chain_tx_plan",
+    "changelog",
+    "channel_plan",
+    "chart_accessibility",
+    "chart_budget",
+    "chart_spec",
+    "check_plan",
+    "chunk",
+    "chunk_check",
+    "ci_plan",
+    "cipher_check",
+    "circuit_budget",
+    "circuit_check",
+    "circuit_plan",
+    "citation_check",
+    "citation_parse",
+    "civic_plan",
+    "cli_scaffold",
+    "cluster_budget",
+    "cluster_plan",
+    "cnf_plan",
+    "code_check",
+    "code_search",
+    "codec_matrix",
+    "codec_plan",
+    "codec_quality_budget",
+    "codegen_plan",
+    "codegen_plan_adv",
+    "coerce_plan",
+    "collection_check",
+    "comm_plan",
+    "commit_plan",
+    "community_budget",
+    "community_detect",
+    "compaction_plan",
+    "compare",
+    "compat_check",
+    "compile_budget",
+    "compiler_plan",
+    "complexity",
+    "component_adopt_plan",
+    "component_api_check",
+    "component_audit",
+    "component_bundle_budget",
+    "compress",
+    "computer_plan",
+    "concept_relate",
+    "concurrency_plan",
+    "config_check",
+    "config_resolve",
+    "config_review",
+    "config_validate",
+    "conformal_interval",
+    "conformer_plan",
+    "congestion_check",
+    "consensus_check",
+    "consent_check",
+    "constraint_budget",
+    "constraints",
+    "contact_budget",
+    "container_image_plan",
+    "contamination",
+    "contest_policy",
+    "context_budget",
+    "context_budget_plan",
+    "contract_audit",
+    "contract_plan",
+    "contract_risk_review",
+    "control_map",
+    "corpus_audit",
+    "corpus_plan",
+    "cost_estimate",
+    "course_plan",
+    "coverage_check",
+    "crack_budget",
+    "crack_plan",
+    "crash_triage",
+    "crawl_plan",
+    "credential_check",
+    "crm_plan",
+    "cron_check",
+    "cross_encode",
+    "crypto_plan",
+    "crypto_tls_plan",
+    "cspm_budget",
+    "cspm_plan",
+    "css_budget",
+    "css_plan",
+    "csv_profile",
+    "curl_build",
+    "curriculum",
+    "curriculum_map",
+    "curriculum_plan",
+    "cycle_check",
+    "dag",
+    "dag_check",
+    "dashboard_budget",
+    "dashboard_plan",
+    "data_reduction_plan",
+    "dataframe_scale_plan",
+    "dataset_audit",
+    "dataset_card",
+    "dataset_check",
+    "dataset_mix",
+    "db_budget",
+    "db_plan",
+    "db_schema_check",
+    "db_session_plan",
+    "dbc_check",
+    "dbres_budget",
+    "dbres_plan",
+    "dead_code",
+    "debate",
+    "debate_round",
+    "decision_table",
+    "decompose",
+    "dedup",
+    "dedup_plan",
+    "deliverability_check",
+    "delivery_plan",
+    "dep_graph",
+    "deploy_plan",
+    "descriptor_plan",
+    "design_plan",
+    "design_token_plan",
+    "desktop_plan",
+    "det_coverage_matrix",
+    "det_rule_check",
+    "det_rule_plan",
+    "det_test_budget",
+    "detect_threshold",
+    "detection_plan",
+    "detonation_plan",
+    "device_check",
+    "device_map",
+    "df_budget",
+    "df_plan",
+    "diagram_budget",
+    "diagram_plan",
+    "diagram_syntax_check",
+    "dialog_features",
+    "dicom_plan",
+    "did_budget",
+    "did_plan",
+    "difficulty_filter",
+    "disaster_budget",
+    "disaster_plan",
+    "discover",
+    "discover_structure",
+    "distmult",
+    "dns_budget",
+    "dns_plan",
+    "dns_privacy_check",
+    "doc_export_budget",
+    "doc_field_matrix",
+    "doc_plan",
+    "doc_site_plan",
+    "doc_structure_check",
+    "docs_check",
+    "docs_citation_matrix",
+    "docs_coverage_check",
+    "docs_index_plan",
+    "docs_plan",
+    "docs_site_matrix",
+    "doi_normalize",
+    "double_entry_check",
+    "drive_scenario",
+    "dsp_budget",
+    "dtype_check",
+    "dup_code",
+    "durable_exec_plan",
+    "duration_budget",
+    "eda_report",
+    "edit_plan",
+    "editor_budget",
+    "editor_plan",
+    "editor_plugin_check",
+    "edr_fleet_budget",
+    "edr_policy_plan",
+    "edr_telemetry_check",
+    "effect_estimate",
+    "egress_policy",
+    "embedding_plan",
+    "emotion_labels",
+    "emotion_lexicon",
+    "energy_budget",
+    "engagement_plan",
+    "engine_budget",
+    "engine_plan",
+    "engine_profile",
+    "enhance_plan",
+    "entity_plan",
+    "entity_risk_score",
+    "entropy_report",
+    "env_matrix",
+    "env_spec",
+    "ephemeris_check",
+    "episode_stats",
+    "erp_ledger_plan",
+    "escalation_plan",
+    "event_budget",
+    "event_plan",
+    "evolve",
+    "exec_plan",
+    "exemplars",
+    "exercise_plan",
+    "exploit_module_check",
+    "exploit_module_plan",
+    "exploit_opsec_budget",
+    "explore",
+    "explorer_plan",
+    "exposure_audit",
+    "exposure_score",
+    "extract_links",
+    "extract_plan",
+    "extract_text",
+    "extractor_check",
+    "faas_budget",
+    "faas_plan",
+    "face_pipeline_plan",
+    "factor_analysis",
+    "factscore",
+    "fallback_plan",
+    "fe_route_check",
+    "feature_plan",
+    "federation_check",
+    "fedi_budget",
+    "fedi_plan",
+    "fedi_protocol_check",
+    "feed_check",
+    "feed_parse",
+    "fhir_check",
+    "fidelity_check",
+    "field_coverage",
+    "file_watch_plan",
+    "fill_estimate",
+    "filter",
+    "filter_check",
+    "finding_triage",
+    "fitness_gate",
+    "fix_check",
+    "fix_latency_budget",
+    "fix_plan",
+    "fixture_check",
+    "fixture_plan",
+    "flag_plan",
+    "flight_plan",
+    "flight_sim_plan",
+    "flood_scenario",
+    "fmea_rpn",
+    "font_budget",
+    "font_check",
+    "footprint_plan",
+    "forcing_check",
+    "forecast_plan",
+    "forecast_verify",
+    "forgetting",
+    "form_check",
+    "format_plan",
+    "formula_check",
+    "fov_plan",
+    "frame_check",
+    "frontend_budget",
+    "frontend_plan",
+    "fs_check",
+    "funnel_analysis",
+    "fuzz_plan",
+    "fuzz_scope_plan",
+    "fw_board_plan",
+    "fw_firmware_check",
+    "fw_flash_budget",
+    "fw_pin_map",
+    "fx_convert",
+    "gae",
+    "game_scan",
+    "gas_budget",
+    "gas_plan",
+    "gate_policy",
+    "gateway_rate_plan",
+    "gemm_tiles",
+    "geofence_check",
+    "geojson_check",
+    "go_binary_budget",
+    "go_module_plan",
+    "go_service_check",
+    "got_ops",
+    "goweb_budget",
+    "goweb_plan",
+    "gql_query_cost",
+    "gql_schema_check",
+    "grade",
+    "gradebook_policy",
+    "grader_plan",
+    "graph_extract",
+    "graph_query",
+    "graph_stats",
+    "grib_plan",
+    "grid_budget",
+    "grid_plan",
+    "grpo",
+    "handler_check",
+    "handoff_plan",
+    "handover_plan",
+    "hardening_budget",
+    "hardening_check",
+    "hardening_plan",
+    "hash_check",
+    "hash_manifest",
+    "history_plan",
+    "history_search",
+    "hl7_parse",
+    "home_plan",
+    "home_scene_plan",
+    "honeypot_deploy_plan",
+    "honeypot_fleet_budget",
+    "honeypot_interaction_check",
+    "hook_plan",
+    "hotspot_report",
+    "html_clean",
+    "icon_budget",
+    "icon_check",
+    "icon_plan",
+    "id_check",
+    "il_estimate",
+    "image_plan",
+    "image_size_budget",
+    "imbalance_plan",
+    "import_order",
+    "index_plan",
+    "indexer_plan",
+    "inference_budget",
+    "injection_scan",
+    "insights",
+    "instance_budget",
+    "instructions",
+    "instrument_check",
+    "intake_check",
+    "integrity_check",
+    "invariant_plan",
+    "invoice_format",
+    "invoice_plan",
+    "ioc_extract",
+    "iot_budget",
+    "iq_check",
+    "ir_check",
+    "islands",
+    "iso20022_plan",
+    "iso_plan",
+    "isobus_plan",
+    "isolation_check",
+    "iteration_plan",
+    "itinerary_budget",
+    "jit_plan",
+    "jsbuild_budget",
+    "jsbuild_plan",
+    "json_query_plan",
+    "judge_calibrate",
+    "jvm_config_check",
+    "jvm_feature_matrix",
+    "jvm_heap_budget",
+    "jvm_plan",
+    "jvmweb_budget",
+    "jvmweb_plan",
+    "k8s_plan",
+    "kappa_check",
+    "kem_check",
+    "kernel_check",
+    "kernel_plan",
+    "keyframe_check",
+    "keyphrase_plan",
+    "kv_evict",
+    "kv_plan",
+    "l10n_plan",
+    "lab_budget",
+    "lab_deploy_plan",
+    "lab_matrix",
+    "lab_target_check",
+    "label_plan",
+    "language_check",
+    "late_chunk",
+    "latency_budget",
+    "lats_spec",
+    "launch_plan",
+    "layer_audit",
+    "layout_plan",
+    "lca_plan",
+    "leakage_check",
+    "ledger_balance",
+    "ledger_plan",
+    "ledger_post_plan",
+    "legal_doc_schema",
+    "legal_plan",
+    "library_plan",
+    "library_scan",
+    "lif",
+    "link_prediction",
+    "lint_plan",
+    "lip_sync_plan",
+    "list_hygiene",
+    "live_plan",
+    "llm_attack_matrix",
+    "llm_eval_budget",
+    "llm_guardrail_check",
+    "llm_redteam_plan",
+    "load_plan",
+    "loc_stats",
+    "locale_check",
+    "locale_matrix",
+    "log_parse",
+    "log_plan",
+    "logical_form",
+    "logit_lens",
+    "long_context_probe",
+    "lora_plan",
+    "loss",
+    "lp_metrics",
+    "lp_solve_plan",
+    "lsp_capabilities",
+    "lti_check",
+    "mail_auth_check",
+    "mail_budget",
+    "mail_plan",
+    "malware_budget",
+    "malware_plan",
+    "manifest_check",
+    "manybody_check",
+    "manybody_plan",
+    "map_budget",
+    "map_layer_plan",
+    "map_source_check",
+    "markup_check",
+    "mcp_args_plan",
+    "mcp_capability_check",
+    "mcp_config",
+    "mcp_gateway_plan",
+    "mcp_risk_review",
+    "mcp_route",
+    "mcp_tool_surface",
+    "mcts",
+    "md_ast_audit",
+    "md_budget",
+    "md_check",
+    "md_plan",
+    "md_render_plan",
+    "md_safety_check",
+    "md_system_check",
+    "media_api_check",
+    "media_api_plan",
+    "media_compat_matrix",
+    "media_plan",
+    "mesh_plan",
+    "mesh_quality",
+    "meta_batches",
+    "metadata_check",
+    "metadata_extract",
+    "metadata_match",
+    "metric_check",
+    "middleware_check",
+    "midi_check",
+    "midi_device_matrix",
+    "midi_plan",
+    "migration_check",
+    "miscweb_budget",
+    "miscweb_plan",
+    "mission_budget",
+    "mission_plan",
+    "ml_config_check",
+    "ml_memory_budget",
+    "ml_plan",
+    "moa_layers",
+    "mobile_budget",
+    "mobile_plan",
+    "mobileapp_budget",
+    "mobileapp_plan",
+    "mock_from_spec",
+    "mock_plan",
+    "model_card",
+    "model_check",
+    "model_quality_check",
+    "model_scan_plan",
+    "model_zoo_plan",
+    "module_map",
+    "moe_route",
+    "mol_check",
+    "monitor_budget",
+    "monitor_plan",
+    "motif_scan",
+    "mount_policy",
+    "mutation_plan",
+    "mutations",
+    "nars_revision",
+    "nars_truth",
+    "needle",
+    "node_health_plan",
+    "normalize",
+    "notation_check",
+    "notation_export_matrix",
+    "notebook_plan",
+    "notes_budget",
+    "notes_plan",
+    "notify_dedup_plan",
+    "nsm_pcap_budget",
+    "nsm_rule_check",
+    "nsm_rule_plan",
+    "nsm_sensor_matrix",
+    "object_budget",
+    "object_store_plan",
+    "obs_plan",
+    "ocr_budget",
+    "ocr_input_check",
+    "ocr_pipeline_plan",
+    "ocr_plan",
+    "ocr_throughput_budget",
+    "ode_solve",
+    "offload",
+    "onchain_agent_plan",
+    "ontology_check",
+    "opt_space",
+    "optimizer_step",
+    "oracle_plan",
+    "orchestration_check",
+    "order_budget",
+    "orm_budget",
+    "orm_plan",
+    "oscal_check",
+    "outlier_scan",
+    "page_diff",
+    "page_metadata",
+    "parallel_plan",
+    "param_count",
+    "pareto_front",
+    "parse",
+    "parse_plan",
+    "participation_check",
+    "partition_plan",
+    "partition_quality",
+    "patch_check",
+    "patch_plan",
+    "path_analysis",
+    "path_resolve",
+    "pattern_check",
+    "payload_budget",
+    "payload_check",
+    "payment_check",
+    "payment_rail_plan",
+    "payroll_plan",
+    "pddl_plan",
+    "pdf_budget",
+    "pdf_extract_plan",
+    "pdf_plan",
+    "pdf_probe",
+    "pdf_structure_check",
+    "pentest_budget",
+    "pentest_plan",
+    "performance_budget",
+    "phish_campaign_plan",
+    "phish_consent_check",
+    "phish_send_budget",
+    "photo_metadata_schema",
+    "photo_plan",
+    "photometry_plan",
+    "pipeline",
+    "pipeline_check",
+    "pipeline_plan",
+    "pipeline_resources",
+    "pivot_plan",
+    "pkg_budget",
+    "pkg_metadata_check",
+    "pkg_plan",
+    "plan",
+    "platform_check",
+    "playbook_check",
+    "playtime_stats",
+    "plugin_check",
+    "point_map_schema",
+    "policy_check",
+    "policy_gate",
+    "policy_matrix",
+    "portfolio_opt",
+    "portrait_plan",
+    "pose_plan",
+    "position_budget",
+    "postex_cleanup_budget",
+    "postex_plan",
+    "postex_privilege_check",
+    "power_budget",
+    "powerflow_check",
+    "ppr",
+    "pqc_budget",
+    "pqc_plan",
+    "pr_review",
+    "precision_plan",
+    "precond_plan",
+    "preference_audit",
+    "premise_chain",
+    "privacy_check",
+    "privacy_net_plan",
+    "probe",
+    "process_capability",
+    "profile",
+    "profile_export_plan",
+    "profile_plan",
+    "profile_table",
+    "program",
+    "progress_plan",
+    "project_scaffold_plan",
+    "prompt_diff",
+    "prompt_mutation",
+    "prompt_score",
+    "prompt_sections",
+    "proof_budget",
+    "proof_obligation_check",
+    "proof_plan",
+    "proof_size_plan",
+    "proof_state",
+    "property_check",
+    "property_plan",
+    "prose_lint",
+    "protocol_check",
+    "provenance_plan",
+    "proxy_plan",
+    "pyweb_budget",
+    "pyweb_plan",
+    "q_values",
+    "qc_thresholds",
+    "qchem_plan",
+    "qd",
+    "qos_profile",
+    "quality_rules",
+    "quant_plan",
+    "quantity_takeoff",
+    "quantum_backend_matrix",
+    "qubit_budget",
+    "query_cost",
+    "query_plan_check",
+    "query_plan_cli",
+    "query_safety_check",
+    "queue_check",
+    "queue_plan",
+    "queue_stats",
+    "quic_budget",
+    "quiet_hours",
+    "quiet_place",
+    "quota_budget",
+    "rack_check",
+    "radio_plan",
+    "range_plan",
+    "rank",
+    "rank_map",
+    "raptor",
+    "rate_limit_plan",
+    "rbac_check",
+    "rc_check",
+    "re_binary_check",
+    "re_budget",
+    "re_session_plan",
+    "rec_feature_matrix",
+    "rec_plan",
+    "rec_quality_check",
+    "rec_serving_budget",
+    "recall_estimate",
+    "reconciliation",
+    "recurrent",
+    "refine",
+    "reflect",
+    "refs",
+    "refute_estimate",
+    "relabel",
+    "release_plan",
+    "render_budget",
+    "render_budget_3d",
+    "render_plan",
+    "replay_plan",
+    "repo_map",
+    "report",
+    "report_budget",
+    "report_plan",
+    "report_schema_check",
+    "repro_build_plan",
+    "repro_check",
+    "reproject_plan",
+    "request_check",
+    "request_plan",
+    "resolver_budget",
+    "resolver_plan",
+    "response_audit",
+    "result_match",
+    "result_normalize",
+    "retention_estimate",
+    "retention_policy",
+    "retry_policy",
+    "reward_hack",
+    "reward_score",
+    "reward_shape",
+    "rewoo",
+    "rewrite_plan",
+    "rfid_budget",
+    "rfid_plan",
+    "risk_check",
+    "risk_coverage",
+    "risk_metrics",
+    "rl_recipe",
+    "rna_quant_plan",
+    "roa_check",
+    "robots_parse",
+    "robustness_check",
+    "role_plan",
+    "rollback_plan",
+    "rollout",
+    "rollout_check",
+    "rollout_pct",
+    "roofline",
+    "roofline_check",
+    "rope",
+    "ros_graph_plan",
+    "roster_plan",
+    "route",
+    "route_budget",
+    "route_check",
+    "route_model",
+    "routine",
+    "routines",
+    "rpc_policy",
+    "rpki_budget",
+    "rpki_plan",
+    "rtc_codec_matrix",
+    "rtc_plan",
+    "rte_command_matrix",
+    "rte_payload_budget",
+    "rte_plan",
+    "rte_schema_check",
+    "rubric_plan",
+    "rubyp_budget",
+    "rubyp_plan",
+    "rul_estimate",
+    "rule_check",
+    "rule_eval",
+    "rule_map",
+    "rule_match",
+    "runner_budget",
+    "runner_matrix",
+    "runtime_budget",
+    "rust_build_budget",
+    "rust_crate_plan",
+    "rust_feature_check",
+    "rustweb_budget",
+    "rustweb_plan",
+    "sae",
+    "saga_plan",
+    "sample_check",
+    "sample_matrix",
+    "sample_plan",
+    "sanctions_match",
+    "sandbox_budget",
+    "sandbox_isolation_check",
+    "sandbox_plan",
+    "sandbox_sample_plan",
+    "sast_scan",
+    "sat_budget",
+    "save_backup_plan",
+    "sbom_plan",
+    "scada_plan",
+    "scaffold_plan",
+    "scaling_model",
+    "scan_scope_check",
+    "scenario_plan",
+    "scene_graph_plan",
+    "scene_plan",
+    "scene_split",
+    "scf_budget",
+    "schedule_plan",
+    "schema_check",
+    "schema_compat_check",
+    "schema_design",
+    "schema_diff_plan",
+    "schema_map",
+    "schema_migration_plan",
+    "science_compute_budget",
+    "science_config_check",
+    "science_pipeline_plan",
+    "score",
+    "score_plan",
+    "scrna_plan",
+    "sdk_plan",
+    "sdr",
+    "sdr_budget",
+    "sdr_overlap",
+    "sdr_plan",
+    "se_index_budget",
+    "se_index_check",
+    "se_index_plan",
+    "se_query_matrix",
+    "search_loop",
+    "search_plan",
+    "search_space",
+    "secret_plan",
+    "secret_rotation_budget",
+    "secret_rules",
+    "secret_scan",
+    "section_score",
+    "sediment_budget",
+    "segmentation_plan",
+    "selector_check",
+    "selector_strategy",
+    "sem_entropy",
+    "semver_bump",
+    "send_budget",
+    "sensor_fusion_plan",
+    "sentiment_plan",
+    "seq_qc_plan",
+    "sequence_model_plan",
+    "serde_plan",
+    "serial_plan",
+    "serp_parse",
+    "serve_budget",
+    "serve_plan",
+    "service_catalog",
+    "service_check",
+    "session_budget",
+    "session_plan",
+    "settlement_budget",
+    "settlement_plan",
+    "setup_plan",
+    "sfu_budget",
+    "shacl_check",
+    "sheet_plan",
+    "shell_budget",
+    "shell_plan",
+    "shell_render",
+    "shop_plan",
+    "siem_ingest_budget",
+    "siem_parse_check",
+    "siem_retention_matrix",
+    "siem_source_plan",
+    "sign_plan",
+    "signal_plan",
+    "signal_wait_plan",
+    "sim_experiment",
+    "sim_plan",
+    "sitemap_parse",
+    "skill_manifest_check",
+    "skill_matrix",
+    "skill_plan",
+    "skill_token_budget",
+    "skills",
+    "sla_breach",
+    "slo_load_check",
+    "slo_plan",
+    "smiles_stats",
+    "snapshot_policy",
+    "sobol_index",
+    "social_search_plan",
+    "society_step",
+    "solver_pick",
+    "solver_plan",
+    "sparql",
+    "sparql_plan",
+    "sparsity",
+    "sparsity_check",
+    "spc_chart",
+    "spec_diff",
+    "spec_lint",
+    "spec_parse",
+    "spec_plan",
+    "spectra_plan",
+    "speculative",
+    "speech_audio_check",
+    "spell_plan",
+    "spell_scan",
+    "spike_encode",
+    "splat_budget",
+    "spray_plan",
+    "srs_schedule",
+    "sso_plan",
+    "stability_check",
+    "star_filter",
+    "stat_plan",
+    "station_qc",
+    "status_page_plan",
+    "stdp",
+    "stealth_check",
+    "stem_plan",
+    "stock_plan",
+    "storage_budget",
+    "storage_chain_plan",
+    "storage_plan",
+    "store_budget",
+    "store_catalog_check",
+    "store_plan",
+    "structure_plan",
+    "study_plan",
+    "suite_plan",
+    "surrogate_plan",
+    "swap_quote",
+    "symbol_index",
+    "symbolic_plan",
+    "symbolic_regress",
+    "symbolic_solve",
+    "sync_budget",
+    "synth_plan",
+    "synthesize",
+    "syscall_plan",
+    "table_clean",
+    "table_design",
+    "table_plan",
+    "table_transform_plan",
+    "table_ui_plan",
+    "tag_check",
+    "tag_plan",
+    "taint_plan",
+    "talking_head_plan",
+    "task_queue_plan",
+    "tax_calc",
+    "team_select",
+    "template",
+    "template_plan",
+    "template_safety_audit",
+    "template_var_plan",
+    "temporal",
+    "terminology_map",
+    "test_plan",
+    "testcase_plan",
+    "testtime_budget",
+    "textual_gradient",
+    "tf_module_plan",
+    "tf_plan_review",
+    "tf_state_budget",
+    "tf_tree_check",
+    "tf_var_matrix",
+    "theme_contrast_check",
+    "throughput_plan",
+    "ti_feed_plan",
+    "ti_object_check",
+    "ti_retention_budget",
+    "ti_sharing_matrix",
+    "ticket_budget",
+    "tile_index",
+    "tiling_plan",
+    "time_plan",
+    "timeline_check",
+    "timeline_merge",
+    "timestep_check",
+    "tls_budget",
+    "tls_check",
+    "tls_plan",
+    "token_audit",
+    "token_check",
+    "tool_place",
+    "tool_schema",
+    "toolchain_plan",
+    "topic_plan",
+    "topology_plan",
+    "tot",
+    "tot_levels",
+    "trace_budget",
+    "track_plan",
+    "tracking_plan",
+    "train_plan",
+    "trajectory_rank",
+    "transaction_monitor",
+    "transcode_plan",
+    "transcript_plan",
+    "transe",
+    "transport_plan",
+    "trip_plan",
+    "truthful",
+    "ts_features",
+    "tts_plan",
+    "tui_plan",
+    "tunnel_budget",
+    "tunnel_check",
+    "tunnel_plan",
+    "turn_budget",
+    "tx_plan",
+    "type_map",
+    "type_plan",
+    "type_review",
+    "tz_check",
+    "ui_budget",
+    "ui_plan",
+    "units_check",
+    "unused_dep",
+    "update_plan",
+    "usage_rating",
+    "username_check",
+    "variant_assign",
+    "variant_calling_plan",
+    "vault_check",
+    "vault_plan",
+    "vc_budget",
+    "vc_plan",
+    "vector_budget",
+    "vector_plan",
+    "version_resolve",
+    "vibration_features",
+    "vision_budget",
+    "visual_diff_check",
+    "visual_plan",
+    "viz_check",
+    "viz_plan",
+    "voice_asr_plan",
+    "voice_assistant_plan",
+    "voice_tts_plan",
+    "vote",
+    "vuln_finding_check",
+    "vuln_match",
+    "vuln_scan_plan",
+    "vuln_scope_matrix",
+    "vuln_sla_budget",
+    "waf_budget",
+    "waf_deploy_plan",
+    "waf_plan",
+    "wakeword_plan",
+    "wallet_plan",
+    "warc_plan",
+    "watch_plan",
+    "web_budget",
+    "web_plan",
+    "wer_budget",
+    "wifi_budget",
+    "wifi_plan",
+    "wiki_budget",
+    "wiki_plan",
+    "window_map",
+    "window_stats",
+    "wordlist_budget",
+    "wordlist_plan",
+    "workflow_plan",
+    "yaml_risk_check",
+    "zk_budget",
+    "zk_plan",
+    "zone_check"
+   ],
+   "pending": [],
+   "tables": [
+    "test_empire_semantics",
+    "test_empire_semantics_batch",
+    "test_empire_semantics_547",
+    "test_empire_semantics_905",
+    "test_empire_semantics_650c",
+    "test_empire_semantics_920",
+    "auto_contract"
+   ]
+  }
+ },
+ "tools": {
+  "empire_tools": 20828,
+  "meta_tools": [
+   "empire_route",
+   "empire_catalog",
+   "empire_plan",
+   "empire_status"
+  ],
+  "pipelines": 11
+ },
+ "licences": {
+  "verified": 16521,
+  "total": 20823,
+  "breakdown": {
+   "MIT": 8580,
+   "Apache-2.0": 4872,
+   "unverified": 2850,
+   "NOASSERTION": 1088,
+   "GPL-3.0": 889,
+   "AGPL-3.0": 854,
+   "BSD-3-Clause": 599,
+   "GPL-2.0": 289,
+   "BSD-2-Clause": 187,
+   "MPL-2.0": 145,
+   "CC0-1.0": 142,
+   "LGPL-3.0": 85,
+   "LGPL-2.1": 69,
+   "CC-BY-4.0": 55,
+   "ISC": 23,
+   "EPL-2.0": 21,
+   "MIT-0": 21,
+   "CC-BY-SA-4.0": 16,
+   "Unlicense": 15,
+   "EUPL-1.2": 5,
+   "MulanPSL-2.0": 3,
+   "EPL-1.0": 3,
+   "0BSD": 3,
+   "BSD-3-Clause-Clear": 2,
+   "OSL-3.0": 1,
+   "UPL-1.0": 1,
+   "PostgreSQL": 1,
+   "Zlib": 1,
+   "Artistic-2.0": 1,
+   "LicenseRef-EmailEngine-3.1": 1,
+   "AGPL": 1
+  },
+  "unverified_rows": [
+   "iiis-ai/cumulative-reasoning",
+   "AGI-Edgerunners/Plan-and-Solve-Prompting",
+   "SwiftSage/SwiftSage",
+   "ltzheng/Synapse",
+   "allenai/clin",
+   "ysymyth/awesome-language-agents",
+   "composable-models/llm_multiagent_debate",
+   "GAIR-NLP/O1-Journey",
+   "WooooDyy/LLM-Agent-Paper-List",
+   "mbzuai-oryx/Awesome-LLM-Post-training",
+   "BytedTsinghua-SIA/DAPO",
+   "GAIR-NLP/ToRL",
+   "QwenLM/ProcessBench",
+   "TIGER-AI-Lab/MAmmoTH",
+   "GAIR-NLP/LIMO",
+   "bespokelabs/curator",
+   "SkyworkAI/Skywork-Reward",
+   "nlpxucan/WizardLM",
+   "THUDM/AgentTuning",
+   "QwenLM/Qwen3",
+   "QwenLM/Qwen2.5-Math",
+   "QwenLM/Qwen2.5-Coder",
+   "deepseek-ai/DeepSeek-Math",
+   "deepseek-ai/DeepSeek-Prover-V2",
+   "deepseek-ai/DeepSeek-Coder-V2",
+   "deepseek-ai/DeepSeek-V2",
+   "deepseek-ai/DeepSeek-MoE",
+   "MoonshotAI/Kimi-k1.5",
+   "facebookresearch/blt",
+   "XueFuzhao/OpenMoE",
+   "google/flax",
+   "NVlabs/DoRA",
+   "kvcache-ai/Mooncake",
+   "FMInference/H2O",
+   "agiresearch/AIOS",
+   "agiresearch/Cerebrum",
+   "IDEA-FinAI/ToG",
+   "HuskyInSalt/CRAG",
+   "thunlp/OpenKE",
+   "allenai/comet-atomic-2020",
+   "dbpedia/extraction-framework",
+   "Cranial-XIX/llm-pddl",
+   "minerllabs/minerl",
+   "CraftJarvis/JARVIS-1",
+   "OpenGVLab/GITM",
+   "facebookresearch/nle",
+   "google-research/seed_rl",
+   "uber-research/go-explore",
+   "openai/random-network-distillation",
+   "hardmaru/WorldModelsExperiments"
+  ]
+ },
+ "links": {
+  "ok": 19600,
+  "missing": 155,
+  "other": {
+   "unknown": 183,
+   "redirect": 57,
+   "unchecked": 506,
+   "None": 3,
+   "archived": 193,
+   "metadata-only": 115,
+   "unconfirmed": 11
+  },
+  "missing_rows": [
+   "QwenLM/Qwen3",
+   "FLAIROx/JaxMARL",
+   "etched-ai/open-oasis",
+   "sierra-research/tau2-bench",
+   "SalesforceAIResearch/CRMArena",
+   "modelscope/evalscope",
+   "hegelai/prompttools",
+   "rspeer/python-ftfy",
+   "avian2/unidecode",
+   "jfilter/clean-text",
+   "fxsjy/jieba",
+   "marian-nmt/marian-dev",
+   "aboSamoor/polyglot",
+   "clips/pattern",
+   "qdrant/fastembed",
+   "huggingface/text-embeddings-inference",
+   "AnswerDotAI/ModernBERT",
+   "castorini/rank_llm",
+   "McGill-NLP/LLM2Vec",
+   "castorini/pyserini"
+  ]
+ },
+ "domains": {
+  "3d-cad": {
+   "count": 42,
+   "examples": [
+    "assimp/assimp",
+    "cadquery/cadquery",
+    "cgal/cgal"
+   ]
+  },
+  "3d-reconstruction": {
+   "count": 27,
+   "examples": [
+    "cloudcompare/cloudcompare",
+    "cnr-isti-vclab/meshlab",
+    "openmvg/openmvg"
+   ]
+  },
+  "accounting": {
+   "count": 32,
+   "examples": [
+    "simonmichael/hledger",
+    "crater-invoice/crater",
+    "frontaccountingerp/fa"
+   ]
+  },
+  "active-directory-attack": {
+   "count": 22,
+   "examples": [
+    "SpecterOps/BloodHound-Legacy",
+    "dirkjanm/BloodHound.py",
+    "ly4k/Certipy"
+   ]
+  },
+  "adtech": {
+   "count": 9,
+   "examples": [
+    "facebook/facebook-python-business-sdk",
+    "googleads/google-ads-python",
+    "prebid/Prebid.js"
+   ]
+  },
+  "adversarial-ml": {
+   "count": 27,
+   "examples": [
+    "Azure/PyRIT",
+    "OWASP/www-project-top-10-for-large-language-model-applications",
+    "mitre-atlas/atlas-data"
+   ]
+  },
+  "affect-speech": {
+   "count": 1,
+   "examples": [
+    "declare-lab/MELD"
+   ]
+  },
+  "agent-architecture": {
+   "count": 3464,
+   "examples": [
+    "catid/self-discover",
+    "SwiftSage/SwiftSage",
+    "ltzheng/Synapse"
+   ]
+  },
+  "agent-economy": {
+   "count": 9,
+   "examples": [
+    "elizaOS/eliza",
+    "goat-sdk/goat",
+    "sendaifun/solana-agent-kit"
+   ]
+  },
+  "agent-harness": {
+   "count": 117,
+   "examples": [
+    "OpenAutoCoder/Agentless",
+    "AutoCodeRoverSG/auto-code-rover",
+    "aorwall/moatless-tools"
+   ]
+  },
+  "agent-sdk": {
+   "count": 476,
+   "examples": [
+    "letta-ai/letta",
+    "0xPlaygrounds/rig",
+    "kyegomez/swarms"
+   ]
+  },
+  "agent-skills": {
+   "count": 157,
+   "examples": [
+    "iflytek/skillhub",
+    "mcncarl/yichen-skills",
+    "coleam00/excalidraw-diagram-skill"
+   ]
+  },
+  "agent-society": {
+   "count": 593,
+   "examples": [
+    "joonspk-research/generative_agents",
+    "a16z-infra/ai-town",
+    "py499372727/AgentSims"
+   ]
+  },
+  "agent-workflow": {
+   "count": 54,
+   "examples": [
+    "bmad-code-org/BMAD-METHOD",
+    "Fission-AI/OpenSpec",
+    "eyaltoledano/claude-task-master"
+   ]
+  },
+  "ai-gateway": {
+   "count": 19,
+   "examples": [
+    "looplj/axonhub",
+    "AgnesAI-Labs/AgnesAI-Models",
+    "IBM/mcp-context-forge"
+   ]
+  },
+  "aml-kyc": {
+   "count": 4,
+   "examples": [
+    "opensanctions/opensanctions",
+    "casdoor/casdoor",
+    "ory/kratos"
+   ]
+  },
+  "analytics": {
+   "count": 30,
+   "examples": [
+    "googleanalytics/google-analytics-mcp",
+    "rudderlabs/rudder-server",
+    "microsoft/clarity"
+   ]
+  },
+  "anomaly-detection": {
+   "count": 6,
+   "examples": [
+    "linkedin/luminol",
+    "online-ml/river",
+    "SeldonIO/alibi-detect"
+   ]
+  },
+  "api-codegen": {
+   "count": 18,
+   "examples": [
+    "scalar/scalar",
+    "fern-api/fern",
+    "microsoft/kiota"
+   ]
+  },
+  "api-contract": {
+   "count": 14,
+   "examples": [
+    "schemathesis/schemathesis",
+    "mockoon/mockoon",
+    "wiremock/wiremock"
+   ]
+  },
+  "api-spec": {
+   "count": 17,
+   "examples": [
+    "OpenAPITools/openapi-generator",
+    "Redocly/redoc",
+    "stoplightio/spectral"
+   ]
+  },
+  "app-testing": {
+   "count": 3,
+   "examples": [
+    "pierridotite/mobile-agent-testers",
+    "testing-library/react-testing-library",
+    "vuejs/test-utils"
+   ]
+  },
+  "architecture": {
+   "count": 29,
+   "examples": [
+    "SamsungSAILMontreal/TinyRecursiveModels",
+    "facebookresearch/coconut",
+    "facebookresearch/large_concept_model"
+   ]
+  },
+  "asr-speech": {
+   "count": 23,
+   "examples": [
+    "SYSTRAN/faster-whisper",
+    "m-bain/whisperX",
+    "kaldi-asr/kaldi"
+   ]
+  },
+  "assessment-tool": {
+   "count": 16,
+   "examples": [
+    "ucbds-infra/otter-grader",
+    "autolab/Autolab",
+    "DOMjudge/domjudge"
+   ]
+  },
+  "astro-science": {
+   "count": 30,
+   "examples": [
+    "andrewannex/spiceypy",
+    "openspace/openspace",
+    "kpeeters/cadabra2"
+   ]
+  },
+  "astronomy": {
+   "count": 16,
+   "examples": [
+    "healpy/healpy",
+    "root-project/root",
+    "pleiszenburg/hapsira"
+   ]
+  },
+  "async-runtime": {
+   "count": 9,
+   "examples": [
+    "mahmoud/boltons",
+    "python-pendulum/pendulum",
+    "tqdm/tqdm"
+   ]
+  },
+  "attack-surface": {
+   "count": 43,
+   "examples": [
+    "projectdiscovery/httpx",
+    "projectdiscovery/katana",
+    "projectdiscovery/naabu"
+   ]
+  },
+  "audio": {
+   "count": 15,
+   "examples": [
+    "jiaaro/pydub",
+    "pytorch/audio",
+    "deezer/spleeter"
+   ]
+  },
+  "audio-analysis": {
+   "count": 8,
+   "examples": [
+    "aubio/aubio",
+    "c4dm/vamp-plugins",
+    "sonic-visualiser/sonic-annotator"
+   ]
+  },
+  "automotive-can": {
+   "count": 18,
+   "examples": [
+    "eclipse-kuksa/kuksa-databroker",
+    "bassmaster187/teslalogger",
+    "teslamate-org/teslamate"
+   ]
+  },
+  "autonomy-stack": {
+   "count": 35,
+   "examples": [
+    "woven-planet/l5kit",
+    "NREL/OpenStudio",
+    "ardupilot/missionplanner"
+   ]
+  },
+  "baas-cms": {
+   "count": 64,
+   "examples": [
+    "drupal/drupal",
+    "wordpress/wordpress",
+    "admidio/admidio"
+   ]
+  },
+  "backup-storage": {
+   "count": 10,
+   "examples": [
+    "syncthing/syncthing",
+    "restic/restic",
+    "borgbackup/borg"
+   ]
+  },
+  "benchmark": {
+   "count": 864,
+   "examples": [
+    "huggingface/Math-Verify",
+    "openai/prm800k",
+    "QwenLM/ProcessBench"
+   ]
+  },
+  "bi-analytics": {
+   "count": 19,
+   "examples": [
+    "cube-js/cube",
+    "metabase/metabase",
+    "apache/superset"
+   ]
+  },
+  "bim-plm": {
+   "count": 6,
+   "examples": [
+    "openPLM/openplm",
+    "IfcOpenShell/IfcOpenShell",
+    "opensourceBIM/BIMserver"
+   ]
+  },
+  "binary-exploitation": {
+   "count": 2,
+   "examples": [
+    "sashs/Ropper",
+    "david942j/one_gadget"
+   ]
+  },
+  "bioinformatics": {
+   "count": 55,
+   "examples": [
+    "samtools/samtools",
+    "samtools/bcftools",
+    "samtools/htslib"
+   ]
+  },
+  "blockchain-defi": {
+   "count": 17,
+   "examples": [
+    "paritytech/ink",
+    "ProjectOpenSea/seaport",
+    "curvefi/curve-contract"
+   ]
+  },
+  "browser-automation": {
+   "count": 75,
+   "examples": [
+    "apify/fingerprint-suite",
+    "berstend/puppeteer-extra",
+    "cdpdriver/zendriver"
+   ]
+  },
+  "build-package": {
+   "count": 22,
+   "examples": [
+    "tuist/tuist",
+    "microsoft/apm",
+    "midday-ai/packrun"
+   ]
+  },
+  "c2-framework": {
+   "count": 1,
+   "examples": [
+    "jm33-m0/emp3r0r"
+   ]
+  },
+  "carbon-sustainability": {
+   "count": 11,
+   "examples": [
+    "cloud-carbon-footprint/cloud-carbon-footprint",
+    "mlco2/codecarbon",
+    "hubblo-org/scaphandre"
+   ]
+  },
+  "catalog-registry": {
+   "count": 46,
+   "examples": [
+    "AgenticResourceRegistry/AgenticResourceRegistry",
+    "davepoon/buildwithclaude",
+    "public-apis/public-apis"
+   ]
+  },
+  "causal-inference": {
+   "count": 7,
+   "examples": [
+    "py-why/causal-learn",
+    "jakobrunge/tigramite",
+    "google/CausalImpact"
+   ]
+  },
+  "cdn": {
+   "count": 8,
+   "examples": [
+    "varnishcache/varnish-cache",
+    "nginx/nginx",
+    "openresty/openresty"
+   ]
+  },
+  "cfd": {
+   "count": 7,
+   "examples": [
+    "OpenMDAO/OpenMDAO",
+    "OpenFOAM/OpenFOAM-dev",
+    "su2code/SU2"
+   ]
+  },
+  "chain-client": {
+   "count": 14,
+   "examples": [
+    "solana-labs/solana-web3.js",
+    "coral-xyz/anchor",
+    "Uniswap/v3-core"
+   ]
+  },
+  "chain-node": {
+   "count": 11,
+   "examples": [
+    "bitcoin/bitcoin",
+    "lightningnetwork/lnd",
+    "ethereum/go-ethereum"
+   ]
+  },
+  "chain-platform": {
+   "count": 14,
+   "examples": [
+    "hyperledger/fabric",
+    "hyperledger/besu",
+    "smartcontractkit/chainlink"
+   ]
+  },
+  "chain-security": {
+   "count": 6,
+   "examples": [
+    "crytic/slither",
+    "crytic/echidna",
+    "Consensys/mythril"
+   ]
+  },
+  "chat-fediverse": {
+   "count": 11,
+   "examples": [
+    "prosody/prosody",
+    "processone/ejabberd",
+    "ngircd/ngircd"
+   ]
+  },
+  "cheminformatics": {
+   "count": 5,
+   "examples": [
+    "rdkit/rdkit",
+    "pybel/pybel",
+    "cinfony/cinfony"
+   ]
+  },
+  "ci-provisioning": {
+   "count": 12,
+   "examples": [
+    "gocd/gocd",
+    "spinnaker/spinnaker",
+    "fluxcd/flagger"
+   ]
+  },
+  "cicd-pipeline": {
+   "count": 59,
+   "examples": [
+    "PipedreamHQ/pipedream",
+    "StackStorm/st2",
+    "semaphoreui/semaphore"
+   ]
+  },
+  "civic-tech": {
+   "count": 81,
+   "examples": [
+    "facebook/Rapid",
+    "OCHA-DAP/hdx-ckan",
+    "cenpy-devs/cenpy"
+   ]
+  },
+  "clinical-informatics": {
+   "count": 55,
+   "examples": [
+    "bahmni/bahmni-docker",
+    "bonsai-rx/bonsai",
+    "childmindinstitute/mindlogger-app"
+   ]
+  },
+  "cloud-sdk": {
+   "count": 36,
+   "examples": [
+    "aws/agent-toolkit-for-aws",
+    "awslabs/agentcore-samples",
+    "aws/aws-cli"
+   ]
+  },
+  "cloud-security": {
+   "count": 31,
+   "examples": [
+    "wazuh/wazuh-dashboard",
+    "wazuh/wazuh-ruleset",
+    "prowler-cloud/prowler"
+   ]
+  },
+  "cloud-storage": {
+   "count": 23,
+   "examples": [
+    "azure/azure-sdk-for-python",
+    "firebase/firebase-admin-python",
+    "iterative/pydrive2"
+   ]
+  },
+  "coastal-hydro": {
+   "count": 9,
+   "examples": [
+    "ec-jrc/lisflood-code",
+    "nhm-usgs/prms",
+    "uw-hydro/vic"
+   ]
+  },
+  "code-intel": {
+   "count": 43,
+   "examples": [
+    "ast-grep/ast-grep",
+    "comby-tools/comby",
+    "openrewrite/rewrite"
+   ]
+  },
+  "code-quality": {
+   "count": 58,
+   "examples": [
+    "facebook/pyrefly",
+    "astral-sh/ty",
+    "DetachHead/basedpyright"
+   ]
+  },
+  "codec": {
+   "count": 13,
+   "examples": [
+    "heartleo/zlib",
+    "mozilla/aom",
+    "AOMediaCodec/SVT-AV1"
+   ]
+  },
+  "compiler": {
+   "count": 41,
+   "examples": [
+    "antlr/antlr4",
+    "assemblyscript/assemblyscript",
+    "bellard/quickjs"
+   ]
+  },
+  "compliance-audit": {
+   "count": 10,
+   "examples": [
+    "inspec/inspec",
+    "ComplianceAsCode/content",
+    "usnistgov/OSCAL"
+   ]
+  },
+  "compute-accel": {
+   "count": 45,
+   "examples": [
+    "numba/numba",
+    "cython/cython",
+    "cupy/cupy"
+   ]
+  },
+  "computer-use": {
+   "count": 29,
+   "examples": [
+    "walidboulanouar/freefall",
+    "kuafuai/andee",
+    "yuruotong1/autoMate"
+   ]
+  },
+  "config-cli": {
+   "count": 75,
+   "examples": [
+    "theskumar/python-dotenv",
+    "dynaconf/dynaconf",
+    "facebookresearch/hydra"
+   ]
+  },
+  "config-format": {
+   "count": 6,
+   "examples": [
+    "yaml/pyyaml",
+    "nodeca/js-yaml",
+    "adenvt/gronx"
+   ]
+  },
+  "container-build": {
+   "count": 35,
+   "examples": [
+    "dagger/dagger",
+    "railwayapp/nixpacks",
+    "buildpacks/pack"
+   ]
+  },
+  "crm-helpdesk": {
+   "count": 29,
+   "examples": [
+    "asana/python-asana",
+    "atlassian-api/atlassian-python-api",
+    "hubspot/hubspot-api-python"
+   ]
+  },
+  "crypto-lib": {
+   "count": 26,
+   "examples": [
+    "openssl/openssl",
+    "libressl/portable",
+    "google/boringssl"
+   ]
+  },
+  "css-framework": {
+   "count": 9,
+   "examples": [
+    "primefaces/primeng",
+    "quasarframework/quasar",
+    "jgthms/bulma"
+   ]
+  },
+  "dashboard-app": {
+   "count": 12,
+   "examples": [
+    "nasa/openmct",
+    "activitywatch/aw-webui",
+    "athul/waka-readme"
+   ]
+  },
+  "data-cli": {
+   "count": 25,
+   "examples": [
+    "itchyny/gojq",
+    "01mf02/jaq",
+    "mikefarah/yq"
+   ]
+  },
+  "data-platform": {
+   "count": 140,
+   "examples": [
+    "dbt-labs/dbt-core",
+    "great-expectations/great_expectations",
+    "TobikoData/sqlmesh"
+   ]
+  },
+  "data-profiling": {
+   "count": 24,
+   "examples": [
+    "ydataai/ydata-profiling",
+    "fbdesignpro/sweetviz",
+    "man-group/dtale"
+   ]
+  },
+  "data-synthesis": {
+   "count": 51,
+   "examples": [
+    "magpie-align/magpie",
+    "modelscope/data-juicer",
+    "mlfoundations/dclm"
+   ]
+  },
+  "data-validation": {
+   "count": 35,
+   "examples": [
+    "unionai-oss/pandera",
+    "frictionlessdata/frictionless-py",
+    "pyeve/cerberus"
+   ]
+  },
+  "data-viz": {
+   "count": 20,
+   "examples": [
+    "microsoft/flint-chart",
+    "antvis/mcp-server-chart",
+    "britecharts/britecharts"
+   ]
+  },
+  "database": {
+   "count": 126,
+   "examples": [
+    "benbjohnson/litestream",
+    "canonical/dqlite",
+    "databendlabs/openraft"
+   ]
+  },
+  "database-cli": {
+   "count": 12,
+   "examples": [
+    "dbcli/pgcli",
+    "dbcli/mycli",
+    "dbcli/litecli"
+   ]
+  },
+  "database-research": {
+   "count": 7,
+   "examples": [
+    "mit-pdos/noria",
+    "MonetDB/MonetDB",
+    "cmu-db/noisepage"
+   ]
+  },
+  "dataframe": {
+   "count": 4,
+   "examples": [
+    "pandas-dev/pandas",
+    "numpy/numpy",
+    "scipy/scipy"
+   ]
+  },
+  "datasets": {
+   "count": 60,
+   "examples": [
+    "Kaggle/kaggle-api",
+    "openml/openml-python",
+    "awesomedata/awesome-public-datasets"
+   ]
+  },
+  "dataviz": {
+   "count": 60,
+   "examples": [
+    "bokeh/bokeh",
+    "mwaskom/seaborn",
+    "holoviz/panel"
+   ]
+  },
+  "datetime": {
+   "count": 24,
+   "examples": [
+    "stub42/pytz",
+    "arrow-py/arrow",
+    "sdispater/pendulum"
+   ]
+  },
+  "daw-audio": {
+   "count": 30,
+   "examples": [
+    "ahujasid/ableton-mcp",
+    "zrythm/zrythm",
+    "tedfelix/rosegarden"
+   ]
+  },
+  "defi-protocol": {
+   "count": 3,
+   "examples": [
+    "Uniswap/v3-sdk",
+    "ethereum-optimism/optimism",
+    "OffchainLabs/nitro"
+   ]
+  },
+  "dependency-graph": {
+   "count": 9,
+   "examples": [
+    "fpgmaas/deptry",
+    "tox-dev/pipdeptree",
+    "pahen/madge"
+   ]
+  },
+  "design-system": {
+   "count": 46,
+   "examples": [
+    "lucide-icons/lucide",
+    "tabler/tabler-icons",
+    "tailwindlabs/heroicons"
+   ]
+  },
+  "desktop-app": {
+   "count": 69,
+   "examples": [
+    "facebook/flipper",
+    "activitywatch/activitywatch",
+    "amitmerchant1990/pomolectron"
+   ]
+  },
+  "desktop-automation": {
+   "count": 25,
+   "examples": [
+    "openatx/uiautomator2",
+    "rikkaapps/shizuku",
+    "waydroid/waydroid"
+   ]
+  },
+  "detection-engineering": {
+   "count": 18,
+   "examples": [
+    "Yara-Rules/rules",
+    "OTRF/ThreatHunter-Playbook",
+    "SigmaHQ/sigma-cli"
+   ]
+  },
+  "dev-toolchain": {
+   "count": 110,
+   "examples": [
+    "starship/starship",
+    "atuinsh/atuin",
+    "direnv/direnv"
+   ]
+  },
+  "dfir-forensics": {
+   "count": 82,
+   "examples": [
+    "WithSecureLabs/chainsaw",
+    "Yamato-Security/hayabusa",
+    "fox-it/dissect"
+   ]
+  },
+  "diagramming": {
+   "count": 27,
+   "examples": [
+    "b310-digital/teammapper",
+    "plantuml/plantuml",
+    "graphviz/graphviz"
+   ]
+  },
+  "did-vc": {
+   "count": 7,
+   "examples": [
+    "w3c/did-core",
+    "decentralized-identity/universal-resolver",
+    "decentralized-identity/veramo"
+   ]
+  },
+  "disaster-response": {
+   "count": 9,
+   "examples": [
+    "c-h-david/rapid",
+    "firemodels/fds",
+    "openwfm/wrf-sfire"
+   ]
+  },
+  "dns-proxy": {
+   "count": 21,
+   "examples": [
+    "pi-hole/pi-hole",
+    "AdguardTeam/AdGuardHome",
+    "NginxProxyManager/nginx-proxy-manager"
+   ]
+  },
+  "dns-server": {
+   "count": 14,
+   "examples": [
+    "isc-projects/bind9",
+    "NLnetLabs/unbound",
+    "PowerDNS/pdns"
+   ]
+  },
+  "docs-tooling": {
+   "count": 47,
+   "examples": [
+    "lecoupa/awesome-cheatsheets",
+    "activitywatch/docs",
+    "tvytlx/ai-agent-deep-dive"
+   ]
+  },
+  "document-ai": {
+   "count": 45,
+   "examples": [
+    "google/langextract",
+    "yobix-ai/extractous",
+    "xavctn/img2table"
+   ]
+  },
+  "e-commerce": {
+   "count": 54,
+   "examples": [
+    "saleweaver/python-amazon-sp-api",
+    "woocommerce/wc-api-python",
+    "anthropics/commerce-agents"
+   ]
+  },
+  "e-invoicing-tax": {
+   "count": 13,
+   "examples": [
+    "akretion/factur-x",
+    "ZUGFeRD/mustangproject",
+    "phax/peppol-commons"
+   ]
+  },
+  "ecommerce-forms": {
+   "count": 7,
+   "examples": [
+    "abantecart/abantecart-src",
+    "litecart/litecart",
+    "BookedScheduler/booked"
+   ]
+  },
+  "ecs": {
+   "count": 2,
+   "examples": [
+    "SanderMertens/flecs",
+    "skypjack/entt"
+   ]
+  },
+  "editor-ide": {
+   "count": 131,
+   "examples": [
+    "codemirror/dev",
+    "coder/code-server",
+    "eclipse-theia/theia"
+   ]
+  },
+  "edr-telemetry": {
+   "count": 16,
+   "examples": [
+    "elastic/beats",
+    "northpolesec/santa",
+    "SwiftOnSecurity/sysmon-config"
+   ]
+  },
+  "email-marketing": {
+   "count": 14,
+   "examples": [
+    "justingit/dada-mail",
+    "phplist/phplist3",
+    "eracle/OpenOutreach"
+   ]
+  },
+  "email-server": {
+   "count": 41,
+   "examples": [
+    "cypht-org/cypht",
+    "gnome/evolution",
+    "gnome/geary"
+   ]
+  },
+  "embedded-firmware": {
+   "count": 59,
+   "examples": [
+    "adafruit/circuitpython",
+    "amaranth-lang/amaranth",
+    "atopile/atopile"
+   ]
+  },
+  "erp-suite": {
+   "count": 29,
+   "examples": [
+    "frappe/hrms",
+    "frappe/lms",
+    "frappe/helpdesk"
+   ]
+  },
+  "exploit-framework": {
+   "count": 3,
+   "examples": [
+    "ambionics/phpggc",
+    "frohoff/ysoserial",
+    "mbechler/marshalsec"
+   ]
+  },
+  "fast-serde": {
+   "count": 3,
+   "examples": [
+    "dry-python/returns",
+    "pytoolz/toolz",
+    "more-itertools/more-itertools"
+   ]
+  },
+  "feature-engineering": {
+   "count": 6,
+   "examples": [
+    "scikit-learn-contrib/imbalanced-learn",
+    "scikit-learn-contrib/category_encoders",
+    "feature-engine/feature_engine"
+   ]
+  },
+  "feature-flags": {
+   "count": 7,
+   "examples": [
+    "open-feature/spec",
+    "growthbook/growthbook",
+    "Unleash/unleash"
+   ]
+  },
+  "feed-monitor": {
+   "count": 9,
+   "examples": [
+    "DIYgod/RSSHub",
+    "FreshRSS/FreshRSS",
+    "miniflux/v2"
+   ]
+  },
+  "fintech": {
+   "count": 53,
+   "examples": [
+    "jadchaar/sec-edgar-downloader",
+    "mollie/mollie-api-python",
+    "mortada/fredapi"
+   ]
+  },
+  "formal-methods": {
+   "count": 27,
+   "examples": [
+    "zhangir-azerbayev/ProofNet",
+    "leanprover-community/aesop",
+    "jrh13/hol-light"
+   ]
+  },
+  "frontend-framework": {
+   "count": 26,
+   "examples": [
+    "angular/angular",
+    "vuejs/core",
+    "sveltejs/svelte"
+   ]
+  },
+  "fuzzing": {
+   "count": 15,
+   "examples": [
+    "microsoft/restler-fuzzer",
+    "AFLplusplus/AFLplusplus",
+    "google/atheris"
+   ]
+  },
+  "game-engine": {
+   "count": 147,
+   "examples": [
+    "anuken/mindustry",
+    "colyseus/colyseus",
+    "cutechess/cutechess"
+   ]
+  },
+  "game-library": {
+   "count": 16,
+   "examples": [
+    "libsdl-org/sdl",
+    "panda3d/panda3d",
+    "pygame/pygame"
+   ]
+  },
+  "general": {
+   "count": 258,
+   "examples": [
+    "godotengine/godot",
+    "bevyengine/bevy",
+    "phaserjs/phaser"
+   ]
+  },
+  "geo-spatial": {
+   "count": 67,
+   "examples": [
+    "microsoft/torchgeo",
+    "opengeos/segment-geospatial",
+    "Clay-foundation/model"
+   ]
+  },
+  "gnss": {
+   "count": 1,
+   "examples": [
+    "gnss-sdr/gnss-sdr"
+   ]
+  },
+  "go-ecosystem": {
+   "count": 51,
+   "examples": [
+    "samber/cc-skills-golang",
+    "JetBrains/go-modern-guidelines",
+    "spf13/viper"
+   ]
+  },
+  "graph-analytics": {
+   "count": 21,
+   "examples": [
+    "igraph/python-igraph",
+    "gephi/gephi",
+    "jacomyal/sigma.js"
+   ]
+  },
+  "graph-database": {
+   "count": 23,
+   "examples": [
+    "JanusGraph/janusgraph",
+    "apache/tinkerpop",
+    "terminusdb/terminusdb"
+   ]
+  },
+  "graph-partitioning": {
+   "count": 4,
+   "examples": [
+    "KarypisLab/METIS",
+    "KarypisLab/ParMETIS",
+    "scotch/scotch"
+   ]
+  },
+  "graphql-api": {
+   "count": 23,
+   "examples": [
+    "strawberry-graphql/strawberry",
+    "mirumee/ariadne",
+    "99designs/gqlgen"
+   ]
+  },
+  "home-automation": {
+   "count": 16,
+   "examples": [
+    "ZoneMinder/zoneminder",
+    "koush/scrypted",
+    "homebridge/homebridge"
+   ]
+  },
+  "honeypot": {
+   "count": 3,
+   "examples": [
+    "mushorg/snare",
+    "mushorg/tanner",
+    "thinkst/opencanary"
+   ]
+  },
+  "host-hardening": {
+   "count": 13,
+   "examples": [
+    "opnsense/core",
+    "Neo23x0/auditd",
+    "nsacyber/Windows-Secure-Host-Baseline"
+   ]
+  },
+  "hpc": {
+   "count": 15,
+   "examples": [
+    "SchedMD/slurm",
+    "apptainer/apptainer",
+    "openucx/ucx"
+   ]
+  },
+  "http-client": {
+   "count": 19,
+   "examples": [
+    "ducaale/xh",
+    "gorilla/websocket",
+    "lexiforest/curl_cffi"
+   ]
+  },
+  "i18n": {
+   "count": 13,
+   "examples": [
+    "unicode-org/icu",
+    "translate/pootle",
+    "translate/virtaal"
+   ]
+  },
+  "iac-terraform": {
+   "count": 32,
+   "examples": [
+    "runatlantis/atlantis",
+    "terraform-aws-modules/terraform-aws-vpc",
+    "terraform-aws-modules/terraform-aws-eks"
+   ]
+  },
+  "icon-library": {
+   "count": 6,
+   "examples": [
+    "feathericons/feather",
+    "FortAwesome/Font-Awesome",
+    "google/material-design-icons"
+   ]
+  },
+  "identity-access": {
+   "count": 40,
+   "examples": [
+    "jpadilla/pyjwt",
+    "lepture/authlib",
+    "lucia-auth/lucia"
+   ]
+  },
+  "image": {
+   "count": 75,
+   "examples": [
+    "python-pillow/Pillow",
+    "libvips/libvips",
+    "lovell/sharp"
+   ]
+  },
+  "industrial-scada": {
+   "count": 35,
+   "examples": [
+    "arksine/moonraker",
+    "bdring/fluidnc",
+    "eclipse-4diac/4diac-forte"
+   ]
+  },
+  "inference-serving": {
+   "count": 383,
+   "examples": [
+    "huggingface/text-generation-inference",
+    "FMInference/H2O",
+    "microsoft/MInference"
+   ]
+  },
+  "interpretability": {
+   "count": 120,
+   "examples": [
+    "stanfordnlp/pyvene",
+    "safety-research/circuit-tracer",
+    "saprmarks/dictionary_learning"
+   ]
+  },
+  "iot-home": {
+   "count": 23,
+   "examples": [
+    "eclipse-ditto/ditto",
+    "eclipse-hono/hono",
+    "eclipse-mosquitto/mosquitto"
+   ]
+  },
+  "js-build": {
+   "count": 1,
+   "examples": [
+    "web-infra-dev/rspack"
+   ]
+  },
+  "js-toolchain": {
+   "count": 63,
+   "examples": [
+    "expressjs/express",
+    "nestjs/nest",
+    "koajs/koa"
+   ]
+  },
+  "jvm-ecosystem": {
+   "count": 25,
+   "examples": [
+    "Atmosphere/atmosphere",
+    "FasterXML/jackson",
+    "google/gson"
+   ]
+  },
+  "knowledge-edit": {
+   "count": 9,
+   "examples": [
+    "zjunlp/EasyEdit",
+    "kmeng01/rome",
+    "kmeng01/memit"
+   ]
+  },
+  "knowledge-ontology": {
+   "count": 9,
+   "examples": [
+    "protegeproject/protege",
+    "linkml/linkml",
+    "atcbosselut/comet-commonsense"
+   ]
+  },
+  "kubernetes": {
+   "count": 104,
+   "examples": [
+    "NVIDIA/nvidia-container-toolkit",
+    "NVIDIA/gpu-operator",
+    "NVIDIA/KAI-Scheduler"
+   ]
+  },
+  "learning-corpus": {
+   "count": 222,
+   "examples": [
+    "pageman/sutskever-30-implementations",
+    "tonyzedginidze/awesome-opensource-ai",
+    "alchaincyf/hermes-agent-orange-book"
+   ]
+  },
+  "learning-science": {
+   "count": 95,
+   "examples": [
+    "ankitects/anki",
+    "open-spaced-repetition/fsrs4anki",
+    "open-spaced-repetition/py-fsrs"
+   ]
+  },
+  "legaltech": {
+   "count": 19,
+   "examples": [
+    "catalalang/catala",
+    "freelawproject/courtlistener",
+    "freelawproject/eyecite"
+   ]
+  },
+  "live-coding": {
+   "count": 5,
+   "examples": [
+    "tidalcycles/strudel",
+    "sonic-pi-net/sonic-pi",
+    "tidalcycles/Tidal"
+   ]
+  },
+  "llm-security": {
+   "count": 12,
+   "examples": [
+    "Giskard-AI/giskard-oss",
+    "withcoral/coral",
+    "EasyJailbreak/EasyJailbreak"
+   ]
+  },
+  "lms-platform": {
+   "count": 22,
+   "examples": [
+    "moodle/moodle",
+    "openedx/edx-platform",
+    "instructure/canvas-lms"
+   ]
+  },
+  "load-testing": {
+   "count": 19,
+   "examples": [
+    "grafana/k6",
+    "artilleryio/artillery",
+    "tsenart/vegeta"
+   ]
+  },
+  "long-context": {
+   "count": 67,
+   "examples": [
+    "OpenBMB/InfiniteBench",
+    "booydar/babilong",
+    "AKMessi/rlm-paper-implementation"
+   ]
+  },
+  "lora-zigbee": {
+   "count": 3,
+   "examples": [
+    "chirpstack/chirpstack",
+    "zigpy/zigpy",
+    "riverloopsec/killerbee"
+   ]
+  },
+  "malware-analysis": {
+   "count": 40,
+   "examples": [
+    "protectai/modelscan",
+    "mmaitre314/picklescan",
+    "hugsy/gef"
+   ]
+  },
+  "malware-sandbox": {
+   "count": 5,
+   "examples": [
+    "CERT-Polska/drakvuf-sandbox",
+    "tklengyel/drakvuf",
+    "mandiant/flare-fakenet-ng"
+   ]
+  },
+  "map-viz": {
+   "count": 18,
+   "examples": [
+    "conveyal/r5",
+    "felt/tippecanoe",
+    "graphhopper/graphhopper"
+   ]
+  },
+  "markdown-render": {
+   "count": 13,
+   "examples": [
+    "remarkjs/remark",
+    "markdown-it/markdown-it",
+    "markedjs/marked"
+   ]
+  },
+  "marketing-seo": {
+   "count": 3,
+   "examples": [
+    "nowork-studio/notfair-plugin",
+    "eliasdabbas/advertools",
+    "tsingyuai/growth-lab"
+   ]
+  },
+  "materials-md": {
+   "count": 22,
+   "examples": [
+    "materialsproject/pymatgen",
+    "materialsproject/custodian",
+    "materialsproject/matbench"
+   ]
+  },
+  "math-symbolic": {
+   "count": 30,
+   "examples": [
+    "lebigot/uncertainties",
+    "mpmath/mpmath",
+    "Mathics3/mathics-core"
+   ]
+  },
+  "mcp-host": {
+   "count": 34,
+   "examples": [
+    "modelcontextprotocol/inspector",
+    "modelcontextprotocol/registry",
+    "metatool-ai/metamcp"
+   ]
+  },
+  "mcp-server": {
+   "count": 142,
+   "examples": [
+    "googleapis/genai-toolbox",
+    "github/github-mcp-server",
+    "microsoft/playwright-mcp"
+   ]
+  },
+  "media-libs": {
+   "count": 20,
+   "examples": [
+    "GStreamer/gstreamer",
+    "videolan/x265",
+    "cisco/openh264"
+   ]
+  },
+  "memory": {
+   "count": 694,
+   "examples": [
+    "getzep/graphiti",
+    "langchain-ai/langmem",
+    "agiresearch/A-mem"
+   ]
+  },
+  "messaging": {
+   "count": 110,
+   "examples": [
+    "zeromq/libzmq",
+    "nanomq/nanomq",
+    "deltachat/deltachat-android"
+   ]
+  },
+  "midi-music": {
+   "count": 6,
+   "examples": [
+    "mudcube/MIDI.js",
+    "mido/mido",
+    "spotlightkid/python-rtmidi"
+   ]
+  },
+  "ml-framework": {
+   "count": 60,
+   "examples": [
+    "dask/dask",
+    "horovod/horovod",
+    "mosaicml/streaming"
+   ]
+  },
+  "mlops-platform": {
+   "count": 36,
+   "examples": [
+    "determined-ai/determined",
+    "zenml-io/zenml",
+    "Kiln-AI/Kiln"
+   ]
+  },
+  "mobile-framework": {
+   "count": 120,
+   "examples": [
+    "flutter/flutter",
+    "ionic-team/capacitor",
+    "callstack/agent-device"
+   ]
+  },
+  "mobile-security-re": {
+   "count": 33,
+   "examples": [
+    "sensepost/objection",
+    "androguard/androguard",
+    "iBotPeaches/Apktool"
+   ]
+  },
+  "model-family": {
+   "count": 321,
+   "examples": [
+    "Hannibal046/Awesome-LLM",
+    "mlabonne/llm-course",
+    "rasbt/LLMs-from-scratch"
+   ]
+  },
+  "monitoring": {
+   "count": 13,
+   "examples": [
+    "bcicen/ctop",
+    "checkmk/checkmk",
+    "graykode/abtop"
+   ]
+  },
+  "multi-agent": {
+   "count": 73,
+   "examples": [
+    "OpenBMB/AgentVerse",
+    "OpenBMB/ChatDev",
+    "OpenBMB/XAgent"
+   ]
+  },
+  "music-library": {
+   "count": 12,
+   "examples": [
+    "quodlibet/mutagen",
+    "beetbox/beets",
+    "metabrainz/picard"
+   ]
+  },
+  "music-notation": {
+   "count": 4,
+   "examples": [
+    "musescore/MuseScore",
+    "lilypond/lilypond",
+    "frescobaldi/frescobaldi"
+   ]
+  },
+  "music-programming": {
+   "count": 33,
+   "examples": [
+    "iPlug2/iPlug2",
+    "grame-cncm/faust",
+    "ccrma/chuck"
+   ]
+  },
+  "navigation-sim": {
+   "count": 7,
+   "examples": [
+    "JSBSim-Team/jsbsim",
+    "FlightGear/flightgear",
+    "OpenCPN/OpenCPN"
+   ]
+  },
+  "network-ops": {
+   "count": 57,
+   "examples": [
+    "the-tcpdump-group/tcpdump",
+    "esnet/iperf",
+    "traviscross/mtr"
+   ]
+  },
+  "network-privacy": {
+   "count": 26,
+   "examples": [
+    "bogdanfinn/tls-client",
+    "torproject/tor",
+    "pritunl/pritunl-client"
+   ]
+  },
+  "neuro-symbolic": {
+   "count": 105,
+   "examples": [
+    "trueagi-io/hyperon-experimental",
+    "opencog/atomspace",
+    "opennars/opennars"
+   ]
+  },
+  "notebook": {
+   "count": 31,
+   "examples": [
+    "answerdotai/nbdev",
+    "deepnote/deepnote",
+    "jupyter-server/enterprise_gateway"
+   ]
+  },
+  "notes": {
+   "count": 49,
+   "examples": [
+    "ramnes/notion-sdk-py",
+    "anyproto/anytype-ts",
+    "automattic/simplenote-android"
+   ]
+  },
+  "notification": {
+   "count": 10,
+   "examples": [
+    "PeonPing/peon-ping",
+    "binwiederhier/ntfy",
+    "caronc/apprise"
+   ]
+  },
+  "nsm-ids": {
+   "count": 14,
+   "examples": [
+    "idaholab/Malcolm",
+    "jasonish/evebox",
+    "StamusNetworks/scirius"
+   ]
+  },
+  "observability": {
+   "count": 125,
+   "examples": [
+    "healthchecks/healthchecks",
+    "TwiN/gatus",
+    "gethomepage/homepage"
+   ]
+  },
+  "office-docs": {
+   "count": 12,
+   "examples": [
+    "XinaTian/MROffice",
+    "HKUDS/Paper2Slides",
+    "taylorwilsdon/google_workspace_mcp"
+   ]
+  },
+  "optimization": {
+   "count": 56,
+   "examples": [
+    "scikit-optimize/scikit-optimize",
+    "pytorch/botorch",
+    "anyoptimization/pymoo"
+   ]
+  },
+  "orm-migration": {
+   "count": 28,
+   "examples": [
+    "diesel-rs/diesel",
+    "SeaQL/sea-orm",
+    "prisma/prisma"
+   ]
+  },
+  "os-kernel": {
+   "count": 23,
+   "examples": [
+    "aya-rs/aya",
+    "bpftrace/bpftrace",
+    "cilium/ebpf"
+   ]
+  },
+  "osint": {
+   "count": 28,
+   "examples": [
+    "soxoj/maigret",
+    "s0md3v/Photon",
+    "RedSiege/EyeWitness"
+   ]
+  },
+  "password-audit": {
+   "count": 12,
+   "examples": [
+    "jmk-foofus/medusa",
+    "nmap/ncrack",
+    "lanjelot/patator"
+   ]
+  },
+  "payments-ledger": {
+   "count": 56,
+   "examples": [
+    "apache/fineract",
+    "openMF/mifosx",
+    "mojaloop/mojaloop"
+   ]
+  },
+  "pdf-tooling": {
+   "count": 18,
+   "examples": [
+    "py-pdf/pypdf",
+    "pdfminer/pdfminer.six",
+    "pikepdf/pikepdf"
+   ]
+  },
+  "peft-quantization": {
+   "count": 29,
+   "examples": [
+    "huggingface/peft",
+    "casper-hansen/AutoAWQ",
+    "pytorch/ao"
+   ]
+  },
+  "pentest-reporting": {
+   "count": 4,
+   "examples": [
+    "GhostManager/Ghostwriter",
+    "pwndoc/pwndoc",
+    "Syslifters/sysreptor"
+   ]
+  },
+  "phishing-sim": {
+   "count": 3,
+   "examples": [
+    "trustedsec/social-engineer-toolkit",
+    "CrimsonForge-io/king-phisher",
+    "beefproject/beef"
+   ]
+  },
+  "photo-management": {
+   "count": 25,
+   "examples": [
+    "damonlynch/rapid-photo-downloader",
+    "darktable-org/rawspeed",
+    "exiv2/exiv2"
+   ]
+  },
+  "physics-engine": {
+   "count": 11,
+   "examples": [
+    "dimforge/rapier",
+    "jrouwe/joltphysics",
+    "liabru/matter-js"
+   ]
+  },
+  "pki-ca": {
+   "count": 2,
+   "examples": [
+    "smallstep/cli",
+    "Netflix/lemur"
+   ]
+  },
+  "planning": {
+   "count": 138,
+   "examples": [
+    "aibasel/downward",
+    "aibasel/pyperplan",
+    "aiplan4eu/unified-planning"
+   ]
+  },
+  "post-exploitation": {
+   "count": 12,
+   "examples": [
+    "rebootuser/LinEnum",
+    "diego-treitos/linux-smart-enumeration",
+    "The-Z-Labs/linux-exploit-suggester"
+   ]
+  },
+  "post-quantum": {
+   "count": 3,
+   "examples": [
+    "open-quantum-safe/liboqs",
+    "open-quantum-safe/oqs-demos",
+    "PQClean/PQClean"
+   ]
+  },
+  "post-training-rl": {
+   "count": 100,
+   "examples": [
+    "mbzuai-oryx/Awesome-LLM-Post-training",
+    "0russwest0/Awesome-Agent-RL",
+    "huggingface/trl"
+   ]
+  },
+  "power-grid": {
+   "count": 18,
+   "examples": [
+    "ajwdewit/pcse",
+    "dss-extensions/dss-extensions",
+    "e2niee/pandapipes"
+   ]
+  },
+  "precision-ag": {
+   "count": 5,
+   "examples": [
+    "aquacropos/aquacrop",
+    "dssat/dssat-csm-os",
+    "farmbot/farmbot-web-app"
+   ]
+  },
+  "predictive-maintenance": {
+   "count": 5,
+   "examples": [
+    "brendan-w/python-OBD",
+    "SigmaHQ/sigma",
+    "elastic/detection-rules"
+   ]
+  },
+  "profiling": {
+   "count": 29,
+   "examples": [
+    "async-profiler/async-profiler",
+    "brendangregg/flamegraph",
+    "google/pprof"
+   ]
+  },
+  "prompt-corpus": {
+   "count": 3,
+   "examples": [
+    "serenakeyitan/awesome-notebookLM-prompts",
+    "ai-boost/awesome-image-video-prompts",
+    "asgeirtj/system_prompts_leaks"
+   ]
+  },
+  "prompt-optimization": {
+   "count": 2006,
+   "examples": [
+    "zou-group/textgrad",
+    "google-deepmind/opro",
+    "keirp/automatic_prompt_engineer"
+   ]
+  },
+  "protein-omics": {
+   "count": 11,
+   "examples": [
+    "evo-design/evo",
+    "ArcInstitute/evo2",
+    "instadeepai/nucleotide-transformer"
+   ]
+  },
+  "python-packaging": {
+   "count": 11,
+   "examples": [
+    "pypa/pip",
+    "pypa/pipenv",
+    "pypa/flit"
+   ]
+  },
+  "quality-management": {
+   "count": 7,
+   "examples": [
+    "allegro/ralph",
+    "senaite/senaite.core",
+    "bikalims/bika.lims"
+   ]
+  },
+  "quant-finance": {
+   "count": 50,
+   "examples": [
+    "quantopian/alphalens",
+    "simonlin1212/Vibe-Research",
+    "muxuuu/serenity-skill"
+   ]
+  },
+  "quantum-chemistry": {
+   "count": 23,
+   "examples": [
+    "lammps/lammps",
+    "openmm/openmm",
+    "QEF/q-e"
+   ]
+  },
+  "quantum-computing": {
+   "count": 24,
+   "examples": [
+    "Qiskit/qiskit",
+    "Qiskit/qiskit-aer",
+    "Qiskit/qiskit-ibm-runtime"
+   ]
+  },
+  "quantum-manybody": {
+   "count": 14,
+   "examples": [
+    "weinbe58/QuSpin",
+    "ALPSProject/ALPS",
+    "ALPSCore/ALPSCore"
+   ]
+  },
+  "quic-transport": {
+   "count": 6,
+   "examples": [
+    "cloudflare/quiche",
+    "aiortc/aioquic",
+    "ngtcp2/ngtcp2"
+   ]
+  },
+  "rag-graph": {
+   "count": 944,
+   "examples": [
+    "RAGEN-AI/RAGEN",
+    "OSU-NLP-Group/HippoRAG",
+    "qhjqhj00/MemoRAG"
+   ]
+  },
+  "reasoning": {
+   "count": 55,
+   "examples": [
+    "ysymyth/ReAct",
+    "princeton-nlp/tree-of-thought-llm",
+    "spcl/graph-of-thoughts"
+   ]
+  },
+  "recommender-systems": {
+   "count": 19,
+   "examples": [
+    "whiteguo233/OpenBiliClaw",
+    "lyst/lightfm",
+    "benfred/implicit"
+   ]
+  },
+  "resilience": {
+   "count": 16,
+   "examples": [
+    "tkem/cachetools",
+    "grantjenks/python-diskcache",
+    "aio-libs/aiocache"
+   ]
+  },
+  "reverse-engineering": {
+   "count": 19,
+   "examples": [
+    "Minglink/dsh-infinite-gen-5",
+    "Integuru-AI/Integuru",
+    "reacher-z/Awesome-REA"
+   ]
+  },
+  "rfid-nfc": {
+   "count": 5,
+   "examples": [
+    "flipperdevices/flipperzero-firmware",
+    "RfidResearchGroup/proxmark3",
+    "emsec/ChameleonMini"
+   ]
+  },
+  "rich-text-editor": {
+   "count": 2,
+   "examples": [
+    "meta/lexical",
+    "slab/quill"
+   ]
+  },
+  "rl-environment": {
+   "count": 544,
+   "examples": [
+    "TIGER-AI-Lab/Program-of-Thoughts",
+    "SqueezeAILab/LLMCompiler",
+    "open-thought/reasoning-gym"
+   ]
+  },
+  "rl-library": {
+   "count": 41,
+   "examples": [
+    "DLR-RM/stable-baselines3",
+    "DLR-RM/rl-baselines3-zoo",
+    "vwxyzjn/cleanrl"
+   ]
+  },
+  "robotics-middleware": {
+   "count": 60,
+   "examples": [
+    "stack-of-tasks/pinocchio",
+    "pantor/ruckig",
+    "petercorke/robotics-toolbox-python"
+   ]
+  },
+  "routing-rpki": {
+   "count": 5,
+   "examples": [
+    "FRRouting/frr",
+    "CZ-NIC/bird",
+    "NLnetLabs/routinator"
+   ]
+  },
+  "rtc-media": {
+   "count": 35,
+   "examples": [
+    "liveblocks/liveblocks",
+    "mozilla/hubs",
+    "mozilla/Spoke"
+   ]
+  },
+  "rule-engine": {
+   "count": 15,
+   "examples": [
+    "apache/incubator-kie-drools",
+    "gorules/zen",
+    "CacheControl/json-rules-engine"
+   ]
+  },
+  "runtime-security": {
+   "count": 14,
+   "examples": [
+    "crowdsecurity/crowdsec",
+    "fail2ban/fail2ban",
+    "owasp-modsecurity/ModSecurity"
+   ]
+  },
+  "rust-ecosystem": {
+   "count": 34,
+   "examples": [
+    "mlua-rs/mlua",
+    "mozilla/cbindgen",
+    "mozilla/uniffi-rs"
+   ]
+  },
+  "sandbox-runtime": {
+   "count": 45,
+   "examples": [
+    "SWE-agent/SWE-ReX",
+    "vndee/llm-sandbox",
+    "cloudflare/agents"
+   ]
+  },
+  "sat-solving": {
+   "count": 2,
+   "examples": [
+    "arminbiere/cadical",
+    "arminbiere/kissat"
+   ]
+  },
+  "scaffolding": {
+   "count": 7,
+   "examples": [
+    "cookiecutter/cookiecutter",
+    "copier-org/copier",
+    "yeoman/yo"
+   ]
+  },
+  "scheduling": {
+   "count": 37,
+   "examples": [
+    "agronholm/apscheduler",
+    "coleifer/huey",
+    "taskiq-python/taskiq"
+   ]
+  },
+  "scholarly-publishing": {
+   "count": 48,
+   "examples": [
+    "allenai/s2orc",
+    "citeproc-py/citeproc-py",
+    "danielnsilva/semanticscholar"
+   ]
+  },
+  "sdr-space": {
+   "count": 15,
+   "examples": [
+    "alexandrerouma/sdrplusplus",
+    "flightaware/dump1090",
+    "gnuradio/gnuradio"
+   ]
+  },
+  "search-engine": {
+   "count": 16,
+   "examples": [
+    "zvec-ai/zvec-grep",
+    "pipeshub-ai/pipeshub-ai",
+    "palemoky/chinese-poetry-api"
+   ]
+  },
+  "secrets-crypto": {
+   "count": 36,
+   "examples": [
+    "FiloSottile/age",
+    "pyca/cryptography",
+    "jedisct1/libsodium"
+   ]
+  },
+  "secrets-privacy": {
+   "count": 35,
+   "examples": [
+    "LeapBeyond/scrubadub",
+    "arx-deidentifier/arx",
+    "google/differential-privacy"
+   ]
+  },
+  "secrets-scan": {
+   "count": 16,
+   "examples": [
+    "PyCQA/bandit",
+    "xnl-h4ck3r/xnLinkFinder",
+    "GerbenJavado/LinkFinder"
+   ]
+  },
+  "security-docs": {
+   "count": 45,
+   "examples": [
+    "EdOverflow/can-i-take-over-xyz",
+    "paralax/awesome-honeypots",
+    "Hack-with-Github/Awesome-Hacking"
+   ]
+  },
+  "security-ops": {
+   "count": 119,
+   "examples": [
+    "rapid7/metasploit-framework",
+    "sqlmapproject/sqlmap",
+    "sullo/nikto"
+   ]
+  },
+  "security-wordlists": {
+   "count": 17,
+   "examples": [
+    "danielmiessler/SecLists",
+    "swisskyrepo/PayloadsAllTheThings",
+    "carlospolop/hacktricks"
+   ]
+  },
+  "self-hosting": {
+   "count": 188,
+   "examples": [
+    "Dokploy/dokploy",
+    "basecamp/kamal",
+    "woodpecker-ci/woodpecker"
+   ]
+  },
+  "self-improvement": {
+   "count": 111,
+   "examples": [
+    "ShengranHu/ADAS",
+    "FoundationAgents/AFlow",
+    "EvoAgentX/EvoAgentX"
+   ]
+  },
+  "sensitivity-uq": {
+   "count": 11,
+   "examples": [
+    "SURGroup/UQpy",
+    "jonathf/chaospy",
+    "openturns/openturns"
+   ]
+  },
+  "serialization": {
+   "count": 14,
+   "examples": [
+    "huggingface/safetensors",
+    "capnproto/capnproto",
+    "google/flatbuffers"
+   ]
+  },
+  "serverless": {
+   "count": 16,
+   "examples": [
+    "awslabs/shuttle",
+    "extism/extism",
+    "spinframework/spin"
+   ]
+  },
+  "siem": {
+   "count": 12,
+   "examples": [
+    "elastic/ecs",
+    "opensearch-project/security-analytics",
+    "wazuh/wazuh-docker"
+   ]
+  },
+  "simulation": {
+   "count": 64,
+   "examples": [
+    "projectmesa/mesa",
+    "JuliaDynamics/Agents.jl",
+    "gama-platform/gama"
+   ]
+  },
+  "single-cell": {
+   "count": 4,
+   "examples": [
+    "satijalab/seurat",
+    "scverse/scvi-tools",
+    "chanzuckerberg/cellxgene"
+   ]
+  },
+  "smart-contract": {
+   "count": 8,
+   "examples": [
+    "foundry-rs/foundry",
+    "NomicFoundation/hardhat",
+    "OpenZeppelin/openzeppelin-contracts"
+   ]
+  },
+  "social-capture": {
+   "count": 14,
+   "examples": [
+    "mikf/gallery-dl",
+    "jdepoix/youtube-transcript-api",
+    "instaloader/instaloader"
+   ]
+  },
+  "social-frontends": {
+   "count": 31,
+   "examples": [
+    "alovoa/alovoa",
+    "bookwyrm-social/bookwyrm",
+    "diaspora/diaspora"
+   ]
+  },
+  "space-flight": {
+   "count": 10,
+   "examples": [
+    "nasa/cfs",
+    "nasa/fprime",
+    "nasa/trick"
+   ]
+  },
+  "sparse-solver": {
+   "count": 11,
+   "examples": [
+    "FEniCS/dolfinx",
+    "dealii/dealii",
+    "idaholab/moose"
+   ]
+  },
+  "spreadsheet": {
+   "count": 13,
+   "examples": [
+    "burnash/gspread",
+    "haris-musa/excel-mcp-server",
+    "SheetJS/sheetjs"
+   ]
+  },
+  "statistics": {
+   "count": 45,
+   "examples": [
+    "bashtage/linearmodels",
+    "khaeru/sdmx",
+    "py-econometrics/pyfixest"
+   ]
+  },
+  "storage-virtualization": {
+   "count": 17,
+   "examples": [
+    "canonical/multipass",
+    "lxc/incus",
+    "lxc/lxc"
+   ]
+  },
+  "supply-chain": {
+   "count": 54,
+   "examples": [
+    "google/osv-scanner",
+    "DependencyTrack/dependency-track",
+    "datadog/guarddog"
+   ]
+  },
+  "synthetic-data": {
+   "count": 7,
+   "examples": [
+    "sdv-dev/SDV",
+    "lk-geimfari/mimesis",
+    "gretelai/gretel-synthetics"
+   ]
+  },
+  "talking-head": {
+   "count": 14,
+   "examples": [
+    "Rudrabha/Wav2Lip",
+    "OpenTalker/SadTalker",
+    "KwaiVGI/LivePortrait"
+   ]
+  },
+  "task-queue": {
+   "count": 48,
+   "examples": [
+    "doist/todoist-api-python",
+    "linear/linear",
+    "nukesor/pueue"
+   ]
+  },
+  "telecom-oss": {
+   "count": 7,
+   "examples": [
+    "free5gc/free5gc",
+    "open5gs/open5gs",
+    "srsran/srsran_project"
+   ]
+  },
+  "templating": {
+   "count": 17,
+   "examples": [
+    "pallets/jinja",
+    "handlebars-lang/handlebars.js",
+    "Shopify/liquid"
+   ]
+  },
+  "terminal-shell": {
+   "count": 50,
+   "examples": [
+    "dundee/gdu",
+    "mr-karan/doggo",
+    "nvbn/thefuck"
+   ]
+  },
+  "test-automation": {
+   "count": 58,
+   "examples": [
+    "HypothesisWorks/hypothesis",
+    "boxed/mutmut",
+    "joke2k/faker"
+   ]
+  },
+  "test-time-compute": {
+   "count": 13,
+   "examples": [
+    "aiwaves-cn/RecurrentGPT",
+    "AIDC-AI/Marco-o1",
+    "GAIR-NLP/O1-Journey"
+   ]
+  },
+  "testing": {
+   "count": 7,
+   "examples": [
+    "mock-server/mockserver-monorepo",
+    "FactoryBoy/factory_boy",
+    "spulec/freezegun"
+   ]
+  },
+  "text-analytics": {
+   "count": 29,
+   "examples": [
+    "urchade/GLiNER",
+    "flairNLP/flair",
+    "explosion/spacy-llm"
+   ]
+  },
+  "threat-intel": {
+   "count": 26,
+   "examples": [
+    "certtools/intelmq",
+    "mitre/cti",
+    "OTRF/OSSEM"
+   ]
+  },
+  "time-series": {
+   "count": 26,
+   "examples": [
+    "uber/orbit",
+    "linkedin/greykite",
+    "Nixtla/nixtla"
+   ]
+  },
+  "tooling": {
+   "count": 1,
+   "examples": [
+    "wwebjs/whatsapp-web.js"
+   ]
+  },
+  "trading-infra": {
+   "count": 24,
+   "examples": [
+    "chrisleekr/binance-trading-bot",
+    "quickfix-j/quickfixj",
+    "quickfixgo/quickfix"
+   ]
+  },
+  "training-systems": {
+   "count": 39,
+   "examples": [
+    "huggingface/nanotron",
+    "google-deepmind/optax",
+    "patrick-kidger/equinox"
+   ]
+  },
+  "translation-speech": {
+   "count": 25,
+   "examples": [
+    "thedaviddelta/lingva-translate",
+    "Simple-Web-Project/SimplyTranslate-Engines",
+    "UKPLab/EasyNMT"
+   ]
+  },
+  "travel-sports": {
+   "count": 35,
+   "examples": [
+    "andrewrowlinson/mplsoccer",
+    "jldbc/pybaseball",
+    "mrcagney/gtfs_kit"
+   ]
+  },
+  "typography": {
+   "count": 7,
+   "examples": [
+    "google/fonts",
+    "rsms/inter",
+    "googlefonts/roboto-2"
+   ]
+  },
+  "ui-components": {
+   "count": 52,
+   "examples": [
+    "shadcn/ui",
+    "Jakubantalik/thinking-orbs",
+    "motiondivision/motion"
+   ]
+  },
+  "ui-framework": {
+   "count": 6,
+   "examples": [
+    "flet-dev/flet",
+    "formkit/formkit",
+    "CopilotKit/OpenIntelligentUI"
+   ]
+  },
+  "ui-visual": {
+   "count": 9,
+   "examples": [
+    "storybookjs/storybook",
+    "garris/BackstopJS",
+    "reg-viz/reg-suit"
+   ]
+  },
+  "uncertainty-calibration": {
+   "count": 7,
+   "examples": [
+    "scikit-learn-contrib/MAPIE",
+    "henrikbostrom/crepes",
+    "ml-stat-Sustech/TorchCP"
+   ]
+  },
+  "vcs-release": {
+   "count": 32,
+   "examples": [
+    "jesseduffield/lazygit",
+    "gitpython-developers/GitPython",
+    "libgit2/pygit2"
+   ]
+  },
+  "vector-search": {
+   "count": 48,
+   "examples": [
+    "vespa-engine/vespa",
+    "vdaas/vald",
+    "unum-cloud/usearch"
+   ]
+  },
+  "verified-compiler": {
+   "count": 2,
+   "examples": [
+    "AbsInt/CompCert",
+    "CakeML/cakeml"
+   ]
+  },
+  "video": {
+   "count": 47,
+   "examples": [
+    "kkroening/ffmpeg-python",
+    "hzwer/ECCV2022-RIFE",
+    "k4yt3x/video2x"
+   ]
+  },
+  "video-editing": {
+   "count": 20,
+   "examples": [
+    "FireRedTeam/FireRed-OpenStoryline",
+    "diffusionstudio/editor",
+    "0xsline/OpenChatCut"
+   ]
+  },
+  "vision-models": {
+   "count": 29,
+   "examples": [
+    "opencv/opencv",
+    "facebookresearch/detectron2",
+    "open-mmlab/mmdetection"
+   ]
+  },
+  "vision-ocr": {
+   "count": 6,
+   "examples": [
+    "ultralytics/ultralytics",
+    "albumentations-team/albumentations",
+    "kornia/kornia"
+   ]
+  },
+  "vision-toolkit": {
+   "count": 45,
+   "examples": [
+    "huggingface/pytorch-image-models",
+    "pytorch/vision",
+    "roboflow/supervision"
+   ]
+  },
+  "voice-stack": {
+   "count": 75,
+   "examples": [
+    "rhasspy/rhasspy3",
+    "rhasspy/wyoming",
+    "dscripka/openWakeWord"
+   ]
+  },
+  "vpn-tunnel": {
+   "count": 27,
+   "examples": [
+    "Jigsaw-Code/outline-client",
+    "amnezia-vpn/amneziawg-go",
+    "amnezia-vpn/amnezia-client"
+   ]
+  },
+  "vuln-lab": {
+   "count": 30,
+   "examples": [
+    "splunk/attack_range",
+    "clong/DetectionLab",
+    "mandiant/flare-vm"
+   ]
+  },
+  "vuln-management": {
+   "count": 22,
+   "examples": [
+    "projectdiscovery/vulnx",
+    "haccer/subjack",
+    "vulnersCom/nmap-vulners"
+   ]
+  },
+  "waf": {
+   "count": 7,
+   "examples": [
+    "mitchellkrogza/nginx-ultimate-bad-bot-blocker",
+    "nbs-system/naxsi",
+    "coreruleset/coreruleset"
+   ]
+  },
+  "weather-climate": {
+   "count": 36,
+   "examples": [
+    "SciTools/iris",
+    "blaylockbk/Herbie",
+    "microsoft/aurora"
+   ]
+  },
+  "web-3d": {
+   "count": 12,
+   "examples": [
+    "majidmanzarpour/threejs-game-skills",
+    "BabylonJS/Documentation",
+    "pmndrs/docs"
+   ]
+  },
+  "web-animation": {
+   "count": 8,
+   "examples": [
+    "bangtutorial/bang-motion",
+    "greensock/GSAP",
+    "airbnb/lottie-web"
+   ]
+  },
+  "web-archive": {
+   "count": 11,
+   "examples": [
+    "webrecorder/warcio",
+    "webrecorder/pywb",
+    "webrecorder/replayweb.page"
+   ]
+  },
+  "web-browser": {
+   "count": 18,
+   "examples": [
+    "benbusby/whoogle-search",
+    "brave/brave-browser",
+    "gorhill/ublock"
+   ]
+  },
+  "web-extract": {
+   "count": 57,
+   "examples": [
+    "lxml/lxml",
+    "rushter/selectolax",
+    "scrapy/parsel"
+   ]
+  },
+  "web-framework": {
+   "count": 194,
+   "examples": [
+    "denoland/fresh",
+    "tanstack/router",
+    "11ty/eleventy"
+   ]
+  },
+  "web-framework-go": {
+   "count": 13,
+   "examples": [
+    "gin-gonic/gin",
+    "labstack/echo",
+    "gofiber/fiber"
+   ]
+  },
+  "web-framework-jvm": {
+   "count": 14,
+   "examples": [
+    "bladejava/blade",
+    "erupts/erupt",
+    "spring-projects/spring-boot"
+   ]
+  },
+  "web-framework-misc": {
+   "count": 29,
+   "examples": [
+    "seanmonstar/warp",
+    "http-rs/tide",
+    "poem-web/poem"
+   ]
+  },
+  "web-framework-python": {
+   "count": 10,
+   "examples": [
+    "fastapi-users/fastapi-users",
+    "pallets/quart",
+    "litestar-org/litestar"
+   ]
+  },
+  "web-framework-ruby-php": {
+   "count": 21,
+   "examples": [
+    "crmne/ruby_llm",
+    "rails/rails",
+    "sinatra/sinatra"
+   ]
+  },
+  "web-framework-rust": {
+   "count": 7,
+   "examples": [
+    "actix/actix-web",
+    "rwf2/Rocket",
+    "tokio-rs/axum"
+   ]
+  },
+  "web-media-standards": {
+   "count": 10,
+   "examples": [
+    "ai-robots-txt/ai.robots.txt",
+    "w3c/webcodecs",
+    "w3c/media-source"
+   ]
+  },
+  "web-pentest": {
+   "count": 59,
+   "examples": [
+    "digininja/DVWA",
+    "WebGoat/WebGoat",
+    "CTFd/CTFd"
+   ]
+  },
+  "web-search": {
+   "count": 10,
+   "examples": [
+    "marginaliasearch/marginaliasearch",
+    "mwmbl/mwmbl",
+    "stractorg/stract"
+   ]
+  },
+  "wiki": {
+   "count": 15,
+   "examples": [
+    "earwig/mwparserfromhell",
+    "gollum/gollum",
+    "semanticmediawiki/semanticmediawiki"
+   ]
+  },
+  "wireless-security": {
+   "count": 14,
+   "examples": [
+    "aircrack-ng/aircrack-ng",
+    "kismetwireless/kismet",
+    "bettercap/bettercap"
+   ]
+  },
+  "workflow-orchestration": {
+   "count": 116,
+   "examples": [
+    "camunda/camunda",
+    "flowable/flowable-engine",
+    "kiegroup/jbpm"
+   ]
+  },
+  "world-model": {
+   "count": 196,
+   "examples": [
+    "danijar/dreamerv3",
+    "danijar/dreamerv2",
+    "nicklashansen/tdmpc2"
+   ]
+  },
+  "zk-mpc-he": {
+   "count": 22,
+   "examples": [
+    "data61/mp-spdz",
+    "facebookresearch/crypten",
+    "openfheorg/openfhe-development"
+   ]
+  },
+  "zk-proofs": {
+   "count": 8,
+   "examples": [
+    "arkworks-rs/algebra",
+    "consensys/gnark",
+    "zcash/halo2"
+   ]
+  }
+ }
+}

@@ -1,0 +1,77 @@
+"""Codex Host integration for OKTIMAS (2900/550) — multi-agent.
+
+Upstream : https://github.com/BytePioneer-AI/codex-host
+License  : LGPL-3.0
+Tier     : native-offline
+Ops      : demo | desktop_plan | role_plan | debate_round | consensus_check | turn_budget
+
+What OKTIMAS does with it: Codex-grade GUI for multi-agent coding with cross-harness delegation and group chats.
+
+House implementation only.  The algorithm behind each op is written from the
+upstream paper / public API contract in brain/reasoning_impl + domain_impl + specialized_impl.py; no upstream source
+is copied, so the only obligation is this attribution.
+"""
+
+from __future__ import annotations
+
+from brain import empire_repos as _er
+from brain import repo_bridge as _rb
+
+SPEC = {'num': 2900, 'slug': 'BytePioneer-AI/codex-host', 'name': 'Codex Host', 'license': 'LGPL-3.0', 'domain': 'multi-agent', 'summary': 'Codex-grade GUI for multi-agent coding with cross-harness delegation and group chats.', 'extra_ops': ['desktop_plan'], 'link_status': 'ok', 'license_verified': True, 'license_detail': 'GNU Lesser General Public License v3.0'}
+
+SLUG = SPEC["slug"]
+SLUG_ID = _er.slug_of(SPEC)
+INFO = {
+    "name": SPEC["name"],
+    "slug": SLUG,
+    "url": "https://github.com/" + SLUG,
+    "license": SPEC["license"],
+    "domain": SPEC["domain"],
+    "tier": "native-offline",
+    "offline": True,
+    "available": True,
+    "ops": _er.ops_of(SPEC),
+    "summary": SPEC["summary"],
+    "memory_namespace": SLUG_ID,
+    "link_status": SPEC.get("link_status", "unchecked"),
+    "license_verified": SPEC.get("license_verified", False),
+    "license_detail": SPEC.get("license_detail", ""),
+}
+
+
+def is_bytepioneer_ai_codex_host_available() -> bool:
+    """Native offline implementation — always available, needs no upstream install."""
+    return True
+
+
+def bytepioneer_ai_codex_host_get_info() -> dict:
+    """Discovery payload used by the registry and by the agent."""
+    return dict(INFO)
+
+
+def bytepioneer_ai_codex_host_memory_add(text: str, namespace: str = "") -> str:
+    """Store one artefact (trace, config, result) for this repo's namespace."""
+    return _rb.memory_add(SLUG_ID, text, namespace)
+
+
+def bytepioneer_ai_codex_host_memory_search(query: str, namespace: str = "", k: int = 3) -> list:
+    """Retrieve stored artefacts relevant to the query."""
+    return _rb.memory_search(SLUG_ID, query, namespace, k)
+
+
+def bytepioneer_ai_codex_host_run(op: str = "demo", **kwargs) -> dict:
+    """Run any capability of this integration (see INFO["ops"])."""
+    return _er.run_op(SPEC, op, **kwargs)
+
+
+__all__ = [
+    "SPEC",
+    "SLUG",
+    "SLUG_ID",
+    "INFO",
+    "is_bytepioneer_ai_codex_host_available",
+    "bytepioneer_ai_codex_host_get_info",
+    "bytepioneer_ai_codex_host_memory_add",
+    "bytepioneer_ai_codex_host_memory_search",
+    "bytepioneer_ai_codex_host_run",
+]

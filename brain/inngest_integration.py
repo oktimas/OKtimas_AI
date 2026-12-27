@@ -1,0 +1,84 @@
+"""Inngest integration for OKTIMAS.
+
+Inngest (unverified) [554] — optional Python package bridge with OKTIMAS memory.
+https://github.com/inngest/inngest
+
+License: unverified. Optional dependency — upstream source copied nahi hai;
+sirf installed package import hota hai, warna module no-op bridge rehta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_INNGEST_AVAILABLE = False
+_INNGEST_IMPORT_ERROR = None
+try:
+    import inngest  # type: ignore
+    _INNGEST_AVAILABLE = True
+    _INNGEST_IMPORT_ERROR = None
+except BaseException as exc:
+    _INNGEST_AVAILABLE = False
+    _INNGEST_IMPORT_ERROR = "{0}: {1}".format(type(exc).__name__, exc)
+
+
+_logger = logging.getLogger("oktimas.inngest")
+_ENV_REQUIRED = ()
+
+
+def is_inngest_available() -> bool:
+    """Return True when the upstream package import ho chuka hai."""
+    return _INNGEST_AVAILABLE
+
+
+def inngest_memory_add(text: str, namespace: str = "inngest") -> str:
+    """Store a note in the OKTIMAS memory layer under the Inngest namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def inngest_memory_search(query: str, namespace: str = "inngest", k: int = 3) -> list:
+    """Search OKTIMAS memory for Inngest notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def inngest_get_info() -> dict:
+    """Return Inngest integration info for discovery/registry."""
+    info = {
+        "name": "Inngest",
+        "repo": "https://github.com/inngest/inngest",
+        "license": "unverified",
+        "package": "inngest",
+        "available": _INNGEST_AVAILABLE,
+        "load_error": _INNGEST_IMPORT_ERROR,
+        "capabilities": [
+            "is_inngest_available",
+            "inngest_memory_add",
+            "inngest_memory_search",
+        ],
+    }
+    if _ENV_REQUIRED:
+        info["env_required"] = list(_ENV_REQUIRED)
+        info["env_present"] = {k: bool(os.getenv(k)) for k in _ENV_REQUIRED}
+    return info
+
+
+__all__ = [
+    "is_inngest_available",
+    "inngest_memory_add",
+    "inngest_memory_search",
+    "inngest_get_info",
+]
+
+if _INNGEST_AVAILABLE:
+    _logger.info("Inngest integration loaded")
+else:
+    _logger.debug("Inngest not available - no-op bridge")

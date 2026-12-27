@@ -1,0 +1,590 @@
+﻿import os
+from dotenv import load_dotenv
+
+# .env ÙØ§Ø¦Ù„ Ø³Û’ ØªÙ…Ø§Ù… Keys Ù„ÙˆÚˆ Ú©Ø±ÛŒÚº
+load_dotenv()
+
+class Config:
+    AGENT_NAME = "Oktimas"
+    USER_NAME = "Hassan Ali"
+    
+    # API Keys
+    GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+    GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+    
+    # Twilio Details
+    TWILIO_SID = os.getenv("TWILIO_ACCOUNT_SID")
+    TWILIO_ACCOUNT_SID = os.getenv("TWILIO_ACCOUNT_SID")
+    TWILIO_TOKEN = os.getenv("TWILIO_AUTH_TOKEN")
+    TWILIO_PHONE = os.getenv("TWILIO_PHONE_NUMBER")
+
+    # Systems
+    HIFZ_MODE = False
+import os
+from config import Config
+from brain.ai_engine import AIEngine
+from brain.memory import MemorySystem
+from brain.self_learning import SelfLearningEngine
+from brain.auto_learner import auto_learner
+from brain.master_brain import MasterBrain
+from brain.capability_loader import capability_loader
+from brain.conversation_memory import conversation_memory
+from brain.key_manager import key_manager
+from security.hifz_mode import HifzMode
+from monitoring.daily_monitor import DailyMonitor
+from brain.master_memory import memory_engine
+
+
+class OktimasAgent:
+    def __init__(self):
+        print(f"Initializing {Config.AGENT_NAME} for {Config.USER_NAME}...")
+        self.memory = MemorySystem()
+        self.brain = AIEngine()
+        self.learning = SelfLearningEngine(self.memory)
+        self.hifz = HifzMode()
+        self.monitor = DailyMonitor()
+
+        groq_key = os.getenv("GROQ_API_KEY")
+        self.master = MasterBrain(
+            memory_engine=memory_engine,
+            gemini_model=self.brain.gemini_model,
+            groq_key=groq_key
+        )
+
+    def handle_special(self, user_input):
+        text = user_input.lower().strip()
+
+        # ============ MEMORY COMMANDS ============
+        if any(t in text for t in ["yaaddasht", "memory status"]):
+            print(f"\n{conversation_memory.get_stats()}\n")
+            return True
+
+        if "aaj ki baat" in text or "aaj kya baat" in text:
+            print(f"\n{conversation_memory.get_by_time('aaj')}\n")
+            return True
+
+        if any(t in text for t in ["kal ki baat", "kal kya baat"]):
+            print(f"\n{conversation_memory.get_by_time('kal')}\n")
+            return True
+
+        if any(t in text for t in ["hafte ki baat", "is hafte"]):
+            print(f"\n{conversation_memory.get_by_time('hafte')}\n")
+            return True
+
+        if any(t in text for t in ["mahine ki baat", "is mahine"]):
+            print(f"\n{conversation_memory.get_by_time('mahine')}\n")
+            return True
+
+        if text.startswith("dhoondo ") or text.startswith("search memory "):
+            keyword = user_input.split(" ", 1)[1].strip()
+            print(f"\n{conversation_memory.search(keyword)}\n")
+            return True
+
+        if text.startswith("topic:") or text.startswith("topic "):
+            topic = user_input.split(" ", 1)[1].strip().lower().replace(":", "")
+            print(f"\n{conversation_memory.get_topic(topic)}\n")
+            return True
+
+        if "topics" in text or "saare topic" in text:
+            if not conversation_memory.topics:
+                print("\nðŸ“­ Abhi koi topic nahi bana.\n")
+            else:
+                print("\nðŸ·ï¸ Topics:")
+                for t, ids in sorted(conversation_memory.topics.items(), key=lambda x: -len(x[1])):
+                    print(f"   â€¢ {t} ({len(ids)} messages)")
+                print()
+            return True
+
+        if "memory clear" in text or "yaaddasht clear" in text:
+            print(f"\n{conversation_memory.clear()}\n")
+            return True
+
+        # ============ DAILY REPORTS ============
+        if "aaj kya aya" in text or "daily report" in text:
+            print(f"\n{self.monitor.get_today_summary()}\n")
+            return True
+
+        if "note:" in text:
+            content = user_input.split(":", 1)[-1].strip()
+            self.monitor.log_event("note", content, "user")
+            print(f"\nðŸ“ Note saved\n")
+            return True
+
+        if "categories" in text:
+            print(f"\n{capability_loader.list_categories()}\n")
+            return True
+
+        # ============ AUTO LEARNER ============
+        if "seekha kya" in text or "learning report" in text:
+            print(f"\n{auto_learner.get_report()}\n")
+            return True
+
+        # ============ API KEYS STATUS ============
+        if "keys status" in text or "api keys" in text:
+            print(f"\n{key_manager.status()}\n")
+            return True
+
+        # ============ NAMAZ ============
+        if "namaz times" in text or "prayer times" in text:
+            print(f"\n{self.hifz.get_prayer_summary()}\n")
+            return True
+
+        return False
+
+    def run(self):
+        print(f"\nØ§Ù„Ø³Ù„Ø§Ù… Ø¹Ù„ÛŒÚ©Ù… {Config.USER_NAME}! Ù…ÛŒÚº {Config.AGENT_NAME} ÛÙˆÚºÛ”")
+        print("\nðŸ§  MASTER BRAIN v3.0 â€” INFINITE MEMORY")
+        print("ðŸ’¡ Ab main tumhari HAR baat yaad rakhunga:")
+        print("   â€¢ 'youtube kholo'")
+        print("   â€¢ 'Chrome kholo aur Quran search karo'")
+        print("   â€¢ 'Hifz me kitne saal lagte hain?'")
+        print("   â€¢ 'Maine pichla sawal kya poocha tha?'")
+        print("   â€¢ 'yaaddasht' â€” memory stats")
+        print("   â€¢ 'aaj ki baat' | 'kal ki baat' | 'hafte ki baat'")
+        print("   â€¢ 'dhoondo [keyword]' â€” purani baat dhoondo")
+        print("   â€¢ 'topic hifz' â€” topic wise")
+        print("   â€¢ 'topics' â€” saare topics")
+        print("   â€¢ 'keys status' â€” API keys check")
+
+        self.monitor.start()
+
+        while True:
+            try:
+                user_input = input(f"\nðŸ•Œ [{Config.USER_NAME}] > ")
+
+                if not user_input or not user_input.strip():
+                    continue
+
+                if user_input.lower().strip() in ['exit', 'quit', 'band karo']:
+                    print("Ø§Ù„Ù„Û Ø­Ø§ÙØ¸!")
+                    break
+
+                if self.handle_special(user_input):
+                    continue
+
+                response = self.master.process(user_input)
+                print(f"\n{Config.AGENT_NAME} > {response}\n")
+
+                self.learning.analyze_interaction(user_input, response)
+
+            except KeyboardInterrupt:
+                print("\nExiting...")
+                break
+
+
+if __name__ == "__main__":
+    agent = OktimasAgent()
+    agent.run()
+"""
+OKTIMAS â€” POORA IMTHAN
+Ek command â€” saare tests
+"""
+import os
+import sys
+import time
+
+print("=" * 60)
+print("OKTIMAS IMTHAN â€” POORE SYSTEM KA TEST")
+print("=" * 60)
+
+results = []
+
+def check(name, func):
+    try:
+        print(f"\nðŸ§ª {name}...")
+        result = func()
+        if result:
+            print(f"   âœ… PASS: {result}")
+            results.append((name, "PASS", result))
+        else:
+            print(f"   âŒ FAIL")
+            results.append((name, "FAIL", "Empty"))
+    except Exception as e:
+        print(f"   âŒ ERROR: {e}")
+        results.append((name, "ERROR", str(e)[:60]))
+
+# ============ TEST 1: MEMORY ============
+def test_memory():
+    from brain.master_memory import memory_engine
+    memory_engine.save_fact("test", "name", "TestValue")
+    val = memory_engine.get_fact("test", "name")
+    if val == "TestValue":
+        memory_engine.save_fact("test", "name", "")
+        return "Memory save + retrieve kaam kar raha"
+    return None
+
+check("1. MEMORY SYSTEM", test_memory)
+
+# ============ TEST 2: QURAN API ============
+def test_quran():
+    from brain.quran_api import quran_api
+    result = quran_api.get_surah_translation("ikhlas", 1, 1)
+    if result and "Ikhlaas" in result or "Ikhlas" in result:
+        return "Quran API sahi jawab de raha"
+    return None
+
+check("2. QURAN API", test_quran)
+
+# ============ TEST 3: NAMAZ TIMES ============
+def test_hifz():
+    from security.hifz_mode import HifzMode
+    h = HifzMode()
+    summary = h.get_prayer_summary()
+    if "Namaz" in summary and "Fajr" in summary:
+        return "Namaz times auto-fetch ho rahi"
+    return None
+
+check("3. NAMAZ TIMES", test_hifz)
+
+# ============ TEST 4: HIFZ MODE ============
+def test_hifz_mode():
+    from security.hifz_mode import HifzMode
+    h = HifzMode()
+    status = h.get_status()
+    if "Hifz" in status:
+        return "Hifz Mode status working"
+    return None
+
+check("4. HIFZ MODE", test_hifz_mode)
+
+# ============ TEST 5: DAILY MONITOR ============
+def test_monitor():
+    from monitoring.daily_monitor import DailyMonitor
+    m = DailyMonitor()
+    m.log_event("test", "Test event", "test")
+    summary = m.get_today_summary()
+    if "Report" in summary or "events" in summary:
+        return f"Monitor {len(m.events)} events track kar raha"
+    return None
+
+check("5. DAILY MONITOR", test_monitor)
+
+# ============ TEST 6: MODULES REGISTRY ============
+def test_modules():
+    from brain.capability_registry import module_registry
+    total = module_registry.data["total_capabilities"]
+    summary = module_registry.get_all_summary()
+    if total > 0 and "MODULES" in summary:
+        return f"{total} capabilities, 12 modules"
+    return None
+
+check("6. MODULES REGISTRY", test_modules)
+
+# ============ TEST 7: AUTO-LEARNER ============
+def test_learner():
+    from brain.auto_learner import auto_learner
+    report = auto_learner.get_report()
+    if "Learner" in report:
+        return "Auto-Learner report ready"
+    return None
+
+check("7. AUTO-LEARNER", test_learner)
+
+# ============ TEST 8: PC CONTROLLER ============
+def test_pc():
+    from tools.pc_controller import execute_command
+    size = execute_command("screen_size", {})
+    if isinstance(size, dict) and "width" in size:
+        return f"PC Control ready â€” {size['width']}x{size['height']}"
+    return None
+
+check("8. PC CONTROLLER", test_pc)
+
+# ============ TEST 9: SCREENSHOT ============
+def test_screenshot():
+    from tools.pc_controller import execute_command
+    path = execute_command("screenshot", {})
+    if path and os.path.exists(path):
+        return f"Screenshot saved: {os.path.basename(path)}"
+    return None
+
+check("9. SCREENSHOT", test_screenshot)
+
+# ============ TEST 10: SMART INTENT ============
+def test_intent():
+    from brain.smart_intent import parse_intent
+    result = parse_intent("youtube kholo", None)
+    if result.get("action") == "open_youtube":
+        return f"Intent detected: {result['action']}"
+    return None
+
+check("10. SMART INTENT", test_intent)
+
+# ============ TEST 11: TYPO TOLERANCE ============
+def test_typo():
+    from brain.smart_intent import parse_intent
+    result = parse_intent("youtybe kholo", None)
+    if result.get("action") == "open_youtube":
+        return "Typo 'youtybe' auto-corrected to YouTube"
+    return None
+
+check("11. TYPO TOLERANCE", test_typo)
+
+# ============ TEST 12: AGENT LOOP ============
+def test_agent():
+    from brain.agent_loop import local_plan
+    plan = local_plan("Chrome kholo, YouTube search karo")
+    if plan and len(plan) >= 2:
+        return f"Multi-step plan: {len(plan)} steps"
+    return None
+
+check("12. AGENT LOOP (Multi-Step)", test_agent)
+
+# ============ TEST 13: ISLAMIC BRAIN ============
+def test_islamic():
+    from brain.islamic_brain import parse_quran_request
+    result = parse_quran_request("surah ikhlas ka tarjuma")
+    if result:
+        return f"Quran request parsed: {result[0]}"
+    return None
+
+check("13. ISLAMIC BRAIN", test_islamic)
+
+# ============ FINAL REPORT ============
+print("\n" + "=" * 60)
+print("NATEEJA (RESULT)")
+print("=" * 60)
+
+passed = sum(1 for _, s, _ in results if s == "PASS")
+failed = len(results) - passed
+
+for name, status, msg in results:
+    icon = "âœ…" if status == "PASS" else "âŒ"
+    print(f"{icon} {name}: {status}")
+
+print("\n" + "=" * 60)
+print(f"TOTAL: {passed}/{len(results)} PASS")
+if failed == 0:
+    print("ðŸŽ‰ SAB KUCH KAAM KAR RAHA HAI!")
+else:
+    print(f"âš ï¸  {failed} test fail hue")
+print("=" * 60)
+import os
+from brain.key_manager import key_manager
+import requests
+
+print("=" * 60)
+print("GEMINI KEY TEST")
+print("=" * 60)
+
+key = key_manager.get_key("GEMINI")
+print(f"Key: {key[:20]}...{key[-10:]}")
+print(f"Length: {len(key)}")
+
+print("\n[TEST 1] Nayi library (google-genai):")
+try:
+    from google import genai
+    client = genai.Client(api_key=key)
+    response = client.models.generate_content(
+        model="gemini-2.5-flash",
+        contents="Say hi in 1 word"
+    )
+    print(f"    OK: {response.text}")
+except Exception as e:
+    print(f"    Error: {type(e).__name__}: {str(e)[:250]}")
+
+print("\n[TEST 2] Direct REST v1beta:")
+try:
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={key}"
+    res = requests.post(url, json={"contents": [{"parts": [{"text": "hi"}]}]}, timeout=15)
+    print(f"    HTTP: {res.status_code}")
+    print(f"    {res.text[:250]}")
+except Exception as e:
+    print(f"    Error: {e}")
+
+print("\n[TEST 3] Direct REST v1:")
+try:
+    url = f"https://generativelanguage.googleapis.com/v1/models/gemini-2.0-flash:generateContent?key={key}"
+    res = requests.post(url, json={"contents": [{"parts": [{"text": "hi"}]}]}, timeout=15)
+    print(f"    HTTP: {res.status_code}")
+    print(f"    {res.text[:250]}")
+except Exception as e:
+    print(f"    Error: {e}")
+
+print("\n" + "=" * 60)
+print("DONE")
+print("=" * 60)
+"""
+PC Control Test v3.0 - Auto Notepad
+"""
+import time
+import subprocess
+import pygetwindow as gw
+from tools.pc_controller import execute_command, controller
+
+print("=" * 50)
+print("PC CONTROL TEST v3.0")
+print("=" * 50)
+
+# Test 1: Screen
+print("\n[1] Screen Info:")
+print(f"    {execute_command('screen_size', {})}")
+
+# Test 2: Mouse
+print("\n[2] Mouse Position:")
+print(f"    {execute_command('mouse_position', {})}")
+
+# Test 3: Screenshot
+print("\n[3] Screenshot in 2 sec...")
+time.sleep(2)
+print(f"    {execute_command('screenshot', {})}")
+
+# Test 4: Auto Notepad + Type
+print("\n[4] Opening Notepad automatically...")
+subprocess.Popen(['notepad.exe'])
+time.sleep(3)
+
+# Notepad ko saamne laao
+try:
+    wins = gw.getWindowsWithTitle('Notepad')
+    if wins:
+        wins[0].activate()
+        time.sleep(1)
+        print("    âœ… Notepad active")
+except Exception as e:
+    print(f"    âš ï¸ Activate error: {e}")
+
+print("    Typing in 3 sec...")
+time.sleep(3)
+result = execute_command("type", {"text": "Assalam-o-Alaikum Hassan Bhai! OKtimas here.", "enter": True})
+print(f"    {result}")
+
+time.sleep(1)
+execute_command("type", {"text": "Yeh PC Control ka test hai.", "enter": True})
+print("    âœ… 2 lines typed")
+
+# Test 5: Select All + Copy
+print("\n[5] Ctrl+A + Ctrl+C in 2 sec...")
+time.sleep(2)
+try:
+    controller.select_all()
+    print("    âœ… Ctrl+A ok")
+    time.sleep(0.5)
+    controller.copy()
+    print("    âœ… Ctrl+C ok")
+except Exception as e:
+    print(f"    âŒ Error: {e}")
+
+# Test 6: New line + Paste
+print("\n[6] Enter + Ctrl+V (paste) in 2 sec...")
+time.sleep(2)
+try:
+    controller.press_key('enter')
+    time.sleep(0.5)
+    controller.paste()
+    print("    âœ… Paste ok")
+except Exception as e:
+    print(f"    âŒ Error: {e}")
+
+print("\n" + "=" * 50)
+print("TEST COMPLETE")
+print("=" * 50)
+print("\nðŸ“¸ SCREENSHOT BHEJO:")
+print("   1. Yeh terminal window")
+print("   2. Notepad window (jo khuli hogi)")
+import os
+import requests
+from brain.key_manager import key_manager
+
+print("=" * 60)
+print("PROVIDER TEST")
+print("=" * 60)
+
+# GROQ
+print("\n[1] GROQ:")
+try:
+    key = key_manager.get_key("GROQ")
+    print(f"    Key: {key[:15]}...")
+    res = requests.post(
+        "https://api.groq.com/openai/v1/chat/completions",
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        json={"model": "llama-3.3-70b-versatile", "messages": [{"role": "user", "content": "hi"}]},
+        timeout=15
+    )
+    print(f"    HTTP: {res.status_code}")
+    print(f"    {res.text[:200]}")
+except Exception as e:
+    print(f"    ERROR: {e}")
+
+# GEMINI
+print("\n[2] GEMINI:")
+try:
+    key = key_manager.get_key("GEMINI")
+    print(f"    Key: {key[:15]}...")
+    print(f"    Format: {'NAYA (AQ.)' if key.startswith('AQ.') else 'PURANA (AIza)'}")
+    import google.generativeai as genai
+    genai.configure(api_key=key)
+    model = genai.GenerativeModel('gemini-1.5-flash')
+    r = model.generate_content("hi")
+    print(f"    OK: {r.text[:100]}")
+except Exception as e:
+    print(f"    ERROR: {type(e).__name__}: {str(e)[:200]}")
+
+# OPENROUTER
+print("\n[3] OPENROUTER:")
+try:
+    key = key_manager.get_key("OPENROUTER")
+    print(f"    Key: {key[:15]}...")
+    res = requests.post(
+        "https://openrouter.ai/api/v1/chat/completions",
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        json={"model": "meta-llama/llama-3.3-70b-instruct:free",
+              "messages": [{"role": "user", "content": "hi"}]},
+        timeout=20
+    )
+    print(f"    HTTP: {res.status_code}")
+    print(f"    {res.text[:200]}")
+except Exception as e:
+    print(f"    ERROR: {e}")
+
+# CEREBRAS
+print("\n[4] CEREBRAS:")
+try:
+    key = key_manager.get_key("CEREBRAS")
+    print(f"    Key: {key[:15]}...")
+    res = requests.post(
+        "https://api.cerebras.ai/v1/chat/completions",
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        json={"model": "llama3.1-8b", "messages": [{"role": "user", "content": "hi"}]},
+        timeout=15
+    )
+    print(f"    HTTP: {res.status_code}")
+    print(f"    {res.text[:200]}")
+except Exception as e:
+    print(f"    ERROR: {e}")
+
+# MISTRAL
+print("\n[5] MISTRAL:")
+try:
+    key = key_manager.get_key("MISTRAL")
+    print(f"    Key: {key[:15]}...")
+    res = requests.post(
+        "https://api.mistral.ai/v1/chat/completions",
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        json={"model": "mistral-small-latest", "messages": [{"role": "user", "content": "hi"}]},
+        timeout=15
+    )
+    print(f"    HTTP: {res.status_code}")
+    print(f"    {res.text[:200]}")
+except Exception as e:
+    print(f"    ERROR: {e}")
+
+# HUGGINGFACE
+print("\n[6] HUGGINGFACE:")
+try:
+    key = key_manager.get_key("HUGGINGFACE")
+    print(f"    Key: {key[:15]}...")
+    res = requests.post(
+        "https://api-inference.huggingface.co/models/meta-llama/Llama-3.2-3B-Instruct",
+        headers={"Authorization": f"Bearer {key}"},
+        json={"inputs": "hi", "parameters": {"max_new_tokens": 20}},
+        timeout=30
+    )
+    print(f"    HTTP: {res.status_code}")
+    print(f"    {res.text[:200]}")
+except Exception as e:
+    print(f"    ERROR: {e}")
+
+print("\n" + "=" * 60)
+print("TEST COMPLETE")
+print("=" * 60)

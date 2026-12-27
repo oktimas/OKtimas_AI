@@ -1,0 +1,91 @@
+{
+  "proposals": [
+    {
+      "id": 1,
+      "file": "brain/computer_use.py",
+      "title": "Thread‑safe logging & proper background thread init",
+      "why": "Current code leaves `self.background_threads` undefined and log flushing can race, causing lost actions or crashes.",
+      "risk": "low",
+      "instruction": "Initialize `self.background_threads = {}` in __init__, protect `_log_dirty` flag with the existing `_log_lock`, and wrap `_log_flusher` loop in a try/except that retries on IOError. Add a graceful shutdown hook that flushes remaining logs before exit.",
+      "status": "pending",
+      "created": "2026-09-28T18:34:54"
+    },
+    {
+      "id": 2,
+      "file": "brain/backend_agent.py",
+      "title": "Atomic checkpointing & watchdog for long‑running agents",
+      "why": "Agents may be killed mid‑task; without checkpointing progress is lost and watchdogs miss hung agents.",
+      "risk": "medium",
+      "instruction": "Introduce a per‑task `checkpoint.json` saved via `_atomic_save` after each step; on startup load pending checkpoints and resume. Implement a watchdog thread that scans tasks every 5 s, marks tasks as 'stalled' if no heartbeat for >30 s and re‑queues them.",
+      "status": "pending",
+      "created": "2026-09-28T18:34:54"
+    },
+    {
+      "id": 3,
+      "file": "brain/memory_engine.py",
+      "title": "Upgrade hybrid retrieval with SQLite FTS5 + fast char‑ngram vectors",
+      "why": "Current BM25 + custom n‑gram scoring is slow and memory‑heavy; FTS5 provides indexed full‑text search and can be combined with pre‑computed hashed vectors for fuzzy matching.",
+      "risk": "medium",
+      "instruction": "Create an FTS5 virtual table for `content` and `metadata`. On insert, also store a 256‑dim hashed vector (using MurmurHash) in a separate column. Rewrite `recall` to query FTS5 for top‑k BM25 results, then re‑rank with cosine similarity of the stored vectors, applying the existing weight scheme.",
+      "status": "pending",
+      "created": "2026-09-28T18:34:54"
+    },
+    {
+      "id": 4,
+      "file": "brain/tool_registry.py",
+      "title": "Sandbox & rate‑limit external tool execution",
+      "why": "Unrestricted web‑browser launches and subprocesses expose the system to abuse or accidental destructive commands.",
+      "risk": "high",
+      "instruction": "Wrap each tool function with a decorator that (a) checks a per‑tool cooldown (e.g., 2 s) stored in a module‑level dict, and (b) runs the action inside a `subprocess.run(..., timeout=10, shell=False)` sandbox where only whitelisted executables are allowed. Return a clear error if limits are exceeded.",
+      "status": "pending",
+      "created": "2026-09-28T18:34:54"
+    },
+    {
+      "id": 5,
+      "file": "brain/master_brain.py",
+      "title": "Validate LLM‑generated tool JSON and add fallback handling",
+      "why": "If the LLM returns malformed JSON, the agent may crash or execute unintended actions.",
+      "risk": "low",
+      "instruction": "After receiving the LLM response, parse with `json.loads` inside a try/except; on failure, log the raw output and invoke a safe fallback that treats the input as a plain question (no tool usage). Also verify that each `tool` name exists in `get_tools_description()` before execution.",
+      "status": "pending",
+      "created": "2026-09-28T18:34:54"
+    },
+    {
+      "id": 6,
+      "file": "brain/computer_use.py",
+      "title": "Robust multi‑monitor & DPI‑aware screenshot handling",
+      "why": "Current implementation assumes a single monitor; on multi‑monitor setups coordinates can be off, breaking vision loops.",
+      "risk": "medium",
+      "instruction": "Detect all monitors via `pyautogui.screenshot()` with `region` loops or use `screeninfo`. Store monitor bounds in a list and adjust all coordinate calculations (click, drag, screenshot) to map logical grid positions to the correct monitor. Add a fallback that logs and skips actions that fall outside any monitor.",
+      "status": "pending",
+      "created": "2026-09-28T18:34:54"
+    }
+  ],
+  "next_id": 7,
+  "radar": {
+    "updated": "2026-09-28T18:35:06",
+    "data": {
+      "leading": [
+        "Generative AI agents (multimodal, conversational)",
+        "AI‑driven operating model & autonomous orchestration",
+        "Edge AI with low‑latency inference",
+        "Federated multi‑agent systems for enterprise workflows",
+        "AI‑enhanced cybersecurity (threat hunting bots, zero‑trust AI)"
+      ],
+      "emerging": [
+        "Sovereign/verified AI agents with built‑in model provenance",
+        "AI‑powered digital twins for real‑time process optimization",
+        "Quantum‑ready AI accelerators (hybrid classical‑quantum inference)",
+        "Ambient computing interfaces (voice, gesture, AR overlays) integrated with agents"
+      ],
+      "upcoming": [
+        "Neuromorphic hardware for ultra‑low power AI agents (2027‑2028)",
+        "Self‑evolving AI agents using continual learning pipelines",
+        "AI‑mediated decentralized identity & trust networks (Web 3.0 agents)",
+        "Synthetic data‑as‑a‑service platforms that auto‑train domain agents"
+      ],
+      "hassan_advice": "Focus on building federated multi‑agent orchestration and sovereign AI verification now; invest early in neuromorphic and self‑evolving agent capabilities to stay ahead in 2027+."
+    }
+  },
+  "history": []
+}

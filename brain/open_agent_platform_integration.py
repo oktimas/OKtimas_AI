@@ -1,0 +1,83 @@
+"""open-agent-platform integration for OKTIMAS.
+
+open-agent-platform (unverified) [1439] — optional service/CLI adapter bridge with OKTIMAS memory.
+https://github.com/langchain-ai/open-agent-platform
+
+License: unverified. Upstream source copied nahi hai — ye adapter hai jo
+self-hosted service/CLI ko env var se opt-in karta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_ENV_REQUIRED = ()
+_OPEN_AGENT_PLATFORM_ENDPOINT = ""
+for _key in _ENV_REQUIRED:
+    _val = (os.getenv(_key) or "").strip()
+    if _val:
+        _OPEN_AGENT_PLATFORM_ENDPOINT = _val
+        break
+_OPEN_AGENT_PLATFORM_AVAILABLE = bool(_OPEN_AGENT_PLATFORM_ENDPOINT)
+_OPEN_AGENT_PLATFORM_IMPORT_ERROR = None if _OPEN_AGENT_PLATFORM_AVAILABLE else (
+    "set " + " or ".join(_ENV_REQUIRED) + " to enable the open-agent-platform adapter"
+)
+
+
+_logger = logging.getLogger("oktimas.open_agent_platform")
+
+
+def is_open_agent_platform_available() -> bool:
+    """Return True when the self-hosted endpoint/CLI path is configured."""
+    return _OPEN_AGENT_PLATFORM_AVAILABLE
+
+
+def open_agent_platform_memory_add(text: str, namespace: str = "open_agent_platform") -> str:
+    """Store a note in the OKTIMAS memory layer under the open-agent-platform namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def open_agent_platform_memory_search(query: str, namespace: str = "open_agent_platform", k: int = 3) -> list:
+    """Search OKTIMAS memory for open-agent-platform notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def open_agent_platform_get_info() -> dict:
+    """Return open-agent-platform integration info for discovery/registry."""
+    return {
+        "name": "open-agent-platform",
+        "repo": "https://github.com/langchain-ai/open-agent-platform",
+        "license": "unverified",
+        "kind": "adapter",
+        "available": _OPEN_AGENT_PLATFORM_AVAILABLE,
+        "load_error": _OPEN_AGENT_PLATFORM_IMPORT_ERROR,
+        "env_required": list(_ENV_REQUIRED),
+        "env_present": {k: bool(os.getenv(k)) for k in _ENV_REQUIRED},
+        "capabilities": [
+            "is_open_agent_platform_available",
+            "open_agent_platform_memory_add",
+            "open_agent_platform_memory_search",
+        ],
+    }
+
+
+__all__ = [
+    "is_open_agent_platform_available",
+    "open_agent_platform_memory_add",
+    "open_agent_platform_memory_search",
+    "open_agent_platform_get_info",
+]
+
+if _OPEN_AGENT_PLATFORM_AVAILABLE:
+    _logger.info("open-agent-platform adapter configured")
+else:
+    _logger.debug("open-agent-platform adapter not configured")

@@ -1,0 +1,33 @@
+Project: Professional Shopping App (like Draz)
+
+1. Platform: Android, iOS, Web (React Native + Next.js)
+2. Core Features:
+   - User registration & login (OTP, social)
+   - Product catalog with categories, filters, search
+   - Cart & checkout (Halal payment gateways: Stripe, PayPal, local banks)
+   - Order tracking & notifications
+   - Reviews & ratings
+   - Admin panel (product management, inventory, analytics)
+3. Tech Stack:
+   - Frontend: React Native (mobile), Next.js (web)
+   - Backend: Node.js + Express, PostgreSQL
+   - Cloud: AWS (EC2, S3, RDS) or Azure
+   - CI/CD: GitHub Actions
+4. Milestones (10 weeks):
+   Week 1-2: Requirement gathering & UI/UX design (Figma)
+   Week 3-4: Backend API development
+   Week 5-6: Mobile app MVP
+   Week 7: Web portal MVP
+   Week 8: Payment integration & testing
+   Week 9: Beta launch & feedback
+   Week 10: Final polish & launch
+5. Risks & Mitigation:
+   - Payment compliance: Use certified halal gateways, get legal review.
+   - Market competition: Focus on niche (e.g., halal products, local artisans).
+   - Scaling: Start with micro‑services, auto‑scaling on cloud.
+6. Profit Opportunities:
+   - Commission on sales (15-20%)
+   - Featured product ads
+   - Subscription for premium sellers
+
+Next steps: Confirm platform priority, budget range, and branding name.

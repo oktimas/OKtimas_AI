@@ -1,0 +1,132 @@
+{
+  "agents": {
+    "A-1": {
+      "id": "A-1",
+      "name": "Crawler1",
+      "role": "crawl4ai",
+      "persona": "Web crawler — LLM-friendly content extraction from URLs",
+      "caps": [
+        "crawl",
+        "extract",
+        "memory"
+      ],
+      "status": "active",
+      "notes": "",
+      "created": "2026-11-27 23:13:17",
+      "tasks_done": 0
+    },
+    "A-2": {
+      "id": "A-2",
+      "name": "Researcher1",
+      "role": "gpt_researcher",
+      "persona": "Autonomous web researcher — comprehensive research using retrievers",
+      "caps": [
+        "research",
+        "web",
+        "citations",
+        "memory"
+      ],
+      "status": "active",
+      "notes": "",
+      "created": "2026-11-27 23:13:17",
+      "tasks_done": 0
+    },
+    "A-3": {
+      "id": "A-3",
+      "name": "WebCrawler",
+      "role": "crawl4ai",
+      "persona": "Web crawler — LLM-friendly content extraction from URLs",
+      "caps": [
+        "crawl",
+        "extract",
+        "memory"
+      ],
+      "status": "active",
+      "notes": "",
+      "created": "2026-11-27 23:19:47",
+      "tasks_done": 0
+    },
+    "A-4": {
+      "id": "A-4",
+      "name": "DeepResearcher",
+      "role": "gpt_researcher",
+      "persona": "Autonomous web researcher — comprehensive research using retrievers",
+      "caps": [
+        "research",
+        "web",
+        "citations",
+        "memory"
+      ],
+      "status": "active",
+      "notes": "",
+      "created": "2026-11-27 23:19:47",
+      "tasks_done": 0
+    },
+    "A-5": {
+      "id": "A-5",
+      "name": "MyCrawler",
+      "role": "crawl4ai",
+      "persona": "Web crawler — LLM-friendly content extraction from URLs",
+      "caps": [
+        "crawl",
+        "extract",
+        "memory"
+      ],
+      "status": "active",
+      "notes": "",
+      "created": "2026-11-27 23:52:10",
+      "tasks_done": 0
+    },
+    "A-6": {
+      "id": "A-6",
+      "name": "MyResearcher",
+      "role": "gpt_researcher",
+      "persona": "Autonomous web researcher — comprehensive research using retrievers",
+      "caps": [
+        "research",
+        "web",
+        "citations",
+        "memory"
+      ],
+      "status": "active",
+      "notes": "",
+      "created": "2026-11-27 23:52:10",
+      "tasks_done": 0
+    }
+  },
+  "tasks": {},
+  "history": [
+    {
+      "ts": "2026-11-27 23:13:17",
+      "kind": "hire",
+      "detail": "A-1 Crawler1 (crawl4ai)"
+    },
+    {
+      "ts": "2026-11-27 23:13:17",
+      "kind": "hire",
+      "detail": "A-2 Researcher1 (gpt_researcher)"
+    },
+    {
+      "ts": "2026-11-27 23:19:47",
+      "kind": "hire",
+      "detail": "A-3 WebCrawler (crawl4ai)"
+    },
+    {
+      "ts": "2026-11-27 23:19:47",
+      "kind": "hire",
+      "detail": "A-4 DeepResearcher (gpt_researcher)"
+    },
+    {
+      "ts": "2026-11-27 23:52:10",
+      "kind": "hire",
+      "detail": "A-5 MyCrawler (crawl4ai)"
+    },
+    {
+      "ts": "2026-11-27 23:52:10",
+      "kind": "hire",
+      "detail": "A-6 MyResearcher (gpt_researcher)"
+    }
+  ],
+  "next_agent": 7,
+  "next_task": 1
+}

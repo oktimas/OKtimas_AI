@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "configs": {},
+  "models": {
+    "model_1": {
+      "id": "model_1",
+      "name": "bert_classifier",
+      "config": "tiny",
+      "kind": "classifier",
+      "n_samples": 3,
+      "n_features": 3,
+      "ts": "2026-11-15T12:11:03Z"
+    },
+    "model_2": {
+      "id": "model_2",
+      "name": "bert_classifier",
+      "config": "tiny",
+      "kind": "classifier",
+      "n_samples": 3,
+      "n_features": 3,
+      "ts": "2026-11-15T12:11:57Z"
+    }
+  },
+  "runs": [],
+  "cache": {}
+}

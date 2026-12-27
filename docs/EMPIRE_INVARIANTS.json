@@ -1,0 +1,55 @@
+{
+ "generated_at": "2026-12-19T02:24:19+0500",
+ "ops": 1167,
+ "ops_with_invariant": 1167,
+ "ops_without_invariant": [],
+ "tables": {
+  "tests.test_empire_semantics": {
+   "entries": 266
+  },
+  "tests.test_empire_semantics_batch": {
+   "entries": 162
+  },
+  "tests.test_empire_semantics_547": {
+   "entries": 6
+  },
+  "tests.test_empire_semantics_905": {
+   "entries": 191
+  },
+  "tests.test_empire_semantics_650c": {
+   "entries": 32
+  },
+  "tests.test_empire_semantics_920": {
+   "entries": 67
+  },
+  "auto_contract": {
+   "entries": 1167
+  }
+ },
+ "overlap_ops": 654,
+ "overlap_sample": [
+  "a11y_check",
+  "abi_check",
+  "abm_spec",
+  "acq_plan",
+  "action_plan",
+  "adapter_merge",
+  "adjust_set",
+  "aggregate",
+  "airtime_budget",
+  "alert_check",
+  "alert_plan",
+  "anim_budget",
+  "anim_plan",
+  "anomaly_scan",
+  "api_test_plan",
+  "apptest_budget",
+  "apptest_plan",
+  "arch_cost",
+  "archetype_plan",
+  "archive_plan"
+ ],
+ "invariants_run": 1891,
+ "failures": [],
+ "pass_pct": 100.0
+}

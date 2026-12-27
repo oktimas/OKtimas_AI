@@ -1,0 +1,149 @@
+# DEAD CODE — ORPHAN REVIEW
+
+Orphans reviewed: **135** (top-level, no `__main__`, not statically reachable).
+
+| recommendation | count |
+|---|---:|
+| dynamic_ref | 6 |
+| review_manual | 48 |
+| quarantine_candidate | 81 |
+
+`dynamic_ref` = module name string mila kisi active file me, isko quarantine NAHI karna.
+
+| module | lines | functions | classes | evidence | recommendation |
+|---|---:|---:|---:|---|---|
+| `tools.registry` | 379 | 2 | 0 | brain/tool_registry.py | dynamic_ref |
+| `brain.agent_loop` | 351 | 7 | 0 | tools/dev/manual_full_smoke.py | dynamic_ref |
+| `brain.smart_intent` | 326 | 6 | 0 | tools/dev/manual_full_smoke.py | dynamic_ref |
+| `brain.vllm_int` | 78 | 4 | 0 | brain/deepseek_v3_integration.py, brain/tool_registry.py, tools/fix_vllm_null.py | dynamic_ref |
+| `brain.filemind` | 72 | 1 | 1 | brain/filemind/__init__.py | dynamic_ref |
+| `brain.apex_persona` | 67 | 1 | 0 | brain/master_system_prompt.py | dynamic_ref |
+| `tools.wave_add_user_repos` | 345 | 0 | 0 | - | quarantine_candidate |
+| `tools.wave_nov27_stacks` | 238 | 0 | 0 | - | quarantine_candidate |
+| `tools.wave10_add` | 237 | 0 | 0 | - | quarantine_candidate |
+| `tools.wave_nov27_sec` | 153 | 0 | 0 | - | quarantine_candidate |
+| `tools.add_batch2_gaps` | 140 | 0 | 0 | - | quarantine_candidate |
+| `tools.add_missing_helpers` | 129 | 0 | 0 | - | quarantine_candidate |
+| `tools.catalog` | 128 | 0 | 0 | - | quarantine_candidate |
+| `tools.wave9T_cad` | 122 | 0 | 0 | - | quarantine_candidate |
+| `tools.wave10_ecom` | 117 | 0 | 0 | - | quarantine_candidate |
+| `tools.add_wave_study` | 109 | 0 | 0 | - | quarantine_candidate |
+| `tools.audit_60_repos` | 102 | 0 | 0 | - | quarantine_candidate |
+| `tools.audit_batch4` | 99 | 0 | 0 | - | quarantine_candidate |
+| `tools.wave9T_legal` | 86 | 0 | 0 | - | quarantine_candidate |
+| `tools.move_entries_precise` | 83 | 0 | 0 | - | quarantine_candidate |
+| `tools.audit_batch3` | 76 | 0 | 0 | - | quarantine_candidate |
+| `tools.install_yaml_compat` | 76 | 0 | 0 | - | quarantine_candidate |
+| `tools.upgrade_defers` | 76 | 0 | 0 | - | quarantine_candidate |
+| `tools.audit_batch2` | 72 | 0 | 0 | - | quarantine_candidate |
+| `tools.audit_phase1_step1` | 69 | 0 | 0 | - | quarantine_candidate |
+| `tools.repair_all_broken` | 68 | 0 | 0 | - | quarantine_candidate |
+| `tools.move_stray_lines` | 66 | 0 | 0 | - | quarantine_candidate |
+| `tools.move_stray_entries` | 64 | 0 | 0 | - | quarantine_candidate |
+| `tools.phase1_compliance` | 62 | 0 | 0 | - | quarantine_candidate |
+| `tools.phase1_fix_flags` | 62 | 0 | 0 | - | quarantine_candidate |
+| `tools.backfill_registry_partial` | 59 | 0 | 0 | - | quarantine_candidate |
+| `tools.add88` | 58 | 0 | 0 | - | quarantine_candidate |
+| `tools.license_pack_v1` | 58 | 0 | 0 | - | quarantine_candidate |
+| `tools._heal_verify` | 57 | 0 | 0 | - | quarantine_candidate |
+| `tools.phase1_step2_consolidate` | 56 | 0 | 0 | - | quarantine_candidate |
+| `tools.fix_empty_else` | 55 | 0 | 0 | - | quarantine_candidate |
+| `tools.canonicalize_cognition` | 54 | 0 | 0 | - | quarantine_candidate |
+| `tools.check_keys` | 49 | 0 | 0 | - | quarantine_candidate |
+| `tools.find_test_import_gaps` | 49 | 0 | 0 | - | quarantine_candidate |
+| `tools.patch_phoenix_client_only` | 49 | 0 | 0 | - | quarantine_candidate |
+| `tools.audit_recheck` | 46 | 0 | 0 | - | quarantine_candidate |
+| `tools.audit_phase1_registry` | 45 | 0 | 0 | - | quarantine_candidate |
+| `tools.wave10_topup` | 45 | 0 | 0 | - | quarantine_candidate |
+| `tools.wave_close_final` | 45 | 0 | 0 | - | quarantine_candidate |
+| `tools.remove_dupes` | 44 | 0 | 0 | - | quarantine_candidate |
+| `tools.fix_awesome_llm` | 41 | 0 | 0 | - | quarantine_candidate |
+| `tools.phase1_freeze` | 41 | 0 | 0 | - | quarantine_candidate |
+| `tools.add_mcp_servers_entry` | 40 | 0 | 0 | - | quarantine_candidate |
+| `tools.fill_owners_api` | 40 | 0 | 0 | - | quarantine_candidate |
+| `tools.fix_dispatch_partial` | 39 | 0 | 0 | - | quarantine_candidate |
+| `tools.fix_three_contract` | 39 | 0 | 0 | - | quarantine_candidate |
+| `tools.find_undefined` | 38 | 0 | 0 | - | quarantine_candidate |
+| `tools.registry_freeze_v1` | 37 | 0 | 0 | - | quarantine_candidate |
+| `tools.phase1_consolidate` | 35 | 0 | 0 | - | quarantine_candidate |
+| `tools.phase1_fix_flags3` | 35 | 0 | 0 | - | quarantine_candidate |
+| `tools.phase1_freeze_v1` | 35 | 0 | 0 | - | quarantine_candidate |
+| `tools.phase1_normalize_registry` | 35 | 0 | 0 | - | quarantine_candidate |
+| `tools.verify_study` | 31 | 0 | 0 | - | quarantine_candidate |
+| `tools._runall` | 29 | 0 | 0 | - | quarantine_candidate |
+| `tools.map_dicts` | 28 | 0 | 0 | - | quarantine_candidate |
+| `tools.introspect_missing` | 27 | 0 | 0 | - | quarantine_candidate |
+| `tools.verify_w10` | 27 | 0 | 0 | - | quarantine_candidate |
+| `tools.locate_stray` | 22 | 0 | 0 | - | quarantine_candidate |
+| `tools.phase1_fix_flags4` | 22 | 0 | 0 | - | quarantine_candidate |
+| `tools.patch_ragas_vertexai` | 21 | 0 | 0 | - | quarantine_candidate |
+| `tools.check_gaps2` | 20 | 0 | 0 | - | quarantine_candidate |
+| `tools.diag_sig` | 20 | 0 | 0 | - | quarantine_candidate |
+| `tools.fix_vllm_null` | 20 | 0 | 0 | - | quarantine_candidate |
+| `tools.wave_nov27_verify` | 20 | 0 | 0 | - | quarantine_candidate |
+| `tools.dedupe_registry` | 19 | 0 | 0 | - | quarantine_candidate |
+| `tools.client_manager` | 18 | 0 | 1 | - | quarantine_candidate |
+| `tools.wrap_partial` | 18 | 0 | 0 | - | quarantine_candidate |
+| `tools._check_cad_state` | 17 | 0 | 0 | - | quarantine_candidate |
+| `tools.check_batch3` | 17 | 0 | 0 | - | quarantine_candidate |
+| `tools.check_state` | 17 | 0 | 0 | - | quarantine_candidate |
+| `tools.check_batch4` | 16 | 0 | 0 | - | quarantine_candidate |
+| `tools.status_check` | 15 | 0 | 0 | - | quarantine_candidate |
+| `tools.verify222` | 15 | 0 | 0 | - | quarantine_candidate |
+| `tools._fix_pydantic` | 11 | 0 | 0 | - | quarantine_candidate |
+| `tools.check_registry` | 11 | 0 | 0 | - | quarantine_candidate |
+| `tools._inspect_fails` | 10 | 0 | 0 | - | quarantine_candidate |
+| `tools.diag_awesome_llm` | 9 | 0 | 0 | - | quarantine_candidate |
+| `tools.domain_hunter` | 9 | 0 | 1 | - | quarantine_candidate |
+| `tools.tmp_run_casbin_test` | 5 | 0 | 0 | - | quarantine_candidate |
+| `tools._check_exit` | 4 | 0 | 0 | - | quarantine_candidate |
+| `brain.finrobot_pkg` | 0 | 0 | 0 | - | quarantine_candidate |
+| `tools.qoder_scan_corrupt` | 0 | 0 | 0 | - | quarantine_candidate |
+| `brain.verified_answer_engine` | 596 | 1 | 9 | - | review_manual |
+| `tools.add_missing_registry` | 228 | 1 | 0 | - | review_manual |
+| `brain.capability_mode` | 226 | 12 | 1 | - | review_manual |
+| `brain.benchmarks_engine` | 220 | 14 | 2 | - | review_manual |
+| `tools.add_batch3_gaps` | 188 | 1 | 0 | - | review_manual |
+| `tools.mcp_github_server` | 188 | 6 | 0 | - | review_manual |
+| `tools.mcp_notion_server` | 137 | 4 | 0 | - | review_manual |
+| `tools.mcp_google_drive_server` | 128 | 4 | 0 | - | review_manual |
+| `brain.edu_catalog` | 88 | 5 | 0 | - | review_manual |
+| `tools.repair_registry_region` | 88 | 1 | 0 | - | review_manual |
+| `tools.phase1_snapshot` | 79 | 1 | 0 | - | review_manual |
+| `tools.license_pack` | 74 | 1 | 0 | - | review_manual |
+| `tools.localai_bridge` | 74 | 5 | 0 | - | review_manual |
+| `tools.capability_merge` | 73 | 1 | 0 | - | review_manual |
+| `tools.awesome_ai_agents_bridge` | 68 | 4 | 0 | - | review_manual |
+| `tools.chatt_bridge` | 67 | 5 | 0 | - | review_manual |
+| `tools.figma_context_mcp_bridge` | 65 | 4 | 0 | - | review_manual |
+| `tools.openvoice_bridge` | 65 | 5 | 0 | - | review_manual |
+| `tools.style_dictionary_bridge` | 65 | 4 | 0 | - | review_manual |
+| `tools.supervision_bridge` | 65 | 5 | 0 | - | review_manual |
+| `tools.lighthouse_bridge` | 64 | 4 | 0 | - | review_manual |
+| `tools.rembg_bridge` | 64 | 5 | 0 | - | review_manual |
+| `brain.finrobot_bridge` | 63 | 3 | 0 | - | review_manual |
+| `tools.storybook_bridge` | 63 | 4 | 0 | - | review_manual |
+| `tools.penpot_bridge` | 60 | 4 | 0 | - | review_manual |
+| `tools.reconspider_bridge` | 60 | 4 | 0 | - | review_manual |
+| `tools.axe_core_bridge` | 57 | 4 | 0 | - | review_manual |
+| `tools.memory_mcp_bridge` | 57 | 4 | 0 | - | review_manual |
+| `brain.legacy` | 56 | 0 | 1 | - | review_manual |
+| `tools.ant_design_bridge` | 56 | 4 | 0 | - | review_manual |
+| `tools.material_ui_bridge` | 56 | 4 | 0 | - | review_manual |
+| `tools.plugin_samples_bridge` | 56 | 4 | 0 | - | review_manual |
+| `tools.radix_primitives_bridge` | 56 | 4 | 0 | - | review_manual |
+| `tools.shadcn_ui_bridge` | 56 | 4 | 0 | - | review_manual |
+| `tools.code_connect_bridge` | 55 | 4 | 0 | - | review_manual |
+| `tools.figma_plugin_bridge` | 55 | 4 | 0 | - | review_manual |
+| `tools.genesis_blackbox_bridge` | 55 | 4 | 0 | - | review_manual |
+| `tools.peter_yang_bridge` | 55 | 4 | 0 | - | review_manual |
+| `tools.plugin_typings_bridge` | 55 | 4 | 0 | - | review_manual |
+| `tools.rest_api_spec_bridge` | 55 | 4 | 0 | - | review_manual |
+| `tools.phase1_license_pack` | 54 | 1 | 0 | - | review_manual |
+| `tools.aesthetic_predictor_bridge` | 53 | 4 | 0 | - | review_manual |
+| `tools.clip_bridge` | 53 | 4 | 0 | - | review_manual |
+| `tools.pickscore_bridge` | 53 | 4 | 0 | - | review_manual |
+| `tools.imagereward_bridge` | 52 | 4 | 0 | - | review_manual |
+| `tools.phase1_fix_limitts` | 50 | 2 | 0 | - | review_manual |
+| `tools.heal_bold_entries` | 45 | 1 | 0 | - | review_manual |
+| `brain.master_system_prompt` | 24 | 3 | 0 | - | review_manual |

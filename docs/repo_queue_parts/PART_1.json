@@ -1,0 +1,4461 @@
+{
+  "part": "PART_1",
+  "part_status": "IN_PROGRESS",
+  "repo_status_default": "PENDING_FULL_VERIFICATION",
+  "total_repos": 149,
+  "global_queue_range": [
+    1,
+    149
+  ],
+  "source": "docs/oktimas_repo_queue.json",
+  "note": "PENDING_FULL_VERIFICATION: source + license + native wiring + deps + tests + docs + live limits still need per-repo verification. No fake DONE.",
+  "no_fake_done": true,
+  "upstream_code_vendored_default": false,
+  "native_registered_verified_default": false,
+  "repos": [
+    {
+      "queue_id": 1,
+      "name": "livekit/agents",
+      "repo": "livekit/agents",
+      "url": "https://github.com/livekit/agents",
+      "key": "livekit/agents",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 1,
+          "original_number": "1",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_72_150_INTEGRATION_TRACKER",
+          "order": 18,
+          "original_number": "89",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO41_62_INTEGRATION",
+          "order": 15,
+          "original_number": "55",
+          "note": ""
+        },
+        {
+          "source": "brain/repo41_62_integration",
+          "order": 29,
+          "original_number": null,
+          "note": ""
+        },
+        {
+          "source": "brain/repo41_62_integration",
+          "order": 30,
+          "original_number": null,
+          "note": ""
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 199,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        },
+        {
+          "source": "USER_EXACT_41_62",
+          "order": 55,
+          "original_number": 55,
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 1,
+      "part": "PART_1",
+      "part_position": 1,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 2,
+      "name": "pipecat-ai/pipecat",
+      "repo": "pipecat-ai/pipecat",
+      "url": "https://github.com/pipecat-ai/pipecat",
+      "key": "pipecat-ai/pipecat",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 2,
+          "original_number": "2",
+          "note": ""
+        },
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 19,
+          "original_number": "19",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_72_150_INTEGRATION_TRACKER",
+          "order": 19,
+          "original_number": "90",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO41_62_INTEGRATION",
+          "order": 14,
+          "original_number": "54",
+          "note": ""
+        },
+        {
+          "source": "brain/repo41_62_integration",
+          "order": 27,
+          "original_number": null,
+          "note": ""
+        },
+        {
+          "source": "brain/repo41_62_integration",
+          "order": 28,
+          "original_number": null,
+          "note": ""
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 198,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        },
+        {
+          "source": "USER_EXACT_41_62",
+          "order": 54,
+          "original_number": 54,
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 2,
+      "part": "PART_1",
+      "part_position": 2,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 3,
+      "name": "pipecat-ai/pipecat-flows",
+      "repo": "pipecat-ai/pipecat-flows",
+      "url": null,
+      "key": "pipecat-ai/pipecat-flows",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 3,
+          "original_number": "3",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 3,
+      "part": "PART_1",
+      "part_position": 3,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 4,
+      "name": "pipecat-ai/skills",
+      "repo": "pipecat-ai/skills",
+      "url": null,
+      "key": "pipecat-ai/skills",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 4,
+          "original_number": "4",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 4,
+      "part": "PART_1",
+      "part_position": 4,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 5,
+      "name": "livekit/livekit",
+      "repo": "livekit/livekit",
+      "url": null,
+      "key": "livekit/livekit",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 5,
+          "original_number": "5",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 5,
+      "part": "PART_1",
+      "part_position": 5,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 6,
+      "name": "livekit/sip",
+      "repo": "livekit/sip",
+      "url": null,
+      "key": "livekit/sip",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 6,
+          "original_number": "6",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 6,
+      "part": "PART_1",
+      "part_position": 6,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 7,
+      "name": "snakers4/silero-vad",
+      "repo": "snakers4/silero-vad",
+      "url": null,
+      "key": "snakers4/silero-vad",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 7,
+          "original_number": "7",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 7,
+      "part": "PART_1",
+      "part_position": 7,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 8,
+      "name": "pipecat-ai/smart-turn",
+      "repo": "pipecat-ai/smart-turn",
+      "url": null,
+      "key": "pipecat-ai/smart-turn",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 8,
+          "original_number": "8",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 8,
+      "part": "PART_1",
+      "part_position": 8,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 9,
+      "name": "openai/whisper",
+      "repo": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "key": "openai/whisper",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 9,
+          "original_number": "9",
+          "note": ""
+        },
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 25,
+          "original_number": "25",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_72_150_INTEGRATION_TRACKER",
+          "order": 23,
+          "original_number": "94",
+          "note": ""
+        },
+        {
+          "source": "docs/REPOS_41_INTEGRATION_PLAN",
+          "order": 23,
+          "original_number": "23",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 34,
+          "original_number": null,
+          "note": "style=pip-optional; kit=asr_kit; license-unverified-catalog=MIT"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 200,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 9,
+      "part": "PART_1",
+      "part_position": 9,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 10,
+      "name": "SYSTRAN/faster-whisper",
+      "repo": "SYSTRAN/faster-whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "key": "systran/faster-whisper",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 10,
+          "original_number": "10",
+          "note": ""
+        },
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 27,
+          "original_number": "27",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_72_150_INTEGRATION_TRACKER",
+          "order": 24,
+          "original_number": "95",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 35,
+          "original_number": null,
+          "note": "style=pip-optional; kit=asr_kit; license-unverified-catalog=MIT"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 10,
+      "part": "PART_1",
+      "part_position": 10,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 11,
+      "name": "ggml-org/whisper.cpp",
+      "repo": "ggml-org/whisper.cpp",
+      "url": null,
+      "key": "ggml-org/whisper.cpp",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 11,
+          "original_number": "11",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 11,
+      "part": "PART_1",
+      "part_position": 11,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 12,
+      "name": "OpenNMT/CTranslate2",
+      "repo": "OpenNMT/CTranslate2",
+      "url": null,
+      "key": "opennmt/ctranslate2",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 12,
+          "original_number": "12",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 12,
+      "part": "PART_1",
+      "part_position": 12,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 13,
+      "name": "hexgrad/kokoro",
+      "repo": "hexgrad/kokoro",
+      "url": null,
+      "key": "hexgrad/kokoro",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 13,
+          "original_number": "13",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 13,
+      "part": "PART_1",
+      "part_position": 13,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 14,
+      "name": "thewh1teagle/kokoro-onnx",
+      "repo": "thewh1teagle/kokoro-onnx",
+      "url": null,
+      "key": "thewh1teagle/kokoro-onnx",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 14,
+          "original_number": "14",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 14,
+      "part": "PART_1",
+      "part_position": 14,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 15,
+      "name": "rhasspy/piper",
+      "repo": "rhasspy/piper",
+      "url": null,
+      "key": "rhasspy/piper",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 15,
+          "original_number": "15",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 15,
+      "part": "PART_1",
+      "part_position": 15,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 16,
+      "name": "coqui-ai/TTS",
+      "repo": "coqui-ai/TTS",
+      "url": null,
+      "key": "coqui-ai/tts",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 16,
+          "original_number": "16",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 70,
+          "original_number": null,
+          "note": "style=pip-optional; kit=tts_kit; license-unverified-catalog=MPL-2.0"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 275,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 16,
+      "part": "PART_1",
+      "part_position": 16,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 17,
+      "name": "xiph/rnnoise",
+      "repo": "xiph/rnnoise",
+      "url": null,
+      "key": "xiph/rnnoise",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 17,
+          "original_number": "17",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 17,
+      "part": "PART_1",
+      "part_position": 17,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 18,
+      "name": "livekit-examples/agent-starter-node",
+      "repo": "livekit-examples/agent-starter-node",
+      "url": null,
+      "key": "livekit-examples/agent-starter-node",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 18,
+          "original_number": "18",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 18,
+      "part": "PART_1",
+      "part_position": 18,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 19,
+      "name": "anthropics/anthropic-sdk-python",
+      "repo": "anthropics/anthropic-sdk-python",
+      "url": null,
+      "key": "anthropics/anthropic-sdk-python",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 20,
+          "original_number": "20",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 19,
+      "part": "PART_1",
+      "part_position": 19,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 20,
+      "name": "FFmpeg/FFmpeg",
+      "repo": "FFmpeg/FFmpeg",
+      "url": null,
+      "key": "ffmpeg/ffmpeg",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 21,
+          "original_number": "21",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 20,
+      "part": "PART_1",
+      "part_position": 20,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 21,
+      "name": "opencv/opencv",
+      "repo": "opencv/opencv",
+      "url": null,
+      "key": "opencv/opencv",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 22,
+          "original_number": "22",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 21,
+      "part": "PART_1",
+      "part_position": 21,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 22,
+      "name": "yt-dlp/yt-dlp",
+      "repo": "yt-dlp/yt-dlp",
+      "url": null,
+      "key": "yt-dlp/yt-dlp",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 23,
+          "original_number": "23",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 22,
+      "part": "PART_1",
+      "part_position": 22,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 23,
+      "name": "Breakthrough/PySceneDetect",
+      "repo": "Breakthrough/PySceneDetect",
+      "url": null,
+      "key": "breakthrough/pyscenedetect",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 24,
+          "original_number": "24",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 23,
+      "part": "PART_1",
+      "part_position": 23,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 24,
+      "name": "m-bain/whisperX",
+      "repo": "m-bain/whisperX",
+      "url": null,
+      "key": "m-bain/whisperx",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 26,
+          "original_number": "26",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 24,
+      "part": "PART_1",
+      "part_position": 24,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 25,
+      "name": "pyannote/pyannote-audio",
+      "repo": "pyannote/pyannote-audio",
+      "url": null,
+      "key": "pyannote/pyannote-audio",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 28,
+          "original_number": "28",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 25,
+      "part": "PART_1",
+      "part_position": 25,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 26,
+      "name": "ultralytics/ultralytics",
+      "repo": "ultralytics/ultralytics",
+      "url": null,
+      "key": "ultralytics/ultralytics",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 29,
+          "original_number": "29",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 26,
+      "part": "PART_1",
+      "part_position": 26,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 27,
+      "name": "tesseract-ocr/tesseract",
+      "repo": "tesseract-ocr/tesseract",
+      "url": null,
+      "key": "tesseract-ocr/tesseract",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 30,
+          "original_number": "30",
+          "note": ""
+        },
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 62,
+          "original_number": "66",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 33,
+          "original_number": null,
+          "note": "style=house-kit; kit=ocr_kit; license-unverified-catalog=Apache-2.0"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 163,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 27,
+      "part": "PART_1",
+      "part_position": 27,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 28,
+      "name": "PaddlePaddle/PaddleOCR",
+      "repo": "PaddlePaddle/PaddleOCR",
+      "url": null,
+      "key": "paddlepaddle/paddleocr",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 31,
+          "original_number": "31",
+          "note": ""
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 164,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 28,
+      "part": "PART_1",
+      "part_position": 28,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 29,
+      "name": "facebookresearch/sam2",
+      "repo": "facebookresearch/sam2",
+      "url": null,
+      "key": "facebookresearch/sam2",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 32,
+          "original_number": "32",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 29,
+      "part": "PART_1",
+      "part_position": 29,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 30,
+      "name": "QwenLM/Qwen3-VL",
+      "repo": "QwenLM/Qwen3-VL",
+      "url": null,
+      "key": "qwenlm/qwen3-vl",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 33,
+          "original_number": "33",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 30,
+      "part": "PART_1",
+      "part_position": 30,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 31,
+      "name": "PKU-YuanGroup/Video-LLaVA",
+      "repo": "PKU-YuanGroup/Video-LLaVA",
+      "url": null,
+      "key": "pku-yuangroup/video-llava",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 34,
+          "original_number": "34",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 31,
+      "part": "PART_1",
+      "part_position": 31,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 32,
+      "name": "LLaVA-VL/LLaVA-NeXT",
+      "repo": "LLaVA-VL/LLaVA-NeXT",
+      "url": null,
+      "key": "llava-vl/llava-next",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 35,
+          "original_number": "35",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 32,
+      "part": "PART_1",
+      "part_position": 32,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 33,
+      "name": "DAMO-NLP-SG/VideoLLaMA3",
+      "repo": "DAMO-NLP-SG/VideoLLaMA3",
+      "url": null,
+      "key": "damo-nlp-sg/videollama3",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 36,
+          "original_number": "36",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 33,
+      "part": "PART_1",
+      "part_position": 33,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 34,
+      "name": "OpenGVLab/InternVL",
+      "repo": "OpenGVLab/InternVL",
+      "url": null,
+      "key": "opengvlab/internvl",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 37,
+          "original_number": "37",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 34,
+      "part": "PART_1",
+      "part_position": 34,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 35,
+      "name": "NVIDIA-AI-Blueprints/video-search-and-summarization",
+      "repo": "NVIDIA-AI-Blueprints/video-search-and-summarization",
+      "url": null,
+      "key": "nvidia-ai-blueprints/video-search-and-summarization",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 38,
+          "original_number": "38",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 35,
+      "part": "PART_1",
+      "part_position": 35,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 36,
+      "name": "langchain-ai/langgraph",
+      "repo": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "key": "langchain-ai/langgraph",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 39,
+          "original_number": "39",
+          "note": ""
+        },
+        {
+          "source": "docs/REPOS_41_INTEGRATION_PLAN",
+          "order": 2,
+          "original_number": "2",
+          "note": ""
+        },
+        {
+          "source": "docs/WAVE15_REPOS_TRACKER",
+          "order": 56,
+          "original_number": null,
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 1,
+          "original_number": null,
+          "note": "style=pip-optional; kit=agents_kit; license-unverified-catalog=MIT"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 289,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 36,
+      "part": "PART_1",
+      "part_position": 36,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 37,
+      "name": "chroma-core/chroma",
+      "repo": "chroma-core/chroma",
+      "url": null,
+      "key": "chroma-core/chroma",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 40,
+          "original_number": "40",
+          "note": ""
+        },
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 68,
+          "original_number": "72",
+          "note": ""
+        },
+        {
+          "source": "docs/REPOS_41_INTEGRATION_PLAN",
+          "order": 15,
+          "original_number": "15",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 14,
+          "original_number": null,
+          "note": "style=pip-optional; kit=vector_kit; license-unverified-catalog=Apache-2.0"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 174,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 37,
+      "part": "PART_1",
+      "part_position": 37,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 38,
+      "name": "facebookresearch/faiss",
+      "repo": "facebookresearch/faiss",
+      "url": null,
+      "key": "facebookresearch/faiss",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 41,
+          "original_number": "41",
+          "note": ""
+        },
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 69,
+          "original_number": "73",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 38,
+      "part": "PART_1",
+      "part_position": 38,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 39,
+      "name": "qdrant/qdrant",
+      "repo": "qdrant/qdrant",
+      "url": null,
+      "key": "qdrant/qdrant",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 42,
+          "original_number": "42",
+          "note": ""
+        },
+        {
+          "source": "docs/REPOS_41_INTEGRATION_PLAN",
+          "order": 16,
+          "original_number": "16",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 15,
+          "original_number": null,
+          "note": "style=house-kit; kit=vector_kit; license-unverified-catalog=Apache-2.0"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 172,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 39,
+      "part": "PART_1",
+      "part_position": 39,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 40,
+      "name": "facebookresearch/fastText",
+      "repo": "facebookresearch/fastText",
+      "url": null,
+      "key": "facebookresearch/fasttext",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 43,
+          "original_number": "43",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 40,
+      "part": "PART_1",
+      "part_position": 40,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 41,
+      "name": "pemistahl/lingua-py",
+      "repo": "pemistahl/lingua-py",
+      "url": null,
+      "key": "pemistahl/lingua-py",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 44,
+          "original_number": "44",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 41,
+      "part": "PART_1",
+      "part_position": 41,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 42,
+      "name": "google/cld3",
+      "repo": "google/cld3",
+      "url": null,
+      "key": "google/cld3",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 45,
+          "original_number": "45",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 42,
+      "part": "PART_1",
+      "part_position": 42,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 43,
+      "name": "Mimino666/langdetect",
+      "repo": "Mimino666/langdetect",
+      "url": null,
+      "key": "mimino666/langdetect",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 46,
+          "original_number": "46",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 43,
+      "part": "PART_1",
+      "part_position": 43,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 44,
+      "name": "urduhack/urduhack",
+      "repo": "urduhack/urduhack",
+      "url": null,
+      "key": "urduhack/urduhack",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 47,
+          "original_number": "47",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 44,
+      "part": "PART_1",
+      "part_position": 44,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 45,
+      "name": "AI4Bharat/IndicXlit",
+      "repo": "AI4Bharat/IndicXlit",
+      "url": null,
+      "key": "ai4bharat/indicxlit",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 48,
+          "original_number": "48",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 45,
+      "part": "PART_1",
+      "part_position": 45,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 46,
+      "name": "indic-transliteration/indic_transliteration_py",
+      "repo": "indic-transliteration/indic_transliteration_py",
+      "url": null,
+      "key": "indic-transliteration/indic_transliteration_py",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 49,
+          "original_number": "49",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 46,
+      "part": "PART_1",
+      "part_position": 46,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 47,
+      "name": "facebookresearch/fairseq",
+      "repo": "facebookresearch/fairseq",
+      "url": null,
+      "key": "facebookresearch/fairseq",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 50,
+          "original_number": "50",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 47,
+      "part": "PART_1",
+      "part_position": 47,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 48,
+      "name": "AI4Bharat/IndicTrans2",
+      "repo": "AI4Bharat/IndicTrans2",
+      "url": null,
+      "key": "ai4bharat/indictrans2",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 51,
+          "original_number": "51",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 48,
+      "part": "PART_1",
+      "part_position": 48,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 49,
+      "name": "Helsinki-NLP/Opus-MT",
+      "repo": "Helsinki-NLP/Opus-MT",
+      "url": null,
+      "key": "helsinki-nlp/opus-mt",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 52,
+          "original_number": "52",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 49,
+      "part": "PART_1",
+      "part_position": 49,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 50,
+      "name": "mem0ai/mem0",
+      "repo": "mem0ai/mem0",
+      "url": null,
+      "key": "mem0ai/mem0",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 53,
+          "original_number": "53",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 12,
+          "original_number": null,
+          "note": "style=pip-optional; kit=memory_kit; license-unverified-catalog=Apache-2.0"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 155,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 50,
+      "part": "PART_1",
+      "part_position": 50,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 51,
+      "name": "letta-ai/letta",
+      "repo": "letta-ai/letta",
+      "url": null,
+      "key": "letta-ai/letta",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 54,
+          "original_number": "54",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 13,
+          "original_number": null,
+          "note": "style=house-kit; kit=memory_kit; license-unverified-catalog=Apache-2.0"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 156,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 51,
+      "part": "PART_1",
+      "part_position": 51,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 52,
+      "name": "langfuse/langfuse",
+      "repo": "langfuse/langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "key": "langfuse/langfuse",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 55,
+          "original_number": "59",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_72_150_INTEGRATION_TRACKER",
+          "order": 46,
+          "original_number": "117",
+          "note": ""
+        },
+        {
+          "source": "docs/REPOS_41_INTEGRATION_PLAN",
+          "order": 29,
+          "original_number": "29",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO41_62_INTEGRATION",
+          "order": 2,
+          "original_number": "42",
+          "note": ""
+        },
+        {
+          "source": "brain/repo41_62_integration",
+          "order": 3,
+          "original_number": null,
+          "note": ""
+        },
+        {
+          "source": "brain/repo41_62_integration",
+          "order": 4,
+          "original_number": null,
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 95,
+          "original_number": null,
+          "note": "style=house-kit; kit=observability_kit; license-unverified-catalog=MIT"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 66,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        },
+        {
+          "source": "USER_EXACT_41_62",
+          "order": 42,
+          "original_number": 42,
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 52,
+      "part": "PART_1",
+      "part_position": 52,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 53,
+      "name": "promptfoo/promptfoo",
+      "repo": "promptfoo/promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "key": "promptfoo/promptfoo",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 56,
+          "original_number": "60",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_72_150_INTEGRATION_TRACKER",
+          "order": 37,
+          "original_number": "108",
+          "note": ""
+        },
+        {
+          "source": "docs/REPOS_41_INTEGRATION_PLAN",
+          "order": 26,
+          "original_number": "26",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 96,
+          "original_number": null,
+          "note": "style=house-kit; kit=eval_kit; license-unverified-catalog=MIT"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 77,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 53,
+      "part": "PART_1",
+      "part_position": 53,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 54,
+      "name": "docling-project/docling",
+      "repo": "docling-project/docling",
+      "url": null,
+      "key": "docling-project/docling",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 57,
+          "original_number": "61",
+          "note": ""
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 160,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 54,
+      "part": "PART_1",
+      "part_position": 54,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 55,
+      "name": "docling-project/docling-agent",
+      "repo": "docling-project/docling-agent",
+      "url": null,
+      "key": "docling-project/docling-agent",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 58,
+          "original_number": "62",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 55,
+      "part": "PART_1",
+      "part_position": 55,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 56,
+      "name": "microsoft/markitdown",
+      "repo": "microsoft/markitdown",
+      "url": null,
+      "key": "microsoft/markitdown",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 59,
+          "original_number": "63",
+          "note": ""
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 170,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 56,
+      "part": "PART_1",
+      "part_position": 56,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 57,
+      "name": "Unstructured-IO/unstructured",
+      "repo": "Unstructured-IO/unstructured",
+      "url": null,
+      "key": "unstructured-io/unstructured",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 60,
+          "original_number": "64",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 17,
+          "original_number": null,
+          "note": "style=pip-optional; kit=docs_kit; license-unverified-catalog=Apache-2.0"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 161,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 57,
+      "part": "PART_1",
+      "part_position": 57,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 58,
+      "name": "pymupdf/PyMuPDF",
+      "repo": "pymupdf/PyMuPDF",
+      "url": null,
+      "key": "pymupdf/pymupdf",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 61,
+          "original_number": "65",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 58,
+      "part": "PART_1",
+      "part_position": 58,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 59,
+      "name": "jsvine/pdfplumber",
+      "repo": "jsvine/pdfplumber",
+      "url": null,
+      "key": "jsvine/pdfplumber",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 63,
+          "original_number": "67",
+          "note": ""
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 168,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 59,
+      "part": "PART_1",
+      "part_position": 59,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 60,
+      "name": "python-openxml/python-docx",
+      "repo": "python-openxml/python-docx",
+      "url": null,
+      "key": "python-openxml/python-docx",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 64,
+          "original_number": "68",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 43,
+          "original_number": null,
+          "note": "style=pip-optional; kit=docs_kit; license-unverified-catalog=MIT"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 60,
+      "part": "PART_1",
+      "part_position": 60,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 61,
+      "name": "run-llama/llama_index",
+      "repo": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "key": "run-llama/llama_index",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 65,
+          "original_number": "69",
+          "note": ""
+        },
+        {
+          "source": "docs/REPOS_41_INTEGRATION_PLAN",
+          "order": 3,
+          "original_number": "3",
+          "note": ""
+        },
+        {
+          "source": "docs/WAVE15_REPOS_TRACKER",
+          "order": 63,
+          "original_number": null,
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 6,
+          "original_number": null,
+          "note": "style=pip-optional; kit=rag_kit; license-unverified-catalog=MIT"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 283,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 61,
+      "part": "PART_1",
+      "part_position": 61,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 62,
+      "name": "langchain-ai/langchain",
+      "repo": "langchain-ai/langchain",
+      "url": null,
+      "key": "langchain-ai/langchain",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 66,
+          "original_number": "70",
+          "note": ""
+        },
+        {
+          "source": "docs/REPOS_41_INTEGRATION_PLAN",
+          "order": 1,
+          "original_number": "1",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 2,
+          "original_number": null,
+          "note": "style=pip-optional; kit=agents_kit; license-unverified-catalog=MIT"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 290,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 62,
+      "part": "PART_1",
+      "part_position": 62,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 63,
+      "name": "deepset-ai/haystack",
+      "repo": "deepset-ai/haystack",
+      "url": null,
+      "key": "deepset-ai/haystack",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 67,
+          "original_number": "71",
+          "note": ""
+        },
+        {
+          "source": "docs/REPOS_41_INTEGRATION_PLAN",
+          "order": 8,
+          "original_number": "8",
+          "note": ""
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 281,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 63,
+      "part": "PART_1",
+      "part_position": 63,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 64,
+      "name": "BurntSushi/ripgrep",
+      "repo": "BurntSushi/ripgrep",
+      "url": null,
+      "key": "burntsushi/ripgrep",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 70,
+          "original_number": "74",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 64,
+      "part": "PART_1",
+      "part_position": 64,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 65,
+      "name": "Aider-AI/aider",
+      "repo": "Aider-AI/aider",
+      "url": null,
+      "key": "aider-ai/aider",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 71,
+          "original_number": "75",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 92,
+          "original_number": null,
+          "note": "style=pip-optional; kit=coding_kit; license-unverified-catalog=Apache-2.0"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 152,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 65,
+      "part": "PART_1",
+      "part_position": 65,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 66,
+      "name": "tree-sitter/tree-sitter",
+      "repo": "tree-sitter/tree-sitter",
+      "url": null,
+      "key": "tree-sitter/tree-sitter",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 72,
+          "original_number": "76",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 66,
+      "part": "PART_1",
+      "part_position": 66,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 67,
+      "name": "anthropics/claude-agent-sdk-python",
+      "repo": "anthropics/claude-agent-sdk-python",
+      "url": null,
+      "key": "anthropics/claude-agent-sdk-python",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 73,
+          "original_number": "77",
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 84,
+          "original_number": null,
+          "note": "style=pip-optional; kit=agents_kit; license-unverified-catalog=MIT"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 2,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 67,
+      "part": "PART_1",
+      "part_position": 67,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 68,
+      "name": "anthropics/claude-agent-sdk-typescript",
+      "repo": "anthropics/claude-agent-sdk-typescript",
+      "url": null,
+      "key": "anthropics/claude-agent-sdk-typescript",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 74,
+          "original_number": "78",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 68,
+      "part": "PART_1",
+      "part_position": 68,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 69,
+      "name": "anthropics/claude-agent-sdk-demos",
+      "repo": "anthropics/claude-agent-sdk-demos",
+      "url": null,
+      "key": "anthropics/claude-agent-sdk-demos",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 75,
+          "original_number": "79",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 69,
+      "part": "PART_1",
+      "part_position": 69,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 70,
+      "name": "modelcontextprotocol/servers",
+      "repo": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "key": "modelcontextprotocol/servers",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 76,
+          "original_number": "80",
+          "note": ""
+        },
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 78,
+          "original_number": "82",
+          "note": ""
+        },
+        {
+          "source": "docs/REPOS_41_INTEGRATION_PLAN",
+          "order": 10,
+          "original_number": "10",
+          "note": ""
+        },
+        {
+          "source": "docs/WAVE15_REPOS_TRACKER",
+          "order": 61,
+          "original_number": null,
+          "note": ""
+        },
+        {
+          "source": "tools/repo_by_repo.CATALOG",
+          "order": 10,
+          "original_number": null,
+          "note": "style=house-kit; kit=mcp_kit; license-unverified-catalog=MIT"
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 97,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 70,
+      "part": "PART_1",
+      "part_position": 70,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 71,
+      "name": "pandas-dev/pandas",
+      "repo": "pandas-dev/pandas",
+      "url": null,
+      "key": "pandas-dev/pandas",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 77,
+          "original_number": "81",
+          "note": ""
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 254,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 71,
+      "part": "PART_1",
+      "part_position": 71,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 72,
+      "name": "ComposioHQ/composio",
+      "repo": "ComposioHQ/composio",
+      "url": null,
+      "key": "composiohq/composio",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 79,
+          "original_number": "83",
+          "note": ""
+        },
+        {
+          "source": "tools/wave_add_user_repos.REPOS",
+          "order": 294,
+          "original_number": null,
+          "note": "not executed; no registration claim"
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 72,
+      "part": "PART_1",
+      "part_position": 72,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 73,
+      "name": "NangoHQ/nango",
+      "repo": "NangoHQ/nango",
+      "url": null,
+      "key": "nangohq/nango",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 80,
+          "original_number": "84",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 73,
+      "part": "PART_1",
+      "part_position": 73,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 74,
+      "name": "sigbit/mcp-auth-proxy",
+      "repo": "sigbit/mcp-auth-proxy",
+      "url": null,
+      "key": "sigbit/mcp-auth-proxy",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 81,
+          "original_number": "85",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 74,
+      "part": "PART_1",
+      "part_position": 74,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 75,
+      "name": "atrawog/mcp-oauth-gateway",
+      "repo": "atrawog/mcp-oauth-gateway",
+      "url": null,
+      "key": "atrawog/mcp-oauth-gateway",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 82,
+          "original_number": "86",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 75,
+      "part": "PART_1",
+      "part_position": 75,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 76,
+      "name": "loglux/authmcp-gateway",
+      "repo": "loglux/authmcp-gateway",
+      "url": null,
+      "key": "loglux/authmcp-gateway",
+      "sources": [
+        {
+          "source": "memory-bank/FEATURES_87_LIST",
+          "order": 83,
+          "original_number": "87",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 76,
+      "part": "PART_1",
+      "part_position": 76,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 77,
+      "name": "LangGraph",
+      "repo": "LangGraph",
+      "url": null,
+      "key": "langgraph",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 1,
+          "original_number": "1",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 15,
+          "original_number": "15",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 77,
+      "part": "PART_1",
+      "part_position": 77,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 78,
+      "name": "LangChain",
+      "repo": "LangChain",
+      "url": null,
+      "key": "langchain",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 2,
+          "original_number": "2",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 14,
+          "original_number": "14",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 78,
+      "part": "PART_1",
+      "part_position": 78,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 79,
+      "name": "CrewAI",
+      "repo": "CrewAI",
+      "url": null,
+      "key": "crewai",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 3,
+          "original_number": "3",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 79,
+      "part": "PART_1",
+      "part_position": 79,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 80,
+      "name": "AutoGen",
+      "repo": "AutoGen",
+      "url": null,
+      "key": "autogen",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 4,
+          "original_number": "4",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 17,
+          "original_number": "17",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 80,
+      "part": "PART_1",
+      "part_position": 80,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 81,
+      "name": "OpenAI Agents SDK",
+      "repo": "OpenAI Agents SDK",
+      "url": null,
+      "key": "openai agents sdk",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 5,
+          "original_number": "5",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 19,
+          "original_number": "19",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 81,
+      "part": "PART_1",
+      "part_position": 81,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 82,
+      "name": "Google ADK",
+      "repo": "Google ADK",
+      "url": null,
+      "key": "google adk",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 6,
+          "original_number": "6",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 82,
+      "part": "PART_1",
+      "part_position": 82,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 83,
+      "name": "Pydantic AI",
+      "repo": "Pydantic AI",
+      "url": null,
+      "key": "pydantic ai",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 7,
+          "original_number": "7",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 23,
+          "original_number": "23",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 83,
+      "part": "PART_1",
+      "part_position": 83,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 84,
+      "name": "smolagents",
+      "repo": "smolagents",
+      "url": null,
+      "key": "smolagents",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 8,
+          "original_number": "8",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 22,
+          "original_number": "22",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 84,
+      "part": "PART_1",
+      "part_position": 84,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 85,
+      "name": "Semantic Kernel",
+      "repo": "Semantic Kernel",
+      "url": null,
+      "key": "semantic kernel",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 9,
+          "original_number": "9",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 20,
+          "original_number": "20",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 85,
+      "part": "PART_1",
+      "part_position": 85,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 86,
+      "name": "Mastra",
+      "repo": "Mastra",
+      "url": null,
+      "key": "mastra",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 10,
+          "original_number": "10",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 86,
+      "part": "PART_1",
+      "part_position": 86,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 87,
+      "name": "MetaGPT",
+      "repo": "MetaGPT",
+      "url": null,
+      "key": "metagpt",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 11,
+          "original_number": "11",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 87,
+      "part": "PART_1",
+      "part_position": 87,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 88,
+      "name": "AutoGPT",
+      "repo": "AutoGPT",
+      "url": null,
+      "key": "autogpt",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 12,
+          "original_number": "12",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 88,
+      "part": "PART_1",
+      "part_position": 88,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 89,
+      "name": "LlamaIndex",
+      "repo": "LlamaIndex",
+      "url": null,
+      "key": "llamaindex",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 13,
+          "original_number": "13",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 16,
+          "original_number": "16",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 89,
+      "part": "PART_1",
+      "part_position": 89,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 90,
+      "name": "Browser Use",
+      "repo": "Browser Use",
+      "url": null,
+      "key": "browser use",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 14,
+          "original_number": "14",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 90,
+      "part": "PART_1",
+      "part_position": 90,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 91,
+      "name": "Composio",
+      "repo": "Composio",
+      "url": null,
+      "key": "composio",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 15,
+          "original_number": "15",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 91,
+      "part": "PART_1",
+      "part_position": 91,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 92,
+      "name": "Mem0",
+      "repo": "Mem0",
+      "url": null,
+      "key": "mem0",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 16,
+          "original_number": "16",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 92,
+      "part": "PART_1",
+      "part_position": 92,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 93,
+      "name": "MCP Servers",
+      "repo": "MCP Servers",
+      "url": null,
+      "key": "mcp servers",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 17,
+          "original_number": "17",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 93,
+      "part": "PART_1",
+      "part_position": 93,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 94,
+      "name": "MCP Org/SDK",
+      "repo": "MCP Org/SDK",
+      "url": null,
+      "key": "mcp org/sdk",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 18,
+          "original_number": "18",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 94,
+      "part": "PART_1",
+      "part_position": 94,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 95,
+      "name": "AI Agents for Beginners",
+      "repo": "AI Agents for Beginners",
+      "url": null,
+      "key": "ai agents for beginners",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 19,
+          "original_number": "19",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 95,
+      "part": "PART_1",
+      "part_position": 95,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 96,
+      "name": "Generative AI for Beginners",
+      "repo": "Generative AI for Beginners",
+      "url": null,
+      "key": "generative ai for beginners",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 20,
+          "original_number": "20",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 96,
+      "part": "PART_1",
+      "part_position": 96,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 97,
+      "name": "GenAI Agents",
+      "repo": "GenAI Agents",
+      "url": null,
+      "key": "genai agents",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 21,
+          "original_number": "21",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 52,
+          "original_number": "52",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 97,
+      "part": "PART_1",
+      "part_position": 97,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 98,
+      "name": "Awesome LLM Apps",
+      "repo": "Awesome LLM Apps",
+      "url": null,
+      "key": "awesome llm apps",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 22,
+          "original_number": "22",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 98,
+      "part": "PART_1",
+      "part_position": 98,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 99,
+      "name": "Awesome AI Agents",
+      "repo": "Awesome AI Agents",
+      "url": null,
+      "key": "awesome ai agents",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 23,
+          "original_number": "23",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 54,
+          "original_number": "54",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 99,
+      "part": "PART_1",
+      "part_position": 99,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 100,
+      "name": "Awesome MCP Servers",
+      "repo": "Awesome MCP Servers",
+      "url": null,
+      "key": "awesome mcp servers",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 24,
+          "original_number": "24",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 100,
+      "part": "PART_1",
+      "part_position": 100,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 101,
+      "name": "Langfuse",
+      "repo": "Langfuse",
+      "url": null,
+      "key": "langfuse",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 25,
+          "original_number": "25",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 48,
+          "original_number": "48",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 101,
+      "part": "PART_1",
+      "part_position": 101,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 102,
+      "name": "Ragas",
+      "repo": "Ragas",
+      "url": null,
+      "key": "ragas",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 26,
+          "original_number": "26",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 46,
+          "original_number": "46",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 102,
+      "part": "PART_1",
+      "part_position": 102,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 103,
+      "name": "DeepEval",
+      "repo": "DeepEval",
+      "url": null,
+      "key": "deepeval",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 27,
+          "original_number": "27",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 47,
+          "original_number": "47",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 103,
+      "part": "PART_1",
+      "part_position": 103,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 104,
+      "name": "LiteLLM",
+      "repo": "LiteLLM",
+      "url": null,
+      "key": "litellm",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 28,
+          "original_number": "28",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 104,
+      "part": "PART_1",
+      "part_position": 104,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 105,
+      "name": "Ollama",
+      "repo": "Ollama",
+      "url": null,
+      "key": "ollama",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 29,
+          "original_number": "29",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 105,
+      "part": "PART_1",
+      "part_position": 105,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 106,
+      "name": "Qdrant",
+      "repo": "Qdrant",
+      "url": null,
+      "key": "qdrant",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 30,
+          "original_number": "30",
+          "note": ""
+        },
+        {
+          "source": "docs/REPO_54_INTEGRATION_TRACKER",
+          "order": 25,
+          "original_number": "25",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 106,
+      "part": "PART_1",
+      "part_position": 106,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 107,
+      "name": "Chroma",
+      "repo": "Chroma",
+      "url": null,
+      "key": "chroma",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 31,
+          "original_number": "31",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 107,
+      "part": "PART_1",
+      "part_position": 107,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 108,
+      "name": "n8n",
+      "repo": "n8n",
+      "url": null,
+      "key": "n8n",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 32,
+          "original_number": "32",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 108,
+      "part": "PART_1",
+      "part_position": 108,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 109,
+      "name": "n8n Workflow Collection",
+      "repo": "n8n Workflow Collection",
+      "url": null,
+      "key": "n8n workflow collection",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 33,
+          "original_number": "33",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 109,
+      "part": "PART_1",
+      "part_position": 109,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 110,
+      "name": "Awesome n8n Templates",
+      "repo": "Awesome n8n Templates",
+      "url": null,
+      "key": "awesome n8n templates",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 34,
+          "original_number": "34",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 110,
+      "part": "PART_1",
+      "part_position": 110,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 111,
+      "name": "Activepieces",
+      "repo": "Activepieces",
+      "url": null,
+      "key": "activepieces",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 35,
+          "original_number": "35",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 111,
+      "part": "PART_1",
+      "part_position": 111,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 112,
+      "name": "Flowise",
+      "repo": "Flowise",
+      "url": null,
+      "key": "flowise",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 36,
+          "original_number": "36",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 112,
+      "part": "PART_1",
+      "part_position": 112,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 113,
+      "name": "Langflow",
+      "repo": "Langflow",
+      "url": null,
+      "key": "langflow",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 37,
+          "original_number": "37",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 113,
+      "part": "PART_1",
+      "part_position": 113,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 114,
+      "name": "Dify",
+      "repo": "Dify",
+      "url": null,
+      "key": "dify",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 38,
+          "original_number": "38",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 114,
+      "part": "PART_1",
+      "part_position": 114,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 115,
+      "name": "Postiz",
+      "repo": "Postiz",
+      "url": null,
+      "key": "postiz",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 39,
+          "original_number": "39",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 115,
+      "part": "PART_1",
+      "part_position": 115,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 116,
+      "name": "Claude Code",
+      "repo": "Claude Code",
+      "url": null,
+      "key": "claude code",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 40,
+          "original_number": "40",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 116,
+      "part": "PART_1",
+      "part_position": 116,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 117,
+      "name": "Cline",
+      "repo": "Cline",
+      "url": null,
+      "key": "cline",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 41,
+          "original_number": "41",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 117,
+      "part": "PART_1",
+      "part_position": 117,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 118,
+      "name": "Continue",
+      "repo": "Continue",
+      "url": null,
+      "key": "continue",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 42,
+          "original_number": "42",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 118,
+      "part": "PART_1",
+      "part_position": 118,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 119,
+      "name": "Aider",
+      "repo": "Aider",
+      "url": null,
+      "key": "aider",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 43,
+          "original_number": "43",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 119,
+      "part": "PART_1",
+      "part_position": 119,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 120,
+      "name": "OpenHands",
+      "repo": "OpenHands",
+      "url": null,
+      "key": "openhands",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 44,
+          "original_number": "44",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 120,
+      "part": "PART_1",
+      "part_position": 120,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 121,
+      "name": "Bolt.diy",
+      "repo": "Bolt.diy",
+      "url": null,
+      "key": "bolt.diy",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 45,
+          "original_number": "45",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 121,
+      "part": "PART_1",
+      "part_position": 121,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 122,
+      "name": "gpt-engineer",
+      "repo": "gpt-engineer",
+      "url": null,
+      "key": "gpt-engineer",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 46,
+          "original_number": "46",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 122,
+      "part": "PART_1",
+      "part_position": 122,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 123,
+      "name": "Awesome Cursor Rules",
+      "repo": "Awesome Cursor Rules",
+      "url": null,
+      "key": "awesome cursor rules",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 47,
+          "original_number": "47",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 123,
+      "part": "PART_1",
+      "part_position": 123,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 124,
+      "name": "Vercel AI SDK",
+      "repo": "Vercel AI SDK",
+      "url": null,
+      "key": "vercel ai sdk",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 48,
+          "original_number": "48",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 124,
+      "part": "PART_1",
+      "part_position": 124,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 125,
+      "name": "Awesome ChatGPT Prompts",
+      "repo": "Awesome ChatGPT Prompts",
+      "url": null,
+      "key": "awesome chatgpt prompts",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 49,
+          "original_number": "49",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 125,
+      "part": "PART_1",
+      "part_position": 125,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 126,
+      "name": "System Prompts and Models of AI Tools",
+      "repo": "System Prompts and Models of AI Tools",
+      "url": null,
+      "key": "system prompts and models of ai tools",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 50,
+          "original_number": "50",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 126,
+      "part": "PART_1",
+      "part_position": 126,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 127,
+      "name": "Open WebUI",
+      "repo": "Open WebUI",
+      "url": null,
+      "key": "open webui",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 51,
+          "original_number": "51",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 127,
+      "part": "PART_1",
+      "part_position": 127,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 128,
+      "name": "LibreChat",
+      "repo": "LibreChat",
+      "url": null,
+      "key": "librechat",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 52,
+          "original_number": "52",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 128,
+      "part": "PART_1",
+      "part_position": 128,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 129,
+      "name": "Promptfoo",
+      "repo": "Promptfoo",
+      "url": null,
+      "key": "promptfoo",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 53,
+          "original_number": "53",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 129,
+      "part": "PART_1",
+      "part_position": 129,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 130,
+      "name": "Garak",
+      "repo": "Garak",
+      "url": null,
+      "key": "garak",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 54,
+          "original_number": "54",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 130,
+      "part": "PART_1",
+      "part_position": 130,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 131,
+      "name": "PyRIT",
+      "repo": "PyRIT",
+      "url": null,
+      "key": "pyrit",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 55,
+          "original_number": "55",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 131,
+      "part": "PART_1",
+      "part_position": 131,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 132,
+      "name": "DeepTeam",
+      "repo": "DeepTeam",
+      "url": null,
+      "key": "deepteam",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 56,
+          "original_number": "56",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 132,
+      "part": "PART_1",
+      "part_position": 132,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 133,
+      "name": "Giskard",
+      "repo": "Giskard",
+      "url": null,
+      "key": "giskard",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 57,
+          "original_number": "57",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 133,
+      "part": "PART_1",
+      "part_position": 133,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 134,
+      "name": "LLM Guard",
+      "repo": "LLM Guard",
+      "url": null,
+      "key": "llm guard",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 58,
+          "original_number": "58",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 134,
+      "part": "PART_1",
+      "part_position": 134,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 135,
+      "name": "NeMo Guardrails",
+      "repo": "NeMo Guardrails",
+      "url": null,
+      "key": "nemo guardrails",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 59,
+          "original_number": "59",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 135,
+      "part": "PART_1",
+      "part_position": 135,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 136,
+      "name": "Guardrails AI",
+      "repo": "Guardrails AI",
+      "url": null,
+      "key": "guardrails ai",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 60,
+          "original_number": "60",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 136,
+      "part": "PART_1",
+      "part_position": 136,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 137,
+      "name": "MITRE ATLAS Data",
+      "repo": "MITRE ATLAS Data",
+      "url": null,
+      "key": "mitre atlas data",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 61,
+          "original_number": "61",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 137,
+      "part": "PART_1",
+      "part_position": 137,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 138,
+      "name": "OWASP LLM Top 10",
+      "repo": "OWASP LLM Top 10",
+      "url": null,
+      "key": "owasp llm top 10",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 62,
+          "original_number": "62",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 138,
+      "part": "PART_1",
+      "part_position": 138,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 139,
+      "name": "TRL",
+      "repo": "TRL",
+      "url": null,
+      "key": "trl",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 63,
+          "original_number": "63",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 139,
+      "part": "PART_1",
+      "part_position": 139,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 140,
+      "name": "OpenRLHF",
+      "repo": "OpenRLHF",
+      "url": null,
+      "key": "openrlhf",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 64,
+          "original_number": "64",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 140,
+      "part": "PART_1",
+      "part_position": 140,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 141,
+      "name": "Awesome RLHF",
+      "repo": "Awesome RLHF",
+      "url": null,
+      "key": "awesome rlhf",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 65,
+          "original_number": "65",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 141,
+      "part": "PART_1",
+      "part_position": 141,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 142,
+      "name": "Label Studio",
+      "repo": "Label Studio",
+      "url": null,
+      "key": "label studio",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 66,
+          "original_number": "66",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 142,
+      "part": "PART_1",
+      "part_position": 142,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 143,
+      "name": "Argilla",
+      "repo": "Argilla",
+      "url": null,
+      "key": "argilla",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 67,
+          "original_number": "67",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 143,
+      "part": "PART_1",
+      "part_position": 143,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 144,
+      "name": "CVAT",
+      "repo": "CVAT",
+      "url": null,
+      "key": "cvat",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 68,
+          "original_number": "68",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 144,
+      "part": "PART_1",
+      "part_position": 144,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 145,
+      "name": "ComfyUI",
+      "repo": "ComfyUI",
+      "url": null,
+      "key": "comfyui",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 69,
+          "original_number": "69",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 145,
+      "part": "PART_1",
+      "part_position": 145,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 146,
+      "name": "Wan 2.1",
+      "repo": "Wan 2.1",
+      "url": null,
+      "key": "wan 2.1",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 70,
+          "original_number": "70",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 146,
+      "part": "PART_1",
+      "part_position": 146,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 147,
+      "name": "HunyuanVideo",
+      "repo": "HunyuanVideo",
+      "url": null,
+      "key": "hunyuanvideo",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 71,
+          "original_number": "71",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 147,
+      "part": "PART_1",
+      "part_position": 147,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 148,
+      "name": "CogVideo",
+      "repo": "CogVideo",
+      "url": null,
+      "key": "cogvideo",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 72,
+          "original_number": "72",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 148,
+      "part": "PART_1",
+      "part_position": 148,
+      "part_status": "IN_PROGRESS"
+    },
+    {
+      "queue_id": 149,
+      "name": "LTX-Video",
+      "repo": "LTX-Video",
+      "url": null,
+      "key": "ltx-video",
+      "sources": [
+        {
+          "source": "docs/REPO_127_INTEGRATION_TRACKER",
+          "order": 73,
+          "original_number": "73",
+          "note": ""
+        }
+      ],
+      "status": "PENDING_FULL_VERIFICATION",
+      "license_verified_this_pass": false,
+      "upstream_code_vendored": false,
+      "native_registered_verified": false,
+      "tests_verified_this_pass": false,
+      "docs_verified_this_pass": false,
+      "sequential": true,
+      "global_queue_id": 149,
+      "part": "PART_1",
+      "part_position": 149,
+      "part_status": "IN_PROGRESS"
+    }
+  ]
+}

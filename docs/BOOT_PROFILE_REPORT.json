@@ -1,0 +1,162 @@
+{
+  "criterion": "3_boot_budget",
+  "ok": true,
+  "runs": [
+    {
+      "measurements": [
+        {
+          "module": "brain.master_brain",
+          "seconds": 1.49402,
+          "error": null
+        },
+        {
+          "module": "brain.web_dashboard",
+          "seconds": 0.245661,
+          "error": null
+        },
+        {
+          "module": "benchmarks.core.runner",
+          "seconds": 0.106844,
+          "error": null
+        },
+        {
+          "module": "reliability.soak_harness",
+          "seconds": 0.039718,
+          "error": null
+        }
+      ],
+      "report": {
+        "ok": true,
+        "target_seconds": 8.0,
+        "total_seconds": 1.886243,
+        "median_module_seconds": 0.176252,
+        "slowest": [
+          {
+            "module": "brain.master_brain",
+            "seconds": 1.49402,
+            "error": null
+          },
+          {
+            "module": "brain.web_dashboard",
+            "seconds": 0.245661,
+            "error": null
+          },
+          {
+            "module": "benchmarks.core.runner",
+            "seconds": 0.106844,
+            "error": null
+          }
+        ],
+        "failed_modules": [],
+        "eligible": true,
+        "note": "Sum of independent cold imports of entry modules; transitive imports are counted once. Upper bound, not wall-clock app boot."
+      }
+    },
+    {
+      "measurements": [
+        {
+          "module": "brain.master_brain",
+          "seconds": 1.779217,
+          "error": null
+        },
+        {
+          "module": "brain.web_dashboard",
+          "seconds": 0.201506,
+          "error": null
+        },
+        {
+          "module": "benchmarks.core.runner",
+          "seconds": 0.082276,
+          "error": null
+        },
+        {
+          "module": "reliability.soak_harness",
+          "seconds": 0.026146,
+          "error": null
+        }
+      ],
+      "report": {
+        "ok": true,
+        "target_seconds": 8.0,
+        "total_seconds": 2.089145,
+        "median_module_seconds": 0.141891,
+        "slowest": [
+          {
+            "module": "brain.master_brain",
+            "seconds": 1.779217,
+            "error": null
+          },
+          {
+            "module": "brain.web_dashboard",
+            "seconds": 0.201506,
+            "error": null
+          },
+          {
+            "module": "benchmarks.core.runner",
+            "seconds": 0.082276,
+            "error": null
+          }
+        ],
+        "failed_modules": [],
+        "eligible": true,
+        "note": "Sum of independent cold imports of entry modules; transitive imports are counted once. Upper bound, not wall-clock app boot."
+      }
+    },
+    {
+      "measurements": [
+        {
+          "module": "brain.master_brain",
+          "seconds": 1.779777,
+          "error": null
+        },
+        {
+          "module": "brain.web_dashboard",
+          "seconds": 0.205798,
+          "error": null
+        },
+        {
+          "module": "benchmarks.core.runner",
+          "seconds": 0.088881,
+          "error": null
+        },
+        {
+          "module": "reliability.soak_harness",
+          "seconds": 0.027621,
+          "error": null
+        }
+      ],
+      "report": {
+        "ok": true,
+        "target_seconds": 8.0,
+        "total_seconds": 2.102077,
+        "median_module_seconds": 0.14734,
+        "slowest": [
+          {
+            "module": "brain.master_brain",
+            "seconds": 1.779777,
+            "error": null
+          },
+          {
+            "module": "brain.web_dashboard",
+            "seconds": 0.205798,
+            "error": null
+          },
+          {
+            "module": "benchmarks.core.runner",
+            "seconds": 0.088881,
+            "error": null
+          }
+        ],
+        "failed_modules": [],
+        "eligible": true,
+        "note": "Sum of independent cold imports of entry modules; transitive imports are counted once. Upper bound, not wall-clock app boot."
+      }
+    }
+  ],
+  "median_total_seconds": 2.089145,
+  "target_seconds": 8.0,
+  "median_under_target": true,
+  "run_failures": 0,
+  "note": "Sum of independent cold imports of entry modules; transitive imports are counted once. Upper bound, not wall-clock app boot.",
+  "generated_at": "2026-11-29T17:19:38.229197+00:00"
+}

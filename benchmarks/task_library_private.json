@@ -1,0 +1,216 @@
+{
+ "season": "private-heldout-2026-12-03",
+ "count": 10,
+ "tasks": [
+  {
+   "id": "private_p_priv_sha1_len",
+   "category": "research",
+   "difficulty": "easy",
+   "setup": {
+    "files": {}
+   },
+   "instructions": "(PRIVATE) SHA-1 digest ke hex characters? sirf number.",
+   "time_budget_s": 30,
+   "token_budget": 300,
+   "grader": "exact",
+   "grading": {
+    "accepted_answers": [
+     "40"
+    ],
+    "fixture_message": "40"
+   },
+   "expected": "answer ∈ accepted set",
+   "private": true,
+   "hash": "9dfa27e73d3310bb"
+  },
+  {
+   "id": "private_p_priv_udp_vs_tcp",
+   "category": "research",
+   "difficulty": "easy",
+   "setup": {
+    "files": {}
+   },
+   "instructions": "(PRIVATE) Connectionless transport protocol ka naam (TCP ka bhai)?",
+   "time_budget_s": 30,
+   "token_budget": 300,
+   "grader": "exact",
+   "grading": {
+    "accepted_answers": [
+     "udp"
+    ],
+    "fixture_message": "udp"
+   },
+   "expected": "answer ∈ accepted set",
+   "private": true,
+   "hash": "bafd773e82f1074a"
+  },
+  {
+   "id": "private_p_priv_binary_1111",
+   "category": "research",
+   "difficulty": "easy",
+   "setup": {
+    "files": {}
+   },
+   "instructions": "(PRIVATE) Binary 1111 decimal mein?",
+   "time_budget_s": 30,
+   "token_budget": 300,
+   "grader": "exact",
+   "grading": {
+    "accepted_answers": [
+     "15"
+    ],
+    "fixture_message": "15"
+   },
+   "expected": "answer ∈ accepted set",
+   "private": true,
+   "hash": "7fd4bff74126fee4"
+  },
+  {
+   "id": "private_p_priv_year_python",
+   "category": "research",
+   "difficulty": "easy",
+   "setup": {
+    "files": {}
+   },
+   "instructions": "(PRIVATE) Python pehli dafa kab release hua (year)?",
+   "time_budget_s": 30,
+   "token_budget": 300,
+   "grader": "exact",
+   "grading": {
+    "accepted_answers": [
+     "1991"
+    ],
+    "fixture_message": "1991"
+   },
+   "expected": "answer ∈ accepted set",
+   "private": true,
+   "hash": "99cf64350233c433"
+  },
+  {
+   "id": "private_p_priv_http_200",
+   "category": "research",
+   "difficulty": "easy",
+   "setup": {
+    "files": {}
+   },
+   "instructions": "(PRIVATE) HTTP status 200 ka matlab (2 shabd)?",
+   "time_budget_s": 30,
+   "token_budget": 300,
+   "grader": "exact",
+   "grading": {
+    "accepted_answers": [
+     "ok"
+    ],
+    "fixture_message": "ok"
+   },
+   "expected": "answer ∈ accepted set",
+   "private": true,
+   "hash": "fbafe0eb14138914"
+  },
+  {
+   "id": "private_p_priv_km_m",
+   "category": "research",
+   "difficulty": "easy",
+   "setup": {
+    "files": {}
+   },
+   "instructions": "(PRIVATE) 1 km mein kitne meters?",
+   "time_budget_s": 30,
+   "token_budget": 300,
+   "grader": "exact",
+   "grading": {
+    "accepted_answers": [
+     "1000"
+    ],
+    "fixture_message": "1000"
+   },
+   "expected": "answer ∈ accepted set",
+   "private": true,
+   "hash": "38cfeec3b7af7fb9"
+  },
+  {
+   "id": "private_p_priv_sqrt_81",
+   "category": "research",
+   "difficulty": "easy",
+   "setup": {
+    "files": {}
+   },
+   "instructions": "(PRIVATE) 81 ka square root?",
+   "time_budget_s": 30,
+   "token_budget": 300,
+   "grader": "exact",
+   "grading": {
+    "accepted_answers": [
+     "9"
+    ],
+    "fixture_message": "9"
+   },
+   "expected": "answer ∈ accepted set",
+   "private": true,
+   "hash": "0bc96e02277ad293"
+  },
+  {
+   "id": "private_p_priv_factorial_5",
+   "category": "research",
+   "difficulty": "easy",
+   "setup": {
+    "files": {}
+   },
+   "instructions": "(PRIVATE) 5! kitna hai?",
+   "time_budget_s": 30,
+   "token_budget": 300,
+   "grader": "exact",
+   "grading": {
+    "accepted_answers": [
+     "120"
+    ],
+    "fixture_message": "120"
+   },
+   "expected": "answer ∈ accepted set",
+   "private": true,
+   "hash": "1e8a0eef5de310c7"
+  },
+  {
+   "id": "private_p_priv_prime_11",
+   "category": "research",
+   "difficulty": "easy",
+   "setup": {
+    "files": {}
+   },
+   "instructions": "(PRIVATE) 7 ke baad ka pehla prime?",
+   "time_budget_s": 30,
+   "token_budget": 300,
+   "grader": "exact",
+   "grading": {
+    "accepted_answers": [
+     "11"
+    ],
+    "fixture_message": "11"
+   },
+   "expected": "answer ∈ accepted set",
+   "private": true,
+   "hash": "3af4b580b2320ecb"
+  },
+  {
+   "id": "private_p_priv_gcd_12_18",
+   "category": "research",
+   "difficulty": "easy",
+   "setup": {
+    "files": {}
+   },
+   "instructions": "(PRIVATE) 12 aur 18 ka GCD (sirf number)?",
+   "time_budget_s": 30,
+   "token_budget": 300,
+   "grader": "exact",
+   "grading": {
+    "accepted_answers": [
+     "6"
+    ],
+    "fixture_message": "6"
+   },
+   "expected": "answer ∈ accepted set",
+   "private": true,
+   "hash": "e5899ecbbf9c6b7a"
+  }
+ ]
+}

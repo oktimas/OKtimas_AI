@@ -1,0 +1,67 @@
+{
+ "next_exp": 1,
+ "next_prop": 1,
+ "ledger": {},
+ "proposals": {},
+ "last_scan": {
+  "ts": "2026-10-11T18:59:22",
+  "todos": 0,
+  "modules_without_test": 46,
+  "roadmap_gaps": 5,
+  "empire_planned": 11,
+  "tools": 159,
+  "tools_bad": 0
+ },
+ "history": [
+  {
+   "ts": "2026-10-11T18:10:36",
+   "kind": "scan",
+   "detail": "todos 4 | no-test 46 | roadmap 21 | empire 15 | tools 154"
+  },
+  {
+   "ts": "2026-10-11T18:12:45",
+   "kind": "scan",
+   "detail": "todos 6 | no-test 46 | roadmap 20 | empire 15 | tools 154"
+  },
+  {
+   "ts": "2026-10-11T18:12:45",
+   "kind": "scan",
+   "detail": "todos 6 | no-test 46 | roadmap 20 | empire 15 | tools 154"
+  },
+  {
+   "ts": "2026-10-11T18:13:27",
+   "kind": "scan",
+   "detail": "todos 6 | no-test 46 | roadmap 20 | empire 15 | tools 154"
+  },
+  {
+   "ts": "2026-10-11T18:13:27",
+   "kind": "scan",
+   "detail": "todos 6 | no-test 46 | roadmap 20 | empire 15 | tools 154"
+  },
+  {
+   "ts": "2026-10-11T18:18:23",
+   "kind": "scan",
+   "detail": "todos 0 | no-test 46 | roadmap 18 | empire 15 | tools 155"
+  },
+  {
+   "ts": "2026-10-11T18:26:10",
+   "kind": "scan",
+   "detail": "todos 0 | no-test 46 | roadmap 17 | empire 14 | tools 156"
+  },
+  {
+   "ts": "2026-10-11T18:26:12",
+   "kind": "scan",
+   "detail": "todos 0 | no-test 46 | roadmap 17 | empire 14 | tools 156"
+  },
+  {
+   "ts": "2026-10-11T18:27:05",
+   "kind": "scan",
+   "detail": "todos 0 | no-test 46 | roadmap 17 | empire 14 | tools 156"
+  },
+  {
+   "ts": "2026-10-11T18:59:22",
+   "kind": "scan",
+   "detail": "todos 0 | no-test 46 | roadmap 5 | empire 11 | tools 159"
+  }
+ ]
+}

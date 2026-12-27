@@ -1,0 +1,84 @@
+"""PyMuPDF integration for OKTIMAS.
+
+PyMuPDF (unverified) [655] — optional Python package bridge with OKTIMAS memory.
+https://github.com/pymupdf/PyMuPDF
+
+License: unverified. Optional dependency — upstream source copied nahi hai;
+sirf installed package import hota hai, warna module no-op bridge rehta hai.
+"""
+
+from __future__ import annotations
+
+import logging
+import os
+
+_PYMUPDF_AVAILABLE = False
+_PYMUPDF_IMPORT_ERROR = None
+try:
+    import fitz  # type: ignore
+    _PYMUPDF_AVAILABLE = True
+    _PYMUPDF_IMPORT_ERROR = None
+except BaseException as exc:
+    _PYMUPDF_AVAILABLE = False
+    _PYMUPDF_IMPORT_ERROR = "{0}: {1}".format(type(exc).__name__, exc)
+
+
+_logger = logging.getLogger("oktimas.pymupdf")
+_ENV_REQUIRED = ()
+
+
+def is_pymupdf_available() -> bool:
+    """Return True when the upstream package import ho chuka hai."""
+    return _PYMUPDF_AVAILABLE
+
+
+def pymupdf_memory_add(text: str, namespace: str = "pymupdf") -> str:
+    """Store a note in the OKTIMAS memory layer under the PyMuPDF namespace."""
+    from brain import memory_layer as ml
+    return ml.mem_add(text, ns=namespace)
+
+
+def pymupdf_memory_search(query: str, namespace: str = "pymupdf", k: int = 3) -> list:
+    """Search OKTIMAS memory for PyMuPDF notes."""
+    from brain import memory_layer as ml
+    result = ml.mem_search(query, ns=namespace, k=k)
+    rows = []
+    for line in (result or "").splitlines():
+        if line.strip().startswith("M-"):
+            body = line.split(": ", 1)[-1] if ": " in line else line
+            rows.append({"text": body})
+    return rows
+
+
+def pymupdf_get_info() -> dict:
+    """Return PyMuPDF integration info for discovery/registry."""
+    info = {
+        "name": "PyMuPDF",
+        "repo": "https://github.com/pymupdf/PyMuPDF",
+        "license": "unverified",
+        "package": "PyMuPDF",
+        "available": _PYMUPDF_AVAILABLE,
+        "load_error": _PYMUPDF_IMPORT_ERROR,
+        "capabilities": [
+            "is_pymupdf_available",
+            "pymupdf_memory_add",
+            "pymupdf_memory_search",
+        ],
+    }
+    if _ENV_REQUIRED:
+        info["env_required"] = list(_ENV_REQUIRED)
+        info["env_present"] = {k: bool(os.getenv(k)) for k in _ENV_REQUIRED}
+    return info
+
+
+__all__ = [
+    "is_pymupdf_available",
+    "pymupdf_memory_add",
+    "pymupdf_memory_search",
+    "pymupdf_get_info",
+]
+
+if _PYMUPDF_AVAILABLE:
+    _logger.info("PyMuPDF integration loaded")
+else:
+    _logger.debug("PyMuPDF not available - no-op bridge")

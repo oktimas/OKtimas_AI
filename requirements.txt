@@ -1,0 +1,275 @@
+# OKTIMAS AI — Python dependencies
+# NOTE: pehle sirf 8 packages likhe the jab ke project 30+ use karta hai.
+# Neeche woh sab packages hain jo code mein actually import hote hain.
+
+# ---- LLM / AI providers ----
+google-genai
+groq
+openai
+requests
+# Optional Claude Agent SDK; configure ANTHROPIC_API_KEY locally.
+claude-agent-sdk>=0.2.174,<0.3
+langgraph>=1.2.17,<2
+langgraph-checkpoint-sqlite>=3.1.2,<4
+langchain>=1.0,<2
+crewai>=0.100,<1
+autogen-agentchat>=0.7.5,<0.8
+autogen-ext[openai]>=0.7.5,<0.8
+# Microsoft Agent Framework (pip package name may vary; optional)
+# agent-framework
+openai-agents>=0.0.1,<1
+pydantic-ai>=0.1,<1
+smolagents>=0.1,<1
+llama-index>=0.13,<1
+haystack-ai>=2.0,<3
+openai-swarm>=0.1,<1
+google-adk>=0.1,<1
+agno>=0.1,<1
+dspy>=0.1,<1
+metagpt>=0.1,<1
+camel-ai>=0.1,<1
+taskweaver>=0.1,<1
+a2a>=0.1,<1
+composio>=0.1,<1
+litellm>=1.111,<2
+instructor>=0.1,<1
+babyagi>=0.1,<1
+agentgpt>=0.1,<1
+browser-use>=0.1,<1
+open-interpreter>=0.1,<1
+flowise>=0.1,<1
+mem0>=0.1,<1
+letta>=0.1,<1
+pymilvus>=0.1,<1
+mcp>=2.0,<3  # aligned with requirements.lock (mcp==2.3.0); native MCPServer bridge
+anthropic>=0.50,<1
+semantic-kernel>=1.0,<1
+huggingface_hub>=0.20,<1
+nvidia-nemo-guardrails>=0.1,<1
+langchain-text-splitters>=0.1,<1
+chromadb>=1.0,<2
+arize-phoenix>=2.0,<3
+ragas>=0.1,<1
+promptfoo>=0.1,<1
+langfuse>=3.0,<4
+langsmith>=0.1,<1
+mastra>=0.1,<1
+fastapi>=0.100,<1
+celery>=5.3,<6
+ollama>=0.1,<1
+vllm>=0.1,<1
+awesome-llm>=0.1,<1
+strands-agents>=1.0,<1
+mcp>=2.0,<3  # aligned with requirements.lock (mcp==2.3.0); native MCPServer bridge
+openhands>=0.1,<1
+autogpt==0.5.0
+dify>=0.6,<1
+n8n>=1.0,<1
+open-webui>=0.1,<1
+
+# ---- core runtime (pehle se the) ----
+python-dotenv
+pyautogui
+pyttsx3
+speechrecognition
+twilio
+opencv-python
+
+# ---- PC control / screen ----
+Pillow
+psutil
+pyperclip
+pygetwindow
+wmi
+winsdk
+
+# ---- documents / data ----
+python-docx
+openpyxl
+python-pptx
+fpdf
+matplotlib
+numpy
+pandas
+
+# ---- media / voice ----
+faster-whisper
+edge-tts
+gtts
+imageio-ffmpeg
+
+# ---- web / search / cloud ----
+bs4
+ddgs
+firebase-admin
+e2b-code-interpreter
+daytona
+claude-code>=1.0,<1
+
+# ---- optional (Tesseract OCR — system binary alag se install karna parta hai) ----
+# pytesseract
+e2b-awesome-agents>=0.1,<1
+ai-agents-for-beginners>=1.0,<1
+awesome-llm-agents>=0.1,<1
+
+# ---- ecosystem integrations (Hassan ki 1,189-repo list; pinned + tested) ----
+# Repo #3 habanero — Crossref REST client (MIT, license verified 2026-12-06).
+habanero==2.9.2
+# Repo #9 bibtexparser — offline BibTeX parse/dump/CSL engine (MIT/BSD dual).
+bibtexparser==2.1.0
+# Repo #5 metapub — PubMed/NCBI metadata + citation (Apache-2.0).
+metapub==0.7.5
+# Repo #8 semanticscholar — Semantic Scholar graph client (MIT).
+semanticscholar==0.12.0
+# Repo #13 pyzotero — Zotero library client (Blue Oak 1.0.0) + feedparser dep.
+pyzotero==1.18.0
+feedparser==6.0.14
+# Repo #10 citeproc-py — CSL citation processor (BSD-2-Clause).
+citeproc-py==0.13.0
+# Repo #18 wbgapi — World Bank data client (MIT).
+wbgapi==1.0.14
+# Repo #19 sdmx1 — SDMX statistical data client (Apache-2.0).
+sdmx1==2.28.0
+# Repo #38 recipe-scrapers — offline recipe extraction (MIT) + extruct dependency.
+recipe-scrapers==15.14.0
+extruct==0.18.0
+# Repo #576 H3 — hex-grid geospatial indexing (Apache-2.0).
+h3==4.5.1
+# Repo #587 geopy — geodesy + geocoding (MIT).
+geopy==2.5.0
+# Repo #51 nba_api — NBA.com stats client (MIT).
+nba_api==1.12.0
+# Repo #52 pybaseball — baseball stats + Statcast (MIT).
+pybaseball==2.2.7
+# Repo #53 mplsoccer — offline pitch rendering (MIT).
+mplsoccer==1.8.1
+# Repo #54 kloppy — soccer event/tracking data (BSD-3-Clause).
+kloppy==3.19.1
+# Repo #55 FastF1 — Formula 1 timing/telemetry (MIT).
+fastf1==3.10.0
+# Repo #59 AquaCrop-OSPy — crop water productivity simulation (Apache-2.0).
+aquacrop==3.1.2
+# Repo #61 MNE-Python — EEG/MEG analysis (BSD-3-Clause).
+mne==1.13.2
+# Repo #62 Nilearn — fMRI ML/masking (BSD-3-Clause).
+nilearn==0.14.1
+# Repo #63 BrainFlow — biosignal acquisition (MIT + SimpleBLE notice).
+brainflow==5.24.0
+# Repo #293 Power Grid Model — real AC load flow (MPL-2.0).
+power-grid-model==1.13.255
+# Repo #117 python-chess — real chess rules engine (MIT).
+chess==2.0.0
+# 600-list #597 CopyDetect — real code-plagiarism engine (MIT).
+copydetect==0.5.0
+# 600-list #443 Tabula (PDF tables) — extraction engine bridge (MIT).
+pdfplumber==0.11.11
+# 600-list #491 pySigma — real Sigma->Splunk query conversion (LGPL-2.1, library use).
+pysigma==2.4.0
+pysigma-backend-splunk==3.1.0
+# 351-list #351 Plaid — official Plaid API client (MIT, license verified 2026-12-10;
+# brain/plaid_integration.py binds the documented plaid.legacy surface; sandbox
+# default, production double-gated by OKTIMAS_ALLOW_LIVE_PLAID=1).
+plaid-python==48.0.0
+# 351-list #352 TrueLayer — official signing library (Apache-2.0 OR MIT, verified
+# 2026-12-10). No official Python API client exists; brain/truelayer_integration.py
+# pairs this signing lib with a native httpx REST client (sandbox default).
+# NOTE: package declares cryptography<50; env has 50.0.2 — sign/verify verified
+# locally, install with --no-deps if pip insists on downgrading cryptography.
+truelayer-signing==0.4.0
+# 351-list #357 MX — official MX Platform Python SDK (MIT, license verified 2026-12-16).
+# NOTE: declares pydantic<2 while env runs pydantic 2.x; models load/work (warnings
+# only). Install with --no-deps to avoid downgrading shared pins.
+# Hosts: https://int-api.mx.com (sandbox) / https://api.mx.com (production).
+mx-platform-python==1.12.0
+# 351-list #360 Mastercard — official OAuth1 signer + client encryption (MIT,
+# verified 2026-12-19). Signer metadata caps Python <3.14; verified import and
+# signing on Python 3.15 with --ignore-requires-python. client-encryption needs
+# pycryptodome's Crypto module.
+mastercard-oauth1-signer==1.10.0
+mastercard-client-encryption==1.23.3
+pycryptodome==4.8.0
+# 351-list #361 Avalara AvaTax — official SDK (Apache-2.0, verified 2026-12-19).
+# PyPI par sirf sdist; install build karta hai.
+avalara==26.12.1
+# 351-list #362 TaxJar — official SDK install BLOCKED (jsonobject build fails on
+# py3.15); native REST client in brain/taxjar_integration.py (no pin needed).
+# 351-list #363 Chargebee — official SDK (MIT, verified 2026-12-19).
+chargebee==3.34.0
+# 351-list #364 Recurly — official SDK (MIT, verified 2026-12-19).
+recurly==4.81.0
+# 351-list #365 Zuora — official SDK (MIT, verified 2026-12-19). Declares
+# urllib3<2.1 while env has 2.8; installed with --no-deps and verified.
+zuora-sdk==3.23.0
+# 351-list #367 Paddle — official Paddle Billing SDK (Apache-2.0, verified
+# 2026-12-19; imports as paddle_billing, requires Python >=3.11).
+paddle-python-sdk==1.20.1
+# 351-list #369 Shopify — official Python SDK (MIT; upstream repo archived but
+# package still on PyPI as ShopifyAPI).
+ShopifyAPI==12.7.0
+# 351-list #370 WooCommerce — official wc-api-python wrapper (MIT, verified 2026-12-19).
+woocommerce==3.0.0
+# 351-list #371 BigCommerce — official SDK (MIT, verified 2026-12-19).
+bigcommerce==0.23.4
+# 351-list #375/#376 GS1 EPCIS 2.0 — epcpy (MIT, GS1 EPC identifiers).
+# Gs1 epcis/EPCIS repos have NOASSERTION license: clean-room validator only.
+epcpy==0.1.8
+# 351-list #430 CycloneDX — official SBOM library (Apache-2.0, verified 2026-12-19).
+cyclonedx-python-lib==11.14.0
+# 351-list #431 SPDX — official SPDX tools (Apache-2.0, verified 2026-12-19).
+spdx-tools==0.8.5
+# 351-list #423 GVM/OpenVAS — official Greenbone python-gvm (GPL-3.0 library, verified 2026-12-19).
+python-gvm==27.12.0
+# 351-list #599–#602 E-sign — official DocuSign + Dropbox Sign SDKs (MIT,
+# verified 2026-12-21); Adobe Sign + SignNow via clean-room REST.
+docusign-esign==9.0.0
+dropbox-sign==2.1.0
+signnow-python-sdk==3.0.0
+# 351-list #653–#655 Storage — official Dropbox + Box SDKs (MIT, verified 2026-12-23);
+# Google Drive via existing google-api-python-client.
+dropbox==12.2.5
+boxsdk==10.22.0
+# 351-list #682–#698 Social/chat — official SDKs (verified 2026-12-23).
+# NOTE: tweepy declares oauthlib<4; OKTIMAS runs oauthlib 4.0.1 because kubernetes
+# requires >=4.0.0. tweepy Bearer Client verified working with oauthlib 4.0.1.
+atproto==0.0.75
+Mastodon.py==2.4.0
+praw==8.0.3
+tweepy==4.17.0
+python-telegram-bot==22.8
+aiogram==3.34.0
+Telethon==1.46.0
+nextcord==3.2.0
+slack_sdk==3.53.0
+slack-bolt==1.31.2
+# 351-list #699–#747 Email/SMS/notifications — official SDKs (verified 2026-12-23).
+sendgrid==6.12.5
+mailgun==1.12.0
+resend==2.61.0
+mailchimp_marketing==3.0.81
+klaviyo==3.1.7
+vonage==4.11.0
+plivo==4.64.0
+smpplib==2.2.4
+gotify==0.6.0
+# 351-list #475–#488 Web3 — Solana SDK (solana-py) + solders (verified 2026-12-23).
+# web3.py build BLOCKED on py3.15 (ckzg/lru-dict C ext); clean-room JSON-RPC in brain/web3_integration.py.
+solana==0.42.0
+solders==0.29.0
+# 351-list #555/#561–#562 Health/DICOM — pynetdicom (DICOM C-ECHO) + SimpleITK (ITK)
+# (verified 2026-12-23); HL7 v2 parser + clinical REST APIs are clean-room.
+pynetdicom==3.0.4
+SimpleITK==2.6.0
+# 600-list #485/#486 yara-python — BLOCKED on py3.15 (no wheel, C build fails);
+# YARA rule parsing is provided by brain/yara_integration.py instead.
+# 600-list #343 MetPy — real meteorological calculations (BSD-3).
+metpy==1.7.1
+
+# ---- Standalone 5-repo native integrations (2026-12-25) ----
+# kenn-io/kata (MIT) — CLI binary vendored at external/kata/kata.exe (extracted from this wheel).
+kenn-kata==0.28.0
+# Shmuma/ptan — NOT installed: upstream license conflict (LICENSE=MIT vs setup.py/PyPI=GPL-v3);
+#   OKTIMAS uses clean-room brain/ptan_integration.py with numpy + torch (already pinned above).
+# daman-ovo-0404/tarot-skill — skill scripts are stdlib-only; Pillow (pinned above) for render.py.
+# 42-evey/hermes-plugins (MIT) — vendored stdlib-only plugins; paho-mqtt (pinned above) for evey-mqtt.
+# NicholasGoh/fastapi-mcp-langgraph-template (MIT) — uses fastapi/langgraph/langchain-core/mcp 2.x/
+#   pydantic/httpx/uvicorn already pinned above; no extra packages required.
