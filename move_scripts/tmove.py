@@ -69,20 +69,60 @@ def clean_spool(min_age=300):
     return freed
 
 
-def restart_mount(logfile, wait=35):
+def flush_dns():
+    """Flush Windows DNS cache to recover from transient 'no such host' errors."""
+    try:
+        subprocess.run(["ipconfig", "/flushdns"], capture_output=True, timeout=15)
+    except Exception:
+        pass
+
+
+def mount_log_errors(since=None):
+    """Return list of recent error markers in mount.log (jsToken/DNS/mount)."""
+    errs = []
+    try:
+        if since is None:
+            # only recent tail: avoid stale historical errors
+            since = max(0, os.path.getsize(MOUNTLOG) - 4000)
+        sz = os.path.getsize(MOUNTLOG)
+        if sz < since:
+            since = 0
+        with open(MOUNTLOG, "rb") as f:
+            f.seek(since)
+            data = f.read().decode("utf-8", "replace")
+        low = data.lower()
+        # only critical errors that warrant a mount restart; rclone retries
+        # transient upload errors (context canceled / chunks upload error) itself
+        for key in ("jsToken not found", "no such host",
+                    "did not confirm the mount", "mount retries slowed"):
+            if key in low:
+                errs.append(key)
+    except OSError:
+        pass
+    return errs
+
+
+def restart_mount(logfile, wait=45):
     log(logfile, "RESTART mount")
-    subprocess.run(["taskkill", "/IM", "terabox-drive.exe", "/F"],
-                   capture_output=True)
-    subprocess.run(["taskkill", "/IM", "tbx-core.exe", "/F"],
-                   capture_output=True)
-    subprocess.run(["taskkill", "/IM", "rclone.exe", "/F"],
-                   capture_output=True)
-    time.sleep(3)
+    flush_dns()
+    for img in ("terabox-drive.exe", "tbx-core.exe", "rclone.exe"):
+        subprocess.run(["taskkill", "/IM", img, "/F"], capture_output=True)
+    time.sleep(4)
     subprocess.Popen([APP], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                      creationflags=0x00000008)
-    time.sleep(wait)
+    # wait for mount with retries
+    for i in range(6):
+        time.sleep(wait // 6 if wait >= 30 else 5)
+        if t_free() > 0:
+            break
+    # extra settle time
+    time.sleep(5)
     ok = t_free() > 0
-    log(logfile, "RESTART mount done, T free=%d" % t_free()) if ok else log(logfile, "RESTART mount still down")
+    if ok:
+        log(logfile, "RESTART mount done, T free=%d" % t_free())
+    else:
+        log(logfile, "RESTART mount still down, T free=%d" % t_free())
+    flush_dns()
     return ok
 
 

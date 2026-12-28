@@ -83,6 +83,15 @@ def t_ok():
         return False
 
 
+def mount_log_bad():
+    """True if mount.log shows token/DNS/mount errors since last restart."""
+    try:
+        errs = tmove.mount_log_errors()
+        return len(errs) > 0
+    except Exception:
+        return False
+
+
 def clean_spool_all():
     freed = 0
     try:
@@ -100,19 +109,24 @@ def clean_spool_all():
 
 
 def ensure_t(tag):
-    """Make T: writable. Returns True when write probe passes."""
+    """Make T: writable. Returns True when write probe passes and no token errors."""
     for attempt in range(1, 100):
-        if t_ok():
+        if t_ok() and not mount_log_bad():
             return True
-        log("%s: T: not writable (attempt %d) -> clean spool + restart mount" % (tag, attempt))
+        why = "not writable" if not t_ok() else "token/dns errors in mount.log"
+        log("%s: T: %s (attempt %d) -> clean spool + flush dns + restart mount" % (tag, why, attempt))
         clean_spool_all()
-        time.sleep(120)
-        tmove.restart_mount(LOG, wait=90)
-        if t_ok():
+        try:
+            tmove.flush_dns()
+        except Exception:
+            pass
+        time.sleep(30)
+        tmove.restart_mount(LOG, wait=60)
+        if t_ok() and not mount_log_bad():
             return True
         # cooldown: TeraBox might be rate-limited; quiet wait helps
-        log("%s: still blocked, cooldown 240s" % tag)
-        time.sleep(240)
+        log("%s: still blocked, cooldown 120s" % tag)
+        time.sleep(120)
     return False
 
 
