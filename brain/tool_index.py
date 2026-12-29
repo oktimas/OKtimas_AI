@@ -66,8 +66,9 @@ def search_tools(query: str = "", limit: int = 20, names_only: bool = False,
     hits: list[dict[str, Any]] = []
     for name, spec in _registry().items():
         desc = str(spec.get("desc", ""))
+        desc_show = desc[:200]
         name_l = name.lower()
-        desc_l = desc.lower()
+        desc_l = desc_show.lower()
         score = 0
         matched = 0
         for word in words:

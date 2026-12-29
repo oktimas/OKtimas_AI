@@ -12996,6 +12996,24 @@ TOOLS.setdefault("user_batch_650v11", {
 })
 # --- END USER LIST 650V11 TRACKER ---
 
+# --- BEGIN USER LIST 500D18 TRACKER (Hassan's 500-row list, 2026-12-18) ---
+# Hassan's thirteenth list: 500 rows, exact order, never renumbered.
+# 195 rows already owned by earlier lists (never re-integrated); 305 new native
+# integrations seeded with list_id "500d18" (clean-room adapters, zero upstream
+# source copied).  GitHub evidence: brain/data/_b<N>_500d18_audit.json.
+# Source archives ledger: brain/data/empire_batch_500d18_snapshots.json.
+# Read-only tracker; per repo tools are the generated empire_<owner>_<repo> ones.
+(_ub500d18,) = _safe_import.lazy_bind('brain.user_batch_500d18', ("tool_user_batch_500d18",))
+TOOLS.setdefault("user_batch_500d18", {
+    "func": _ub500d18,
+    "desc": ("Hassan's 500-row repo list (500d18, 2026-12-18: agent harnesses, "
+             "skills, coding agents, RAG/memory, design/UI, trading, infra, data "
+             "platforms) tracker — status | sections | new | owned | missing | "
+             "storage | licence <num> | batch <n> | audit <num>.  Read-only."),
+    "params": ["action", "num"],
+})
+# --- END USER LIST 500D18 TRACKER ---
+
 # --- BEGIN SEVEN-SKILL CORE TOOLS (2026-12-16) ------------------------------
 # Small, tested modules that close the seven-skill gaps:
 #   typed_tools  -> typed schema + timeout + tier approvals   (skill 1)
@@ -17057,6 +17075,8 @@ _WEB3_SPECS = [
     ("uniswap_v3_slot0", "uniswap_v3_slot0", "Uniswap V3 slot0(pool) decoded.", ["pool_address"]),
     ("aave_v3_reserve_data", "aave_v3_reserve_data", "Aave V3 getReserveData(provider, asset).", ["provider_address", "asset_address"]),
     ("compound_exchange_rate", "compound_exchange_rate", "Compound exchangeRateStored(cToken).", ["c_token"]),
+    ("rocketpool_reth_exchange_rate", "rocketpool_reth_exchange_rate", "Rocket Pool rETH getExchangeRate() via eth_call.", ["r_eth_address"]),
+    ("lido_steth_total_supply", "lido_steth_total_supply", "Lido stETH totalSupply() via eth_call.", ["steth_address"]),
     ("ens_resolver", "ens_resolver", "ENS registry.resolver(namehash(name)).", ["name", "registry"]),
     ("etherscan_account_balance", "etherscan_account_balance", "Etherscan account balance (needs ETHERSCAN_API_KEY).", ["address"]),
     ("etherscan_tx_list", "etherscan_tx_list", "Etherscan txlist (page, offset).", ["address", "page", "offset"]),
@@ -17243,6 +17263,37 @@ for _df_name, _df_fn, _df_desc, _df_params in _DEFI_API_SPECS:
     TOOLS.setdefault(_df_name, _saml_ldap_tool("brain.defi_apis_integration", _df_fn, _df_desc, _df_params))
 # --- END EMPIRE DEFI/WEB3 APIS WAVE ---
 
+
+# --- BEGIN EMPIRE RESEARCH PUBLISHING WAVE — #579–#581 (OJS/Janeway/PubPub, 2026-12-29) ---
+_PUBLISH_SPECS = [
+    ("publishing_status", "publishing_get_info", "Research publishing APIs self-check (OJS/Janeway/PubPub).", []),
+    ("publishing_config_summary", "publishing_config_summary", "Publishing APIs secret-free config view.", []),
+    ("publishing_build_request", "publishing_build_request", "Build publishing API request offline (platform, path, params, method, body).", ["platform", "path", "params", "method", "body", "require_write"]),
+    ("ojs_list_submissions", "ojs_list_submissions", "OJS GET /api/v1/submissions.", ["limit"]),
+    ("ojs_list_issues", "ojs_list_issues", "OJS GET /api/v1/issues.", ["limit"]),
+    ("janeway_list_articles", "janeway_list_articles", "Janeway GET /api/articles.", ["limit"]),
+    ("janeway_list_journals", "janeway_list_journals", "Janeway GET /api/journals.", []),
+    ("pubpub_list_pubs", "pubpub_list_pubs", "PubPub GET /pubs.", ["limit"]),
+    ("pubpub_get_pub", "pubpub_get_pub", "PubPub GET /pubs/{slug}.", ["slug"]),
+]
+for _pub_name, _pub_fn, _pub_desc, _pub_params in _PUBLISH_SPECS:
+    TOOLS.setdefault(_pub_name, _saml_ldap_tool("brain.research_publishing_integration", _pub_fn, _pub_desc, _pub_params))
+# --- END EMPIRE RESEARCH PUBLISHING WAVE ---
+
+
+# --- BEGIN EMPIRE HONEYPOT LOGS WAVE — #450, #455–#458 (offline defensive analyzers, 2026-12-29) ---
+_HONEYPOT_LOG_SPECS = [
+    ("honeypot_logs_status", "honeypot_logs_get_info", "Honeypot/ldapdomaindump offline analyzers self-check.", []),
+    ("ldapdomaindump_parse", "ldapdomaindump_parse", "Parse ldapdomaindump directory/mapping (users/groups/computers + risky flags).", ["source"]),
+    ("dionaea_parse", "dionaea_parse", "Parse Dionaea JSON-lines logs (IPs, protocols, URLs, masked creds).", ["source"]),
+    ("conpot_parse", "conpot_parse", "Parse Conpot ICS/SCADA logs (JSON or text).", ["source"]),
+    ("tpot_aggregate", "tpot_aggregate", "Aggregate T-Pot multi-honeypot JSON-lines.", ["source"]),
+    ("canarytoken_parse", "canarytoken_parse", "Parse Canarytokens trigger/webhook payloads.", ["source"]),
+]
+for _hl_name, _hl_fn, _hl_desc, _hl_params in _HONEYPOT_LOG_SPECS:
+    TOOLS.setdefault(_hl_name, _saml_ldap_tool("brain.honeypot_logs_integration", _hl_fn, _hl_desc, _hl_params))
+# --- END EMPIRE HONEYPOT LOGS WAVE ---
+
 # --- GALAXY (2026-12-16): Hassan ki 890-repo list -> 583 live capability cards.
 # Read-only ops: info / probe / guide / locate / spec. Catalog:
 # brain/galaxy/catalog/*.py (generated from data/galaxy/{manifest,meta}.json).
@@ -17324,6 +17375,58 @@ except Exception:  # noqa: BLE001 - registry must import even if this fails
     PARAMS_AUTO_FILLED = 0
 # --- END PARAM AUTO-FILL ---
 
+
+# --- HYBRID EMBEDDER (Wave B backlog #4): optional semantic layer.
+try:
+    from brain.hybrid_embedder import hybrid_embedder_command as _he_cmd
+    TOOLS["hybrid_embedder"] = {
+        "desc": "Hybrid semantic embedder (sentence-transformers if installed, else TF-IDF): "
+                "stats | build | test <query>. Optional, read-only.",
+        "func": lambda text="": _he_cmd(text),
+        "params": ["text"],
+    }
+except Exception as _he_exc:  # noqa: BLE001
+    try:
+        import sys as _he_sys
+        print(f"[Registry] hybrid_embedder unavailable: {type(_he_exc).__name__}: {_he_exc}",
+              file=_he_sys.stderr)
+    except Exception:
+        pass
+# --- END HYBRID EMBEDDER ---
+
+# --- USER TASK EVAL (Wave B backlog #2): real user-task evaluation harness.
+try:
+    import scripts.user_task_eval as _ute_mod
+    def _ute_run(tasks="", out="", topk=5):
+        import argparse, sys
+        argv = []
+        if tasks:
+            argv += ["--tasks", str(tasks)]
+        if out:
+            argv += ["--out", str(out)]
+        if topk:
+            argv += ["--k", str(topk)]
+        old = sys.argv
+        sys.argv = ["user_task_eval.py"] + argv
+        try:
+            _ute_mod.main()
+        finally:
+            sys.argv = old
+        return "✅ user_task_eval done"
+    TOOLS["user_task_eval"] = {
+        "desc": "Run real user-task evaluation harness (top1/top5/misroute/plan_success). "
+                "Args: tasks path, out dir, topk.",
+        "func": _ute_run,
+        "params": ["tasks", "out", "topk"],
+    }
+except Exception as _ute_exc:  # noqa: BLE001
+    try:
+        import sys as _ute_sys
+        print(f"[Registry] user_task_eval unavailable: {type(_ute_exc).__name__}: {_ute_exc}",
+              file=_ute_sys.stderr)
+    except Exception:
+        pass
+# --- END USER TASK EVAL ---
 
 # --- ORCHESTRATION V4 (Wave B, 2026-12-19): router + planner tools.
 # BM25 tool router (26k+ tools) + Planner v4 (dry-run default). Heavy index

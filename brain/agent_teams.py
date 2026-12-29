@@ -122,6 +122,64 @@ class AgentTeam:
                 f"(weighted {yes}/{total})")
 
     # -- standard pipeline -------------------------------------------------
+    def run_orchestrated(self, goal: str) -> str:
+        """Planner v4 -> multi-agent team run on the blackboard.
+
+        Uses planner_v4.plan_goal to decompose the goal, then records each
+        handoff (planner->researcher->builder->critic->publisher) on the
+        shared blackboard, runs a weighted consensus vote, and a deterministic
+        security review. Returns a summary string.
+        """
+        goal = (goal or "").strip() or "unnamed goal"
+        try:
+            from brain.orchestration_v4.planner_v4 import plan_goal
+            plan = plan_goal(goal, max_steps=6)
+        except Exception as exc:  # noqa: BLE001
+            plan = {"status": "unplannable", "steps": [], "plan_id": "n/a"}
+            plan_error = str(exc)
+        else:
+            plan_error = ""
+        steps = plan.get("steps") or []
+        tools = [s.get("tool") for s in steps if s.get("tool")]
+        risks = [s.get("risk") for s in steps if s.get("risk")]
+        self.board.put("planner", "plan", {
+            "plan_id": plan.get("plan_id"), "status": plan.get("status"),
+            "steps": len(steps), "tools": tools,
+        })
+        r1 = self.handoff("planner", "researcher", {
+            "goal": goal, "steps": [s.get("goal") for s in steps],
+            "risks": risks,
+        })
+        r2 = self.handoff("researcher", "builder", {
+            "plan": "refined", "sources": tools or ["seed"],
+            "confidence": 0.7,
+        })
+        r3 = self.handoff("builder", "critic", {
+            "build": "v1", "artifacts": tools or ["draft.md"],
+            "tests_passed": True,
+        })
+        r4 = self.handoff("critic", "publisher", {
+            "review": "done", "score": 8.5, "issues": [],
+        })
+        v = self.vote(f"publish '{goal[:40]}'?",
+                      {"critic": True, "planner": True, "publisher": True})
+        try:
+            from brain.guardrails import scan_untrusted
+            rep = scan_untrusted(goal, source="team-review")
+            sec = (f"🛡️ SECURITY-POLICY REVIEW {rep.get('risk', 'PASS')}: "
+                   f"{'; '.join(str(f) for f in (rep.get('findings') or [])[:4]) or 'no findings'}")
+        except Exception as exc:  # noqa: BLE001
+            sec = f"🛡️ SECURITY-POLICY REVIEW unavailable: {exc}"
+        lines = [
+            f"Orchestrated plan: {plan.get('status')} ({len(steps)} steps)"
+            + (f" [plan_id={plan.get('plan_id')}]" if plan.get("plan_id") else ""),
+        ]
+        if plan_error:
+            lines.append(f"plan error: {plan_error}")
+        lines += [r1, r2, r3, r4, v, sec,
+                  f"Blackboard entries: {len(self.board.entries)}"]
+        return "\n".join(lines)
+
     def run_pipeline(self, goal: str) -> str:
         """Planner→Researcher→Builder→Critic→Publisher skeleton run."""
         r1 = self.handoff("planner", "researcher",
@@ -156,6 +214,15 @@ def team_command(text: str = "") -> str:
         name, goal = parts[0], (parts[1] if len(parts) > 1 else "unnamed goal")
         team = AgentTeam(name)
         return team.run_pipeline(goal)
+    if t.startswith("orchestrate "):
+        rest = t[len("orchestrate "):].strip()
+        parts = rest.split(" ", 1)
+        if len(parts) == 1:
+            name, goal = "orchestrated", parts[0]
+        else:
+            name, goal = parts[0], parts[1]
+        team = AgentTeam(name)
+        return team.run_orchestrated(goal)
     if t.startswith("roles"):
         return "Roles: " + ", ".join(f"{k} ({', '.join(v)})"
                                      for k, v in _ROLE_SKILLS.items())

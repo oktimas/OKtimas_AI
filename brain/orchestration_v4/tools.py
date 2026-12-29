@@ -13,6 +13,7 @@ from __future__ import annotations
 
 from brain.orchestration_v4.planner_v4 import execute_plan, plan_goal
 from brain.orchestration_v4.tool_router import get_router
+from brain.agent_teams import AgentTeam
 
 
 def route_tool(query: str = "", k: int = 5) -> dict:
@@ -34,6 +35,16 @@ def plan_v4(goal: str = "", max_steps: int = 6, approve: bool = False) -> dict:
     plan = plan_goal(goal or "", max_steps=max_steps)
     preview = execute_plan(plan, dry_run=True)
     return {"plan": plan, "preview": preview, "approved_write": bool(approve)}
+
+
+def team_orchestrate(goal: str = "") -> dict:
+    """Multi-agent team run on the blackboard (planner->researcher->builder->critic->publisher)."""
+    try:
+        team = AgentTeam("orchestrated")
+        text = team.run_orchestrated(goal or "")
+        return {"ok": True, "team": "orchestrated", "result": text}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": f"{type(exc).__name__}: {exc}"}
 
 
 def router_stats() -> dict:
@@ -59,6 +70,13 @@ def tool_specs() -> dict:
             "func": router_stats,
             "desc": "Tool router index stats (kitne tools index hue, build time).",
             "params": [],
+        },
+        "okt_team_orchestrate": {
+            "func": team_orchestrate,
+            "desc": "Wave B multi-agent team: planner v4 plan -> researcher -> builder -> "
+                    "critic -> publisher on a shared blackboard (handoff contracts + "
+                    "weighted consensus + security review).",
+            "params": ["goal"],
         },
     }
 
